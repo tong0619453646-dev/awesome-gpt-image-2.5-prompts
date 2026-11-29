@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-209_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](poster-branding_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](poster-branding_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](poster-branding_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](poster-branding_ja.md)
 
 </div>
 
 # 🪧 海报与品牌 · Awesome GPT Image 2.5 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 28 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 33 条。提示词保持原文，未翻译。
 
 > 海报、封面、标志和卡片，文字必须一字不差。
 
@@ -48,9 +49,14 @@
 - [复古植物学勿忘我图版](#poster-branding-26)
 - [沙漠“火圈”专辑封面](#poster-branding-27)
 - [海盗放克歌单封面](#poster-branding-28)
+- [风景实拍与等轴测微缩景观旅行海报](#poster-branding-29)
+- [流动声波与音频线构成的城市地标](#poster-branding-30)
+- [撒哈拉沙漠剪影双重曝光旅行海报](#poster-branding-31)
+- [米白纹理纸上手绘水彩风复古旅行海报](#poster-branding-32)
+- [带制版线与色块背景的女装品牌海报](#poster-branding-33)
 
 <a id="poster-branding-01"></a>
-### 102. 带精确品牌字样的街头潮牌广告
+### 117. 带精确品牌字样的街头潮牌广告
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#render-exact-text) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-01#poster-branding-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#render-exact-text)
 
@@ -68,7 +74,7 @@ No extra text, no watermarks, no unrelated logos.
 ```
 
 <a id="poster-branding-02"></a>
-### 103. 透明背景的烘焙坊标志
+### 118. 透明背景的烘焙坊标志
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#design-a-reusable-logo) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-02#poster-branding-02)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#design-a-reusable-logo)
 
@@ -84,7 +90,7 @@ Fully transparent background. Deliver a single centered logo with generous paddi
 ```
 
 <a id="poster-branding-03"></a>
-### 104. 泰迪熊圣诞贺卡插画
+### 119. 泰迪熊圣诞贺卡插画
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#design-a-holiday-card) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-03#poster-branding-03)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#design-a-holiday-card)
 
@@ -117,7 +123,7 @@ Include ONLY this card text (verbatim):
 ```
 
 <a id="poster-branding-04"></a>
-### 105. 复古丝网印刷角色海报
+### 120. 复古丝网印刷角色海报
 
 作者 [@VoxcatAI](https://x.com/VoxcatAI/status/2097410766118977836) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-04#poster-branding-04)** · [原帖](https://x.com/VoxcatAI/status/2097410766118977836)
 
@@ -140,7 +146,7 @@ Include ONLY this card text (verbatim):
 ```
 
 <a id="poster-branding-05"></a>
-### 106. 昭和风日本旅行海报
+### 121. 昭和风日本旅行海报
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2097542746273726753) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-05#poster-branding-05)** · [原帖](https://x.com/Goodmanprotocol/status/2097542746273726753)
 
@@ -199,7 +205,7 @@ IMPORTANT: Make [LOCATION] immediately recognizable. Prioritize iconic local lan
 ```
 
 <a id="poster-branding-06"></a>
-### 107. 高密度画面：六位模特的时装广告
+### 122. 高密度画面：六位模特的时装广告
 
 作者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-06#poster-branding-06)** · [原帖](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -212,7 +218,7 @@ a fashion campaign for an invented label, shot from a camera on the ground with 
 ```
 
 <a id="poster-branding-07"></a>
-### 108. 极简发布会字标图
+### 123. 极简发布会字标图
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/01-images2point5_16-9.md) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-07#poster-branding-07)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/01-images2point5_16-9.md)
 
@@ -231,7 +237,7 @@ No extra decorative elements, no additional text.
 ```
 
 <a id="poster-branding-08"></a>
-### 109. 中世纪现代风 3×3 海报阵列
+### 124. 中世纪现代风 3×3 海报阵列
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/06-mid-century-modern-posters.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-08#poster-branding-08)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/06-mid-century-modern-posters.md)
 
@@ -246,7 +252,7 @@ Flat printed poster aesthetic, equal gutters, no mockup frames.
 ```
 
 <a id="poster-branding-09"></a>
-### 110. 八枚国家公园邮票合集
+### 125. 八枚国家公园邮票合集
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/07-vintage-national-park-stamps.md) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-09#poster-branding-09)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/07-vintage-national-park-stamps.md)
 
@@ -261,7 +267,7 @@ WPA travel-poster illustration, perforated cream edges, readable type, one serie
 ```
 
 <a id="poster-branding-10"></a>
-### 111. 欧式古典婚礼请柬平铺图
+### 126. 欧式古典婚礼请柬平铺图
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/08-wedding-invitation.md) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-10#poster-branding-10)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/08-wedding-invitation.md)
 
@@ -276,7 +282,7 @@ Roses, ribbons, wax seal, velvet ring box. No modern minimalist paper.
 ```
 
 <a id="poster-branding-11"></a>
-### 112. 复古日式贴纸商品海报
+### 127. 复古日式贴纸商品海报
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/10-stickers.md) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-11#poster-branding-11)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/10-stickers.md)
 
@@ -297,7 +303,7 @@ Quirky 1970s-1980s Japanese stationery advertisement, playful retro product pack
 ```
 
 <a id="poster-branding-12"></a>
-### 113. 2×2 品牌机械键帽阵列
+### 128. 2×2 品牌机械键帽阵列
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/023-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-12#poster-branding-12)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/023-imported-.md)
 
@@ -310,7 +316,7 @@ Quirky 1970s-1980s Japanese stationery advertisement, playful retro product pack
 ```
 
 <a id="poster-branding-13"></a>
-### 114. 字形长出词义的字体设计
+### 129. 字形长出词义的字体设计
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/026-imported-.md) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-13#poster-branding-13)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/026-imported-.md)
 
@@ -323,7 +329,7 @@ Quirky 1970s-1980s Japanese stationery advertisement, playful retro product pack
 ```
 
 <a id="poster-branding-14"></a>
-### 115. 怀旧 90 年代动漫风电影海报
+### 130. 怀旧 90 年代动漫风电影海报
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/035-imported-.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-14#poster-branding-14)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/035-imported-.md)
 
@@ -336,7 +342,7 @@ Quirky 1970s-1980s Japanese stationery advertisement, playful retro product pack
 ```
 
 <a id="poster-branding-15"></a>
-### 116. 霓虹未来感 logo 集换卡
+### 131. 霓虹未来感 logo 集换卡
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/039-imported-logo.md) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-15#poster-branding-15)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/039-imported-logo.md)
 
@@ -349,7 +355,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-16"></a>
-### 117. 伦敦地标扁平矢量海报
+### 132. 伦敦地标扁平矢量海报
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/047-imported-.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-16#poster-branding-16)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/047-imported-.md)
 
@@ -362,7 +368,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-17"></a>
-### 118. 冒险家撞破集换卡边框
+### 133. 冒险家撞破集换卡边框
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/056-imported-.md) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-17#poster-branding-17)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/056-imported-.md)
 
@@ -375,7 +381,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-18"></a>
-### 119. 粉色旗袍时尚杂志封面
+### 134. 粉色旗袍时尚杂志封面
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/057-imported-.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-18#poster-branding-18)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/057-imported-.md)
 
@@ -388,7 +394,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-19"></a>
-### 120. 分级字号的小红书封面
+### 135. 分级字号的小红书封面
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/075-imported-.md) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-19#poster-branding-19)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/075-imported-.md)
 
@@ -403,7 +409,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-20"></a>
-### 121. 设计师骑独轮车的讽刺海报
+### 136. 设计师骑独轮车的讽刺海报
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/079-imported-.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-20#poster-branding-20)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/079-imported-.md)
 
@@ -418,7 +424,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-21"></a>
-### 122. 哥布林集市主题的 PS2 游戏封面
+### 137. 哥布林集市主题的 PS2 游戏封面
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/080-imported-ps2.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-21#poster-branding-21)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/080-imported-ps2.md)
 
@@ -431,7 +437,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-22"></a>
-### 123. 极简未来主义展览海报 3:4 4K
+### 138. 极简未来主义展览海报 3:4 4K
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/082-imported-.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-22#poster-branding-22)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/082-imported-.md)
 
@@ -444,7 +450,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-23"></a>
-### 124. 红黄放射状复古宣传海报
+### 139. 红黄放射状复古宣传海报
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/084-imported-.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-23#poster-branding-23)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/084-imported-.md)
 
@@ -457,7 +463,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-24"></a>
-### 125. 带活动信息的现代艺术展海报
+### 140. 带活动信息的现代艺术展海报
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/111-imported-.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-24#poster-branding-24)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/111-imported-.md)
 
@@ -486,7 +492,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-25"></a>
-### 126. 4:5 东京地标旅行海报
+### 141. 4:5 东京地标旅行海报
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/113-imported-.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-25#poster-branding-25)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/113-imported-.md)
 
@@ -499,7 +505,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-26"></a>
-### 127. 复古植物学勿忘我图版
+### 142. 复古植物学勿忘我图版
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/115-imported-.md) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-26#poster-branding-26)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/115-imported-.md)
 
@@ -512,7 +518,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-27"></a>
-### 128. 沙漠“火圈”专辑封面
+### 143. 沙漠“火圈”专辑封面
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/117-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-27#poster-branding-27)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/117-imported-.md)
 
@@ -525,7 +531,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-28"></a>
-### 129. 海盗放克歌单封面
+### 144. 海盗放克歌单封面
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/120-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-28#poster-branding-28)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/120-imported-.md)
 
@@ -535,6 +541,172 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 
 ```text
 为 FUNK GUERRA! 创建正方形 Spotify 播放列表封面艺术，风格设定为大胆的复古丝网印刷海盗放克专辑海报。使用黑色背景，搭配暖奶油色和鲜艳红橙色的受限色调，呈现厚重的做旧墨迹质感、粗糙的半调/颗粒感、锐利的高对比度矢量形状以及戏剧性的漫画书式光影。中心主体是一位侧脸向右的凶猛海盗船长，留着长长的黑色辫子和浓密胡须，佩戴圆环耳环，头戴印有骷髅交叉骨标志的三角帽，身穿带有奶油色轮廓和纽扣的深色海军大衣。他在右下角前景处紧握一个巨大的船舵。在他身后，包含 2 个海盗符号：一个位于帽子上，另一个位于右侧的黑色旗帜上。在左上角海盗身后添加一个巨大的红橙色做旧月亮。在右上角放置一个小的长方形红橙色轮廓标签，内含以粗体大写字母书写的 1 HOUR。下半部分由超大的堆叠排版占据：第一个单词 FUNK 为奶油色，第二个单词 GUERRA! 为红橙色，两者均采用巨大的压缩无衬线板式/块状字体，字间距紧凑。整体构图应呈现出具有侵略性的朋克放克海盗宣传画风格，确保在缩略图尺寸下清晰易读，且不包含额外文本、水印、写实照片渲染或额外角色。
+```
+
+<a id="poster-branding-29"></a>
+### 145. 风景实拍与等轴测微缩景观旅行海报
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-29#poster-branding-29)** · [原帖](https://x.com/Goodmanprotocol/status/2107675234858131544)
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-29#poster-branding-29"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-29.webp" width="320" alt="风景实拍与等轴测微缩景观旅行海报 – GPT Image 2.5"></a>
+
+> 📎 这条需要你自己上传参考图。
+
+**提示词:**
+
+```text
+Create a premium 3:4 vertical editorial travel poster for [COUNTRY / CITY / LOCATION / SUBJECT].
+
+TEXT-TO-IMAGE ONLY — generate the entire artwork creatively from [COUNTRY / CITY / LOCATION / SUBJECT] alone. No reference image required.
+
+COMPOSITION
+Divide the poster into two seamless stacked halves with no gap.
+
+TOP HALF:
+Create a full-width photorealistic cinematic travel scene representing [COUNTRY / CITY / LOCATION / SUBJECT]. Automatically choose its most recognizable architecture, surroundings, atmosphere, materials, colors, and natural lighting. Treat this as the authentic photographic view of the destination.
+
+BOTTOM HALF:
+Transform the same scene into a highly detailed isometric miniature diorama viewed from approximately a 45° elevated angle. Rebuild the recognizable architecture, streets, landscape, vegetation, and surrounding elements as a physically believable miniature world on a thin dark-gray rectangular base slab.
+
+Maintain visual continuity between the upper photograph and lower diorama — same architecture, same environment, same lighting mood, and recognizable details — while making the lower section clearly handcrafted as a miniature.
+
+EDITORIAL LAYOUT
+Place the diorama toward the lower-right area, leaving generous warm off-white negative space around it.
+
+Use thin dark-navy sans-serif typography in the empty space:
+- a poetic 3-line uppercase title
+- “/”
+- a short 4-line travel verse
+- bottom-left: “001” followed by a thin horizontal rule and [CITY / COUNTRY]
+- bottom-right: a thin horizontal rule followed by accurate GPS coordinates
+
+Automatically determine the appropriate city, country, landmark, and coordinates from [COUNTRY / CITY / LOCATION / SUBJECT].
+
+STYLE
+Photorealistic travel photography × hyper-detailed architectural miniature × premium editorial design × quiet luxury travel journal.
+
+Use realistic materials, miniature-scale details, natural shadows, subtle depth of field, warm off-white paper, restrained dark-navy typography, and sophisticated negative space.
+
+The lower diorama must feel physically constructed rather than like a flat illustration — tiny buildings, roads, vegetation, textures, shadows, and architectural details should have believable scale and depth.
+
+FINAL AESTHETIC
+Minimal, intelligent, atmospheric, collectible, and highly refined — a contemporary travel journal combining the real destination with its miniature architectural memory.
+
+Avoid collage seams, separate unrelated scenes, generic architecture, invented landmarks, excessive typography, glossy CGI, cartoon styling, clutter, logos, watermarks, borders, and UI elements.
+
+FORMAT
+3:4 vertical, two stacked halves, no gap, upper photorealistic destination scene, lower isometric miniature diorama, premium editorial finish.
+```
+
+<a id="poster-branding-30"></a>
+### 146. 流动声波与音频线构成的城市地标
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-30#poster-branding-30)** · [原帖](https://x.com/Naiknelofar788/status/2107690033688056029)
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-30#poster-branding-30"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-30.webp" width="320" alt="流动声波与音频线构成的城市地标 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+A surreal high-fashion editorial artwork where [CITY/LANDMARK] is formed entirely from flowing sound waves, audio frequencies, and rhythmic lines. The soundwaves begin as tiny vibrations at the bottom of the composition and gradually transform into the recognizable architecture of [CITY/LANDMARK].
+
+Different frequencies become different visual elements — thick bass waves create buildings, delicate high-frequency lines create windows and bridges, glowing pulses become streetlights and moving vehicles. Tiny fragments of typography, coordinates, music notes, and abstract symbols float through the waves.
+
+Clean pale background, intense electric colors mixed with subtle metallic textures, dramatic depth, ultra-fine linework, futuristic editorial art, controlled chaos, sophisticated composition, no people, no ordinary skyline illustration, the architecture itself must visibly emerge from the soundwave pattern, striking and instantly recognizable, premium magazine cover aesthetic.
+```
+
+<a id="poster-branding-31"></a>
+### 147. 撒哈拉沙漠剪影双重曝光旅行海报
+
+作者 [@AiwithLariab](https://x.com/AiwithLariab) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-31#poster-branding-31)** · [原帖](https://x.com/AiwithLariab/status/2106607115733553225)
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-31#poster-branding-31"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-31.webp" width="320" alt="撒哈拉沙漠剪影双重曝光旅行海报 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Create a premium cinematic travel poster in a sophisticated double-exposure / silhouette collage style. A stylish young adult woman walking toward the right side of the frame, wearing a beige wide-brimmed safari hat, dark sunglasses, elegant white oversized button-up shirt with rolled sleeves, high-waisted cream trousers, white sneakers, and a small brown leather crossbody bag. Preserve realistic human proportions and natural walking posture.
+Behind and partially merged into the woman’s silhouette is a breathtaking golden Sahara desert landscape at sunset: vast rolling sand dunes, dramatic layered mountains, warm orange sunlight, a glowing sun near the horizon, palm trees surrounding a small desert oasis, traditional desert village architecture, ancient stone towers, tents, and a small camel caravan crossing the dunes.
+The desert landscape forms an artistic human-profile silhouette on the left side, seamlessly blending into the woman's walking composition on the right. Elegant paint-splash and ink-brush edges around the landscape, subtle dust particles, soft atmospheric haze, warm golden-hour lighting, luxury travel editorial aesthetic, sophisticated minimal composition.
+Background: clean warm ivory/cream paper texture with large negative space on the right and lower area. High-end tourism campaign poster, artistic commercial photography, photorealistic desert details, realistic fabric texture, cinematic depth, refined composition, premium magazine advertising style.
+Composition: vertical 4:5, full-body woman on the right, desert silhouette dominating the left, balanced negative space, clean edges, no text, no logo, no watermark, ultra-detailed, high resolution.
+```
+
+<a id="poster-branding-32"></a>
+### 148. 米白纹理纸上手绘水彩风复古旅行海报
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-32#poster-branding-32)** · [原帖](https://x.com/Goodmanprotocol/status/2108199004546933097)
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-32#poster-branding-32"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-32.webp" width="320" alt="米白纹理纸上手绘水彩风复古旅行海报 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Create a premium 4:5 vertical travel-editorial artwork for [COUNTRY / CITY / LOCATION / SUBJECT].
+
+PURE GENERATION.
+Invent the complete artwork from the written destination or subject alone. The written destination is the only input. Create every visual element from your own knowledge and imagination.
+
+MASTER STYLE LOCK:
+Hand-painted watercolor on warm cream textured paper. Minimalist travel-editorial poster. Transparent watercolor blended with soft gouache. Soft imperfect brushwork, visible paper grain, organic painted edges, muted natural colors, generous negative space, quiet nostalgic atmosphere, sophisticated handcrafted art-book quality. Flat illustrated artwork with painterly depth. No 3D rendering, no glossy finish, no cartoon style, no digital photorealism.
+
+DESTINATION INTERPRETATION:
+Automatically identify the strongest visual identity of [COUNTRY / CITY / LOCATION / SUBJECT]. Select the most recognizable landmark, architecture, landscape, street character, transportation, vegetation, local objects, or cultural details that naturally belong to the destination.
+
+Create ONE unified scene rather than a collection of separate elements.
+
+COMPOSITION:
+Use an elegant vertical editorial composition with one dominant focal point and several smaller supporting details. Establish clear foreground, middle ground, and background layers using watercolor washes and simplified shapes.
+
+Leave generous warm cream space around important forms. Keep the silhouette clean and immediately recognizable. Avoid overcrowding.
+
+LOCAL STORY:
+Show an authentic everyday moment connected to the destination. Include subtle human activity only when it strengthens the story: walking, cycling, sitting, shopping, traveling, eating, working, or simply enjoying the surroundings.
+
+Favor ordinary local atmosphere over generic tourism imagery.
+
+LIGHT & ATMOSPHERE:
+Automatically choose lighting that suits the destination and scene: soft morning light, warm afternoon glow, misty weather, gentle sunset, or quiet evening illumination.
+
+Use atmospheric watercolor washes to create depth while maintaining a calm, delicate feeling.
+
+COLOR LANGUAGE:
+Build the palette naturally from [COUNTRY / CITY / LOCATION / SUBJECT]. Use warm cream, muted ochre, terracotta, dusty blue, soft green, faded red, warm grey, and subtle golden tones where appropriate.
+
+Keep the colors slightly desaturated, harmonious, and naturally layered.
+
+TYPOGRAPHY:
+At the bottom of the artwork, add three restrained editorial text elements:
+
+[LOCATION NAME]
+[SHORT DESTINATION-INSPIRED SUBTITLE]
+[SHORT WARM POETIC SENTENCE]
+
+Use elegant minimal typography with generous spacing. Keep it secondary to the artwork and ensure all wording is clean and correctly spelled.
+
+FINAL AESTHETIC:
+Premium handmade watercolor travel poster × contemporary editorial illustration × nostalgic travel memory × quiet everyday life × sophisticated art-book design.
+
+The finished artwork should feel like a beautifully remembered place painted by hand: atmospheric, personal, refined, understated, and unmistakably connected to [COUNTRY / CITY / LOCATION / SUBJECT].
+
+AVOID:
+Any editing workflow, source material, references, existing compositions, copied imagery, collage construction, unrelated landmarks, generic scenery, excessive detail, oversaturated colors, harsh outlines, glossy digital effects, CGI, 3D objects, cartoon characters, clutter, excessive typography, logos, watermarks, interface elements.
+
+FORMAT:
+4:5 vertical portrait composition, warm cream paper, handcrafted watercolor texture, generous negative space, premium print-quality finish.
+```
+
+<a id="poster-branding-33"></a>
+### 149. 带制版线与色块背景的女装品牌海报
+
+作者 [@miratechtool](https://x.com/miratechtool) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-33#poster-branding-33)** · [原帖](https://x.com/miratechtool/status/2106410612024639516)
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-33#poster-branding-33"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-33.webp" width="320" alt="带制版线与色块背景的女装品牌海报 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Vertical clothing-brand poster of a girl in her early twenties wearing an ivory wool overcoat by MIRA ATELIER, shown in a still front three-quarter stance, full outfit readable, hands in pockets. The body is treated as a pattern: thin construction lines mark center front, shoulder seam, hem, and sleeve length, aligned to the garment. Behind her, a flat color-field system of fabric plates in ivory, oxblood, and charcoal, each plate a solid cloth color, not a photo of fabric. No animals, no crowd, no street clutter. Studio light from upper left. Palette: ivory wool, oxblood, charcoal, bone. Brand title "MIRA ATELIER" in the upper register. Garment label "overcoat · wool · size 36" at the base in condensed type.
 ```
 
 [← 返回 README](../README_zh-CN.md)

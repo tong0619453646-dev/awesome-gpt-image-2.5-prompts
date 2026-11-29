@@ -1,0 +1,351 @@
+<div align="center">
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 プロンプト集" width="100%"></a>
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ja.md#menu)
+[![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ja/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
+[![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/ja/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
+
+[![🇺🇸 English](https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8_English-Default-4F46E5)](infographics.md)
+[![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](infographics_zh-CN.md)
+[![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](infographics_zh-TW.md)
+[![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](infographics_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-Current-111111)](infographics_ja.md)
+
+</div>
+
+# 📊 インフォグラフィック · Awesome GPT Image 2.5 プロンプト集
+
+[← README に戻る](../README_ja.md) · このページには 16 件掲載しています。プロンプトは翻訳せず原文のままです。
+
+> ラベルとレイアウトまで書き込んだ図解、教材、レシピ、スライドです。
+
+- [コーヒーマシンの工程インフォグラフィック](#infographics-01)
+- [細胞呼吸の教材用図解](#infographics-02)
+- [市場機会を示すピッチ資料のスライド](#infographics-03)
+- [高密度描写：エスプレッソマシンの断面図マニュアル](#infographics-04)
+- [高密度描写：6コマの日曜版コミック](#infographics-05)
+- [高密度描写：ウェールズの郵便局の掲示板](#infographics-06)
+- [科学テーマのスライド資料スクリーンショット](#infographics-07)
+- [光る青い線で描くアホウドリの解剖図](#infographics-08)
+- [天気を表示する上海のミニチュア](#infographics-09)
+- [JSON ファイル風の名刺](#infographics-10)
+- [手描きの 9:16 ディープワーク情報カード](#infographics-11)
+- [モノクロの英字エディトリアルレイアウト](#infographics-12)
+- [4コマのバナナスムージーのレシピ](#infographics-13)
+- [45度アイソメトリックの分解図インフォグラフィック](#infographics-15)
+- [色鉛筆とクレヨンの一筆書きで描く都市パノラマ](#infographics-16)
+- [料理写真と手描き食材スケッチを組み合わせた雑誌風ポスター](#infographics-17)
+
+<a id="infographics-01"></a>
+### 197. コーヒーマシンの工程インフォグラフィック
+
+作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-01#infographics-01)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-01#infographics-01"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-01.webp" width="320" alt="コーヒーマシンの工程インフォグラフィック – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a detailed Infographic of the functioning and flow of an automatic coffee machine like a Jura.
+From bean basket, to grinding, to scale, water tank, boiler, etc.
+I'd like to understand technically and visually the flow.
+```
+
+<a id="infographics-02"></a>
+### 198. 細胞呼吸の教材用図解
+
+作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-02#infographics-02)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-02#infographics-02"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-02.webp" width="480" alt="細胞呼吸の教材用図解 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a simple biology diagram titled "Cellular Respiration at a Glance" for high school students.
+
+Show how glucose turns into energy inside a cell. Include glycolysis, the Krebs cycle, and the electron transport chain.
+Use arrows to connect the steps, and label the main molecules: glucose, pyruvate, ATP, NADH, FADH2, CO2, O2, and H2O.
+Make it look like a clean classroom handout or slide, with a white background, simple icons, clear labels, and easy-to-read text.
+
+Avoid tiny text, extra decoration, or anything that makes the diagram hard to understand.
+```
+
+<a id="infographics-03"></a>
+### 199. 市場機会を示すピッチ資料のスライド
+
+作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-03#infographics-03)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-03#infographics-03"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-03.webp" width="480" alt="市場機会を示すピッチ資料のスライド – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create one pitch-deck slide titled **"Market Opportunity"** that feels like a real Series A fundraising slide from a YC-backed startup.
+
+Use a clean white background, modern sans-serif typography like Inter, and a crisp, minimal layout. The slide should include:
+
+* A TAM/SAM/SOM concentric-circle diagram in muted blues and grays
+* Specific, believable market sizing numbers:
+
+  * **TAM:** $42B
+  * **SAM:** $8.7B
+  * **SOM:** $340M
+* A clean bar chart below showing market growth from **2021 to 2026**, with a subtle upward trend
+* Small footnotes: **"AGI Research, 2024"** and **"Internal analysis"**
+* A company logo placeholder in the bottom-right corner
+
+The design should look like it belongs in a deck that actually raised money: highly readable text, clear data hierarchy, polished spacing, and professional startup-style visual language.
+
+Avoid clip art, stock photography, gradients, shadows, decorative elements, or anything that feels generic or overdesigned.
+```
+
+<a id="infographics-04"></a>
+### 200. 高密度描写：エスプレッソマシンの断面図マニュアル
+
+作成者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-04#infographics-04)** · [元の投稿](https://x.com/ImagineArt_X/status/2097520459969601977)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-04#infographics-04"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-04.webp" width="480" alt="高密度描写：エスプレッソマシンの断面図マニュアル – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+a domestic espresso machine drawn in section, 1960s service manual style, fine black line work with flat spot colour on cream paper. Fourteen numbered leader lines, a key down the right listing all fourteen parts, a scale bar in centimetres, and a title block reading FIG. 3 SECTIONAL VIEW MODEL C2.
+```
+
+<a id="infographics-05"></a>
+### 201. 高密度描写：6コマの日曜版コミック
+
+作成者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-05#infographics-05)** · [元の投稿](https://x.com/ImagineArt_X/status/2097520459969601977)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-05#infographics-05"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-05.webp" width="480" alt="高密度描写：6コマの日曜版コミック – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+a 1960s Sunday newspaper comic strip on yellowed newsprint, six panels in two rows of three. A park ranger and a bear with a notched ear, the same campsite in every panel, dialogue specified word for word, one sound effect, and one panel with no dialogue at all.
+```
+
+<a id="infographics-06"></a>
+### 202. 高密度描写：ウェールズの郵便局の掲示板
+
+作成者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-06#infographics-06)** · [元の投稿](https://x.com/ImagineArt_X/status/2097520459969601977)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-06#infographics-06"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-06.webp" width="480" alt="高密度描写：ウェールズの郵便局の掲示板 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+a cork notice board outside a Welsh village post office, overcast light, seven pinned items. A choral society flyer, a lost cat poster on yellow paper, a handwritten piano card, a bus timetable with four times, a sheepdog photo, tear off tabs, and one blank white card.
+```
+
+<a id="infographics-07"></a>
+### 203. 科学テーマのスライド資料スクリーンショット
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-07#infographics-07)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-07#infographics-07"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-07.webp" width="480" alt="科学テーマのスライド資料スクリーンショット – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Realistic screenshot of Google Slides in Chrome on macOS.
+Deck title: Our Dynamic Sun. Selected slide: What Causes Solar Flares?
+Show chrome, sidebar continuity, and the current slide layout with four process steps plus a large sun photograph.
+```
+
+<a id="infographics-08"></a>
+### 204. 光る青い線で描くアホウドリの解剖図
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-08#infographics-08)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-08#infographics-08"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-08.webp" width="480" alt="光る青い線で描くアホウドリの解剖図 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+一幅数字插画：一只信天翁的形态由一组发光、干净且纯净的蓝色线条勾勒而成，悬浮于深色背景之上，突出其形态与特征。翼部的骨骼结构通过红色光晕加以强调，表示这一部位的特殊意义。整体风格兼具教育性与视觉吸引力，如同某种先进的生物成像技术，画面右下角配小号标注文字「ALBATROSS · 翼骨结构」。
+```
+
+<a id="infographics-09"></a>
+### 205. 天気を表示する上海のミニチュア
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-09#infographics-09)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-09#infographics-09"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-09.webp" width="480" alt="天気を表示する上海のミニチュア – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+以清晰的 45° 俯视角度展示一个等距微缩模型场景：上海东方明珠塔与外滩历史建筑群，多云天气效果巧妙融入场景，云影在楼宇间轻轻移动。使用基于物理的渲染（PBR）与逼真光照，纯色背景，居中构图，凸显三维模型精准细腻的美感。图片上方展示文字「上海 · 多云 20°C」，并附一朵云的天气图标。
+```
+
+<a id="infographics-10"></a>
+### 206. JSON ファイル風の名刺
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-10#infographics-10)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-10#infographics-10"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-10.webp" width="480" alt="JSON ファイル風の名刺 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+特写镜头：一只手正拿着一张设计成 VS Code 中 JSON 文件外观的名片，名片上的代码以真实的 JSON 语法高亮格式呈现。窗口界面包含典型的工具栏图标和标题栏，标题显示为 Business Card.json，整体风格与 VS Code 界面完全一致，背景略微虚化。名片上的 JSON 代码为：{ "name": "Lin Yao", "title": "Product Designer", "email": "lin@studio.design", "theme": "minimal", "mood": "curious" }
+```
+
+<a id="infographics-11"></a>
+### 207. 手描きの 9:16 ディープワーク情報カード
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-11#infographics-11)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-11#infographics-11"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-11.webp" width="320" alt="手描きの 9:16 ディープワーク情報カード – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+创作一张手绘风格的信息图卡片，9:16 竖版。卡片主题鲜明，背景为带纸质肌理的米白色，整体质朴、亲切。卡片上方以红黑相间、对比鲜明的大号毛笔草书突出标题「深度工作的四个习惯」。正文分为四个小节，每节一句精炼中文短语：① 给一天定一个「灯塔任务」；② 让手机住进抽屉；③ 90 分钟冲刺，20 分钟散步；④ 收工前写三行复盘。字体保持草书流畅的韵律感，清晰可读又富有艺术气息。点缀简单有趣的手绘插画：台灯、闹钟、打盹的小猫、茶杯。周边适当留白。
+```
+
+<a id="infographics-12"></a>
+### 208. モノクロの英字エディトリアルレイアウト
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-12#infographics-12)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-12#infographics-12"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-12.webp" width="320" alt="モノクロの英字エディトリアルレイアウト – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+主题：文化评论 / 英语等级：B2 / 字数：400
+
+生成一份高端黑白社论风格的英文文章排版，类似于高级文学杂志、文化期刊或报纸专题页面。
+
+文章语言必须为英语，写作必须严格遵循第一行指定的 CEFR 英语等级。英语等级可选 A1、A2、B1、B2、C1 或 C2；“主题”为文章话题；“字数”为目标英文单词数。
+
+英语难度要求：
+- A1：非常基础，使用高频词汇和简单的短句。
+- A2：常用生活词汇，简单的连接词和基础复合句。
+- B1：更丰富的日常和抽象词汇，包含原因、示例和观点。
+- B2：成熟的论证表达，词汇丰富，句式结构复杂且逻辑层次分明。
+- C1：高级、准确且自然的英语，具备文学品质。
+- C2：近乎母语者的文化评论或文学社论水平，运用细腻的修辞和抽象概念。
+
+文章必须围绕指定主题展开，字数控制在目标字数的 ±10% 以内。排版应包含顶部的简洁报头（例如“THE LITERARY REVIEW”）、主标题使用优雅的高对比度衬线字体、作者署名以及三栏式社论网格。左侧包含一段醒目的粗体斜体引语，中心配有一张大型黑白纪实照片及说明文字。整体美学应克制、理性且具有学术感，使用带有轻微油墨晕染和颗粒感的米白色新闻纸纹理。仅限使用黑色、深灰色和米白色。底部应设有一个包含大型斜体行动号召（Call to Action）的信息框。
+```
+
+<a id="infographics-13"></a>
+### 209. 4コマのバナナスムージーのレシピ
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-13#infographics-13)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-13#infographics-13"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-13.webp" width="480" alt="4コマのバナナスムージーのレシピ – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+创建一个 2×2 的四格写实风格食谱拼图，展示在 乡村风格深色木质餐桌 上制作 奶油香蕉奶昔 的过程。
+
+左上角：几根成熟的黄香蕉、一根剥皮的香蕉、一杯牛奶、一小碗浓稠的白酸奶以及一碗冰块，食材摆放整齐。
+
+右上角：双手剥开成熟香蕉并将香蕉块放入透明玻璃搅拌杯的特写镜头。
+
+左下角：牛奶从透明量杯中倒入装有香蕉块、酸奶和冰块的搅拌机中。
+
+右下角：浓稠的奶油香蕉奶昔从搅拌机倒入透明玻璃杯中，背景中还有另一杯成品奶昔，木桌上散落着几片香蕉切片。
+
+温暖的自然厨房光线，逼真的食物质感，奶油般的淡黄色奶昔，透明玻璃器皿，浅景深，乡村木质背景，构图简洁，专业美食摄影，高度细节，逼真的手部细节，自然阴影，4K 写实感，无文字，无标签，无水印。
+```
+
+<a id="infographics-15"></a>
+### 210. 45度アイソメトリックの分解図インフォグラフィック
+
+作成者 [@TechieBySA](https://x.com/TechieBySA/status/2097692061554118999) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-15#infographics-15)** · [元の投稿](https://x.com/TechieBySA/status/2097692061554118999)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-15#infographics-15"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-15.webp" width="480" alt="45度アイソメトリックの分解図インフォグラフィック – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a technical infographic of [OBJECT] with a 45-degree isometric 3D perspective showing the device slightly tilted to reveal depth and dimension.
+Combine a realistic photoreal render with black ink technical annotations on pure white background. Include:
+Key component labels with color-coded callout boxes
+Internal component visibility through transparent/cutaway sections
+Measurements, dimensions, and precise scale markers
+Material callouts and quantities
+Color-coded arrows for function/flow: RED (power/battery), BLUE (data/connectivity), ORANGE (thermal/processor), GREEN (sensors/haptics)
+Simple schematics or cross-sectional diagrams where relevant
+
+Place “OBJECT” title in a hand-drawn technical box (top-left corner).
+Style: Black linework (technical pen/architectural), sketched but precise. Object remains clearly visible. Educational museum-exhibit vibe. Clean composition, balanced negative space.
+Perspective: Isometric 3D angle—tilted to show depth, dimension, and internal architecture dramatically. Like a professional product teardown or engineering manual.
+Colors: ~10-15% accent density. Black dominant. White background.
+Output: 1080×1080, ultra-crisp, social-feed optimized.”
+```
+
+<a id="infographics-16"></a>
+### 211. 色鉛筆とクレヨンの一筆書きで描く都市パノラマ
+
+作成者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-16#infographics-16)** · [元の投稿](https://x.com/Naiknelofar788/status/2108048878234673467)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-16#infographics-16"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-16.webp" width="320" alt="色鉛筆とクレヨンの一筆書きで描く都市パノラマ – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a visually stunning minimalist colored-pencil and wax-crayon artwork of [CITY], where the entire city is constructed from one single continuous hand-drawn line. The line begins as a tiny cultural symbol, travels through famous architecture, streets, vehicles, trees, mountains, and everyday life, gradually forming an intricate panoramic cityscape. Add unexpected pops of bright wax-crayon color between the graphite lines, visible paper texture, imperfect handmade strokes, subtle smudges, playful scale changes, and tiny hidden details that reward zooming in. Clean ivory background, sophisticated editorial poster composition, artistic but recognizable, highly detailed, contemporary viral design aesthetic. Add “[CITY]” in bold refined typography at the top.
+```
+
+<a id="infographics-17"></a>
+### 212. 料理写真と手描き食材スケッチを組み合わせた雑誌風ポスター
+
+作成者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-17#infographics-17)** · [元の投稿](https://x.com/Goodmanprotocol/status/2108555814604812483)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-17#infographics-17"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-17.webp" width="320" alt="料理写真と手描き食材スケッチを組み合わせた雑誌風ポスター – GPT Image 2.5"></a>
+
+> 📎 この事例では参照用の画像を自分でアップロードする必要があります。
+
+**プロンプト:**
+
+```text
+Create a premium 3:4 vertical editorial food-art poster for [COUNTRY / CITY / LOCAL DISH / FOOD SUBJECT].
+
+TEXT-TO-IMAGE ONLY.
+Generate the entire composition from the written dish or food subject alone. Do not request, upload, use, or depend on any reference image or existing photograph. Automatically identify the dish’s authentic appearance, ingredients, textures, and cultural identity.
+
+CORE CONCEPT:
+Create one elegant travel-food editorial poster combining realistic food photography in the upper section with a handmade ingredient-observation sketchbook in the lower section. Feature ONE recognizable plate or bowl containing a single dish, with at least three visually distinct ingredients.
+
+UPPER SECTION — REALISTIC FOOD PHOTOGRAPHY:
+Occupy approximately 48% of the canvas height. Create a beautifully composed, authentic photographic view of the specified local dish, preserving believable ingredient textures, natural lighting, realistic proportions, and culturally accurate presentation. Use subtle food-magazine color grading and extremely light film grain. Keep the entire plate or bowl visible.
+
+SECTION DIVIDER:
+Separate both sections with a straight, clean horizontal boundary. A very thin warm-ivory paper strip is optional. No gradients, blending, or elements crossing the divider.
+
+LOWER SECTION — INGREDIENT OBSERVATION SHEET:
+Use warm ivory drawing paper with visible fibers, fine grain, faint smudges, and subtle handmade irregularities. Create a sparse, asymmetrical food-field-note composition rather than repeating the full photographic dish.
+
+Place ONE small, simplified but recognizable illustration of the complete dish near the center. Keep it secondary and compact, occupying approximately one-third of the lower section’s width.
+
+Around it, illustrate 3–6 individually selected ingredients inferred from the dish. Use small watercolor specimens, cut-surface studies, herb sketches, grain clusters, sauce swatches, or distinctive ingredient shapes. Arrange them at varied sizes and angles with generous breathing room.
+
+DRAWING STYLE:
+Matte gouache, delicate black-ink outlines, slightly hesitant hand-drawn strokes, dry-brush gaps, uneven pigment coverage, soft watercolor edges, visible paper texture, and restrained natural colors. Keep ingredients recognizable without excessive detail. Add a few fine arrows and small handwritten numbers connecting specimens to the miniature dish.
+
+TYPOGRAPHY:
+Use minimal, understated editorial annotations only when helpful. Short ingredient names or tiny handwritten notes are acceptable. Keep all text small and secondary; avoid unnecessary titles or decorative lettering.
+
+COLOR PALETTE:
+Derive the colors naturally from the dish, balanced by warm cream, muted earth tones, and subtle ink details.
+
+FINAL AESTHETIC:
+Authentic local food photography × handmade ingredient studies × refined travel-food editorial × collectible culinary field notebook.
+
+AVOID:
+Multiple dishes, duplicate plates, mixed meals, inaccurate ingredients, excessive garnish, crowded layouts, gradients, bleeding transitions, glossy digital painting, flat vector infographics, 3D rendering, commercial menu styling, excessive text, logos, watermarks, and interface elements.
+
+FORMAT:
+3:4 vertical portrait, approximately 48% photographic food scene above and 52% illustrated ingredient-observation sheet below, crisp horizontal separation, generous negative space, premium publication quality, ultra-high definition.
+```
+
+[← README に戻る](../README_ja.md)

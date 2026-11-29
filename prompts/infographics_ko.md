@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-209_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](infographics_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](infographics_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](infographics_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](infographics_ja.md)
 
 </div>
 
 # 📊 인포그래픽 · Awesome GPT Image 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 14개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 16개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 라벨과 레이아웃을 구체적으로 적은 도식, 교육 자료, 레시피, 슬라이드입니다.
 
@@ -34,9 +35,11 @@
 - [흑백 영어 에디토리얼 지면 레이아웃](#infographics-12)
 - [4컷 바나나 스무디 레시피](#infographics-13)
 - [45도 아이소메트릭 분해 인포그래픽](#infographics-15)
+- [색연필과 크레용 한 줄 그리기로 완성한 도시 파노라마](#infographics-16)
+- [음식 실사와 재료 관찰 스케치를 함께 담은 에디토리얼 포스터](#infographics-17)
 
 <a id="infographics-01"></a>
-### 177. 커피머신 작동 흐름 인포그래픽
+### 197. 커피머신 작동 흐름 인포그래픽
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-01#infographics-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually)
 
@@ -51,7 +54,7 @@ I'd like to understand technically and visually the flow.
 ```
 
 <a id="infographics-02"></a>
-### 178. 세포 호흡 교육용 도식
+### 198. 세포 호흡 교육용 도식
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-02#infographics-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals)
 
@@ -70,7 +73,7 @@ Avoid tiny text, extra decoration, or anything that makes the diagram hard to un
 ```
 
 <a id="infographics-03"></a>
-### 179. 시장 기회 투자 피치덱 슬라이드
+### 199. 시장 기회 투자 피치덱 슬라이드
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-03#infographics-03)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts)
 
@@ -99,7 +102,7 @@ Avoid clip art, stock photography, gradients, shadows, decorative elements, or a
 ```
 
 <a id="infographics-04"></a>
-### 180. 고밀도 프레임: 에스프레소 머신 단면도
+### 200. 고밀도 프레임: 에스프레소 머신 단면도
 
 작성자 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-04#infographics-04)** · [원본 게시물](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -112,7 +115,7 @@ a domestic espresso machine drawn in section, 1960s service manual style, fine b
 ```
 
 <a id="infographics-05"></a>
-### 181. 고밀도 프레임: 6칸 일요일 신문 만화
+### 201. 고밀도 프레임: 6칸 일요일 신문 만화
 
 작성자 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-05#infographics-05)** · [원본 게시물](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -125,7 +128,7 @@ a 1960s Sunday newspaper comic strip on yellowed newsprint, six panels in two ro
 ```
 
 <a id="infographics-06"></a>
-### 182. 고밀도 프레임: 웨일스 우체국 게시판
+### 202. 고밀도 프레임: 웨일스 우체국 게시판
 
 작성자 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-06#infographics-06)** · [원본 게시물](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -138,7 +141,7 @@ a cork notice board outside a Welsh village post office, overcast light, seven p
 ```
 
 <a id="infographics-07"></a>
-### 183. 과학 주제 슬라이드 화면 캡처
+### 203. 과학 주제 슬라이드 화면 캡처
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-07#infographics-07)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md)
 
@@ -153,7 +156,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-08"></a>
-### 184. 푸른 빛 선으로 그린 알바트로스 해부도
+### 204. 푸른 빛 선으로 그린 알바트로스 해부도
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-08#infographics-08)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md)
 
@@ -166,7 +169,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-09"></a>
-### 185. 날씨를 보여 주는 상하이 미니어처
+### 205. 날씨를 보여 주는 상하이 미니어처
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-09#infographics-09)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md)
 
@@ -179,7 +182,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-10"></a>
-### 186. JSON 코드처럼 만든 명함
+### 206. JSON 코드처럼 만든 명함
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-10#infographics-10)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md)
 
@@ -192,7 +195,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-11"></a>
-### 187. 손그림 9:16 몰입 업무 인포 카드
+### 207. 손그림 9:16 몰입 업무 인포 카드
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-11#infographics-11)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md)
 
@@ -205,7 +208,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-12"></a>
-### 188. 흑백 영어 에디토리얼 지면 레이아웃
+### 208. 흑백 영어 에디토리얼 지면 레이아웃
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-12#infographics-12)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md)
 
@@ -232,7 +235,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-13"></a>
-### 189. 4컷 바나나 스무디 레시피
+### 209. 4컷 바나나 스무디 레시피
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-13#infographics-13)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md)
 
@@ -255,7 +258,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-15"></a>
-### 190. 45도 아이소메트릭 분해 인포그래픽
+### 210. 45도 아이소메트릭 분해 인포그래픽
 
 작성자 [@TechieBySA](https://x.com/TechieBySA/status/2097692061554118999) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-15#infographics-15)** · [원본 게시물](https://x.com/TechieBySA/status/2097692061554118999)
 
@@ -278,6 +281,71 @@ Style: Black linework (technical pen/architectural), sketched but precise. Objec
 Perspective: Isometric 3D angle—tilted to show depth, dimension, and internal architecture dramatically. Like a professional product teardown or engineering manual.
 Colors: ~10-15% accent density. Black dominant. White background.
 Output: 1080×1080, ultra-crisp, social-feed optimized.”
+```
+
+<a id="infographics-16"></a>
+### 211. 색연필과 크레용 한 줄 그리기로 완성한 도시 파노라마
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-16#infographics-16)** · [원본 게시물](https://x.com/Naiknelofar788/status/2108048878234673467)
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-16#infographics-16"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-16.webp" width="320" alt="색연필과 크레용 한 줄 그리기로 완성한 도시 파노라마 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a visually stunning minimalist colored-pencil and wax-crayon artwork of [CITY], where the entire city is constructed from one single continuous hand-drawn line. The line begins as a tiny cultural symbol, travels through famous architecture, streets, vehicles, trees, mountains, and everyday life, gradually forming an intricate panoramic cityscape. Add unexpected pops of bright wax-crayon color between the graphite lines, visible paper texture, imperfect handmade strokes, subtle smudges, playful scale changes, and tiny hidden details that reward zooming in. Clean ivory background, sophisticated editorial poster composition, artistic but recognizable, highly detailed, contemporary viral design aesthetic. Add “[CITY]” in bold refined typography at the top.
+```
+
+<a id="infographics-17"></a>
+### 212. 음식 실사와 재료 관찰 스케치를 함께 담은 에디토리얼 포스터
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-17#infographics-17)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2108555814604812483)
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-17#infographics-17"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-17.webp" width="320" alt="음식 실사와 재료 관찰 스케치를 함께 담은 에디토리얼 포스터 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create a premium 3:4 vertical editorial food-art poster for [COUNTRY / CITY / LOCAL DISH / FOOD SUBJECT].
+
+TEXT-TO-IMAGE ONLY.
+Generate the entire composition from the written dish or food subject alone. Do not request, upload, use, or depend on any reference image or existing photograph. Automatically identify the dish’s authentic appearance, ingredients, textures, and cultural identity.
+
+CORE CONCEPT:
+Create one elegant travel-food editorial poster combining realistic food photography in the upper section with a handmade ingredient-observation sketchbook in the lower section. Feature ONE recognizable plate or bowl containing a single dish, with at least three visually distinct ingredients.
+
+UPPER SECTION — REALISTIC FOOD PHOTOGRAPHY:
+Occupy approximately 48% of the canvas height. Create a beautifully composed, authentic photographic view of the specified local dish, preserving believable ingredient textures, natural lighting, realistic proportions, and culturally accurate presentation. Use subtle food-magazine color grading and extremely light film grain. Keep the entire plate or bowl visible.
+
+SECTION DIVIDER:
+Separate both sections with a straight, clean horizontal boundary. A very thin warm-ivory paper strip is optional. No gradients, blending, or elements crossing the divider.
+
+LOWER SECTION — INGREDIENT OBSERVATION SHEET:
+Use warm ivory drawing paper with visible fibers, fine grain, faint smudges, and subtle handmade irregularities. Create a sparse, asymmetrical food-field-note composition rather than repeating the full photographic dish.
+
+Place ONE small, simplified but recognizable illustration of the complete dish near the center. Keep it secondary and compact, occupying approximately one-third of the lower section’s width.
+
+Around it, illustrate 3–6 individually selected ingredients inferred from the dish. Use small watercolor specimens, cut-surface studies, herb sketches, grain clusters, sauce swatches, or distinctive ingredient shapes. Arrange them at varied sizes and angles with generous breathing room.
+
+DRAWING STYLE:
+Matte gouache, delicate black-ink outlines, slightly hesitant hand-drawn strokes, dry-brush gaps, uneven pigment coverage, soft watercolor edges, visible paper texture, and restrained natural colors. Keep ingredients recognizable without excessive detail. Add a few fine arrows and small handwritten numbers connecting specimens to the miniature dish.
+
+TYPOGRAPHY:
+Use minimal, understated editorial annotations only when helpful. Short ingredient names or tiny handwritten notes are acceptable. Keep all text small and secondary; avoid unnecessary titles or decorative lettering.
+
+COLOR PALETTE:
+Derive the colors naturally from the dish, balanced by warm cream, muted earth tones, and subtle ink details.
+
+FINAL AESTHETIC:
+Authentic local food photography × handmade ingredient studies × refined travel-food editorial × collectible culinary field notebook.
+
+AVOID:
+Multiple dishes, duplicate plates, mixed meals, inaccurate ingredients, excessive garnish, crowded layouts, gradients, bleeding transitions, glossy digital painting, flat vector infographics, 3D rendering, commercial menu styling, excessive text, logos, watermarks, and interface elements.
+
+FORMAT:
+3:4 vertical portrait, approximately 48% photographic food scene above and 52% illustrated ingredient-observation sheet below, crisp horizontal separation, generous negative space, premium publication quality, ultra-high definition.
 ```
 
 [← README로 돌아가기](../README_ko.md)

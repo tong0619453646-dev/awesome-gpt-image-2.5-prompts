@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-209_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -11,6 +11,7 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](product-ads_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](product-ads_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](product-ads_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](product-ads_ja.md)
 
 </div>
 
@@ -45,7 +46,7 @@
 - [Wooden chess knight turntable shot](#product-ads-23)
 
 <a id="product-ads-01"></a>
-### 130. Shampoo billboard on a highway
+### 150. Shampoo billboard on a highway
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-01#product-ads-01)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image)
 
@@ -63,7 +64,7 @@ No watermarks, no logos.
 ```
 
 <a id="product-ads-02"></a>
-### 131. Collectible vintage toy plane packaging
+### 151. Collectible vintage toy plane packaging
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-02#product-ads-02)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise)
 
@@ -95,7 +96,7 @@ Include ONLY this packaging text (verbatim):
 ```
 
 <a id="product-ads-03"></a>
-### 132. Person holding your product, styled from a JSON reference
+### 152. Person holding your product, styled from a JSON reference
 
 by [@Mho_23](https://x.com/Mho_23/status/2097483045221917131) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-03#product-ads-03)** · [Original post](https://x.com/Mho_23/status/2097483045221917131)
 
@@ -108,7 +109,7 @@ Using this JSON as reference, generate a person holding my product.
 ```
 
 <a id="product-ads-04"></a>
-### 133. UGC first frame: phone showing the app
+### 153. UGC first frame: phone showing the app
 
 by [@eptwts](https://x.com/eptwts/status/2097477534057128376) · 2:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-04#product-ads-04)** · [Original post](https://x.com/eptwts/status/2097477534057128376)
 
@@ -121,7 +122,7 @@ create a HQ hyper-realistic photo of a gen Z girl holding a phone up with this s
 ```
 
 <a id="product-ads-05"></a>
-### 134. Dense frame: 1994 infomercial freeze-frame
+### 154. Dense frame: 1994 infomercial freeze-frame
 
 by [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-05#product-ads-05)** · [Original post](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -134,7 +135,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-06"></a>
-### 135. Real retro camera with hand-drawn doodles
+### 155. Real retro camera with hand-drawn doodles
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/019-imported-.md) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-06#product-ads-06)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/019-imported-.md)
 
@@ -147,7 +148,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-07"></a>
-### 136. Chrome star emoji badge on a display card
+### 156. Chrome star emoji badge on a display card
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/024-imported-emoji.md) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-07#product-ads-07)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/024-imported-emoji.md)
 
@@ -160,7 +161,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-08"></a>
-### 137. Panda silicone wrist rest product shot
+### 157. Panda silicone wrist rest product shot
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/029-imported-.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-08#product-ads-08)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/029-imported-.md)
 
@@ -173,7 +174,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-09"></a>
-### 138. Bookshelf shaped like an infinity symbol
+### 158. Bookshelf shaped like an infinity symbol
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/036-imported-logo.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-09#product-ads-09)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/036-imported-logo.md)
 
@@ -186,7 +187,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-10"></a>
-### 139. Fantasy underwater world inside a popsicle
+### 159. Fantasy underwater world inside a popsicle
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/042-imported-.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-10#product-ads-10)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/042-imported-.md)
 
@@ -199,7 +200,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-11"></a>
-### 140. Strawberry emoji ice cream bar
+### 160. Strawberry emoji ice cream bar
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/044-imported-emoji.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-11#product-ads-11)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/044-imported-emoji.md)
 
@@ -212,7 +213,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-12"></a>
-### 141. Dinosaur emoji tufted rug
+### 161. Dinosaur emoji tufted rug
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/046-imported-emoji.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-12#product-ads-12)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/046-imported-emoji.md)
 
@@ -225,7 +226,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-13"></a>
-### 142. Shiba-shaped ceramic succulent planter
+### 162. Shiba-shaped ceramic succulent planter
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/051-imported-.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-13#product-ads-13)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/051-imported-.md)
 
@@ -238,7 +239,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-14"></a>
-### 143. Inflatable teary-face emoji cushion
+### 163. Inflatable teary-face emoji cushion
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/053-imported-emoji.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-14#product-ads-14)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/053-imported-emoji.md)
 
@@ -251,7 +252,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-15"></a>
-### 144. Mini workspace inside an ESC keycap
+### 164. Mini workspace inside an ESC keycap
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/059-imported-esc.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-15#product-ads-15)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/059-imported-esc.md)
 
@@ -264,7 +265,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-16"></a>
-### 145. Concept ad for a coffee-brown happiness capsule
+### 165. Concept ad for a coffee-brown happiness capsule
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/060-imported-.md) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-16#product-ads-16)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/060-imported-.md)
 
@@ -277,7 +278,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-17"></a>
-### 146. Soft clay-style 3D earbud ad
+### 166. Soft clay-style 3D earbud ad
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/066-imported-3d.md) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-17#product-ads-17)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/066-imported-3d.md)
 
@@ -290,7 +291,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-18"></a>
-### 147. Pumpkin emoji turned into a fluffy object
+### 167. Pumpkin emoji turned into a fluffy object
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/068-imported-.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-18#product-ads-18)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/068-imported-.md)
 
@@ -303,7 +304,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-19"></a>
-### 148. 3D-printed China diorama in a cardboard box
+### 168. 3D-printed China diorama in a cardboard box
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/077-imported-.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-19#product-ads-19)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/077-imported-.md)
 
@@ -316,7 +317,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-20"></a>
-### 149. Painting subject in a breakfast-cereal ad
+### 169. Painting subject in a breakfast-cereal ad
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/091-imported-.md) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-20#product-ads-20)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/091-imported-.md)
 
@@ -329,7 +330,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-21"></a>
-### 150. Cinematic storyboard board for a SaaS ad
+### 170. Cinematic storyboard board for a SaaS ad
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/139-adrevival-storyboard.md) · 21:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-21#product-ads-21)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/139-adrevival-storyboard.md)
 
@@ -484,7 +485,7 @@ Extremely polished, coherent art direction, readable typography, consistent logo
 ```
 
 <a id="product-ads-22"></a>
-### 151. Store window ad with reflection and etched type
+### 171. Store window ad with reflection and etched type
 
 by [@opener_ai](https://x.com/opener_ai/status/2097692821272862944) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-22#product-ads-22)** · [Original post](https://x.com/opener_ai/status/2097692821272862944)
 
@@ -499,7 +500,7 @@ An advertising photo of a flagship store's glass display window at dusk, showing
 ```
 
 <a id="product-ads-23"></a>
-### 152. Wooden chess knight turntable shot
+### 172. Wooden chess knight turntable shot
 
 by [@higgsfield](https://x.com/higgsfield/status/2097519422407872858) · 2:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-23#product-ads-23)** · [Original post](https://x.com/higgsfield/status/2097519422407872858)
 

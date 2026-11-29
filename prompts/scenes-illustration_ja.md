@@ -1,0 +1,950 @@
+<div align="center">
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 プロンプト集" width="100%"></a>
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ja.md#menu)
+[![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ja/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
+[![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/ja/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
+
+[![🇺🇸 English](https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8_English-Default-4F46E5)](scenes-illustration.md)
+[![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](scenes-illustration_zh-CN.md)
+[![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](scenes-illustration_zh-TW.md)
+[![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](scenes-illustration_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-Current-111111)](scenes-illustration_ja.md)
+
+</div>
+
+# 🏞️ 風景・イラスト · Awesome GPT Image 2.5 プロンプト集
+
+[← README に戻る](../README_ja.md) · このページには 43 件掲載しています。プロンプトは翻訳せず原文のままです。
+
+> 画材や時代を指定した街並み、ミニチュア、絵画、シュールな場面です。
+
+- [留守番するペットの4コマ漫画](#scenes-illustration-01)
+- [人のいない暗く壮大な巨大建造物](#scenes-illustration-02)
+- [高密度描写：1990年代セルアニメの決闘](#scenes-illustration-03)
+- [印象派風ガッシュの街並み](#scenes-illustration-04)
+- [抑えたトーンのサイバーパンク巨大都市の夜景](#scenes-illustration-05)
+- [1950年代風レトロフューチャーの軌道コロニー](#scenes-illustration-06)
+- [宇宙に浮かぶ逆さまの都市](#scenes-illustration-07)
+- [手作りの陶器モザイクで描く地球](#scenes-illustration-08)
+- [砂漠の天文台のシネマティックなキーフレーム](#scenes-illustration-09)
+- [すりガラス越しのコーギーのシルエット](#scenes-illustration-10)
+- [印刷できる子ども向けぬりえ](#scenes-illustration-11)
+- [鉛筆画のライオンとフルカラーの金魚](#scenes-illustration-12)
+- [LEGO ブロックで作る上海・外灘](#scenes-illustration-13)
+- [スノードーム型水晶玉の中の物語](#scenes-illustration-14)
+- [ティルトシフトで撮るミニチュアのサイバーパンク都市](#scenes-illustration-15)
+- [黄色地に真鍮の望遠鏡のシルエット](#scenes-illustration-16)
+- [柔らかなシルクになった雪の結晶の絵文字](#scenes-illustration-17)
+- [真鍮の歯車で動くスチームパンクの機械魚](#scenes-illustration-18)
+- [青海湖の上に浮かぶクジラ形の雲](#scenes-illustration-19)
+- [ミニカフェになった巨大なテイクアウトカップ](#scenes-illustration-20)
+- [ちびキャラ西遊記のティルトシフトジオラマ](#scenes-illustration-21)
+- [頭がブラウン管モニターのカートゥーンキャラ](#scenes-illustration-22)
+- [Markdown の仕様から作るミニマルな 3D トイレのイラスト](#scenes-illustration-23)
+- [切り絵の飛び出す絵本：ナタ海を騒がす](#scenes-illustration-24)
+- [35mm フィルムで撮るリスボン上空の浮遊島](#scenes-illustration-25)
+- [都会の夜景が見えるかわいい 3D の理想の部屋](#scenes-illustration-27)
+- [少女と猫がいるジブリ風の夏の草原](#scenes-illustration-28)
+- [羊皮紙に描いた架空の島の宝の地図](#scenes-illustration-29)
+- [料理の場面を手描きスケッチの連続で](#scenes-illustration-30)
+- [朝日のフレアが差すアニメの街](#scenes-illustration-31)
+- [雨の中のハムスターを描いたリバースペイントのステンドグラス](#scenes-illustration-32)
+- [突進する双頭の地獄の番犬、モノクロ](#scenes-illustration-33)
+- [巨大な牡丹の中のティーパーティー](#scenes-illustration-34)
+- [アイソメトリックな国のミニチュアポスター](#scenes-illustration-35)
+- [コピー印刷風のドラゴン対侍](#scenes-illustration-36)
+- [参照写真の古い家を1:24スケールで再現した博物館級ミニチュア模型](#scenes-illustration-37)
+- [力強い筆致で描くヴィンテージヨーロッパのカフェ油絵風イラスト](#scenes-illustration-38)
+- [インクの輪郭線で描く自撮りポーズのファッションイラスト](#scenes-illustration-39)
+- [玉虫色のホイルに黒紙の切り絵を重ねた夕暮れの水辺アート](#scenes-illustration-40)
+- [スイカを食べる女性を表情豊かに描いたスケッチブック風イラスト](#scenes-illustration-41)
+- [粘土やフェルトで手作りしたような絵本風ミニチュアの国の風景](#scenes-illustration-42)
+- [実景の旅風景に白い手描き落書きキャラが絡むコンセプトアート](#scenes-illustration-43)
+- [巨大な金属ジッパーを開くと本物の名所が現れるシュール写真](#scenes-illustration-44)
+
+<a id="scenes-illustration-01"></a>
+### 74. 留守番するペットの4コマ漫画
+
+作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-story-into-a-comic-strip) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-01#scenes-illustration-01)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-story-into-a-comic-strip)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-01#scenes-illustration-01"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-01.webp" width="320" alt="留守番するペットの4コマ漫画 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a short vertical comic-style reel with 4 panels.
+Panel 1: The owner leaves through the front door. The pet is framed in the window behind them, small against the glass, eyes wide, paws pressed high, the house suddenly quiet.
+Panel 2: The door clicks shut. Silence breaks. The pet slowly turns toward the empty house, posture shifting, eyes sharp with possibility.
+Panel 3: The house transformed. The pet sprawls across the couch like it owns the place, crumbs nearby, sunlight cutting across the room like a spotlight.
+Panel 4: The door opens. The pet is seated perfectly by the entrance, alert and composed, as if nothing happened.
+```
+
+<a id="scenes-illustration-02"></a>
+### 75. 人のいない暗く壮大な巨大建造物
+
+作成者 [@VoxcatAI](https://x.com/VoxcatAI/status/2097421155292660066) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-02#scenes-illustration-02)** · [元の投稿](https://x.com/VoxcatAI/status/2097421155292660066)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-02#scenes-illustration-02"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-02.webp" width="320" alt="人のいない暗く壮大な巨大建造物 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+{主体}，超尺度奇观 × 黑暗史诗幻想 × 高端电影级 CG × 真实材质 × 崇高尺度构图。
+
+画面中不出现人物，只呈现一个占据绝大部分画面的超尺度巨兽、神兽、机械生命、未知生物或抽象异象。主体从黑暗、烟尘、云雾、碎屑、岩层、液体或能量风暴中逐渐显形，不完整展示全貌，仅突出眼睛、头部、局部肢体或巨大轮廓，制造强烈 Sublime Scale / 巨物压迫感。
+
+主体周围爆发大量真实粒子、尘埃、碎石、雾气、液体飞溅、火花或能量冲击波，以中心区域形成 Radial Dynamic Composition / 放射式爆发构图。高亮区域接近骨白或冷白，外围逐渐沉入炭黑、焦褐、深灰与雾色，仅保留少量朱红或角色代表色作为高纯度视觉锚点。
+
+风格采用 cinematic photoreal CG、physically based rendering、volumetric lighting、ray-traced reflections、realistic fur / skin / stone / metal texture、high-density particles、atmospheric depth、motion debris、subtle lens bloom。强调真实重量、尺度、材质和空间空气感，不使用手绘墨迹，不使用插画笔触。
+
+镜头采用超广角低机位或远距离长焦压缩，根据主体自动适配；构图强调巨大主体越框、局部裁切、前后遮挡与深度层次，形成电影级灾难奇观与神话显现感。
+
+加入 VOXCAT 元素：左上角加入低调 stylized “V” × 猫元素 Logo，可做成金属铭牌、浮雕印记或微型光标识；主体表面、遗迹、装甲或环境结构中可隐藏一处 VOXCAT 压纹或雕刻；右下角加入小型手写签名 “voxCAT”。
+
+9:16 竖版，纯巨物主视觉，无人物，电影级真实 CG，极端尺度反差，体积雾，粒子爆发，真实材质，高动态范围，暗部深沉，高光克制，史诗级奇观。
+```
+
+<a id="scenes-illustration-03"></a>
+### 76. 高密度描写：1990年代セルアニメの決闘
+
+作成者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-03#scenes-illustration-03)** · [元の投稿](https://x.com/ImagineArt_X/status/2097520459969601977)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-03#scenes-illustration-03"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-03.webp" width="480" alt="高密度描写：1990年代セルアニメの決闘 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+a still from a hand drawn Japanese animated film, late 1990s cel style, painted watercolour background. A dawn duel on black volcanic sand, a woman with a drawn katana facing an older man with a sheathed one, cherry blossom blowing right to left.
+```
+
+<a id="scenes-illustration-04"></a>
+### 77. 印象派風ガッシュの街並み
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-04#scenes-illustration-04)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-04#scenes-illustration-04"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-04.webp" width="320" alt="印象派風ガッシュの街並み – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+A vertical impressionist gouache and thick-oil painting of San Francisco on a bright clear day.
+View downhill along a steep residential street toward San Francisco Bay. Pastel-colored houses and dense rounded trees frame both sides of the descending street.
+In the distance, the Golden Gate Bridge stretches horizontally across brilliant blue water, painted in vivid vermilion red. Coit Tower appears on the right hillside.
+Joyful saturated palette, loose confident brushwork, visible thick paint texture, palette-knife marks.
+Mid-century California plein-air painting feeling. 3:4. No text. No photographic rendering.
+```
+
+<a id="scenes-illustration-05"></a>
+### 78. 抑えたトーンのサイバーパンク巨大都市の夜景
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/12-cyberpunk.md) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-05#scenes-illustration-05)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/12-cyberpunk.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-05#scenes-illustration-05"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-05.webp" width="480" alt="抑えたトーンのサイバーパンク巨大都市の夜景 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+A vast dystopian cyberpunk megacity at night, viewed from a dark elevated rooftop terrace.
+Extreme vertical scale, rain, fog, elevated highways, a lone silhouette at a wet railing, a monumental monochrome blue face on a skyscraper.
+Restrained cyberpunk rather than colorful neon overload. 16:9. No text. No rainbow neon.
+```
+
+<a id="scenes-illustration-06"></a>
+### 79. 1950年代風レトロフューチャーの軌道コロニー
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/13-retrofuturism.md) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-06#scenes-illustration-06)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/13-retrofuturism.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-06#scenes-illustration-06"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-06.webp" width="480" alt="1950年代風レトロフューチャーの軌道コロニー – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Optimistic mid-century retrofuturist illustration of a 1950s family looking into a rotating cylindrical space colony.
+Landscape curves upward. Gouache and airbrush, Popular Science magazine painting. 16:9.
+No modern clothing, no dystopia, no cyberpunk.
+```
+
+<a id="scenes-illustration-07"></a>
+### 80. 宇宙に浮かぶ逆さまの都市
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/14-sci-fi-surrealism.md) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-07#scenes-illustration-07)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/14-sci-fi-surrealism.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-07#scenes-illustration-07"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-07.webp" width="480" alt="宇宙に浮かぶ逆さまの都市 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+A surreal cinematic science-fiction scene in outer space.
+A gigantic futuristic city hangs upside down across the entire upper half of the frame, as though gravity has been reversed. Thousands of illuminated skyscrapers descend downward from an inverted metropolis suspended in the sky.
+The city is dense, dark and monumental, glowing with warm orange, red, white and occasional cyan lights.
+Below the inverted city is an enormous open field of deep blue space filled with stars.
+Near the lower-center-left, a single man in a dark business suit floats horizontally and weightlessly through space, tiny compared with the impossible city.
+At the very bottom edge of the composition is the curved blue atmosphere of Earth, with thin white cloud formations.
+Dreamlike impossible spatial logic, existential scale, quiet loneliness, retro science-fiction surrealism, analog 1980s film aesthetic, subtle VHS-era chromatic aberration, soft halation around lights, fine photographic grain.
+Ultra-wide cinematic framing, 16:9, no text, no visible spacecraft, no conventional horizon.
+The surreal geometry should feel physically convincing despite being impossible.
+```
+
+<a id="scenes-illustration-08"></a>
+### 81. 手作りの陶器モザイクで描く地球
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/16-mosaic.md) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-08#scenes-illustration-08)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/16-mosaic.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-08#scenes-illustration-08"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-08.webp" width="480" alt="手作りの陶器モザイクで描く地球 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+A monumental handmade ceramic mosaic depicting Earth viewed from space.
+The curved horizon of Earth occupies approximately the lower 45 percent of the composition. North America, Central America, South America and parts of Europe and Africa are visible, constructed entirely from hundreds of irregular individual ceramic tesserae.
+White mosaic clouds swirl over deep-blue oceans. Continents use muted green, ochre, tan and cream stone pieces.
+Above Earth is an elaborate deep-cobalt celestial sky made entirely from dark blue ceramic tiles.
+Fill the sky with decorative golden and ivory mosaic stars in multiple sizes, including elegant eight-pointed and four-pointed stars.
+Include a small ringed Saturn on the upper left, a large spiral galaxy on the upper right constructed from concentric pale-blue, white and gold tesserae, a small moon nearby, tiny scattered stars and celestial ornaments.
+Every element must physically be made from individual hand-cut mosaic tiles. Visible dark grout lines, slightly uneven tile surfaces, subtle ceramic gloss, tiny chips and handcrafted imperfections.
+Straight-on photograph of the finished mosaic wall, even museum lighting, extremely tactile detail, 16:9. No painted surfaces and no digital gradients.
+```
+
+<a id="scenes-illustration-09"></a>
+### 82. 砂漠の天文台のシネマティックなキーフレーム
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/18-desert-observatory-keyframe.md) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-09#scenes-illustration-09)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/18-desert-observatory-keyframe.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-09#scenes-illustration-09"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-09.webp" width="480" alt="砂漠の天文台のシネマティックなキーフレーム – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handmade astronaut repairing a glowing observatory telescope on a desert mesa at blue hour, warm lantern light contrasting with a deep indigo sky, readable silhouette, stable costume details, clear foreground midground background separation, tactile miniature materials, realistic shadows, editorial color grading, no text, no watermark, no duplicate objects. This is one single finished image, not a collage.
+```
+
+<a id="scenes-illustration-10"></a>
+### 83. すりガラス越しのコーギーのシルエット
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/021-imported-.md) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-10#scenes-illustration-10)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/021-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-10#scenes-illustration-10"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-10.webp" width="480" alt="すりガラス越しのコーギーのシルエット – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+一张黑白照片：一只柯基犬在磨砂玻璃后的模糊剪影。它紧贴玻璃的鼻尖与一只立起的耳朵轮廓格外清晰，与其余朦胧虚化的身形形成鲜明对比。背景为柔和的灰色渐变色调，增强神秘与艺术氛围，3:2 横构图。
+```
+
+<a id="scenes-illustration-11"></a>
+### 84. 印刷できる子ども向けぬりえ
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/025-imported-.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-11#scenes-illustration-11)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/025-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-11#scenes-illustration-11"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-11.webp" width="320" alt="印刷できる子ども向けぬりえ – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+一张黑白线描涂色插画，适合直接打印在标准 A4 纸上，无纸张边框。整体风格清新简洁，使用清晰流畅的黑色轮廓线条，无阴影、无灰阶、无颜色填充，背景纯白，便于涂色。适合人群：6-9 岁小朋友。画面描述：一只微笑的独角兽在森林草地上漫步，鬃毛随风飘动，周围有蘑菇、蝴蝶和矮树丛，阳光明媚，蓝天上飘着两朵云。请在画面右下角以小尺寸生成这幅画的完整彩色版本，作为涂色参考。
+```
+
+<a id="scenes-illustration-12"></a>
+### 85. 鉛筆画のライオンとフルカラーの金魚
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/028-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-12#scenes-illustration-12)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/028-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-12#scenes-illustration-12"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-12.webp" width="480" alt="鉛筆画のライオンとフルカラーの金魚 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+一幅铅笔素描：一只以手绘素描风格绘制的狮子，正低头与一只以照片级全彩呈现的金鱼安静对视，金鱼悬浮在半空中的一颗水滴里。全彩的金鱼与素描的狮子、素描的背景形成超现实对比，仿佛色彩闯入了铅灰色的世界。纸面保留轻微铅笔肌理与橡皮擦拭痕迹。
+```
+
+<a id="scenes-illustration-13"></a>
+### 86. LEGO ブロックで作る上海・外灘
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-13#scenes-illustration-13)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-13#scenes-illustration-13"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-13.webp" width="480" alt="LEGO ブロックで作る上海・外灘 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+创作一幅高度精细且色彩鲜艳的乐高版上海外滩景象。前景是经典的外滩历史建筑群，用乐高砖块精致还原西式与新古典主义立面，包括钟楼、穹顶与柱廊；乐高小人们沿江漫步、拍照、观光，街道旁停着经典样式的乐高汽车。中景是蓝色半透明乐高砖拼出的黄浦江，江上有乐高渡轮与游览船。对岸陆家嘴高楼林立：东方明珠塔、上海中心、金茂大厦等超现代乐高摩天楼色彩丰富、造型逼真。天空为乐高明亮蓝色，点缀白色积木云朵，午后阳光，等距俯视全景。
+```
+
+<a id="scenes-illustration-14"></a>
+### 87. スノードーム型水晶玉の中の物語
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/034-imported-.md) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-14#scenes-illustration-14)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/034-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-14#scenes-illustration-14"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-14.webp" width="320" alt="スノードーム型水晶玉の中の物語 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+一枚精致的水晶球静静摆放在窗旁温暖的桌面上，背景虚化朦胧，暖色调阳光轻柔穿透球体，折射出点点金光，照亮微暗的空间。水晶球内部呈现一个以「嫦娥奔月」为主题的迷你立体世界：Q 版嫦娥衣袂飘飞奔向圆月，玉兔回头张望，云纹与桂花树环绕，细腻精美的 3D 景观，人物之间充满灵动的情感互动。整体氛围充满东亚奇幻色彩，魔幻现实主义质感，如诗如梦，华美典雅。
+```
+
+<a id="scenes-illustration-15"></a>
+### 88. ティルトシフトで撮るミニチュアのサイバーパンク都市
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/037-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-15#scenes-illustration-15)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/037-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-15#scenes-illustration-15"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-15.webp" width="480" alt="ティルトシフトで撮るミニチュアのサイバーパンク都市 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+从上方俯瞰的超高细节迷你赛博朋克城市景观，采用倾斜移轴镜头效果。场景充满玩具般的元素：穿行的磁悬浮车、闪烁的霓虹招牌、高架小吃摊、晾衣杆上的机械鸟，全部以高解析度 CG 呈现。光线戏剧化，营造大片氛围，色彩鲜明对比强烈，强调景深效果与拟真微观视角，仿佛俯瞰一个玩具世界般的迷你现实，画面中埋藏大量视觉彩蛋与极具重复观看价值的细节。
+```
+
+<a id="scenes-illustration-16"></a>
+### 89. 黄色地に真鍮の望遠鏡のシルエット
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/038-imported-.md) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-16#scenes-illustration-16)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/038-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-16#scenes-illustration-16"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-16.webp" width="480" alt="黄色地に真鍮の望遠鏡のシルエット – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+一台复古黄铜单筒望远镜的基础轮廓剪影，纯黑色实心填充，背景为明亮的黄色。极简图形风格，边缘干净锐利，居中构图，无任何渐变与纹理。
+```
+
+<a id="scenes-illustration-17"></a>
+### 90. 柔らかなシルクになった雪の結晶の絵文字
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/041-imported-.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-17#scenes-illustration-17)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/041-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-17#scenes-illustration-17"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-17.webp" width="480" alt="柔らかなシルクになった雪の結晶の絵文字 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+将❄️雪花 emoji 变成一个柔软的 3D 丝绸质感物体：整个表面包裹着顺滑流动的丝绸面料，带有超现实的褶皱细节、柔和的高光与阴影。物体轻轻漂浮在干净的浅灰色背景中央，营造轻盈优雅的氛围。整体风格超现实、触感十足且现代，传递舒适与精致趣味。工作室灯光，高分辨率渲染，1:1。
+```
+
+<a id="scenes-illustration-18"></a>
+### 91. 真鍮の歯車で動くスチームパンクの機械魚
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/043-imported-.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-18#scenes-illustration-18)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/043-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-18#scenes-illustration-18"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-18.webp" width="480" alt="真鍮の歯車で動くスチームパンクの機械魚 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+一只蒸汽朋克风格的机械鱼：黄铜身体，清晰可见游动时联动的机械齿轮结构。能略微看到它的机械牙齿，整齐紧闭，每颗牙齿呈三角状，材质如金刚石。尾鳍为金属丝编织结构，其余鱼鳍是半透明的琥珀色玻璃，内含不明显的微小气泡。眼睛是多面切割的红宝石，清晰反射温润光泽。鳃后有一块蚀刻铭牌「FM-7」。正方形画面，鱼的全身居中，鱼头朝右，深色木纹背景，博物馆级静物布光。
+```
+
+<a id="scenes-illustration-19"></a>
+### 92. 青海湖の上に浮かぶクジラ形の雲
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/048-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-19#scenes-illustration-19)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/048-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-19#scenes-illustration-19"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-19.webp" width="480" alt="青海湖の上に浮かぶクジラ形の雲 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+生成一张白天拍摄的照片：天空中散落的云朵恰好组成一只正在遨游的巨型抹香鲸的形状，位于青海湖上空。湖面平静如镜倒映着鲸状云影，几只水鸟掠过水面。自然纪实摄影风格，广角构图，空气通透，光线柔和。
+```
+
+<a id="scenes-illustration-20"></a>
+### 93. ミニカフェになった巨大なテイクアウトカップ
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-20#scenes-illustration-20)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-20#scenes-illustration-20"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-20.webp" width="480" alt="ミニカフェになった巨大なテイクアウトカップ – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+3D Q 版迷你风格：一座奇趣的迷你咖啡店「云朵咖啡」，外观是一个巨大的外带咖啡杯造型，带杯盖和吸管，杯身印着小小的云朵 logo。建筑共两层，大大的玻璃窗展示出内部温馨精致的装修：木质家具、温暖的灯光、忙碌的咖啡师。街道上有可爱的小人偶漫步或小坐，四周布置长凳、街灯和植物盆栽，营造迷人的城市一角。城市微缩景观风格，细节丰富逼真，午后柔和光线，等距视角。
+```
+
+<a id="scenes-illustration-21"></a>
+### 94. ちびキャラ西遊記のティルトシフトジオラマ
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/063-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-21#scenes-illustration-21)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/063-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-21#scenes-illustration-21"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-21.webp" width="480" alt="ちびキャラ西遊記のティルトシフトジオラマ – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+微型立体场景呈现：运用移轴摄影技法，呈现 Q 版【孙悟空三打白骨精】——抡起金箍棒的悟空、化作一缕青烟遁走的白骨精、躲闪的小妖，全部压缩在约 30 厘米宽的微缩台面上。黏土质感的迷你人物，微缩山石与云海布景，浅景深，暖色舞台灯光，细节丰富。
+```
+
+<a id="scenes-illustration-22"></a>
+### 95. 頭がブラウン管モニターのカートゥーンキャラ
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/064-imported-.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-22#scenes-illustration-22)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/064-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-22#scenes-illustration-22"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-22.webp" width="480" alt="頭がブラウン管モニターのカートゥーンキャラ – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+一个卡通风格的角色：头部是一台带着笑脸的老式 CRT 显示器，戴着白色手套和圆头靴子，正开心地跳跃穿过一个发光的蓝色圆形传送门，背景是郁郁葱葱的奇幻森林——高大的树木、发光蘑菇、鲜花、宁静的河流、漂浮的岛屿，以及悬着三个月亮的星夜天空。整体明亮鲜艳的色彩搭配柔和光效，奇幻插画画风，细节丰富。
+```
+
+<a id="scenes-illustration-23"></a>
+### 96. Markdown の仕様から作るミニマルな 3D トイレのイラスト
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/067-imported-3d-markdown.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-23#scenes-illustration-23)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/067-imported-3d-markdown.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-23#scenes-illustration-23"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-23.webp" width="480" alt="Markdown の仕様から作るミニマルな 3D トイレのイラスト – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+画一个马桶，严格遵循以下 Markdown 风格规范：## 艺术风格：极简主义3D插画。### 造型语言：圆润的边缘、平滑柔和的外形，简化几何造型。### 色彩：主色调为柔和米色、浅灰色；强调色为暖橙色，用于焦点元素（按钮与水箱盖）；明暗为柔和渐变、平滑过渡，避免强烈阴影。### 构图：居中，背景纯净浅灰，等距视角，柔和摄影棚光。### 质感：哑光陶瓷触感，轻微颗粒噪点。
+```
+
+<a id="scenes-illustration-24"></a>
+### 97. 切り絵の飛び出す絵本：ナタ海を騒がす
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/070-imported-.md) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-24#scenes-illustration-24)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/070-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-24#scenes-illustration-24"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-24.webp" width="480" alt="切り絵の飛び出す絵本：ナタ海を騒がす – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+多层折叠式纸雕立体绘本，放在一张书桌上，背景纯净突出主题，比例 3:2 横版。翻开的跨页呈现「哪吒闹海」的场景：脚踏风火轮的少年、翻涌的层叠海浪与龙宫剪影，所有元素皆可精细折叠组合，呈现逼真细腻的纸张折叠质感与多层景深。构图统一采用正面视角，整体视觉梦幻唯美，色彩缤纷绚丽，充满奇幻生动的故事氛围。
+```
+
+<a id="scenes-illustration-25"></a>
+### 98. 35mm フィルムで撮るリスボン上空の浮遊島
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/072-imported-35mm.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-25#scenes-illustration-25)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/072-imported-35mm.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-25#scenes-illustration-25"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-25.webp" width="480" alt="35mm フィルムで撮るリスボン上空の浮遊島 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+35 毫米胶片风格的照片：里斯本漂浮在天空中的飞行岛屿上——红色屋顶层层叠叠，黄色电车轨道悬在云海边，热气球停在钟楼旁，一位老人在岛缘钓鱼，鱼线垂入云海。胶片颗粒感、轻微漏光与柔和的边缘暗角，清晨斜射的暖光。
+```
+
+<a id="scenes-illustration-27"></a>
+### 99. 都会の夜景が見えるかわいい 3D の理想の部屋
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/083-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-27#scenes-illustration-27)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/083-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-27#scenes-illustration-27"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-27.webp" width="480" alt="都会の夜景が見えるかわいい 3D の理想の部屋 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+为我生成一间理想房间设计：床、书架、沙发、绿植、电脑桌和双屏电脑，墙上挂着三幅插画，窗外是城市夜景与远处霓虹。可爱 3D 风格，C4D 渲染，等距轴测图，柔和室内灯光与暖色点缀，细节丰富但构图干净。
+```
+
+<a id="scenes-illustration-28"></a>
+### 100. 少女と猫がいるジブリ風の夏の草原
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/086-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-28#scenes-illustration-28)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/086-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-28#scenes-illustration-28"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-28.webp" width="480" alt="少女と猫がいるジブリ風の夏の草原 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+以吉卜力工作室手绘动画风格创作一幅场景插画：夏日午后，一位红头发的小女孩戴着草帽，和一只圆滚滚的白色大猫一起，站在开满波斯菊的铁道坡道旁；远处是积雨云、稻田和一座小小的车站。赛璐璐上色，柔和水彩背景，充满空气感的夏天，细腻的手绘线条。
+```
+
+<a id="scenes-illustration-29"></a>
+### 101. 羊皮紙に描いた架空の島の宝の地図
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/096-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-29#scenes-illustration-29)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/096-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-29#scenes-illustration-29"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-29.webp" width="480" alt="羊皮紙に描いた架空の島の宝の地図 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+绘制一张画在古老羊皮纸上的虚构海岛藏宝图：羊皮纸带烧焦的边缘、折痕与咖啡渍。图上绘制详细元素——海面上的帆船、海岸线上的古老港口、山脉、棕榈树和装饰性的罗盘玫瑰；一条虚线路径从码头蜿蜒通向标注大「X」的宝藏点，X 旁插着一面小骷髅旗。整体风格让人联想到旧时海盗冒险电影，地图角落用褪色墨水写着「无人岛 · 藏宝图 No.7」。
+```
+
+<a id="scenes-illustration-30"></a>
+### 102. 料理の場面を手描きスケッチの連続で
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-30#scenes-illustration-30)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-30#scenes-illustration-30"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-30.webp" width="320" alt="料理の場面を手描きスケッチの連続で – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+将主体转化为一个视觉故事，通过 4–6 个小型插画帧 进行呈现。在保持主体可辨识度的同时，将其重新诠释为迷人的手绘序列，展示其食材、准备过程、质地和最终形态。
+
+使用 暖色调奶油纸背景、精致的墨水轮廓、微妙的手写注释、微小的箭头、食材草图、测量标记以及不完美的印刷纹理。
+
+构图应呈现出 古老烹饪速写本 页面的质感——充满艺术感、灵动、怀旧且经过精心策划。
+
+不要仅仅复制照片，而是将主体转化为一段插画视觉叙事。
+```
+
+<a id="scenes-illustration-31"></a>
+### 103. 朝日のフレアが差すアニメの街
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/123-imported-.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-31#scenes-illustration-31)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/123-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-31#scenes-illustration-31"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-31.webp" width="320" alt="朝日のフレアが差すアニメの街 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+创作一幅高度精细的电影感动漫插画，标题为 EIRUNE | MORNING APERTURE：一位白发少女在日出时分站在高层公寓阳台上，双手捧着冒热气的马克杯，静静地仰望天空，看着城市上方的天空缓缓开启。她留着凌乱的银白色短发，皮肤白皙，有着柔和的灰蓝色眼眸，表情宁静，佩戴着小耳环，耳边有一个带有黑色流苏的未来感圆形蓝色发饰。她身穿一件超大号深炭灰色连帽外套，内搭浅色衬衫和长款素色裙子，微风轻轻拂动衣角。阳台杂乱而温馨，配有金属栏杆、盆栽绿植、小长椅或户外家具、管道、电缆、工业风公寓设施，左侧还有一只正在睡觉的猫。在她身后是黄金时刻的密集未来感滨水城市：层叠的中高层建筑、高架轨道、穿过场景的黄白相间通勤列车、桥梁、港口水域、远处的摩天大楼、薄雾和温暖的阳光。天际线上方，巨大的分段式轨道巨型结构面板像机械百叶窗或花瓣一样在天空中弯曲开启，露出深色的框架、面板接缝、螺栓、风化痕迹，缝隙间透出带有零星云朵的湛蓝天空；太阳位于开启的光圈附近，投射出放射状的光束，并透过结构形成镜头般的光晕。采用超精致的日本科幻生活片段风格，背景细节繁复，具有真实的空气透视感，柔和的轮廓光，体积感晨光，细腻的胶片颗粒，精致的线条，绘画般的写实感，以及充满希望的沉思氛围。在环境中集成 4 个清晰可见的标志/文字元素：1) 左侧垂直的白色布质横幅，写着「おはよう」，下方绘有一个简单的猫脸；2) 左下方的一个小白牌，写着“A Better Morning Ahead.”；3) 右侧的塔式标志，写着“KAZE MIRAI CITY”；4) 右下方的一块大型深色墙面广告牌，上面有日语文字和英文短语“SAME SKY, A BRIGHTER DAY.”。保持构图为竖构图，肖像方向，人物位于左下角前景，城市延伸至中景，巨大的天空光圈占据上半部分，不要添加额外角色，不要添加水印。
+```
+
+<a id="scenes-illustration-32"></a>
+### 104. 雨の中のハムスターを描いたリバースペイントのステンドグラス
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/124-imported-.md) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-32#scenes-illustration-32)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/124-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-32#scenes-illustration-32"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-32.webp" width="320" alt="雨の中のハムスターを描いたリバースペイントのステンドグラス – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+创作一幅梦幻般的竖版故事书插画，采用反向绘制的彩色玻璃风格，具有半透明的层次感、精细的金色花丝轮廓、柔和的水彩质感以及明亮的反光。画面展示了 一只睡眼惺忪的圆滚滚仓鼠 在雨天清晨醒来，躺在深陷的奶油色绗缝床上，身旁是一扇高大的古老窗户；仓鼠有着棕白相间的毛发，小爪子搭在毯子上，粉嫩的鼻子，乌黑发亮的眼睛，正困倦地眨着眼。窗外是雨水冲刷过的朦胧蓝灰色欧洲哥特式城市，有着陡峭的屋顶、塔楼、温暖的黄色灯光、雾气和风暴云。室内采用温馨的天体主题：蓬松的奶油色被子上绣着金色的星星和新月，点缀着蓝色拼布，仓鼠身边塞着一只毛绒小羊，温暖的灯光与寒冷的雨天室外形成对比。在窗户附近的空中包含 3 条半透明的玻璃鱼：右侧中心偏大的一条，左下角一条小的，以及大鱼下方一条极小的。在鱼之间包含 5 个漂浮的小玻璃气泡和 1 颗发光的玻璃星星。添加 2 个水晶球：左侧悬挂着一个装有精致金枝的大球，右侧桌面上摆放着一个装有新月和星星的球。右上角添加 1 条悬挂的新月水晶装饰链。右侧窗台上摆放着精致的白花，左下角前景处有模糊的深色叶片植物。色调应为 朦胧的粉蓝色、珍珠奶油色、柔和的金色和温暖的琥珀色；光影应呈现出 宁静的雨天黎明，温馨而神奇 的感觉。使用竖版 2:3 构图，高度细节化，带有闪烁的玻璃高光，柔和的景深，无文字，无水印。
+```
+
+<a id="scenes-illustration-33"></a>
+### 105. 突進する双頭の地獄の番犬、モノクロ
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/125-imported-.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-33#scenes-illustration-33)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/125-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-33#scenes-illustration-33"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-33.webp" width="480" alt="突進する双頭の地獄の番犬、モノクロ – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+创作一幅极具戏剧性的黑白奇幻插画，主角是 Orthrus，一只巨大的双头地狱犬正穿过茂密的古老森林向观众直冲而来。该生物拥有 2 个咆哮的犬头：左侧头部朝前，下颚大张，露出长长的獠牙，舌头可见，耳朵竖起，毛发炸开；右侧头部稍靠后并转向右方，同样张开利齿咆哮。赋予这头野兽肌肉发达的狼形躯体、厚实蓬松的灰黑色皮毛、跨过倒木的巨大爪子、左侧可见的卷曲尾巴，以及脖颈上沉重的金属项圈、圆环和链条。场景设定在混乱的林地中，背景有高大的树干、缠绕的枝条、落叶、破碎的枯木、岩石，以及爪下扬起的尘土或碎屑。采用强烈的低角度正面视角、紧凑构图、动态感和迫在眉睫的攻击感。以粗粝的黑白墨水、木炭和石墨排线风格呈现，线条密集且带有刮痕感，高对比度，粗糙的纸张纹理，富有表现力的深色阴影，无色彩，无文字，无边框，无水印。强调凶猛感、神话恐怖感以及手绘暗黑奇幻概念艺术风格，采用方形构图。
+```
+
+<a id="scenes-illustration-34"></a>
+### 106. 巨大な牡丹の中のティーパーティー
+
+作成者 [@johnAGI168](https://x.com/johnAGI168/status/2097523873059147957) · 21:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-34#scenes-illustration-34)** · [元の投稿](https://x.com/johnAGI168/status/2097523873059147957)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-34#scenes-illustration-34"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-34.webp" width="480" alt="巨大な牡丹の中のティーパーティー – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+A cinematic wide anamorphic still photograph capturing an intimate floral interior — five miniature young adult Chinese women seated together inside the hollow of an enormous blooming pale-pink peony, its broad curved petals curling upward and outward to form an open floral hall that dominates the frame while all five seated figures remain clearly visible, the camera held at a low, near-eye-line position just above the tea table so the towering petal walls rise dramatically around the group, the composition intimate, unhurried, and quietly domestic.
+
+The five women wear pale silk robes in the ancient Chinese style, soft ivory and blush tones with delicate embroidered hems, their hair swept into simple upswept styles set with delicate hairpins that catch small glints of light. They sit and lean around a low wooden tea table resting on a woven bamboo mat, white porcelain teaware and small pastries arranged between them. One woman pours tea in a steady unhurried pour, the pale liquid catching light as it falls. Beside her, a second woman offers a pastry across the table toward her neighbor, who reaches out with an open hand to accept it, her fingers just meeting the plate's edge. A fourth woman leans in slightly, lips parted mid-conversation, her gaze soft and warm toward the group. The fifth rests her shoulder against the curve of a petal wall, a teacup held loosely in both hands, her eyes lowered in quiet listening. All five wear relaxed, natural poses, their gazes drifting between each other in unforced, overlapping moments of attention.
+
+The peony's interior surrounds them in soft translucent walls — fine branching veins visible through the petal flesh, the edges glowing faintly where afternoon light passes through, the curling petal lips forming a natural open ceiling above the group. Beyond one open gap in the petal wall, the towering stems and stalks of the wider garden rise into view, distant blossoms softening into pale mist and atmospheric haze at the edge of visibility, the miniature world reading as vast and self-contained.
+
+A gentle breeze moves through the floral hall, lifting the edge of a silk scarf, stirring the fine hairs at a hairline, curling the thin ribbon of steam rising from the teapot's spout, and trembling faintly along the petal edges without disturbing the stillness of the seated group. Soft afternoon light filters down through the petal canopy, warm pink bounce light gathering across the near sides of the women's faces and the pale wood of the table, cool lavender shadow settling into the folds of fabric and the deeper recesses between petals where the light doesn't reach.
+
+Captured with a wide-latitude cinema look and a vintage 2x anamorphic character at a wide aperture — gentle oval bokeh on the distant garden stems, soft frame-edge falloff, a light diffusion bloom lifting the brightest petal edges into a soft halation, color-negative daylight film rendition with fine 35mm grain, in an M1 cinematic narrative register. Real photographic frame captured on a real cinema camera, real anamorphic lens, real silk, real porcelain, real human faces and anatomy — no CGI, no rendered look, no digital cleanliness, no plastic surfaces, no AI smoothness, no skin smoothing, no doll-like faces, no waxy sheen.
+```
+
+<a id="scenes-illustration-35"></a>
+### 107. アイソメトリックな国のミニチュアポスター
+
+作成者 [@abxxai](https://x.com/abxxai/status/2097651231569399814) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-35#scenes-illustration-35)** · [元の投稿](https://x.com/abxxai/status/2097651231569399814)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-35#scenes-illustration-35"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-35.webp" width="320" alt="アイソメトリックな国のミニチュアポスター – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+“Ultra-detailed photorealistic isometric miniature scale-model diorama of [COUNTRY], floating on a pure off-white studio background with a soft drop shadow beneath. The diorama takes the exact real-world silhouette shape of the country — not a square tile, but the true precise geographic outline of the country's borders and coastline, extruded downward into a thick slab of raw rock and earth with rough natural cliff-like edges, like a chunk of the real land physically cut out and lifted. The shape of the slab matches the country's actual geography precisely, including any islands, peninsulas or coastline indentations.
+
+The entire top surface faithfully recreates the country's real geography and terrain: mountain ranges with correct elevation and snow coverage, rivers in their real positions, major forests and plains, deserts, coastlines with beaches and cliffs. Every major city is visible as a dense urban cluster in its correct geographic position. The country's most iconic landmarks are rendered in accurate positions and to recognizable scale. Terrain elevation is fully physically modeled — mountain ranges rise dramatically, valleys are sunken, plains are flat, creating real varied 3D topography across the entire surface.
+
+Dense micro-detail: individual buildings in city clusters, tiny roads and highways connecting settlements, railways, bridges, harbors with boats, agricultural field patterns in rural areas, individual trees and forest coverage. Every region has its correct landscape character — the terrain of the north looks different from the south.
+
+Style: hyper-realistic tilt-shift miniature photography — extremely sharp, everything in focus across the whole surface, no blur. Soft warm daylight from above, gentle diffuse shadows, rich natural colors. Lush greens, snow-capped peaks, golden plains, deep blue water along the coastline.
+
+Layout: the shaped diorama floats centered in the lower two-thirds of the frame with clear margins on all sides, never touching the frame edges. Upper third is empty off-white space with minimalist editorial typography, centered: small wide-tracked caps with the continent or region name at the very top, then directly below [COUNTRY] in a bold condensed sans-serif in medium charcoal grey — large and dominant, the biggest text element — with a small flat rectangular flag of [COUNTRY] sitting immediately to the right of the country name, vertically centered with it, accurately colored and proportioned, clean flat design, sized to roughly the cap-height of the country name, floating naturally beside the name as one cohesive unit, not pushed to the far edge but sitting close and attached to the right end of the country name text. Then small wide-tracked caps below with the capital city and population.
+
+Minimalist editorial poster aesthetic, premium print quality, 4:5 aspect ratio.”
+```
+
+<a id="scenes-illustration-36"></a>
+### 108. コピー印刷風のドラゴン対侍
+
+作成者 [@higgsfield](https://x.com/higgsfield/status/2097520952242524190) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-36#scenes-illustration-36)** · [元の投稿](https://x.com/higgsfield/status/2097520952242524190)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-36#scenes-illustration-36"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-36.webp" width="480" alt="コピー印刷風のドラゴン対侍 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+"SCENE AND COMPOSITION
+A giant Japanese dragon confronting a lone samurai in a vast windswept grassland. Wide view, fixed low camera, both subjects clearly situated in the same landscape. The dragon dominates the left side; the full-body samurai stands on the right, facing left toward the dragon. Leave a clear gap between them. A low, gently rolling horizon divides the open sky from the dense grassy field.
+
+DRAGON
+An unmistakably reptilian Japanese serpentine dragon with a long coiled body and an elegant S-curving neck. Large overlapping scale plates, broad segmented belly scutes, hard triangular dorsal spines, swept-back antler-like horns and a few long, smooth whiskers. An elongated reptilian skull with visible nostrils, an armored brow and a slightly open jaw showing sharp conical teeth. Powerful clawed forelimbs planted in the grass. Its head angles downward toward the samurai.
+
+Completely hairless: no fur, mane, beard, feathers, wolf ears or mammalian muzzle. No wings. Define the body with individual scale plates, never hair-like strokes.
+
+SAMURAI
+A full-body warrior seen from a three-quarter back/profile angle. Traditional kabuto helmet with a crescent crest, menpo mask, layered shoulder guards, intricately laced lamellar armor, divided armored skirt and shin guards. Knees slightly bent, feet firmly planted, torso leaning into a defensive stance. Both hands hold one katana diagonally upward-left between him and the dragon. Long cloth ties stream sideways in the wind.
+
+FIELD
+Dense tall grass fills the foreground and stretches far into the distance. Large bent blades and seed heads near the camera, progressively finer grass toward the horizon. Broad curved bands of leaning grass suggest wind rippling across the entire field. Rich, irregular white scratches describe individual stems against deep black masses.
+
+PALETTE AND RENDERING
+A strictly limited palette of cool dark cherry red, approximately #901C35, absolute black and near-white. Flat cherry-red sky; the same red appears between grass blades and in the samurai’s cloth ties.
+
+Realistic dimensional forms translated into an aggressively thresholded black-and-white xerox print. Crushed black shadows, fractured white highlights, dense stippled dithering, scratched engraving, irregular ink coverage and crunchy, slightly pixelated edges. A gritty photocopied dark-fantasy image, not polished digital painting. Preserve fine detail in scales, armor and grass.
+
+No smooth gradients, glossy CGI, clean anime shading, soft lighting, orange-red sky, buildings, trees, mountains, sun, moon, extra characters, duplicate swords, text, logos, borders, panels or watermarks. One complete full-bleed image."
+```
+
+<a id="scenes-illustration-37"></a>
+### 109. 参照写真の古い家を1:24スケールで再現した博物館級ミニチュア模型
+
+作成者 [@MrGafish](https://x.com/MrGafish) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-37#scenes-illustration-37)** · [元の投稿](https://x.com/MrGafish/status/2108382775191757286)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-37#scenes-illustration-37"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-37.webp" width="480" alt="参照写真の古い家を1:24スケールで再現した博物館級ミニチュア模型 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+参考上传的老房子照片，以1:24比例精准复刻为博物馆级超写实实体微缩模型，严格还原建筑结构、屋顶、门窗、墙体及原始环境。精细呈现斑驳墙皮、风化砖瓦、裂缝、青苔、灰尘等岁月痕迹，材质真实自然，具有极致手工制作质感。模型置于精致的矩形沙盘底座上，45度俯视三分之四视角，完整展示建筑全貌。专业微距摄影，柔和自然光，真实阴影，中性灰摄影棚背景，8K超高清。强调真实实体模型效果，避免塑料玩具感、卡通感及3D渲染感。
+```
+
+<a id="scenes-illustration-38"></a>
+### 110. 力強い筆致で描くヴィンテージヨーロッパのカフェ油絵風イラスト
+
+作成者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-38#scenes-illustration-38)** · [元の投稿](https://x.com/hey_am_cherry/status/2106245541508382774)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-38#scenes-illustration-38"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-38.webp" width="320" alt="力強い筆致で描くヴィンテージヨーロッパのカフェ油絵風イラスト – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+{
+  "prompt": {
+    "aspect_ratio": "9:16",
+    "style": "vintage European café oil painting, expressive brushwork, mid-century editorial artwork",
+
+    "subject": {
+      "character": "stylish young European woman with shoulder-length wavy auburn hair",
+      "expression": "calm, confident, slightly playful gaze toward the viewer",
+      "pose": "seated sideways at a small café table, one arm resting on the chair back while the other lightly holds a coffee cup",
+      "details": "subtle makeup, berry-red lipstick, small gold earrings"
+    },
+
+    "outfit": {
+      "top": "deep coral-red short-sleeve blouse with a relaxed neckline",
+      "style": "chic 1960s-inspired European fashion"
+    },
+
+    "composition": {
+      "framing": "medium-wide portrait",
+      "camera_angle": "slightly elevated three-quarter angle",
+      "subject_position": "slightly left of center",
+      "foreground": "round café table with coffee, small glass and scattered objects"
+    },
+
+    "background": {
+      "setting": "charming old European café interior",
+      "design": "large abstract geometric wall shapes mixed with subtle architectural details",
+      "colors": ["teal", "coral", "cream", "burnt orange"]
+    },
+
+    "props": [
+      "ceramic espresso cup",
+      "small glass bottle",
+      "vintage café chair",
+      "folded napkin"
+    ],
+
+    "color_palette": "teal, coral red, cream, burnt orange and warm brown",
+
+    "texture": "thick imperfect oil brushstrokes, visible canvas grain, slightly weathered painted surface",
+
+    "lighting": "warm afternoon window light with soft natural shadows",
+
+    "mood": "stylish, relaxed, nostalgic European café atmosphere",
+
+    "negative_prompt": "exact recreation of reference, same pose, same character, same outfit, same composition, photorealistic, 3D render, CGI, text, logo, watermark"
+  }
+}
+```
+
+<a id="scenes-illustration-39"></a>
+### 111. インクの輪郭線で描く自撮りポーズのファッションイラスト
+
+作成者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-39#scenes-illustration-39)** · [元の投稿](https://x.com/hey_am_cherry/status/2107687505248256083)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-39#scenes-illustration-39"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-39.webp" width="320" alt="インクの輪郭線で描く自撮りポーズのファッションイラスト – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+{
+  "prompt"{
+    "visual_style": {
+      "medium": "digital painting with hand-drawn ink outlines",
+      "aesthetic": "modern fashion illustration mixed with graphic novel artwork",
+      "texture": "visible brush strokes, subtle paper grain, rough painted edges",
+      "finish": "expressive, painterly, slightly imperfect handmade look",
+      "lighting": "soft warm ambient lighting with gentle facial highlights"
+    },
+
+    "subject": {
+      "gender": "woman",
+      "age": "young adult",
+      "appearance": "attractive woman with natural facial proportions",
+      "hair": "dark brown, medium-length slightly messy hair with loose strands framing the face",
+      "eyewear": "large round black-rimmed glasses",
+      "expression": "calm, slightly confident, relaxed expression with a subtle pout",
+      "eyes": "light blue-gray eyes, looking toward the smartphone",
+      "skin": "natural warm skin tone with painterly shading"
+    },
+
+    "pose": {
+      "framing": "vertical medium-to-three-quarter portrait",
+      "camera_angle": "slightly low-angle selfie perspective",
+      "head_position": "head tilted slightly backward and toward the camera",
+      "body_position": "standing casually with relaxed shoulders",
+      "right_hand": "holding a smartphone near the upper-right side of the frame",
+      "phone_position": "smartphone raised at approximately face level",
+      "left_arm": "relaxed naturally beside the body",
+      "gaze": "looking toward the phone camera"
+    },
+
+    "clothing": {
+      "top": "oversized loose long-sleeve shirt in rich cobalt blue",
+      "fit": "casual relaxed fit",
+      "bottom": "dark indigo-blue denim jeans",
+      "accessory": "small delicate gold pendant necklace",
+      "additional_details": "warm tan leather shoulder strap visible over one shoulder"
+    },
+
+    "smartphone": {
+      "type": "modern premium smartphone",
+      "color": "light silver",
+      "camera_module": "visible dual-camera module",
+      "position": "held vertically in the raised hand"
+    },
+
+    "background": {
+      "color": "vivid coral-orange",
+      "style": "flat minimal illustrated background",
+      "texture": "subtle distressed paint marks, scratches, faded brush patches and paper texture",
+      "depth": "minimal depth with no detailed environment"
+    },
+
+    "composition": {
+      "subject_placement": "woman centered slightly left of frame",
+      "phone_placement": "upper-right quadrant",
+      "framing": "body visible from head down to upper thighs",
+      "negative_space": "large clean coral-orange areas surrounding the subject",
+      "visual_balance": "face, cobalt outfit and silver smartphone create the main focal points"
+    },
+
+    "color_palette": {
+      "background": "vivid coral-orange",
+      "outfit": "rich cobalt blue",
+      "jeans": "deep indigo blue",
+      "hair": "deep brown and near-black",
+      "skin": "warm peach and beige tones",
+      "jewelry": "soft gold",
+      "phone": "light silver",
+      "overall_palette": "bold complementary warm-and-cool color contrast"
+    },
+
+    "rendering_details": {
+      "linework": "loose expressive dark ink outlines",
+      "shading": "layered painterly shadows with visible brush strokes",
+      "facial_details": "simplified but expressive eyes, nose and lips",
+      "edges": "slightly rough hand-painted edges",
+      "overall_feel": "vibrant, stylish, youthful, artistic and contemporary"
+    },
+
+    "negative_prompt": [
+      "photorealistic photography",
+      "3D render",
+      "anime",
+      "cartoon character proportions",
+      "plastic skin",
+      "overly polished digital art",
+      "complex background",
+      "extra fingers",
+      "extra hands",
+      "duplicate smartphone",
+      "deformed face",
+      "distorted glasses",
+      "text",
+      "logos",
+      "watermarks"
+    ]
+  }
+}
+```
+
+<a id="scenes-illustration-40"></a>
+### 112. 玉虫色のホイルに黒紙の切り絵を重ねた夕暮れの水辺アート
+
+作成者 [@churvikv](https://x.com/churvikv) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-40#scenes-illustration-40)** · [元の投稿](https://x.com/churvikv/status/2107542566191419650)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-40#scenes-illustration-40"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-40.webp" width="320" alt="玉虫色のホイルに黒紙の切り絵を重ねた夕暮れの水辺アート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Hand-cut layered paper artwork of a tranquil sunset over still water. Black paper silhouettes cut from thick textured cardstock are layered over shimmering iridescent foil that glows through every cut-out window.
+
+SKY: a glowing gradient of turquoise, teal and deep cyan blending into warm burnt-gold and amber sunset light at the horizon, the foil surface crinkled and cracked like hammered metal so it sparkles with broken light. Long thin horizontal black streaks of cut paper slice across the sky as stylized clouds.
+
+HORIZON: a solid black silhouette line of low distant hills and rounded trees, with a small simple rowing boat with one thin mast resting just above the waterline at the center.
+
+MIDGROUND: on the left, a row of nine or ten thin black wooden pier posts of uneven height standing in the water; scattered black cattail reeds and grass blades rise along both shores. A narrow band of golden reflected light runs down the water beneath the boat.
+
+FOREGROUND: the water breaks into stacked horizontal cut bands, each a thin black paper strip alternating with a glowing iridescent teal and gold stripe, cascading in gentle perspective toward the bottom edge.
+
+TEXTURE: visible cut-paper edges, slight drop shadows under each layer for real physical depth, fine paper grain, matte black against glossy iridescent foil. Clean, graphic, decorative, serene, no text.
+```
+
+<a id="scenes-illustration-41"></a>
+### 113. スイカを食べる女性を表情豊かに描いたスケッチブック風イラスト
+
+作成者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-41#scenes-illustration-41)** · [元の投稿](https://x.com/hey_am_cherry/status/2108424213132697763)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-41#scenes-illustration-41"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-41.webp" width="320" alt="スイカを食べる女性を表情豊かに描いたスケッチブック風イラスト – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create an original vertical 9:16 semi-realistic hand-drawn editorial illustration of a quirky young adult woman caught in a funny, spontaneous moment while eating a slice of watermelon. She has realistic human facial anatomy, naturally flushed cheeks, detailed expressive hazel eyes, a few freckles, and messy dark auburn hair loosely tied in a high ponytail with a mustard-yellow ribbon. She wears a vivid plum-purple blouse with loose cream-colored stripes. Her body leans forward over a kitchen table, her head tilted slightly to one side, eyes glancing sideways with a comically suspicious expression, cheeks slightly puffed, and lips pressed together as she tries not to laugh. One hand holds a juicy watermelon slice close to her mouth while the other rests casually on the table beside a small ceramic plate.
+
+The image must look like a traditional artist's expressive sketchbook illustration, with loose charcoal and graphite strokes, rough ink outlines, visible construction marks, scratchy cross-hatching, textured watercolor washes and opaque gouache brushwork. Realistic skin shading and believable human hands, painterly facial details, imperfect sketch lines extending beyond the figure, lively spontaneous brush marks. Background: a loosely sketched muted dusty-lavender kitchen wall with pale mint and warm ivory brush strokes, faint illegible handwritten-style artistic scribbles, and unfinished pencil marks.
+
+Use a fresh, vibrant color palette of plum purple, watermelon red, mustard yellow, dusty lavender, pale mint, and warm peach skin tones. Medium close-up composition, face large and sharply readable, natural human proportions, expressive eyes and mouth, visible paper texture, sophisticated hand-illustrated magazine art aesthetic. Keep the character visually dominant and the background loose and sketchy.
+
+IMPORTANT STYLE: semi-realistic human illustration, NOT cartoon, NOT anime, NOT 3D, NOT glossy digital art, NOT a photograph. Preserve the raw, loose, textured, imperfect hand-drawn quality of traditional editorial sketch art. Original character, original pose, original outfit, original composition.
+```
+
+<a id="scenes-illustration-42"></a>
+### 114. 粘土やフェルトで手作りしたような絵本風ミニチュアの国の風景
+
+作成者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-42#scenes-illustration-42)** · [元の投稿](https://x.com/Naiknelofar788/status/2106233142994481153)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-42#scenes-illustration-42"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-42.webp" width="320" alt="粘土やフェルトで手作りしたような絵本風ミニチュアの国の風景 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a whimsical, highly detailed miniature world inspired by [COUNTRY], as if the entire country has been transformed into a handcrafted storybook landscape.
+
+Rolling hills covered in rich, tactile, velvety vegetation rise from a calm body of water, with clusters of tiny charming buildings inspired by the authentic architecture of [COUNTRY] scattered naturally across the hills. Every building has unique shapes, colors, windows, roofs, balconies, and architectural details characteristic of the country.
+
+Surround the villages with exaggerated ornamental trees, sculpted shrubs, colorful flowers, winding paths, and tiny environmental details, all appearing handcrafted from soft clay, wool, felt, paper and tiny textured beads. Add small boats on the water reflecting the colorful landscape.
+
+The entire scene should feel like a luxury handcrafted miniature diorama, playful yet sophisticated, with surreal proportions, rich saturated colors, intricate surface texture, soft atmospheric lighting, dramatic cloudy sky, cinematic depth, realistic water reflections, and an enchanting storybook atmosphere.
+
+Subtly incorporate recognizable visual elements of [COUNTRY] into the architecture and landscape without using obvious flags, text, or tourist clichés.
+
+Ultra-detailed, tactile textures, miniature photography aesthetic, whimsical fantasy realism, cinematic composition, soft volumetric light, shallow depth of field, highly polished 3D artwork, visually captivating, no people, no text.
+```
+
+<a id="scenes-illustration-43"></a>
+### 115. 実景の旅風景に白い手描き落書きキャラが絡むコンセプトアート
+
+作成者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-43#scenes-illustration-43)** · [元の投稿](https://x.com/Goodmanprotocol/status/2108112844239892599)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-43#scenes-illustration-43"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-43.webp" width="320" alt="実景の旅風景に白い手描き落書きキャラが絡むコンセプトアート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a premium 4:5 vertical conceptual travel artwork for [COUNTRY / CITY / LOCATION / SUBJECT].
+
+GENERATIVE IMAGE ONLY.
+Create the complete artwork entirely from the written [COUNTRY / CITY / LOCATION / SUBJECT]. Do not use, request, require, inspect, modify, or reference any existing image. No source image is needed.
+
+CORE CONCEPT:
+Create a highly realistic cinematic travel scene combined with oversized white hand-drawn doodle illustrations. The destination itself forms the complete visual foundation, while imaginative white sketch figures interact with the real architecture, landscape, objects, and atmosphere.
+
+DESTINATION:
+Automatically determine the most recognizable architecture, landscape, streets, structures, transportation, natural features, and cultural details associated with [COUNTRY / CITY / LOCATION / SUBJECT]. Build one coherent scene with accurate perspective, believable materials, natural lighting, and authentic local character.
+
+DOODLE INTERACTION:
+Introduce only one strong visual idea. Create oversized white hand-drawn figures that actively interact with something naturally present in the scene. They may climb, hold, repair, paint, pull, carry, explore, play with, or transform a real environmental element. Their hands, feet, props, and gestures must connect naturally with the surrounding architecture or landscape.
+
+DOODLE STYLE:
+Loose white marker/chalk line drawings, simple expressive figures, minimal facial features, imperfect hand-drawn strokes, varied line thickness, playful proportions, natural gestures, subtle whimsical character. The drawings should feel like elegant hand-drawn lines existing within the scene, never like stickers, clip-art, comic characters, or 3D cartoons.
+
+COMPOSITION:
+Keep the realistic destination as the dominant visual layer. Place the white drawings mainly within natural open areas such as sky, water, roads, walls, or atmospheric space. Allow creative scale differences between the drawings and the environment while maintaining believable perspective and spatial relationships.
+
+COLOR:
+Use the authentic colors and lighting of the chosen destination as the main palette. White linework is the primary graphic accent. Add only a small amount of warm mustard-gold/yellow to selected doodle details such as a prop, light, ribbon, flower, clothing detail, or small object.
+
+VISUAL LANGUAGE:
+Cinematic realism × hand-drawn illustration × surreal scale play × visual metaphor × conceptual travel art × premium editorial advertising.
+
+MOOD:
+Clever, imaginative, minimal, warm, playful, sophisticated, cinematic, and visually memorable. The concept should be immediately understandable but reveal additional details on closer inspection.
+
+AVOID:
+Existing-image editing, image references, source images, copied photographs, image recreation, photo manipulation, collage, altered landmarks, unrelated architecture, excessive characters, full-screen doodles, thick black outlines, sticker effects, 3D cartoon characters, generic cartoon scenery, clutter, excessive effects, text, logos, watermarks, UI elements.
+
+OUTPUT:
+4:5 vertical composition, ultra-detailed realistic environment, seamless white hand-drawn interaction, premium conceptual travel artwork, polished editorial quality.
+```
+
+<a id="scenes-illustration-44"></a>
+### 116. 巨大な金属ジッパーを開くと本物の名所が現れるシュール写真
+
+作成者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-44#scenes-illustration-44)** · [元の投稿](https://x.com/Naiknelofar788/status/2108558447663071286)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-44#scenes-illustration-44"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-44.webp" width="320" alt="巨大な金属ジッパーを開くと本物の名所が現れるシュール写真 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a breathtaking, photorealistic surrealist photograph of a giant metallic zipper partially opening the surface of an ordinary real-world environment, revealing an actual place from [COUNTRY / CITY / LANDMARK] behind it
+
+A giant, physically realistic silver zipper runs diagonally across the scene. Its metallic teeth separate two edges of the outer surface, creating a large, natural-looking opening. The zipper must look like a real physical object, with brushed metal texture, fine scratches, accurate reflections, and realistic shadows.
+
+INSIDE THE OPENING:
+Reveal a breathtaking, photorealistic view of [COUNTRY / CITY / LANDMARK] as it actually exists in the real world.
+
+If the subject is a country, show an authentic landscape featuring its real geographical features, traditional architecture, recognizable landmarks, and genuine cultural details.
+
+If the subject is a city, show its actual streets, real buildings, recognizable skyline, authentic transportation, and characteristic urban atmosphere.
+
+If the subject is a landmark, reproduce its real architecture with accurate proportions, materials, colors, windows, structural details, and surrounding environment.
+
+Every building, street, vehicle, and architectural feature must look believable and consistent with the real location. Use actual-world architectural references rather than inventing structures.
+
+THE VISUAL MAGIC:
+The only surreal element is the giant zipper opening reality. The location inside must look like an authentic photograph taken by a professional travel photographer.
+
+The real landscape extends naturally behind the zipper opening, with realistic perspective, atmospheric depth, natural sunlight, and physically accurate shadows. The zipper edges cast believable shadows onto the revealed scene, making the illusion convincing.
+
+PHOTOGRAPHIC STYLE:
+Ultra-photorealistic travel photography, natural daylight, realistic atmospheric perspective, true-to-life colors, physically accurate textures, professional full-frame camera quality, sharp architectural details, natural contrast, realistic depth of field, and premium editorial photography.
+
+COMPOSITION:
+Vertical 4:5 composition. The giant zipper occupies the foreground and opens wide enough to reveal the location clearly. The real-world destination is the main subject, immediately recognizable and visually dominant. Clean composition with no unnecessary decorative elements.
+
+STRICT REALISM RULES:
+
+No fantasy architecture or imaginary buildings.
+No cartoon, illustration, painting, or CGI-looking landscapes.
+No exaggerated colors, artificial glowing lights, or magical particles.
+No distorted buildings, melted structures, or impossible roads.
+No invented landmarks or inaccurate architectural details.
+No extra zippers or unrelated objects.
+No text, labels, borders, or watermarks.
+
+Final result: A visually extraordinary yet convincing photorealistic image in which a giant zipper reveals a real place hidden behind reality. The concept is surreal; the destination itself is completely realistic.
+```
+
+[← README に戻る](../README_ja.md)

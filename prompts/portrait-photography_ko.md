@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-209_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](portrait-photography_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](portrait-photography_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](portrait-photography_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](portrait-photography_ja.md)
 
 </div>
 
 # 📷 인물 사진 · Awesome GPT Image 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 31개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 37개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 사진가의 촬영 지시서처럼 렌즈, 조명, 피부 질감, 분위기를 적습니다.
 
@@ -51,6 +52,12 @@
 - [해안 수도원에서 찍은 여행 스냅](#portrait-photography-29)
 - [밤 성벽 위의 여행 스냅](#portrait-photography-30)
 - [극단적인 어안 렌즈 클로즈업 셀카](#portrait-photography-31)
+- [해질녘 로우 앵글 플래시로 담은 필름 질감 여성 인물 사진](#portrait-photography-32)
+- [90년대 후반 청록빛 플래시 디카 감성 인물 클로즈업](#portrait-photography-33)
+- [빈티지 자동차 사이드미러에 비친 1960년대 패션 인물 사진](#portrait-photography-34)
+- [일본 밤거리에서 스마트폰으로 자연스럽게 담은 시네마틱 인물](#portrait-photography-35)
+- [아이보리 스케치북 위의 흑백 만년필 인물 드로잉](#portrait-photography-36)
+- [가을 시골 목초지 나무 울타리 옆 참조 인물 야외 사진](#portrait-photography-37)
 
 <a id="portrait-photography-01"></a>
 ### 1. 어선에서 그물을 손보는 늙은 선원
@@ -507,6 +514,129 @@ The sky is a deep gray-blue with soft clouds, contrasting naturally with the war
 
 顔を最大限大きく見せ、身体を画面下部に極端に小さく見せる。
 通常のバストアップ、通常のセルフィー距離、均一な身体比率は禁止。レンズの枠なし
+```
+
+<a id="portrait-photography-32"></a>
+### 32. 해질녘 로우 앵글 플래시로 담은 필름 질감 여성 인물 사진
+
+작성자 [@chatgptpaglu](https://x.com/chatgptpaglu) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-32#portrait-photography-32)** · [원본 게시물](https://x.com/chatgptpaglu/status/2105219509791678731)
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-32#portrait-photography-32"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-32.webp" width="320" alt="해질녘 로우 앵글 플래시로 담은 필름 질감 여성 인물 사진 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+A low-angle, close-up photograph capturing a young woman with wavy brown hair outdoors at dusk. She is wearing a grey cropped t-shirt with a blue and white graphic text that reads 'DESTINED' above 'SET 1958' and black denim bottoms. Her head is tilted, and she is looking directly into the camera lens. The dark blue evening sky serves as the background, with silhouetted tree branches visible at the bottom of the frame. Strong flash lighting is directed from the front, illuminating her face and highlighting strands of her hair. The composition has a grainy film photography aesthetic.
+```
+
+<a id="portrait-photography-33"></a>
+### 33. 90년대 후반 청록빛 플래시 디카 감성 인물 클로즈업
+
+작성자 [@Diplomeme](https://x.com/Diplomeme) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-33#portrait-photography-33)** · [원본 게시물](https://x.com/Diplomeme/status/2107149162022375869)
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-33#portrait-photography-33"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-33.webp" width="320" alt="90년대 후반 청록빛 플래시 디카 감성 인물 클로즈업 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Close up shot looking down at a girl with long straight dark hair parted in the middle, wearing oversized narrow oval black sunglasses with thick vintage frames, leaning forward and looking directly at the camera. She wears a white tank top with faded text ‘NOT YOUR ANGEL’ printed across the chest, layered silver necklaces, glossy lips. Muted cool teal cyan film grain lighting, deep soft shadows cast on the plain wall behind, late 90s flash photography aesthetic, grainy digicam look, slight motion blur.
+```
+
+<a id="portrait-photography-34"></a>
+### 34. 빈티지 자동차 사이드미러에 비친 1960년대 패션 인물 사진
+
+작성자 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-34#portrait-photography-34)** · [원본 게시물](https://x.com/hey_am_cherry/status/2107334467161641240)
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-34#portrait-photography-34"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-34.webp" width="320" alt="빈티지 자동차 사이드미러에 비친 1960년대 패션 인물 사진 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+{
+  "aspect_ratio": "9:16",
+  "style": "hyperrealistic 1960s vintage editorial photography",
+  "composition": {
+    "concept": "full-body fashion portrait reflected inside a vintage car side mirror",
+    "mirror": "small oval chrome mirror with curved distorted edges",
+    "framing": "woman fully visible inside the reflection with generous background space",
+    "camera_position": "close to the driver's window, angled toward the mirror",
+    "pose": "woman walking toward the rear of the car while turning her head slightly toward the mirror"
+  },
+  "subject": {
+    "description": "beautiful young European woman with authentic skin texture",
+    "hair": "dark hair in a polished vintage updo",
+    "expression": "subtle confident smile",
+    "outfit": "powder-blue tailored midi dress with a slim waist belt",
+    "accessories": [
+      "burgundy silk scarf",
+      "cat-eye sunglasses",
+      "small ivory handbag",
+      "white pointed heels"
+    ]
+  },
+  "environment": {
+    "location": "retro Mediterranean-American street",
+    "background": "palm-lined road, pastel storefronts, vintage station wagon and mountains",
+    "lighting": "bright golden morning sunlight"
+  },
+  "visual_details": {
+    "colors": "powder blue, ivory, burgundy and warm beige",
+    "film": "aged 35mm film",
+    "texture": "natural grain, tiny scratches and realistic mirror reflections",
+    "mood": "chic, nostalgic, mysterious"
+  }
+}
+```
+
+<a id="portrait-photography-35"></a>
+### 35. 일본 밤거리에서 스마트폰으로 자연스럽게 담은 시네마틱 인물
+
+작성자 [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-35#portrait-photography-35)** · [원본 게시물](https://x.com/MissDelulu9/status/2107464677978726696)
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-35#portrait-photography-35"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-35.webp" width="320" alt="일본 밤거리에서 스마트폰으로 자연스럽게 담은 시네마틱 인물 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Candid cinematic iPhone night street portrait of a young woman in Japan, long wavy dark-brown hair with a thin side braid, natural makeup and a subtle smile. She wears a fitted burgundy sleeveless tank top, light-wash loose straight-leg jeans, and a black leather shoulder bag. Quiet Japanese city street with tiled walls, crosswalks, utility poles, glowing signs, apartment buildings, and soft streetlights. Warm ambient lighting mixed with cool city lights, natural skin texture and realistic pores, shallow depth of field, soft bokeh, realistic shadows, slight digital grain, authentic low-light smartphone photography, documentary lifestyle aesthetic, spontaneous candid feeling, natural proportions, realistic hair strands, 35mm equivalent look, ultra-realistic, vertical 9:16.
+```
+
+<a id="portrait-photography-36"></a>
+### 36. 아이보리 스케치북 위의 흑백 만년필 인물 드로잉
+
+작성자 [@MrGafish](https://x.com/MrGafish) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-36#portrait-photography-36)** · [원본 게시물](https://x.com/MrGafish/status/2108104473235341588)
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-36#portrait-photography-36"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-36.webp" width="480" alt="아이보리 스케치북 위의 흑백 만년필 인물 드로잉 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+以参考图人物为原型，保留五官特征、神态、服饰与身体姿态，去除原始背景，重新创作成大师级黑白钢笔人物手稿。采用精湛的传统钢笔绘画技法，以灵动流畅的墨线、细密交叉排线、自然断笔与大胆留白塑造人物的立体感和艺术张力。面部精细刻画，服饰线条疏密有致，局部保留起稿痕迹与随性的未完成笔触，呈现真实艺术家亲笔创作的质感。暖象牙色复古素描纸，清晰可见纸张纤维与细腻墨迹，黑白灰层次丰富。极简艺术画册排版，大面积留白，角落点缀手写签名与创作日期。整体优雅、自由、富有艺术收藏价值，拒绝数字描摹与AI滤镜感，9:16竖版高清构图。
+```
+
+<a id="portrait-photography-37"></a>
+### 37. 가을 시골 목초지 나무 울타리 옆 참조 인물 야외 사진
+
+작성자 [@j_smeaton99](https://x.com/j_smeaton99) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-37#portrait-photography-37)** · [원본 게시물](https://x.com/j_smeaton99/status/2107384596837158947)
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-37#portrait-photography-37"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-37.webp" width="320" alt="가을 시골 목초지 나무 울타리 옆 참조 인물 야외 사진 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create a highly realistic autumn countryside photograph featuring the girl from the attached reference image. Preserve her identity exactly, including her facial structure, distinctive features, natural proportions, hairstyle, and overall appearance.
+
+She is standing beside a weathered wooden fence in an open rural pasture, casually resting one hand on the fence while keeping one leg slightly bent in a relaxed pose. In her other hand, she carries a small black leather handbag.
+
+Her outfit consists of a warm brown jacket layered over a black knitted sweater and a visible white shirt underneath, paired with a short plaid skirt, clean white socks, and tall black leather boots. Keep the clothing realistic with natural folds, stitching, material texture, and subtle signs of everyday wear.
+
+Behind her is a wide autumn meadow with several black cows grazing naturally in the distance. Surround the pasture with a mixture of evergreen conifers and deciduous trees covered in rich yellow, amber, and muted orange foliage. An overcast sky provides soft, diffused daylight across the entire scene.
+
+Aim for the look of an authentic professional outdoor photograph rather than an AI-generated image. Show realistic skin pores, fine facial details, individual strands of hair, natural imperfections, detailed fabric fibers, aged wood grain, grass texture, and believable environmental details. Use physically accurate lighting, shadows, reflections, perspective, and depth of field with natural optical characteristics.
+
+Muted seasonal colors, subtle contrast, realistic exposure, authentic photographic depth, and a slightly editorial countryside aesthetic. Absolutely no artificial skin smoothing, waxy or plastic appearance, excessive sharpening, CGI look, 3D rendering, painterly effects, or blurry/mushy details.
 ```
 
 [← README로 돌아가기](../README_ko.md)

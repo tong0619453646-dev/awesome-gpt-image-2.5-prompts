@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-209_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -11,6 +11,7 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](ui-web_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](ui-web_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](ui-web_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](ui-web_ja.md)
 
 </div>
 
@@ -46,7 +47,7 @@
 - [모바일 UI: Artisanal Pantry](#ui-web-26)
 
 <a id="ui-web-01"></a>
-### 153. 파머스 마켓 모바일 앱 화면
+### 173. 파머스 마켓 모바일 앱 화면
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-an-interface-preview) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-01#ui-web-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#create-an-interface-preview)
 
@@ -63,7 +64,7 @@ Place the UI mockup in an iPhone frame.
 ```
 
 <a id="ui-web-02"></a>
-### 154. 참조 인물이 나오는 틱톡 라이브 화면
+### 174. 참조 인물이 나오는 틱톡 라이브 화면
 
 작성자 [@sakisuta_](https://x.com/sakisuta_/status/2097558697174294896) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-02#ui-web-02)** · [원본 게시물](https://x.com/sakisuta_/status/2097558697174294896)
 
@@ -76,7 +77,7 @@ Create a TikTok Live screen showing the woman in the image livestreaming with th
 ```
 
 <a id="ui-web-03"></a>
-### 155. Canvas Forge 데스크톱 앱 화면
+### 175. Canvas Forge 데스크톱 앱 화면
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/17-canvas-forge-ui.md) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-03#ui-web-03)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/17-canvas-forge-ui.md)
 
@@ -96,7 +97,7 @@ The screenshot should feel like a mature production creative tool with believabl
 ```
 
 <a id="ui-web-04"></a>
-### 156. 고양이를 출력하는 레트로 CRT 부팅 화면
+### 176. 고양이를 출력하는 레트로 CRT 부팅 화면
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/078-imported-crt.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-04#ui-web-04)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/078-imported-crt.md)
 
@@ -109,7 +110,7 @@ The screenshot should feel like a mature production creative tool with believabl
 ```
 
 <a id="ui-web-07"></a>
-### 157. 웹 디자인: Azure Metrics SaaS 대시보드
+### 177. 웹 디자인: Azure Metrics SaaS 대시보드
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#1-azure-metrics-saas) · 1:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-07#ui-web-07)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#1-azure-metrics-saas)
 
@@ -167,7 +168,7 @@ Render as a clean, pixel-crisp UI design at roughly 1280:3840. Flat vector rende
 ```
 
 <a id="ui-web-08"></a>
-### 158. 모바일 UI: Soft Cloud Horizon
+### 178. 모바일 UI: Soft Cloud Horizon
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#589-soft-cloud-horizon) · 1:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-08#ui-web-08)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#589-soft-cloud-horizon)
 
@@ -224,7 +225,7 @@ Render as a clean, pixel-crisp UI design at roughly 2000:3840. Flat vector rende
 ```
 
 <a id="ui-web-09"></a>
-### 159. 히어로 섹션: Quantum Ledger
+### 179. 히어로 섹션: Quantum Ledger
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-sections-1.md#852-quantum-ledger) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-09#ui-web-09)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-sections-1.md#852-quantum-ledger)
 
@@ -278,7 +279,7 @@ Render as a clean, pixel-crisp UI design at roughly 1440:896. Flat vector render
 ```
 
 <a id="ui-web-10"></a>
-### 160. 푸터와 CTA: Biometric Astral
+### 180. 푸터와 CTA: Biometric Astral
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/footer-cta-1.md#1319-biometric-astral) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-10#ui-web-10)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/footer-cta-1.md#1319-biometric-astral)
 
@@ -334,7 +335,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-11"></a>
-### 161. 기능 섹션: Engineered Signal
+### 181. 기능 섹션: Engineered Signal
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/feature-sections-1.md#1781-engineered-signal) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-11#ui-web-11)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/feature-sections-1.md#1781-engineered-signal)
 
@@ -390,7 +391,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-12"></a>
-### 162. 히어로 배경: Astral Portal
+### 182. 히어로 배경: Astral Portal
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-backgrounds-1.md#1922-astral-portal) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-12#ui-web-12)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-backgrounds-1.md#1922-astral-portal)
 
@@ -445,7 +446,7 @@ Render as a clean, pixel-crisp UI design at roughly 3424:2416. Flat vector rende
 ```
 
 <a id="ui-web-13"></a>
-### 163. 요금 비교 섹션: Subcritical Light
+### 183. 요금 비교 섹션: Subcritical Light
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/pricing-comparison-1.md#2122-subcritical-light) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-13#ui-web-13)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/pricing-comparison-1.md#2122-subcritical-light)
 
@@ -502,7 +503,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-14"></a>
-### 164. 후기와 FAQ: Cyan Pulse Bar
+### 184. 후기와 FAQ: Cyan Pulse Bar
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/social-faq-bars-1.md#2222-cyan-pulse-bar) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-14#ui-web-14)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/social-faq-bars-1.md#2222-cyan-pulse-bar)
 
@@ -558,7 +559,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-15"></a>
-### 165. 카드 레이아웃: Cognitive Pipeline
+### 185. 카드 레이아웃: Cognitive Pipeline
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/bento-grids-1.md#2304-cognitive-pipeline) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-15#ui-web-15)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/bento-grids-1.md#2304-cognitive-pipeline)
 
@@ -616,7 +617,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-16"></a>
-### 166. 웹 디자인: Terracotta Perks
+### 186. 웹 디자인: Terracotta Perks
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#2-terracotta-perks) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-16#ui-web-16)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#2-terracotta-perks)
 
@@ -671,7 +672,7 @@ Render as a clean, pixel-crisp UI design at roughly 3520:2336. Flat vector rende
 ```
 
 <a id="ui-web-17"></a>
-### 167. 모바일 UI: Coral Studio Mobile
+### 187. 모바일 UI: Coral Studio Mobile
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#590-coral-studio-mobile) · 1:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-17#ui-web-17)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#590-coral-studio-mobile)
 
@@ -729,7 +730,7 @@ Render as a clean, pixel-crisp UI design at roughly 1280:3840. Flat vector rende
 ```
 
 <a id="ui-web-18"></a>
-### 168. 히어로 섹션: Quantum Synthesis
+### 188. 히어로 섹션: Quantum Synthesis
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-sections-1.md#853-quantum-synthesis) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-18#ui-web-18)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-sections-1.md#853-quantum-synthesis)
 
@@ -785,7 +786,7 @@ Render as a clean, pixel-crisp UI design at roughly 1440:896. Flat vector render
 ```
 
 <a id="ui-web-19"></a>
-### 169. 푸터와 CTA: Petrol Oceanic
+### 189. 푸터와 CTA: Petrol Oceanic
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/footer-cta-1.md#1320-petrol-oceanic-enterprise) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-19#ui-web-19)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/footer-cta-1.md#1320-petrol-oceanic-enterprise)
 
@@ -841,7 +842,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-20"></a>
-### 170. 기능 섹션: Research Ops Grid
+### 190. 기능 섹션: Research Ops Grid
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/feature-sections-1.md#1782-research-ops-grid) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-20#ui-web-20)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/feature-sections-1.md#1782-research-ops-grid)
 
@@ -899,7 +900,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-21"></a>
-### 171. 히어로 배경: Orbital Luminescence
+### 191. 히어로 배경: Orbital Luminescence
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-backgrounds-1.md#1923-orbital-luminescence) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-21#ui-web-21)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-backgrounds-1.md#1923-orbital-luminescence)
 
@@ -955,7 +956,7 @@ Render as a clean, pixel-crisp UI design at roughly 3408:2416. Flat vector rende
 ```
 
 <a id="ui-web-22"></a>
-### 172. 요금 비교 섹션: Synaptic Matrix
+### 192. 요금 비교 섹션: Synaptic Matrix
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/pricing-comparison-1.md#2123-synaptic-clinical-matrix) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-22#ui-web-22)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/pricing-comparison-1.md#2123-synaptic-clinical-matrix)
 
@@ -1012,7 +1013,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-23"></a>
-### 173. 후기와 FAQ: Midnight Autonomous
+### 193. 후기와 FAQ: Midnight Autonomous
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/social-faq-bars-1.md#2223-midnight-autonomous) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-23#ui-web-23)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/social-faq-bars-1.md#2223-midnight-autonomous)
 
@@ -1069,7 +1070,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-24"></a>
-### 174. 모듈형 카드 레이아웃: Alpha Docket
+### 194. 모듈형 카드 레이아웃: Alpha Docket
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/bento-grids-1.md#2305-alpha-docket) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-24#ui-web-24)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/bento-grids-1.md#2305-alpha-docket)
 
@@ -1126,7 +1127,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-25"></a>
-### 175. 웹 디자인: Rust Analytic
+### 195. 웹 디자인: Rust Analytic
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#3-rust-analytic) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-25#ui-web-25)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#3-rust-analytic)
 
@@ -1182,7 +1183,7 @@ Render as a clean, pixel-crisp UI design at roughly 3520:2336. Flat vector rende
 ```
 
 <a id="ui-web-26"></a>
-### 176. 모바일 UI: Artisanal Pantry
+### 196. 모바일 UI: Artisanal Pantry
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#591-artisanal-pantry) · 1:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-26#ui-web-26)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#591-artisanal-pantry)
 

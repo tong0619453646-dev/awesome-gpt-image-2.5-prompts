@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-209_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_zh-TW.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -11,6 +11,7 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](product-ads_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Current-111111)](product-ads_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](product-ads_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](product-ads_ja.md)
 
 </div>
 
@@ -45,7 +46,7 @@
 - [木質西洋棋騎士轉盤展示](#product-ads-23)
 
 <a id="product-ads-01"></a>
-### 130. 高速公路旁的洗髮精廣告看板
+### 150. 高速公路旁的洗髮精廣告看板
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-01#product-ads-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image)
 
@@ -63,7 +64,7 @@ No watermarks, no logos.
 ```
 
 <a id="product-ads-02"></a>
-### 131. 復古玩具飛機收藏包裝
+### 151. 復古玩具飛機收藏包裝
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-02#product-ads-02)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise)
 
@@ -95,7 +96,7 @@ Include ONLY this packaging text (verbatim):
 ```
 
 <a id="product-ads-03"></a>
-### 132. 參考 JSON 風格生成手持產品的人物
+### 152. 參考 JSON 風格生成手持產品的人物
 
 作者 [@Mho_23](https://x.com/Mho_23/status/2097483045221917131) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-03#product-ads-03)** · [原帖](https://x.com/Mho_23/status/2097483045221917131)
 
@@ -108,7 +109,7 @@ Using this JSON as reference, generate a person holding my product.
 ```
 
 <a id="product-ads-04"></a>
-### 133. UGC 首幀：手機展示 App 畫面
+### 153. UGC 首幀：手機展示 App 畫面
 
 作者 [@eptwts](https://x.com/eptwts/status/2097477534057128376) · 2:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-04#product-ads-04)** · [原帖](https://x.com/eptwts/status/2097477534057128376)
 
@@ -121,7 +122,7 @@ create a HQ hyper-realistic photo of a gen Z girl holding a phone up with this s
 ```
 
 <a id="product-ads-05"></a>
-### 134. 高密度畫面：1994 年電視購物截圖
+### 154. 高密度畫面：1994 年電視購物截圖
 
 作者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-05#product-ads-05)** · [原帖](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -134,7 +135,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-06"></a>
-### 135. 真實復古相機搭手繪塗鴉廣告
+### 155. 真實復古相機搭手繪塗鴉廣告
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/019-imported-.md) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-06#product-ads-06)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/019-imported-.md)
 
@@ -147,7 +148,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-07"></a>
-### 136. 展示卡上的鍍鉻星星徽章
+### 156. 展示卡上的鍍鉻星星徽章
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/024-imported-emoji.md) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-07#product-ads-07)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/024-imported-emoji.md)
 
@@ -160,7 +161,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-08"></a>
-### 137. 熊貓矽膠護腕墊產品圖
+### 157. 熊貓矽膠護腕墊產品圖
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/029-imported-.md) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-08#product-ads-08)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/029-imported-.md)
 
@@ -173,7 +174,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-09"></a>
-### 138. 無限符號造型的書架
+### 158. 無限符號造型的書架
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/036-imported-logo.md) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-09#product-ads-09)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/036-imported-logo.md)
 
@@ -186,7 +187,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-10"></a>
-### 139. 冰棒裡封存的奇幻水下世界
+### 159. 冰棒裡封存的奇幻水下世界
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/042-imported-.md) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-10#product-ads-10)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/042-imported-.md)
 
@@ -199,7 +200,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-11"></a>
-### 140. 草莓 emoji 奶油雪糕
+### 160. 草莓 emoji 奶油雪糕
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/044-imported-emoji.md) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-11#product-ads-11)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/044-imported-emoji.md)
 
@@ -212,7 +213,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-12"></a>
-### 141. 恐龍 emoji 簇絨地毯
+### 161. 恐龍 emoji 簇絨地毯
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/046-imported-emoji.md) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-12#product-ads-12)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/046-imported-emoji.md)
 
@@ -225,7 +226,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-13"></a>
-### 142. 柴犬造型陶瓷多肉花盆
+### 162. 柴犬造型陶瓷多肉花盆
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/051-imported-.md) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-13#product-ads-13)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/051-imported-.md)
 
@@ -238,7 +239,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-14"></a>
-### 143. 充氣淚眼 emoji 抱枕
+### 163. 充氣淚眼 emoji 抱枕
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/053-imported-emoji.md) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-14#product-ads-14)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/053-imported-emoji.md)
 
@@ -251,7 +252,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-15"></a>
-### 144. ESC 鍵帽裡的迷你工作空間
+### 164. ESC 鍵帽裡的迷你工作空間
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/059-imported-esc.md) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-15#product-ads-15)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/059-imported-esc.md)
 
@@ -264,7 +265,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-16"></a>
-### 145. 咖啡色「快樂膠囊」概念廣告
+### 165. 咖啡色「快樂膠囊」概念廣告
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/060-imported-.md) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-16#product-ads-16)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/060-imported-.md)
 
@@ -277,7 +278,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-17"></a>
-### 146. 柔和黏土質感的 3D 耳機廣告
+### 166. 柔和黏土質感的 3D 耳機廣告
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/066-imported-3d.md) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-17#product-ads-17)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/066-imported-3d.md)
 
@@ -290,7 +291,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-18"></a>
-### 147. 南瓜 emoji 變成毛茸茸物體
+### 167. 南瓜 emoji 變成毛茸茸物體
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/068-imported-.md) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-18#product-ads-18)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/068-imported-.md)
 
@@ -303,7 +304,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-19"></a>
-### 148. 紙盒裡的 3D 列印中國微縮模型
+### 168. 紙盒裡的 3D 列印中國微縮模型
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/077-imported-.md) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-19#product-ads-19)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/077-imported-.md)
 
@@ -316,7 +317,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-20"></a>
-### 149. 名畫人物代言的麥片廣告
+### 169. 名畫人物代言的麥片廣告
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/091-imported-.md) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-20#product-ads-20)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/091-imported-.md)
 
@@ -329,7 +330,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-21"></a>
-### 150. SaaS 廣告的電影分鏡總覽板
+### 170. SaaS 廣告的電影分鏡總覽板
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/139-adrevival-storyboard.md) · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-21#product-ads-21)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/139-adrevival-storyboard.md)
 
@@ -484,7 +485,7 @@ Extremely polished, coherent art direction, readable typography, consistent logo
 ```
 
 <a id="product-ads-22"></a>
-### 151. 櫥窗倒影與蝕刻字的廣告照
+### 171. 櫥窗倒影與蝕刻字的廣告照
 
 作者 [@opener_ai](https://x.com/opener_ai/status/2097692821272862944) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-22#product-ads-22)** · [原帖](https://x.com/opener_ai/status/2097692821272862944)
 
@@ -499,7 +500,7 @@ An advertising photo of a flagship store's glass display window at dusk, showing
 ```
 
 <a id="product-ads-23"></a>
-### 152. 木質西洋棋騎士轉盤展示
+### 172. 木質西洋棋騎士轉盤展示
 
 作者 [@higgsfield](https://x.com/higgsfield/status/2097519422407872858) · 2:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-23#product-ads-23)** · [原帖](https://x.com/higgsfield/status/2097519422407872858)
 

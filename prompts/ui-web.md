@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-209_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -11,6 +11,7 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](ui-web_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](ui-web_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](ui-web_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](ui-web_ja.md)
 
 </div>
 
@@ -46,7 +47,7 @@
 - [Mobile UI: Artisanal Pantry](#ui-web-26)
 
 <a id="ui-web-01"></a>
-### 153. Farmers market mobile app screen
+### 173. Farmers market mobile app screen
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-an-interface-preview) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-01#ui-web-01)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#create-an-interface-preview)
 
@@ -63,7 +64,7 @@ Place the UI mockup in an iPhone frame.
 ```
 
 <a id="ui-web-02"></a>
-### 154. TikTok Live frame with an uploaded person
+### 174. TikTok Live frame with an uploaded person
 
 by [@sakisuta_](https://x.com/sakisuta_/status/2097558697174294896) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-02#ui-web-02)** · [Original post](https://x.com/sakisuta_/status/2097558697174294896)
 
@@ -76,7 +77,7 @@ Create a TikTok Live screen showing the woman in the image livestreaming with th
 ```
 
 <a id="ui-web-03"></a>
-### 155. Canvas Forge desktop app screenshot
+### 175. Canvas Forge desktop app screenshot
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/17-canvas-forge-ui.md) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-03#ui-web-03)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/17-canvas-forge-ui.md)
 
@@ -96,7 +97,7 @@ The screenshot should feel like a mature production creative tool with believabl
 ```
 
 <a id="ui-web-04"></a>
-### 156. Retro CRT boot screen printing a cat
+### 176. Retro CRT boot screen printing a cat
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/078-imported-crt.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-04#ui-web-04)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/078-imported-crt.md)
 
@@ -109,7 +110,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="ui-web-07"></a>
-### 157. Web design: Azure Metrics SaaS dashboard
+### 177. Web design: Azure Metrics SaaS dashboard
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#1-azure-metrics-saas) · 1:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-07#ui-web-07)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#1-azure-metrics-saas)
 
@@ -167,7 +168,7 @@ Render as a clean, pixel-crisp UI design at roughly 1280:3840. Flat vector rende
 ```
 
 <a id="ui-web-08"></a>
-### 158. Mobile UI: Soft Cloud Horizon
+### 178. Mobile UI: Soft Cloud Horizon
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#589-soft-cloud-horizon) · 1:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-08#ui-web-08)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#589-soft-cloud-horizon)
 
@@ -224,7 +225,7 @@ Render as a clean, pixel-crisp UI design at roughly 2000:3840. Flat vector rende
 ```
 
 <a id="ui-web-09"></a>
-### 159. Hero section: Quantum Ledger
+### 179. Hero section: Quantum Ledger
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-sections-1.md#852-quantum-ledger) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-09#ui-web-09)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-sections-1.md#852-quantum-ledger)
 
@@ -278,7 +279,7 @@ Render as a clean, pixel-crisp UI design at roughly 1440:896. Flat vector render
 ```
 
 <a id="ui-web-10"></a>
-### 160. Footer and CTA: Biometric Astral
+### 180. Footer and CTA: Biometric Astral
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/footer-cta-1.md#1319-biometric-astral) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-10#ui-web-10)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/footer-cta-1.md#1319-biometric-astral)
 
@@ -334,7 +335,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-11"></a>
-### 161. Feature section: Engineered Signal
+### 181. Feature section: Engineered Signal
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/feature-sections-1.md#1781-engineered-signal) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-11#ui-web-11)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/feature-sections-1.md#1781-engineered-signal)
 
@@ -390,7 +391,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-12"></a>
-### 162. Hero background: Astral Portal
+### 182. Hero background: Astral Portal
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-backgrounds-1.md#1922-astral-portal) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-12#ui-web-12)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-backgrounds-1.md#1922-astral-portal)
 
@@ -445,7 +446,7 @@ Render as a clean, pixel-crisp UI design at roughly 3424:2416. Flat vector rende
 ```
 
 <a id="ui-web-13"></a>
-### 163. Pricing comparison: Subcritical Light
+### 183. Pricing comparison: Subcritical Light
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/pricing-comparison-1.md#2122-subcritical-light) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-13#ui-web-13)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/pricing-comparison-1.md#2122-subcritical-light)
 
@@ -502,7 +503,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-14"></a>
-### 164. Testimonials and FAQ: Cyan Pulse Bar
+### 184. Testimonials and FAQ: Cyan Pulse Bar
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/social-faq-bars-1.md#2222-cyan-pulse-bar) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-14#ui-web-14)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/social-faq-bars-1.md#2222-cyan-pulse-bar)
 
@@ -558,7 +559,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-15"></a>
-### 165. Modular card layout: Cognitive Pipeline
+### 185. Modular card layout: Cognitive Pipeline
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/bento-grids-1.md#2304-cognitive-pipeline) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-15#ui-web-15)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/bento-grids-1.md#2304-cognitive-pipeline)
 
@@ -616,7 +617,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-16"></a>
-### 166. Web design: Terracotta Perks
+### 186. Web design: Terracotta Perks
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#2-terracotta-perks) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-16#ui-web-16)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#2-terracotta-perks)
 
@@ -671,7 +672,7 @@ Render as a clean, pixel-crisp UI design at roughly 3520:2336. Flat vector rende
 ```
 
 <a id="ui-web-17"></a>
-### 167. Mobile UI: Coral Studio Mobile
+### 187. Mobile UI: Coral Studio Mobile
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#590-coral-studio-mobile) · 1:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-17#ui-web-17)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#590-coral-studio-mobile)
 
@@ -729,7 +730,7 @@ Render as a clean, pixel-crisp UI design at roughly 1280:3840. Flat vector rende
 ```
 
 <a id="ui-web-18"></a>
-### 168. Hero section: Quantum Synthesis
+### 188. Hero section: Quantum Synthesis
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-sections-1.md#853-quantum-synthesis) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-18#ui-web-18)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-sections-1.md#853-quantum-synthesis)
 
@@ -785,7 +786,7 @@ Render as a clean, pixel-crisp UI design at roughly 1440:896. Flat vector render
 ```
 
 <a id="ui-web-19"></a>
-### 169. Footer and CTA: Petrol Oceanic Enterprise
+### 189. Footer and CTA: Petrol Oceanic Enterprise
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/footer-cta-1.md#1320-petrol-oceanic-enterprise) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-19#ui-web-19)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/footer-cta-1.md#1320-petrol-oceanic-enterprise)
 
@@ -841,7 +842,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-20"></a>
-### 170. Feature section: Research Ops Grid
+### 190. Feature section: Research Ops Grid
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/feature-sections-1.md#1782-research-ops-grid) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-20#ui-web-20)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/feature-sections-1.md#1782-research-ops-grid)
 
@@ -899,7 +900,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-21"></a>
-### 171. Hero background: Orbital Luminescence
+### 191. Hero background: Orbital Luminescence
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-backgrounds-1.md#1923-orbital-luminescence) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-21#ui-web-21)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-backgrounds-1.md#1923-orbital-luminescence)
 
@@ -955,7 +956,7 @@ Render as a clean, pixel-crisp UI design at roughly 3408:2416. Flat vector rende
 ```
 
 <a id="ui-web-22"></a>
-### 172. Pricing comparison: Synaptic Clinical Matrix
+### 192. Pricing comparison: Synaptic Clinical Matrix
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/pricing-comparison-1.md#2123-synaptic-clinical-matrix) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-22#ui-web-22)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/pricing-comparison-1.md#2123-synaptic-clinical-matrix)
 
@@ -1012,7 +1013,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-23"></a>
-### 173. Testimonials and FAQ: Midnight Autonomous
+### 193. Testimonials and FAQ: Midnight Autonomous
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/social-faq-bars-1.md#2223-midnight-autonomous) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-23#ui-web-23)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/social-faq-bars-1.md#2223-midnight-autonomous)
 
@@ -1069,7 +1070,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-24"></a>
-### 174. Modular card layout: Alpha Docket
+### 194. Modular card layout: Alpha Docket
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/bento-grids-1.md#2305-alpha-docket) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-24#ui-web-24)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/bento-grids-1.md#2305-alpha-docket)
 
@@ -1126,7 +1127,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-25"></a>
-### 175. Web design: Rust Analytic
+### 195. Web design: Rust Analytic
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#3-rust-analytic) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-25#ui-web-25)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#3-rust-analytic)
 
@@ -1182,7 +1183,7 @@ Render as a clean, pixel-crisp UI design at roughly 3520:2336. Flat vector rende
 ```
 
 <a id="ui-web-26"></a>
-### 176. Mobile UI: Artisanal Pantry
+### 196. Mobile UI: Artisanal Pantry
 
 by [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#591-artisanal-pantry) · 1:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-26#ui-web-26)** · [Original post](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#591-artisanal-pantry)
 

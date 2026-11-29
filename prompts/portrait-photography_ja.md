@@ -1,0 +1,642 @@
+<div align="center">
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 プロンプト集" width="100%"></a>
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ja.md#menu)
+[![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ja/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
+[![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/ja/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
+
+[![🇺🇸 English](https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8_English-Default-4F46E5)](portrait-photography.md)
+[![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](portrait-photography_zh-CN.md)
+[![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](portrait-photography_zh-TW.md)
+[![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](portrait-photography_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-Current-111111)](portrait-photography_ja.md)
+
+</div>
+
+# 📷 ポートレート写真 · Awesome GPT Image 2.5 プロンプト集
+
+[← README に戻る](../README_ja.md) · このページには 37 件掲載しています。プロンプトは翻訳せず原文のままです。
+
+> レンズ、光、肌の質感、雰囲気まで、写真家への指示書のように書いた人物やスナップです。
+
+- [漁船で網を繕う年季の入った船乗り](#portrait-photography-01)
+- [1969年の野外フェスの群衆](#portrait-photography-02)
+- [アップロードした人物がキャンプ場でクマから逃げる場面](#portrait-photography-03)
+- [ローアングルで撮るファンタジーキャラのファッション撮影](#portrait-photography-04)
+- [電車が通過する地下鉄ホームのポートレート](#portrait-photography-05)
+- [高精細な森の中の空き地の写真](#portrait-photography-06)
+- [モノクロの機械仕掛けマスクのポートレート](#portrait-photography-07)
+- [ハイアングルで撮る幻想的なチャイナドレスのポートレート](#portrait-photography-08)
+- [カフェで撮る iPhone 風ポートレート](#portrait-photography-09)
+- [アップロードした人物写真から作る1980年代のスタジオ顔写真](#portrait-photography-10)
+- [モノクロのファインアートポートレート](#portrait-photography-11)
+- [エッフェル塔で自撮りする動物3匹](#portrait-photography-12)
+- [山の風景と重ねたレンジャーの多重露光](#portrait-photography-13)
+- [わざと平凡に撮った iPhone の自撮り](#portrait-photography-14)
+- [名画の人物をちびキャラ C4D の OOTD セットに](#portrait-photography-15)
+- [男性のデュオトーンのスタジオファッションポートレート](#portrait-photography-16)
+- [巨大な月の下の男性のシルエット](#portrait-photography-17)
+- [ローアングルの都会的なラグジュアリー男性ポートレート](#portrait-photography-18)
+- [ニットセーターのゴールデンアワーのシネマティックポートレート](#portrait-photography-19)
+- [スカルリングを着けたフード姿のムーディーなクローズアップ](#portrait-photography-20)
+- [モノクロのシネマティックなスタジオポートレート](#portrait-photography-21)
+- [ファストフード店で働く幼児のコメディ写真](#portrait-photography-22)
+- [雨のヨーロッパの街角のファッションポートレート](#portrait-photography-23)
+- [JSON で構造化した冬の夕暮れのランタンポートレート](#portrait-photography-24)
+- [超縦長 1:3 のチャイナドレスファッションポートレート](#portrait-photography-25)
+- [涼しげなティール調ソフトフォーカスのバイオリニストのポートレート](#portrait-photography-26)
+- [ハイキーで撮るタクティカルなスタジオファッションポートレート](#portrait-photography-27)
+- [新中華風の花嫁のクローズアップ](#portrait-photography-28)
+- [海辺の修道院で撮る自然体の旅行ポートレート](#portrait-photography-29)
+- [夜の城壁で撮る自然体の旅行写真](#portrait-photography-30)
+- [超魚眼で撮るクローズアップ自撮り](#portrait-photography-31)
+- [夕暮れのローアングル・フラッシュで撮るフィルム調女性ポートレート](#portrait-photography-32)
+- [90年代後半風の青白いフラッシュで撮るレトロデジカメ風人物写真](#portrait-photography-33)
+- [ヴィンテージカーのサイドミラーに映る1960年代ファッション写真](#portrait-photography-34)
+- [日本の夜の街並みで撮るスマホ風スナップ人物写真](#portrait-photography-35)
+- [アイボリーのスケッチ紙に描くモノクロ万年筆人物スケッチ](#portrait-photography-36)
+- [秋の田園の牧草地と木製フェンスに立つ参照人物の写真](#portrait-photography-37)
+
+<a id="portrait-photography-01"></a>
+### 1. 漁船で網を繕う年季の入った船乗り
+
+作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#control-style-and-lighting) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-01#portrait-photography-01)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting#control-style-and-lighting)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-01#portrait-photography-01"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-01.webp" width="320" alt="漁船で網を繕う年季の入った船乗り – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a photorealistic candid photograph of an elderly sailor standing on a small fishing boat.
+He has weathered skin with visible wrinkles, pores, and sun texture, and a few faded traditional sailor tattoos on his arms.
+He is calmly adjusting a net while his dog sits nearby on the deck. Shot like a 35mm film photograph, medium close-up at eye level, using a 50mm lens.
+Soft coastal daylight, shallow depth of field, subtle film grain, natural color balance.
+The image should feel honest and unposed, with real skin texture, worn materials, and everyday detail. No glamorization, no heavy retouching.
+```
+
+<a id="portrait-photography-02"></a>
+### 2. 1969年の野外フェスの群衆
+
+作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#use-historical-and-real-world-context) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-02#portrait-photography-02)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting#use-historical-and-real-world-context)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-02#portrait-photography-02"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-02.webp" width="320" alt="1969年の野外フェスの群衆 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a realistic outdoor crowd scene in Bethel, New York on August 16, 1969.
+Photorealistic, period-accurate clothing, staging, and environment.
+```
+
+<a id="portrait-photography-03"></a>
+### 3. アップロードした人物がキャンプ場でクマから逃げる場面
+
+作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#insert-a-person-into-a-scene) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-03#portrait-photography-03)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting#insert-a-person-into-a-scene)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-03#portrait-photography-03"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-03.webp" width="320" alt="アップロードした人物がキャンプ場でクマから逃げる場面 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Generate a highly realistic action scene where this person is running away from a large, realistic brown bear attacking a campsite. The image should look like a real photograph someone could have taken, not an overly enhanced or cinematic movie-poster image.
+She is centered in the image but looking away from the camera, wearing outdoorsy camping attire, with dirt on her face and tears in her clothing. She is clearly afraid but focused on escaping, running away from the bear as it destroys the campsite behind her.
+The campsite is in Yosemite National Park, with believable natural details. The time of day is dusk, with natural lighting and realistic colors. Everything should feel grounded, authentic, and unstyled, as if captured in a real moment. Avoid cinematic lighting, dramatic color grading, or stylized composition.
+```
+
+<a id="portrait-photography-04"></a>
+### 4. ローアングルで撮るファンタジーキャラのファッション撮影
+
+作成者 [@VoxcatAI](https://x.com/VoxcatAI/status/2097416442220290078) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-04#portrait-photography-04)** · [元の投稿](https://x.com/VoxcatAI/status/2097416442220290078)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-04#portrait-photography-04"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-04.webp" width="320" alt="ローアングルで撮るファンタジーキャラのファッション撮影 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+{角色}，明确成年角色，时尚杂志级低机位 Editorial 角色摄影 × 高级奇幻人像。保留角色标志性发型、服装、饰品、兽耳、武器或职业符号，并转译为真实高定 COS / fashion editorial 造型。人物斜倚、半坐或侧坐，一侧膝腿靠近镜头形成自然前景透视与近大远小效果，脸部位于画面中上区域，微侧头、垂眸、浅笑或冷静凝视。35–50mm 近距离低机位拍摄，浅景深，局部自然越框。背景根据角色设定自动适配为暗色东方建筑、奇幻室内、月夜庭院或高级舞台空间。暖金/柔白主光塑造面部，洋红或角色代表色轮廓光勾勒发丝与服装边缘，少量冷蓝环境光分离背景；轻 halation，真实细腻肤质，干净暗部，高级时尚杂志调色，无短视频压缩感。左上角加入 stylized “V” × 猫元素 Logo，右下角加入手写签名“voxCAT”，服装或配件可加入低调 VOXCAT 织标或金属铭牌。9:16 竖版，画面干净清晰，细节稳定。
+```
+
+<a id="portrait-photography-05"></a>
+### 5. 電車が通過する地下鉄ホームのポートレート
+
+作成者 [@weiinberg](https://x.com/weiinberg/status/2097539717973627013) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-05#portrait-photography-05)** · [元の投稿](https://x.com/weiinberg/status/2097539717973627013)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-05#portrait-photography-05"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-05.webp" width="320" alt="電車が通過する地下鉄ホームのポートレート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+cinematic, high-fidelity portrait of a young woman standing perfectly still on a subway platform as a train rushes behind her. She has warm brown hair with soft bangs and a few loose strands blowing in the wind created by the passing train. Her face is clear and sharp, featuring delicate freckles, soft makeup, and a calm, slightly pensive expression. She is wearing a cream-colored, off-the-shoulder ribbed knit sweater that emphasizes the soft texture of the wool. In her hands, she clutches a vibrant bouquet of orange and deep red gerbera daisies, which serve as the primary color accent against her neutral clothing. The background is a dynamic, horizontal motion blur of a silver and yellow subway train, creating a high-contrast sense of speed against her stillness. The lighting is a blend of cool, overhead station light and warm highlights on her skin, captured with a shallow depth of field and a subtle cinematic film grain.
+```
+
+<a id="portrait-photography-06"></a>
+### 6. 高精細な森の中の空き地の写真
+
+作成者 [@mark_k](https://x.com/mark_k/status/2097411028510179759) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-06#portrait-photography-06)** · [元の投稿](https://x.com/mark_k/status/2097411028510179759)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-06#portrait-photography-06"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-06.webp" width="480" alt="高精細な森の中の空き地の写真 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Photo of a clearing in the woods with lots of green foliage, highly detailed
+```
+
+<a id="portrait-photography-07"></a>
+### 7. モノクロの機械仕掛けマスクのポートレート
+
+作成者 [@meng_dagg695](https://x.com/meng_dagg695/status/2097558679956664521) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-07#portrait-photography-07)** · [元の投稿](https://x.com/meng_dagg695/status/2097558679956664521)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-07#portrait-photography-07"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-07.webp" width="480" alt="モノクロの機械仕掛けマスクのポートレート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Cybernetic horror portrait, gaunt humanoid figure with cracked porcelain-white skull-like mask, mismatched hollow eye sockets (one sunken void, one recessed metallic ring), jagged exposed teeth, surrounded by a chaotic tangle of thick black cables and industrial bobbin/coil attachments wired into the head, tattered dark fabric top, dramatic low-key lighting, deep black background, high contrast monochrome, horror photography, cinematic, hyperdetailed texture, 85mm lens, shallow depth.
+```
+
+<a id="portrait-photography-08"></a>
+### 8. ハイアングルで撮る幻想的なチャイナドレスのポートレート
+
+作成者 [@BubbleBrain](https://x.com/BubbleBrain/status/2097513469172129825) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-08#portrait-photography-08)** · [元の投稿](https://x.com/BubbleBrain/status/2097513469172129825)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-08#portrait-photography-08"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-08.webp" width="320" alt="ハイアングルで撮る幻想的なチャイナドレスのポートレート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+9:16, wearing a qipao, soft light bloom, dreamy blur, high-angle shot looking down, tall slender model figure, refined makeup, fox-like beauty face
+```
+
+<a id="portrait-photography-09"></a>
+### 9. カフェで撮る iPhone 風ポートレート
+
+作成者 [@blueemi99](https://x.com/blueemi99/status/2097602273085931662) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-09#portrait-photography-09)** · [元の投稿](https://x.com/blueemi99/status/2097602273085931662)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-09#portrait-photography-09"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-09.webp" width="320" alt="カフェで撮る iPhone 風ポートレート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+make me a realistic iphone photo of a woman in a cafe
+```
+
+<a id="portrait-photography-10"></a>
+### 10. アップロードした人物写真から作る1980年代のスタジオ顔写真
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/15-80s-headshot.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-10#portrait-photography-10)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/15-80s-headshot.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-10#portrait-photography-10"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-10.webp" width="480" alt="アップロードした人物写真から作る1980年代のスタジオ顔写真 – GPT Image 2.5"></a>
+
+> 📎 この事例では参照用の画像を自分でアップロードする必要があります。
+
+**プロンプト:**
+
+```text
+Use the uploaded portrait as the identity reference.
+Transform the person into a convincing 1980s studio portrait while preserving facial identity.
+Period wardrobe, mall-studio neon, boombox, palm, consumer film print wear.
+Do not modernize. Do not make contemporary synthwave CGI.
+```
+
+<a id="portrait-photography-11"></a>
+### 11. モノクロのファインアートポートレート
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/020-imported-.md) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-11#portrait-photography-11)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/020-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-11#portrait-photography-11"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-11.webp" width="320" alt="モノクロのファインアートポートレート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+高分辨率的黑白肖像艺术作品，编辑类与艺术摄影风格。背景为柔和渐变，从中灰过渡到近乎纯白，营造层次与寂静氛围；细腻的胶片颗粒质感增添模拟摄影般的柔和质地。画面右侧，一位戴圆框眼镜的年轻魔法学者的面容从阴影中隐约浮现——并非传统摆拍，而是被捕捉于思索或呼吸之间的瞬间。脸部只露出一部分：一只眼睛、一块颧骨和唇角的轮廓，唤起神秘、亲密与优雅之感。额前一缕凌乱碎发，五官精致深刻，散发忧郁与诗意之美。高对比侧光勾勒轮廓，其余隐入深灰。
+```
+
+<a id="portrait-photography-12"></a>
+### 12. エッフェル塔で自撮りする動物3匹
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/022-imported-.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-12#portrait-photography-12)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/022-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-12#portrait-photography-12"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-12.webp" width="480" alt="エッフェル塔で自撮りする動物3匹 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+三只动物——柴犬、橘猫和小熊猫——在埃菲尔铁塔前的特写自拍照，表情各异，拍摄于黄金时刻，电影般的灯光。它们头挨着头凑近镜头模仿自拍姿势，分别展现喜悦、惊讶和平静的表情。背景呈现铁塔完整的铁艺网格细节，天空泛着暖橙与淡粉，光线柔和温暖。摄影感、写实卡通风格，高细节，1:1 宽高比。
+```
+
+<a id="portrait-photography-13"></a>
+### 13. 山の風景と重ねたレンジャーの多重露光
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/027-imported-.md) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-13#portrait-photography-13)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/027-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-13#portrait-photography-13"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-13.webp" width="320" alt="山の風景と重ねたレンジャーの多重露光 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+双重曝光艺术杰作：一位身披旧斗篷的巡林人侧影，与他记忆中的故乡山野和谐交织——沐浴阳光的松林、锯齿状雪峰、一匹孤独穿过小径的马，都从他身形的纹理中向外延展，增添叙事与孤独的层次。剪影之外是干净的单色浅米背景，锐利对比将所有焦点吸引到层次丰富的双重曝光内部。大师级构图，8K 细节，2:3 竖构图。
+```
+
+<a id="portrait-photography-14"></a>
+### 14. わざと平凡に撮った iPhone の自撮り
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/052-imported-iphone.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-14#portrait-photography-14)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/052-imported-iphone.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-14#portrait-photography-14"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-14.webp" width="320" alt="わざと平凡に撮った iPhone の自撮り – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+画一张极其平凡无奇的 iPhone 自拍照：没有明确的主体或构图感，就像随手一拍的快照。照片略带运动模糊，店内灯光不均导致轻微曝光过度，角度尴尬、构图混乱，整体呈现刻意的平庸感——像从口袋里掏手机时不小心拍到。主角是两个虚构的年轻男生，夜晚站在香港维多利亚港旁，身后是会展中心和对岸的万家灯火。
+```
+
+<a id="portrait-photography-15"></a>
+### 15. 名画の人物をちびキャラ C4D の OOTD セットに
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/073-imported-ootd.md) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-15#portrait-photography-15)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/073-imported-ootd.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-15#portrait-photography-15"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-15.webp" width="320" alt="名画の人物をちびキャラ C4D の OOTD セットに – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+以《戴珍珠耳环的少女》画中人物为主角，生成一组时尚穿搭 OOTD 图：Q 版 3D、C4D 渲染，保持她蓝黄头巾与珍珠耳环的特征色系，姿势保持一致，腿部比例修长。纯色背景与穿搭色系一致。9:16 竖构图，顶部文字「OOTD · VOL.1」，左侧为人物 Q 版形象，右侧竖排展示穿搭单品：燕麦色风衣、银色耳机、帆布包、德训鞋。职业主题：插画师。
+```
+
+<a id="portrait-photography-16"></a>
+### 16. 男性のデュオトーンのスタジオファッションポートレート
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/099-imported-.md) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-16#portrait-photography-16)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/099-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-16#portrait-photography-16"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-16.webp" width="320" alt="男性のデュオトーンのスタジオファッションポートレート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+创作一张超写实的特写摄影棚肖像，主角是一位神情自信、深思熟虑的成年男性，采用高端现代编辑风格，取景范围从胸部以上。
+
+他留着浓密且打理整齐的黑色短发，顶部自然蓬松，两侧修剪利落。配以修剪精致、边缘自然锐利的络腮胡和八字胡。他戴着透明的长方形眼镜，镜片上带有摄影棚灯光的细微反光。
+
+他身穿修身黑色高领毛衣，外搭一件剪裁考究、翻领结构分明的黑色西装外套。整体造型保持极简的单色风格，不佩戴任何珠宝或多余配饰。
+
+让他呈现微微侧身面对镜头的姿态，头部轻微上扬，双眼望向画面的右上角，营造出冷静、睿智且富有抱负的氛围。
+
+使用戏剧性的双色调摄影棚灯光：鲜艳的品红色/紫色轮廓光照亮他左侧的头发和脸部，充满活力的电光蓝/青色光照亮右侧。脸部保持柔和的中性正面补光，确保皮肤质感真实、细节丰富且曝光准确。
+
+背景采用模糊的未来感摄影棚设计，呈现从左侧深紫色和品红色过渡到右侧电光蓝的丰富渐变。在左下角背景中添加一条发光的对角线霓虹品红色光条，以增加视觉深度。
+
+强调真实的皮肤纹理、细致的胡须毛发、锐利的双眼、自然的眼镜反光、清晰的织物纹理、电影级对比度、浅景深、平滑的彩色虚化效果、高端个人品牌摄影、高端企业编辑美学、超写实主义、85mm 肖像镜头感、f/1.8 光圈、8K 细节、4:5 竖构图。
+```
+
+<a id="portrait-photography-17"></a>
+### 17. 巨大な月の下の男性のシルエット
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/100-imported-.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-17#portrait-photography-17)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/100-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-17#portrait-photography-17"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-17.webp" width="320" alt="巨大な月の下の男性のシルエット – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+超写实电影级编辑摄影作品，画面中一位 20 出头、外形俊朗的年轻男子 独自站在 夜晚广阔的旷野 上，以极具张力的剪影呈现。他留着浓密、自然的波浪状乌黑头发，拥有轮廓分明的男性下颌线、突出的颧骨和自信挺拔的姿态。在他身后悬挂着一轮 巨大且令人惊叹的满月，其尺寸大得不可思议，占据了整个天空，月球表面的陨石坑细节清晰可见，并散发着柔和的大气光晕。月光在他的头发、肩膀和身体边缘勾勒出明亮的银蓝色轮廓光，而他的面部则大部分处于阴影之中。高高的草丛轻轻环绕着他，淡淡的薄雾在田野间飘荡，深邃的藏青色夜空，被月光照亮的微弱云层，大气深度，梦幻而充满力量的氛围，史诗般的尺度，神秘的孤独感，电影级构图，逼真的自然纹理，体积光月光，高动态范围，照片级真实感，超精细，8K，专业摄影，85mm 镜头，浅景深，无其他人，无建筑物，无文字，无水印。
+```
+
+<a id="portrait-photography-18"></a>
+### 18. ローアングルの都会的なラグジュアリー男性ポートレート
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/101-imported-.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-18#portrait-photography-18)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/101-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-18#portrait-photography-18"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-18.webp" width="320" alt="ローアングルの都会的なラグジュアリー男性ポートレート – GPT Image 2.5"></a>
+
+> 📎 この事例では参照用の画像を自分でアップロードする必要があります。
+
+**プロンプト:**
+
+```text
+让一个 时尚男士 使用图像作为面部参考，他留着整洁的胡须，梳着大背头，以低角度中近景户外镜头拍摄。他戴着深色墨镜，身穿 浅灰色大衣，内搭黑色毛衣、白色衬衫和修身黑色领带。一只手抓着外套，另一只手插在口袋里，尽显自信。左手上戴着一枚戒指。深色都市大理石背景 带有浅色纹理和精致的绿植点缀，增添了现代奢华感。光线柔和，增强了质感与对比度。
+```
+
+<a id="portrait-photography-19"></a>
+### 19. ニットセーターのゴールデンアワーのシネマティックポートレート
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/103-imported-.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-19#portrait-photography-19)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/103-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-19#portrait-photography-19"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-19.webp" width="320" alt="ニットセーターのゴールデンアワーのシネマティックポートレート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+逼真的电影感肖像，主角是一位英俊的成年男性，留着 凌乱的中长棕色头发 和修剪整齐的胡须，身穿 柔软的米色针织圆领毛衣。他面向镜头，表情冷静、自信且略带沉思。温暖的金色轮廓光在他的头发和肩膀周围形成光晕，强烈的柔光主光照亮了他的面部。背景深邃且富有情绪感，带有淡淡的琥珀色薄雾和大气烟雾，戏剧性的高对比度照明，自然的皮肤纹理，锐利的双眼，逼真的面部细节，浅景深，专业影棚摄影，85mm 人像镜头，f/1.8，奶油般虚化的背景，温暖的电影级调色，奢华杂志美学，超精细，照片级真实，8K。
+```
+
+<a id="portrait-photography-20"></a>
+### 20. スカルリングを着けたフード姿のムーディーなクローズアップ
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/104-imported-.md) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-20#portrait-photography-20)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/104-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-20#portrait-photography-20"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-20.webp" width="320" alt="スカルリングを着けたフード姿のムーディーなクローズアップ – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+一张忧郁的特写肖像，主角是一位神秘的年轻 东亚女性，拥有迷人的 浅蓝色眼睛，身穿 超大款黑色连帽衫，兜帽拉起遮住头部。连帽衫使她半边脸沉浸在戏剧性的阴影中，营造出高对比度的明暗对照法光影效果。她的手靠近脸颊，佩戴着一枚带有小角的精致银色骷髅戒指。深色头发隐约露出，纯黑背景，目光锐利深邃，电影级写实美学，超精细纹理，8k 分辨率，9:16 纵横比。
+```
+
+<a id="portrait-photography-21"></a>
+### 21. モノクロのシネマティックなスタジオポートレート
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/105-imported-.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-21#portrait-photography-21)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/105-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-21#portrait-photography-21"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-21.webp" width="320" alt="モノクロのシネマティックなスタジオポートレート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+一张电影感的黑白影棚肖像，主角是一位英俊的成年男性，留着 短而微乱的深色头发 和修剪整齐的浓密胡须，身穿 简约黑色连帽衫。他以四分之三侧面出镜，目光向上并投向右侧，神情冷静、深思且坚定。戏剧性的高对比度伦勃朗式光影照亮了他的一侧脸庞，而另一侧则隐入深邃的阴影中。面部特征细节丰富，皮肤纹理真实，眼神锐利，颧骨和胡须轮廓分明，发丝带有细腻的高光，深邃的黑色调，暗色无缝背景，充满阳刚之气的氛围，极简构图，专业时尚/编辑摄影，浅景深，上方/前方柔和的定向主光，强烈的明暗对比，超写实，照片级真实感，单色，85mm 肖像镜头，f/1.8，高细节，细腻胶片颗粒，4K。一张英俊成年男性的肖像，留着短而微乱的深色头发和修剪整齐的浓密胡须，身穿简约黑色连帽衫。他以四分之三侧面出镜，目光向上并投向右侧，神情冷静、深思且坚定。戏剧性的高对比度伦勃朗式光影照亮了他的一侧脸庞，而另一侧则隐入深邃的阴影中。面部特征细节丰富，皮肤纹理真实，眼神锐利，颧骨和胡须轮廓分明，发丝带有细腻的高光，深邃的黑色调，暗色无缝背景，充满阳刚之气的氛围，极简构图，专业时尚/编辑摄影，浅景深，上方/前方柔和的定向主光，强烈的明暗对比，超写实，照片级真实感，单色，85mm 肖像镜头，f/1.8，高细节，细腻胶片颗粒，4K。
+```
+
+<a id="portrait-photography-22"></a>
+### 22. ファストフード店で働く幼児のコメディ写真
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/106-imported-.md) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-22#portrait-photography-22)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/106-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-22#portrait-photography-22"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-22.webp" width="320" alt="ファストフード店で働く幼児のコメディ写真 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+在明亮的快餐汉堡店内，创作一张 9:16 的照片级逼真社交媒体视频截图。画面中木质柜台后方正好有 2 人：左侧是一个可爱的幼儿男孩，面向镜头微侧，头戴带有红色条纹的白色纸质快餐帽，身穿浅蓝色 T 恤和印有红色小字餐厅标识的白色围裙；右侧是一名微笑的成年女性，双手撑在柜台上向前倾身，身穿灰色衬衫外搭蓝色牛仔外套，留着齐肩金色卷发，戴着结婚戒指。女性正以一种愉悦、鼓励的表情温和地看着孩子，而孩子则表现出冷静且略带调皮的神情。在图像中下部居中位置添加醒目的字幕 Please，使用带有黑色投影的白色大号圆体字。背景：柔焦处理的快餐店内部，天花板上悬挂着 2 盏红色吊灯，左上方有 1 个大型数字菜单项目，身后有 1 个发光的圆形霓虹灯牌，墙面贴砖，配有红色座椅，窗外透进自然光。采用浅景深、逼真的皮肤纹理、自然的室内光线、暖色调，呈现出病毒式喜剧视频的抓拍构图，无额外人物，无水印。
+```
+
+<a id="portrait-photography-23"></a>
+### 23. 雨のヨーロッパの街角のファッションポートレート
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/108-imported-.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-23#portrait-photography-23)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/108-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-23#portrait-photography-23"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-23.webp" width="320" alt="雨のヨーロッパの街角のファッションポートレート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+一张超写实的电影感时尚摄影作品，一位 20 出头、外貌出众的英俊青年在雨夜自信地走在古老的欧洲街道上。他留着浓密且自然的黑色波浪卷发，被凉爽的微风吹得略显凌乱；拥有浓密且轮廓分明的眉毛、深邃而富有表现力的深褐色眼睛、挺拔的鼻梁、突出的颧骨、棱角分明的男性下颌线以及淡淡的自然胡茬。他身穿剪裁考究的炭灰色长款羊毛大衣，内搭干练的黑色高领毛衣，下着优雅的定制长裤，脚蹬擦得锃亮的深褐色皮鞋。狭窄的历史街道两旁是风化感十足的欧洲建筑、华丽的阳台、复古路灯、木门和透出暖光的咖啡馆窗户。雨水覆盖着凹凸不平的鹅卵石路面，映照出温暖灯光的电影感倒影。他单手插在大衣口袋里，表情从容自信，视线略微看向镜头之外。忧郁的阴天氛围，柔和的漫射光，淡淡的薄雾，逼真的湿润质感，浅景深，精致的欧洲时尚美学，柔和的大地色调，电影级调色，85mm 镜头，f/1.8 光圈，自然的皮肤纹理，照片级真实感，奢侈时尚杂志大片，高细节，8K 分辨率。
+```
+
+<a id="portrait-photography-24"></a>
+### 24. JSON で構造化した冬の夕暮れのランタンポートレート
+
+作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/119-imported-.md) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-24#portrait-photography-24)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/119-imported-.md)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-24#portrait-photography-24"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-24.webp" width="320" alt="JSON で構造化した冬の夕暮れのランタンポートレート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+{ "title": "{argument name=\"title\" default=\"冬日暮色中的灯笼\"}", "scene": "暮色中宁静的冬日森林。柔和的雪花从天空中轻轻飘落，周围的树木隐没在梦幻般的蓝色冬日雾气中。", "subject": "{argument name=\"subject\" default=\"一位年轻女性独自站在飘落的雪花下，身穿一件米色长款羊毛大衣，围着厚实的针织围巾。她神情平静安详，将一盏发光的复古灯笼轻轻抱在胸前。\"}", "detail": "温暖的灯光照亮了她的脸庞，并映照出飘落的雪花，营造出闪烁的高光。雪花柔和地落在她的大衣和头发上，而远处的森林则在寒冷的蓝色薄雾中保持模糊。", "atmosphere": "宁静、神奇、电影感、平和、感性、梦幻且永恒。", "lighting": "{argument name=\"lighting\" default=\"温暖的金色灯光与冷色调的暮色形成对比，体积光，逼真的光线穿过降雪产生散射，柔和的阴影，电影级光晕。\"}", "composition": "亲密的电影感肖像，居中构图，浅景深，奶油般虚化的背景，柔和模糊的雪林背景，平视视角。", "style": "照片级逼真，电影杰作，柯达胶片色彩，超逼真的皮肤纹理，写实的降雪效果，体积光，奶油般虚化，浅景深，HDR，8K，高度细节，获奖摄影作品。", "mood": "在冬日的寂静中，那一刻宁静的温暖与希望。" }
+```
+
+<a id="portrait-photography-25"></a>
+### 25. 超縦長 1:3 のチャイナドレスファッションポートレート
+
+作成者 [@alanblogsooooo](https://x.com/alanblogsooooo/status/2097599984879440341) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-25#portrait-photography-25)** · [元の投稿](https://x.com/alanblogsooooo/status/2097599984879440341)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-25#portrait-photography-25"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-25.webp" width="480" alt="超縦長 1:3 のチャイナドレスファッションポートレート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+1:3极窄竖幅东方高定时装写真摄影，髋部略低仰拍机位，纵向垂直极满构图，发顶双丸子紧贴画面上边缘，细高跟鞋底紧抵画幅底端，全身纵向延伸拉满视觉张力。21岁年轻东亚女性模特，9头身极致高挑丰盈沙漏身材，胸前呈现自然H罩杯饱满挺拔的真实重力沉坠感，双手可握的极窄纤细蜂腰急剧内收，骤然外扩为圆润饱满的宽臀形成惊艳沙漏折角剪影，平缓柔润的小腹带着维纳斯般的自然软组织微弧，肚脐轮廓在贴身衣料下透出极浅阴影，丰腴肉感的大腿根部顺滑延伸至修长笔直的小腿。
+
+身着高定超短包臀高开衩改良苏绣旗袍，选用重磅象牙白真丝双绉为底，衣身精工刺绣着苏绣特有的细腻草木花鸟暗金丝线纹样，绣线在光影下泛着立体微芒，超短裙摆侧面高开衩剪裁自髋骨下方大腿根部主动敞开，连续大面积展露修长白皙腿线；双腿包裹薄透油润水光浅肉粉色超薄丝袜，脚踩浅天蓝色亮面漆皮尖头细高跟鞋，细跟稳固垂直踩地。
+
+发型为元气灵动的蓬松高扎双丸子头发髻，发丝蓬松饱满带空气绒毛感，两根纯净明亮的天蓝色真丝细发绳精致缠绕系于发髻根部，飘带轻盈垂落于耳后，额前散落轻薄透气的空气碎刘海与两缕修颜微卷龙须发。妆造全脸呈干爽微绒粉雾哑光真皮底妆与细腻毛孔，下颌底与鼻底保留立体自然的微弱阴影转折，杜绝任何大面积反光油膜；双颊与鼻尖晕染着如微醺般的粉嫩蜜桃薄红与晶莹次表面血色（SSS）。神态呈现纯正的“傲娇猫系”微表情：下巴微扬，小脸微侧，一双圆润微挑的猫系杏眼带着清醒而娇矜的眼神侧睨直视镜头，眼尾微翘，饱满下唇微抿微嘟，唇珠泛着点状柔润水光，流露出猫咪般娇蛮任性却又毫无防备的娇憨吸引力。
+
+姿态上，模特单手平贴轻搭在骤然外扩的侧髋外沿，肘部微屈带出极致腰臀比，另一手玉指轻拉耳畔垂落的天蓝色发绳飘带，重心单腿支撑侧倾，前侧长腿向斜前方优雅探出。置身于现代简约公寓入户玄关矮鞋柜旁，身后纵向玄关门框与温暖吸顶灯构成层次背景。镜头正前方机顶硬闪直打作为唯一主光，通体均匀照亮全身，材质解耦分明：干爽粉雾肌肤的哑光漫反射、苏绣丝线与真丝底缎的流光暗纹、天蓝漆皮鞋与发绳的光泽、以及丝袜表面折射出的连续水光镜面高光带层次极尽丰富；近后方实木柜体与浅灰墙面投下短促清晰的硬闪投影，暗部灰度微抬透气不沉死，全画幅通透黑柔微晕漫射，流淌着35mm胶片的细腻呼吸颗粒感与高级鲜活的空气流动感。
+```
+
+<a id="portrait-photography-26"></a>
+### 26. 涼しげなティール調ソフトフォーカスのバイオリニストのポートレート
+
+作成者 [@alanblogsooooo](https://x.com/alanblogsooooo/status/2097599984879440341) · 2:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-26#portrait-photography-26)** · [元の投稿](https://x.com/alanblogsooooo/status/2097599984879440341)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-26#portrait-photography-26"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-26.webp" width="480" alt="涼しげなティール調ソフトフォーカスのバイオリニストのポートレート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+低饱和冷青调、轻微柔焦、哑光平滑、细颗粒、低对比的真人摄影全身写真；一位年轻女性站在草坡上，略低机位仰拍，全身入镜，主体居中偏下，天空大面积留白，右侧树冠与上方飞鸟形成平衡。她身形纤细修长，冷白偏粉肤调，黑色长袖长裙配白色内衬与翻领，袖口有细腻蕾丝感，一手提着小提琴，一手自然握琴弓，短黑发低盘，侧边白花发饰，白袜黑鞋；头部微低垂并轻侧，眼神下垂，嘴唇轻抿，表情安静、若有所思，皮肤和发丝有柔和自然高光，背景为简洁开阔的蓝天与草地，整体保持真实光影、细腻质感和轻电影感，避免夸张大笑、过度锐化、完整正脸特写
+```
+
+<a id="portrait-photography-27"></a>
+### 27. ハイキーで撮るタクティカルなスタジオファッションポートレート
+
+作成者 [@alanblogsooooo](https://x.com/alanblogsooooo/status/2097599984879440341) · 2:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-27#portrait-photography-27)** · [元の投稿](https://x.com/alanblogsooooo/status/2097599984879440341)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-27#portrait-photography-27"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-27.webp" width="480" alt="ハイキーで撮るタクティカルなスタジオファッションポートレート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+2:3竖画幅，现代高调时尚影棚人像摄影，纯净冷白与哑光黑主色调，甜美纯欲与硬核战术机械对撞风格，高调漫射光、极简纯白影调与超清精修质感。略带俯视的斜向全身蹲姿机位，一位身姿娇美丰腴、肤白如雪的东亚年轻女子单膝蹲踞于纯白影棚画幅中央。右膝跪地、左腿曲膝高高支起，赤足踏于地面，躯干微微前倾展露优美身段，头部优雅侧转朝向右上方凝望画外，将战备张力与少女的柔美自然融合。双手稳稳持握一柄哑光纯黑色重装定制战术步枪，枪口朝右下方斜指，枪身装配有全息瞄准镜、增倍镜、战术激光模块与圆柱形消音器；女子右手佩戴着华丽的珍珠宝石连指手链扶于机匣上方，修剪精致的珊瑚粉指甲轻触冰冷枪体，左手则轻托护木下沿。身着一袭圣洁纯白褶皱比基尼上衣，深V剪裁包裹出丰满挺拔的胸部轮廓，双臂套着半透明蓬松白纱泡泡袖与蕾丝花边；颈间佩戴重工闪耀的钻石珍珠项链与珍珠吊带，腰际系着战术迷彩腰带与快拔枪套，形成极致反差；乌黑秀发挽起优雅发髻，空气刘海与耳侧细软碎发修饰着娇嫩脸颊。眼神沉静清澈望向远方，神态恬淡从容，嘴角想要流露一丝冷酷却在边缘轻柔放缓，散发出甜美纯真与危险致命交织的特工美感
+🖤✨。柔和通透的高调主光自侧上方细腻倾泻，在锁骨、胸脯、香肩与曲起的大腿上雕琢出如凝脂般的奶油高光，冷白肌肤泛着粉橘色的温润次表面漫反射，步枪金属消音器与导轨边缘折射出冷硬干脆的机械微光。极简无瑕的纯白无缝背景墙与柔和漫射地面投影，将圣洁与空灵的超现实战术少女美学推向极致，光影雕琢至像素级瑰丽。
+```
+
+<a id="portrait-photography-28"></a>
+### 28. 新中華風の花嫁のクローズアップ
+
+作成者 [@alanblogsooooo](https://x.com/alanblogsooooo/status/2097599984879440341) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-28#portrait-photography-28)** · [元の投稿](https://x.com/alanblogsooooo/status/2097599984879440341)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-28#portrait-photography-28"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-28.webp" width="480" alt="新中華風の花嫁のクローズアップ – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+新中式古风、白衣美人、东方新娘、透明白纱、银色步摇、黑色盘发、长鬓发、花钿、胭脂眼妆、樱桃水光唇、象牙白缎面、银线刺绣、柔和逆光、暗红木质背景、浅景深、人像特写、柔焦、高清精修、低反差、奶油高光、清冷神态、静态手势、圣洁感、嘴角想要上扬却在边缘紧绷
+9:16
+```
+
+<a id="portrait-photography-29"></a>
+### 29. 海辺の修道院で撮る自然体の旅行ポートレート
+
+作成者 [@saniaspeaks_](https://x.com/saniaspeaks_/status/2097532595814940683) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-29#portrait-photography-29)** · [元の投稿](https://x.com/saniaspeaks_/status/2097532595814940683)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-29#portrait-photography-29"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-29.webp" width="320" alt="海辺の修道院で撮る自然体の旅行ポートレート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+A photorealistic candid travel portrait of a young East Asian woman standing on a quiet sandy shoreline beside large moss-covered rocks, with a magnificent historic stone abbey and medieval castle-like architecture rising dramatically on a rocky island behind her. She has long straight dark brown hair falling naturally over one shoulder, soft youthful facial features, and a gentle warm smile while looking directly at the camera.
+
+She is wearing a long oversized black coat with her hands casually tucked inside the pockets, layered over a light-colored outfit. A large soft cream-white scarf is wrapped warmly around her neck, hanging down the front with a small black designer-style emblem near the end. A delicate chain shoulder bag is partially visible.
+
+The composition captures her in the foreground while the vast historic abbey dominates the background, surrounded by ancient stone walls, rocky cliffs, sandy tidal flats, and a calm coastal atmosphere. A few small distant vehicles and people add realistic scale to the scene. Soft natural evening light and a clear pale blue sky create a peaceful European travel mood.
+
+Ultra-realistic photography, authentic candid travel photo, natural skin texture, realistic fabric details, soft cinematic lighting, subtle smartphone camera aesthetic, slightly dreamy color grading, natural proportions, detailed architecture, peaceful coastal atmosphere, vertical composition, 3:4 aspect ratio.
+```
+
+<a id="portrait-photography-30"></a>
+### 30. 夜の城壁で撮る自然体の旅行写真
+
+作成者 [@Aqsahere_](https://x.com/Aqsahere_/status/2097693634569396706) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-30#portrait-photography-30)** · [元の投稿](https://x.com/Aqsahere_/status/2097693634569396706)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-30#portrait-photography-30"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-30.webp" width="320" alt="夜の城壁で撮る自然体の旅行写真 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+A realistic candid travel photo of a young East Asian woman standing on an old stone walkway beside a historic city wall at night. Behind her is a beautiful traditional Chinese-style building glowing with warm golden lights and deep red accents, with layered roofs, curved upturned eaves, detailed wooden architecture, and softly illuminated windows. Tall red lanterns hang from an ornate black lamp post nearby, adding a warm glow to the scene.
+She has long, straight dark brown hair falling naturally over her shoulders and back, with a few loose strands around her face. She has soft youthful features and a gentle, genuine smile as she looks naturally toward the camera. She is wearing an oversized dark charcoal-gray leather jacket with a relaxed, slightly loose fit, paired with wide-leg light-gray jeans. A small black shoulder bag hangs at her side with a cute little white plush charm attached to it.
+She is casually leaning against the black metal railing, resting one arm comfortably on it while her body is turned slightly toward the camera. The pose should feel spontaneous and relaxed, like a friend captured the moment while she was enjoying an evening walk. The old dark brick wall stretches behind her, with warm lights highlighting parts of the stonework, while the paved walkway continues into the distance with a few people and subtle city lights.
+The sky is a deep gray-blue with soft clouds, contrasting naturally with the warm golden architecture and glowing red lanterns. Keep everything believable and lived-in, with realistic skin texture, natural facial proportions, individual hair strands, authentic leather and denim textures, soft evening shadows, subtle reflections from the lights, and realistic depth of field. Shot with a modern smartphone camera, slightly imperfect and natural rather than overly polished, with soft cinematic tones and a subtle dreamy atmosphere. Wide horizontal 16:9 composition.
+```
+
+<a id="portrait-photography-31"></a>
+### 31. 超魚眼で撮るクローズアップ自撮り
+
+作成者 [@SDT_side](https://x.com/SDT_side/status/2097408563648016835) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-31#portrait-photography-31)** · [元の投稿](https://x.com/SDT_side/status/2097408563648016835)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-31#portrait-photography-31"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-31.webp" width="320" alt="超魚眼で撮るクローズアップ自撮り – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+超広角フィッシュアイレンズによる極端な近接撮影。カメラを顔のすぐ目の前、わずかに上方に置き、人物がレンズへ顔を強く近づけている。
+
+顔が画面全体の約85〜95%を占める極端な顔面クローズアップ。額、目、鼻、頬、口が画面の大部分を埋め、フィッシュアイ特有の強い遠近感によって、レンズに近い顔が大きく、奥に離れるほど急激に小さく見える。
+
+頭部から胴体へ向かって強くパースが縮み、肩、腕、胴体、脚は画面下側へ向かって極端に小さく収束する。身体は主役ではなく、画面最下部に小さく写り込む程度。大きな顔の直下から、小さな身体が奥へ続いて見える構図。
+
+真正面の平面的なポートレートではなく、顔と身体のスケール差が非常に大きい誇張遠近。レンズ周辺は自然に湾曲し、背景の壁や直線もフィッシュアイによって弧を描く。画面端には軽い魚眼レンズ特有の歪み。
+
+人物はカメラを覗き込むように少し前傾し、自然で楽しそうな表情。顔の向きと視線はわずかに非対称にする。
+
+顔を最大限大きく見せ、身体を画面下部に極端に小さく見せる。
+通常のバストアップ、通常のセルフィー距離、均一な身体比率は禁止。レンズの枠なし
+```
+
+<a id="portrait-photography-32"></a>
+### 32. 夕暮れのローアングル・フラッシュで撮るフィルム調女性ポートレート
+
+作成者 [@chatgptpaglu](https://x.com/chatgptpaglu) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-32#portrait-photography-32)** · [元の投稿](https://x.com/chatgptpaglu/status/2105219509791678731)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-32#portrait-photography-32"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-32.webp" width="320" alt="夕暮れのローアングル・フラッシュで撮るフィルム調女性ポートレート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+A low-angle, close-up photograph capturing a young woman with wavy brown hair outdoors at dusk. She is wearing a grey cropped t-shirt with a blue and white graphic text that reads 'DESTINED' above 'SET 1958' and black denim bottoms. Her head is tilted, and she is looking directly into the camera lens. The dark blue evening sky serves as the background, with silhouetted tree branches visible at the bottom of the frame. Strong flash lighting is directed from the front, illuminating her face and highlighting strands of her hair. The composition has a grainy film photography aesthetic.
+```
+
+<a id="portrait-photography-33"></a>
+### 33. 90年代後半風の青白いフラッシュで撮るレトロデジカメ風人物写真
+
+作成者 [@Diplomeme](https://x.com/Diplomeme) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-33#portrait-photography-33)** · [元の投稿](https://x.com/Diplomeme/status/2107149162022375869)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-33#portrait-photography-33"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-33.webp" width="320" alt="90年代後半風の青白いフラッシュで撮るレトロデジカメ風人物写真 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Close up shot looking down at a girl with long straight dark hair parted in the middle, wearing oversized narrow oval black sunglasses with thick vintage frames, leaning forward and looking directly at the camera. She wears a white tank top with faded text ‘NOT YOUR ANGEL’ printed across the chest, layered silver necklaces, glossy lips. Muted cool teal cyan film grain lighting, deep soft shadows cast on the plain wall behind, late 90s flash photography aesthetic, grainy digicam look, slight motion blur.
+```
+
+<a id="portrait-photography-34"></a>
+### 34. ヴィンテージカーのサイドミラーに映る1960年代ファッション写真
+
+作成者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-34#portrait-photography-34)** · [元の投稿](https://x.com/hey_am_cherry/status/2107334467161641240)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-34#portrait-photography-34"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-34.webp" width="320" alt="ヴィンテージカーのサイドミラーに映る1960年代ファッション写真 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+{
+  "aspect_ratio": "9:16",
+  "style": "hyperrealistic 1960s vintage editorial photography",
+  "composition": {
+    "concept": "full-body fashion portrait reflected inside a vintage car side mirror",
+    "mirror": "small oval chrome mirror with curved distorted edges",
+    "framing": "woman fully visible inside the reflection with generous background space",
+    "camera_position": "close to the driver's window, angled toward the mirror",
+    "pose": "woman walking toward the rear of the car while turning her head slightly toward the mirror"
+  },
+  "subject": {
+    "description": "beautiful young European woman with authentic skin texture",
+    "hair": "dark hair in a polished vintage updo",
+    "expression": "subtle confident smile",
+    "outfit": "powder-blue tailored midi dress with a slim waist belt",
+    "accessories": [
+      "burgundy silk scarf",
+      "cat-eye sunglasses",
+      "small ivory handbag",
+      "white pointed heels"
+    ]
+  },
+  "environment": {
+    "location": "retro Mediterranean-American street",
+    "background": "palm-lined road, pastel storefronts, vintage station wagon and mountains",
+    "lighting": "bright golden morning sunlight"
+  },
+  "visual_details": {
+    "colors": "powder blue, ivory, burgundy and warm beige",
+    "film": "aged 35mm film",
+    "texture": "natural grain, tiny scratches and realistic mirror reflections",
+    "mood": "chic, nostalgic, mysterious"
+  }
+}
+```
+
+<a id="portrait-photography-35"></a>
+### 35. 日本の夜の街並みで撮るスマホ風スナップ人物写真
+
+作成者 [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-35#portrait-photography-35)** · [元の投稿](https://x.com/MissDelulu9/status/2107464677978726696)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-35#portrait-photography-35"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-35.webp" width="320" alt="日本の夜の街並みで撮るスマホ風スナップ人物写真 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Candid cinematic iPhone night street portrait of a young woman in Japan, long wavy dark-brown hair with a thin side braid, natural makeup and a subtle smile. She wears a fitted burgundy sleeveless tank top, light-wash loose straight-leg jeans, and a black leather shoulder bag. Quiet Japanese city street with tiled walls, crosswalks, utility poles, glowing signs, apartment buildings, and soft streetlights. Warm ambient lighting mixed with cool city lights, natural skin texture and realistic pores, shallow depth of field, soft bokeh, realistic shadows, slight digital grain, authentic low-light smartphone photography, documentary lifestyle aesthetic, spontaneous candid feeling, natural proportions, realistic hair strands, 35mm equivalent look, ultra-realistic, vertical 9:16.
+```
+
+<a id="portrait-photography-36"></a>
+### 36. アイボリーのスケッチ紙に描くモノクロ万年筆人物スケッチ
+
+作成者 [@MrGafish](https://x.com/MrGafish) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-36#portrait-photography-36)** · [元の投稿](https://x.com/MrGafish/status/2108104473235341588)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-36#portrait-photography-36"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-36.webp" width="480" alt="アイボリーのスケッチ紙に描くモノクロ万年筆人物スケッチ – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+以参考图人物为原型，保留五官特征、神态、服饰与身体姿态，去除原始背景，重新创作成大师级黑白钢笔人物手稿。采用精湛的传统钢笔绘画技法，以灵动流畅的墨线、细密交叉排线、自然断笔与大胆留白塑造人物的立体感和艺术张力。面部精细刻画，服饰线条疏密有致，局部保留起稿痕迹与随性的未完成笔触，呈现真实艺术家亲笔创作的质感。暖象牙色复古素描纸，清晰可见纸张纤维与细腻墨迹，黑白灰层次丰富。极简艺术画册排版，大面积留白，角落点缀手写签名与创作日期。整体优雅、自由、富有艺术收藏价值，拒绝数字描摹与AI滤镜感，9:16竖版高清构图。
+```
+
+<a id="portrait-photography-37"></a>
+### 37. 秋の田園の牧草地と木製フェンスに立つ参照人物の写真
+
+作成者 [@j_smeaton99](https://x.com/j_smeaton99) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-37#portrait-photography-37)** · [元の投稿](https://x.com/j_smeaton99/status/2107384596837158947)
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-37#portrait-photography-37"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-37.webp" width="320" alt="秋の田園の牧草地と木製フェンスに立つ参照人物の写真 – GPT Image 2.5"></a>
+
+> 📎 この事例では参照用の画像を自分でアップロードする必要があります。
+
+**プロンプト:**
+
+```text
+Create a highly realistic autumn countryside photograph featuring the girl from the attached reference image. Preserve her identity exactly, including her facial structure, distinctive features, natural proportions, hairstyle, and overall appearance.
+
+She is standing beside a weathered wooden fence in an open rural pasture, casually resting one hand on the fence while keeping one leg slightly bent in a relaxed pose. In her other hand, she carries a small black leather handbag.
+
+Her outfit consists of a warm brown jacket layered over a black knitted sweater and a visible white shirt underneath, paired with a short plaid skirt, clean white socks, and tall black leather boots. Keep the clothing realistic with natural folds, stitching, material texture, and subtle signs of everyday wear.
+
+Behind her is a wide autumn meadow with several black cows grazing naturally in the distance. Surround the pasture with a mixture of evergreen conifers and deciduous trees covered in rich yellow, amber, and muted orange foliage. An overcast sky provides soft, diffused daylight across the entire scene.
+
+Aim for the look of an authentic professional outdoor photograph rather than an AI-generated image. Show realistic skin pores, fine facial details, individual strands of hair, natural imperfections, detailed fabric fibers, aged wood grain, grass texture, and believable environmental details. Use physically accurate lighting, shadows, reflections, perspective, and depth of field with natural optical characteristics.
+
+Muted seasonal colors, subtle contrast, realistic exposure, authentic photographic depth, and a slightly editorial countryside aesthetic. Absolutely no artificial skin smoothing, waxy or plastic appearance, excessive sharpening, CGI look, 3D rendering, painterly effects, or blurry/mushy details.
+```
+
+[← README に戻る](../README_ja.md)

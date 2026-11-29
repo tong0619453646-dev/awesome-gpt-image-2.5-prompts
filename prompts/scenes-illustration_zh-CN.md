@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-209_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](scenes-illustration_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](scenes-illustration_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](scenes-illustration_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](scenes-illustration_ja.md)
 
 </div>
 
 # 🏞️ 场景与插画 · Awesome GPT Image 2.5 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 35 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 43 条。提示词保持原文，未翻译。
 
 > 城市、微缩模型、绘画和超现实画面，都指定了具体媒介或年代。
 
@@ -55,9 +56,17 @@
 - [巨大牡丹花里的茶会](#scenes-illustration-34)
 - [等距国家微缩场景海报](#scenes-illustration-35)
 - [复印机印刷风的巨龙对武士](#scenes-illustration-36)
+- [1:24博物馆级老房子实体微缩模型](#scenes-illustration-37)
+- [厚涂笔触风格的复古欧洲咖啡馆人物油画](#scenes-illustration-38)
+- [手绘墨线时尚插画风的眼镜女孩自拍场景](#scenes-illustration-39)
+- [黑卡纸镂空剪纸与炫彩箔夕阳湖景](#scenes-illustration-40)
+- [杂志速写手稿风女孩偷吃西瓜的俏皮插画](#scenes-illustration-41)
+- [粘土毛毡质感童话风微缩国家景观](#scenes-illustration-42)
+- [实景旅行照与白色手绘涂鸦小人互动](#scenes-illustration-43)
+- [巨型金属拉链拉开真实地标的超现实照](#scenes-illustration-44)
 
 <a id="scenes-illustration-01"></a>
-### 67. 宠物独自在家的四格漫画
+### 74. 宠物独自在家的四格漫画
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-story-into-a-comic-strip) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-01#scenes-illustration-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-story-into-a-comic-strip)
 
@@ -74,7 +83,7 @@ Panel 4: The door opens. The pet is seated perfectly by the entrance, alert and 
 ```
 
 <a id="scenes-illustration-02"></a>
-### 68. 无人物的黑暗史诗巨构奇观
+### 75. 无人物的黑暗史诗巨构奇观
 
 作者 [@VoxcatAI](https://x.com/VoxcatAI/status/2097421155292660066) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-02#scenes-illustration-02)** · [原帖](https://x.com/VoxcatAI/status/2097421155292660066)
 
@@ -99,7 +108,7 @@ Panel 4: The door opens. The pet is seated perfectly by the entrance, alert and 
 ```
 
 <a id="scenes-illustration-03"></a>
-### 69. 高密度画面：90 年代赛璐璐对决
+### 76. 高密度画面：90 年代赛璐璐对决
 
 作者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-03#scenes-illustration-03)** · [原帖](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -112,7 +121,7 @@ a still from a hand drawn Japanese animated film, late 1990s cel style, painted 
 ```
 
 <a id="scenes-illustration-04"></a>
-### 70. 印象派水粉厚涂城市风景
+### 77. 印象派水粉厚涂城市风景
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-04#scenes-illustration-04)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md)
 
@@ -129,7 +138,7 @@ Mid-century California plein-air painting feeling. 3:4. No text. No photographic
 ```
 
 <a id="scenes-illustration-05"></a>
-### 71. 克制配色的赛博朋克夜城
+### 78. 克制配色的赛博朋克夜城
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/12-cyberpunk.md) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-05#scenes-illustration-05)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/12-cyberpunk.md)
 
@@ -144,7 +153,7 @@ Restrained cyberpunk rather than colorful neon overload. 16:9. No text. No rainb
 ```
 
 <a id="scenes-illustration-06"></a>
-### 72. 1950 年代轨道殖民地复古未来风
+### 79. 1950 年代轨道殖民地复古未来风
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/13-retrofuturism.md) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-06#scenes-illustration-06)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/13-retrofuturism.md)
 
@@ -159,7 +168,7 @@ No modern clothing, no dystopia, no cyberpunk.
 ```
 
 <a id="scenes-illustration-07"></a>
-### 73. 太空中倒悬的城市
+### 80. 太空中倒悬的城市
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/14-sci-fi-surrealism.md) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-07#scenes-illustration-07)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/14-sci-fi-surrealism.md)
 
@@ -180,7 +189,7 @@ The surreal geometry should feel physically convincing despite being impossible.
 ```
 
 <a id="scenes-illustration-08"></a>
-### 74. 手工陶瓷马赛克拼成的地球
+### 81. 手工陶瓷马赛克拼成的地球
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/16-mosaic.md) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-08#scenes-illustration-08)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/16-mosaic.md)
 
@@ -200,7 +209,7 @@ Straight-on photograph of the finished mosaic wall, even museum lighting, extrem
 ```
 
 <a id="scenes-illustration-09"></a>
-### 75. 沙漠天文台电影关键帧
+### 82. 沙漠天文台电影关键帧
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/18-desert-observatory-keyframe.md) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-09#scenes-illustration-09)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/18-desert-observatory-keyframe.md)
 
@@ -213,7 +222,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-10"></a>
-### 76. 磨砂玻璃后的柯基剪影
+### 83. 磨砂玻璃后的柯基剪影
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/021-imported-.md) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-10#scenes-illustration-10)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/021-imported-.md)
 
@@ -226,7 +235,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-11"></a>
-### 77. 可直接打印的儿童涂色页
+### 84. 可直接打印的儿童涂色页
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/025-imported-.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-11#scenes-illustration-11)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/025-imported-.md)
 
@@ -239,7 +248,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-12"></a>
-### 78. 铅笔狮子与全彩金鱼对视
+### 85. 铅笔狮子与全彩金鱼对视
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/028-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-12#scenes-illustration-12)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/028-imported-.md)
 
@@ -252,7 +261,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-13"></a>
-### 79. 乐高积木版上海外滩
+### 86. 乐高积木版上海外滩
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-13#scenes-illustration-13)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md)
 
@@ -265,7 +274,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-14"></a>
-### 80. 水晶球里的雪景故事场景
+### 87. 水晶球里的雪景故事场景
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/034-imported-.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-14#scenes-illustration-14)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/034-imported-.md)
 
@@ -278,7 +287,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-15"></a>
-### 81. 移轴微缩赛博朋克城市
+### 88. 移轴微缩赛博朋克城市
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/037-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-15#scenes-illustration-15)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/037-imported-.md)
 
@@ -291,7 +300,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-16"></a>
-### 82. 黄底黄铜望远镜剪影
+### 89. 黄底黄铜望远镜剪影
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/038-imported-.md) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-16#scenes-illustration-16)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/038-imported-.md)
 
@@ -304,7 +313,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-17"></a>
-### 83. 雪花 emoji 变成柔软丝绸物体
+### 90. 雪花 emoji 变成柔软丝绸物体
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/041-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-17#scenes-illustration-17)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/041-imported-.md)
 
@@ -317,7 +326,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-18"></a>
-### 84. 黄铜齿轮蒸汽朋克机械鱼
+### 91. 黄铜齿轮蒸汽朋克机械鱼
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/043-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-18#scenes-illustration-18)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/043-imported-.md)
 
@@ -330,7 +339,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-19"></a>
-### 85. 青海湖上空的鲸鱼云
+### 92. 青海湖上空的鲸鱼云
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/048-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-19#scenes-illustration-19)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/048-imported-.md)
 
@@ -343,7 +352,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-20"></a>
-### 86. 外卖咖啡杯造型的迷你咖啡店
+### 93. 外卖咖啡杯造型的迷你咖啡店
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-20#scenes-illustration-20)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md)
 
@@ -356,7 +365,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-21"></a>
-### 87. Q 版西游记移轴微缩场景
+### 94. Q 版西游记移轴微缩场景
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/063-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-21#scenes-illustration-21)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/063-imported-.md)
 
@@ -369,7 +378,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-22"></a>
-### 88. CRT 显示器脑袋的卡通角色
+### 95. CRT 显示器脑袋的卡通角色
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/064-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-22#scenes-illustration-22)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/064-imported-.md)
 
@@ -382,7 +391,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-23"></a>
-### 89. 按 Markdown 规范画的极简 3D 马桶
+### 96. 按 Markdown 规范画的极简 3D 马桶
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/067-imported-3d-markdown.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-23#scenes-illustration-23)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/067-imported-3d-markdown.md)
 
@@ -395,7 +404,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-24"></a>
-### 90. 折叠纸雕立体书：哪吒闹海
+### 97. 折叠纸雕立体书：哪吒闹海
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/070-imported-.md) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-24#scenes-illustration-24)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/070-imported-.md)
 
@@ -408,7 +417,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-25"></a>
-### 91. 35mm 胶片风里斯本空中岛
+### 98. 35mm 胶片风里斯本空中岛
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/072-imported-35mm.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-25#scenes-illustration-25)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/072-imported-35mm.md)
 
@@ -421,7 +430,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-27"></a>
-### 92. 带城市夜景的可爱 3D 梦想房间
+### 99. 带城市夜景的可爱 3D 梦想房间
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/083-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-27#scenes-illustration-27)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/083-imported-.md)
 
@@ -434,7 +443,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-28"></a>
-### 93. 吉卜力风夏日花田里的女孩与白猫
+### 100. 吉卜力风夏日花田里的女孩与白猫
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/086-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-28#scenes-illustration-28)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/086-imported-.md)
 
@@ -447,7 +456,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-29"></a>
-### 94. 羊皮纸虚构海岛藏宝图
+### 101. 羊皮纸虚构海岛藏宝图
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/096-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-29#scenes-illustration-29)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/096-imported-.md)
 
@@ -460,7 +469,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-30"></a>
-### 95. 烹饪场景的手绘分格叙事
+### 102. 烹饪场景的手绘分格叙事
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-30#scenes-illustration-30)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md)
 
@@ -479,7 +488,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-31"></a>
-### 96. 晨光耀斑中的动漫城市
+### 103. 晨光耀斑中的动漫城市
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/123-imported-.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-31#scenes-illustration-31)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/123-imported-.md)
 
@@ -492,7 +501,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-32"></a>
-### 97. 反向彩绘玻璃风雨晨仓鼠
+### 104. 反向彩绘玻璃风雨晨仓鼠
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/124-imported-.md) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-32#scenes-illustration-32)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/124-imported-.md)
 
@@ -505,7 +514,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-33"></a>
-### 98. 黑白双头地狱犬冲锋
+### 105. 黑白双头地狱犬冲锋
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/125-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-33#scenes-illustration-33)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/125-imported-.md)
 
@@ -518,7 +527,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-34"></a>
-### 99. 巨大牡丹花里的茶会
+### 106. 巨大牡丹花里的茶会
 
 作者 [@johnAGI168](https://x.com/johnAGI168/status/2097523873059147957) · 21:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-34#scenes-illustration-34)** · [原帖](https://x.com/johnAGI168/status/2097523873059147957)
 
@@ -539,7 +548,7 @@ Captured with a wide-latitude cinema look and a vintage 2x anamorphic character 
 ```
 
 <a id="scenes-illustration-35"></a>
-### 100. 等距国家微缩场景海报
+### 107. 等距国家微缩场景海报
 
 作者 [@abxxai](https://x.com/abxxai/status/2097651231569399814) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-35#scenes-illustration-35)** · [原帖](https://x.com/abxxai/status/2097651231569399814)
 
@@ -562,7 +571,7 @@ Minimalist editorial poster aesthetic, premium print quality, 4:5 aspect ratio.�
 ```
 
 <a id="scenes-illustration-36"></a>
-### 101. 复印机印刷风的巨龙对武士
+### 108. 复印机印刷风的巨龙对武士
 
 作者 [@higgsfield](https://x.com/higgsfield/status/2097520952242524190) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-36#scenes-illustration-36)** · [原帖](https://x.com/higgsfield/status/2097520952242524190)
 
@@ -591,6 +600,351 @@ A strictly limited palette of cool dark cherry red, approximately #901C35, absol
 Realistic dimensional forms translated into an aggressively thresholded black-and-white xerox print. Crushed black shadows, fractured white highlights, dense stippled dithering, scratched engraving, irregular ink coverage and crunchy, slightly pixelated edges. A gritty photocopied dark-fantasy image, not polished digital painting. Preserve fine detail in scales, armor and grass.
 
 No smooth gradients, glossy CGI, clean anime shading, soft lighting, orange-red sky, buildings, trees, mountains, sun, moon, extra characters, duplicate swords, text, logos, borders, panels or watermarks. One complete full-bleed image."
+```
+
+<a id="scenes-illustration-37"></a>
+### 109. 1:24博物馆级老房子实体微缩模型
+
+作者 [@MrGafish](https://x.com/MrGafish) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-37#scenes-illustration-37)** · [原帖](https://x.com/MrGafish/status/2108382775191757286)
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-37#scenes-illustration-37"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-37.webp" width="480" alt="1:24博物馆级老房子实体微缩模型 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+参考上传的老房子照片，以1:24比例精准复刻为博物馆级超写实实体微缩模型，严格还原建筑结构、屋顶、门窗、墙体及原始环境。精细呈现斑驳墙皮、风化砖瓦、裂缝、青苔、灰尘等岁月痕迹，材质真实自然，具有极致手工制作质感。模型置于精致的矩形沙盘底座上，45度俯视三分之四视角，完整展示建筑全貌。专业微距摄影，柔和自然光，真实阴影，中性灰摄影棚背景，8K超高清。强调真实实体模型效果，避免塑料玩具感、卡通感及3D渲染感。
+```
+
+<a id="scenes-illustration-38"></a>
+### 110. 厚涂笔触风格的复古欧洲咖啡馆人物油画
+
+作者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-38#scenes-illustration-38)** · [原帖](https://x.com/hey_am_cherry/status/2106245541508382774)
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-38#scenes-illustration-38"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-38.webp" width="320" alt="厚涂笔触风格的复古欧洲咖啡馆人物油画 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+{
+  "prompt": {
+    "aspect_ratio": "9:16",
+    "style": "vintage European café oil painting, expressive brushwork, mid-century editorial artwork",
+
+    "subject": {
+      "character": "stylish young European woman with shoulder-length wavy auburn hair",
+      "expression": "calm, confident, slightly playful gaze toward the viewer",
+      "pose": "seated sideways at a small café table, one arm resting on the chair back while the other lightly holds a coffee cup",
+      "details": "subtle makeup, berry-red lipstick, small gold earrings"
+    },
+
+    "outfit": {
+      "top": "deep coral-red short-sleeve blouse with a relaxed neckline",
+      "style": "chic 1960s-inspired European fashion"
+    },
+
+    "composition": {
+      "framing": "medium-wide portrait",
+      "camera_angle": "slightly elevated three-quarter angle",
+      "subject_position": "slightly left of center",
+      "foreground": "round café table with coffee, small glass and scattered objects"
+    },
+
+    "background": {
+      "setting": "charming old European café interior",
+      "design": "large abstract geometric wall shapes mixed with subtle architectural details",
+      "colors": ["teal", "coral", "cream", "burnt orange"]
+    },
+
+    "props": [
+      "ceramic espresso cup",
+      "small glass bottle",
+      "vintage café chair",
+      "folded napkin"
+    ],
+
+    "color_palette": "teal, coral red, cream, burnt orange and warm brown",
+
+    "texture": "thick imperfect oil brushstrokes, visible canvas grain, slightly weathered painted surface",
+
+    "lighting": "warm afternoon window light with soft natural shadows",
+
+    "mood": "stylish, relaxed, nostalgic European café atmosphere",
+
+    "negative_prompt": "exact recreation of reference, same pose, same character, same outfit, same composition, photorealistic, 3D render, CGI, text, logo, watermark"
+  }
+}
+```
+
+<a id="scenes-illustration-39"></a>
+### 111. 手绘墨线时尚插画风的眼镜女孩自拍场景
+
+作者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-39#scenes-illustration-39)** · [原帖](https://x.com/hey_am_cherry/status/2107687505248256083)
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-39#scenes-illustration-39"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-39.webp" width="320" alt="手绘墨线时尚插画风的眼镜女孩自拍场景 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+{
+  "prompt"{
+    "visual_style": {
+      "medium": "digital painting with hand-drawn ink outlines",
+      "aesthetic": "modern fashion illustration mixed with graphic novel artwork",
+      "texture": "visible brush strokes, subtle paper grain, rough painted edges",
+      "finish": "expressive, painterly, slightly imperfect handmade look",
+      "lighting": "soft warm ambient lighting with gentle facial highlights"
+    },
+
+    "subject": {
+      "gender": "woman",
+      "age": "young adult",
+      "appearance": "attractive woman with natural facial proportions",
+      "hair": "dark brown, medium-length slightly messy hair with loose strands framing the face",
+      "eyewear": "large round black-rimmed glasses",
+      "expression": "calm, slightly confident, relaxed expression with a subtle pout",
+      "eyes": "light blue-gray eyes, looking toward the smartphone",
+      "skin": "natural warm skin tone with painterly shading"
+    },
+
+    "pose": {
+      "framing": "vertical medium-to-three-quarter portrait",
+      "camera_angle": "slightly low-angle selfie perspective",
+      "head_position": "head tilted slightly backward and toward the camera",
+      "body_position": "standing casually with relaxed shoulders",
+      "right_hand": "holding a smartphone near the upper-right side of the frame",
+      "phone_position": "smartphone raised at approximately face level",
+      "left_arm": "relaxed naturally beside the body",
+      "gaze": "looking toward the phone camera"
+    },
+
+    "clothing": {
+      "top": "oversized loose long-sleeve shirt in rich cobalt blue",
+      "fit": "casual relaxed fit",
+      "bottom": "dark indigo-blue denim jeans",
+      "accessory": "small delicate gold pendant necklace",
+      "additional_details": "warm tan leather shoulder strap visible over one shoulder"
+    },
+
+    "smartphone": {
+      "type": "modern premium smartphone",
+      "color": "light silver",
+      "camera_module": "visible dual-camera module",
+      "position": "held vertically in the raised hand"
+    },
+
+    "background": {
+      "color": "vivid coral-orange",
+      "style": "flat minimal illustrated background",
+      "texture": "subtle distressed paint marks, scratches, faded brush patches and paper texture",
+      "depth": "minimal depth with no detailed environment"
+    },
+
+    "composition": {
+      "subject_placement": "woman centered slightly left of frame",
+      "phone_placement": "upper-right quadrant",
+      "framing": "body visible from head down to upper thighs",
+      "negative_space": "large clean coral-orange areas surrounding the subject",
+      "visual_balance": "face, cobalt outfit and silver smartphone create the main focal points"
+    },
+
+    "color_palette": {
+      "background": "vivid coral-orange",
+      "outfit": "rich cobalt blue",
+      "jeans": "deep indigo blue",
+      "hair": "deep brown and near-black",
+      "skin": "warm peach and beige tones",
+      "jewelry": "soft gold",
+      "phone": "light silver",
+      "overall_palette": "bold complementary warm-and-cool color contrast"
+    },
+
+    "rendering_details": {
+      "linework": "loose expressive dark ink outlines",
+      "shading": "layered painterly shadows with visible brush strokes",
+      "facial_details": "simplified but expressive eyes, nose and lips",
+      "edges": "slightly rough hand-painted edges",
+      "overall_feel": "vibrant, stylish, youthful, artistic and contemporary"
+    },
+
+    "negative_prompt": [
+      "photorealistic photography",
+      "3D render",
+      "anime",
+      "cartoon character proportions",
+      "plastic skin",
+      "overly polished digital art",
+      "complex background",
+      "extra fingers",
+      "extra hands",
+      "duplicate smartphone",
+      "deformed face",
+      "distorted glasses",
+      "text",
+      "logos",
+      "watermarks"
+    ]
+  }
+}
+```
+
+<a id="scenes-illustration-40"></a>
+### 112. 黑卡纸镂空剪纸与炫彩箔夕阳湖景
+
+作者 [@churvikv](https://x.com/churvikv) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-40#scenes-illustration-40)** · [原帖](https://x.com/churvikv/status/2107542566191419650)
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-40#scenes-illustration-40"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-40.webp" width="320" alt="黑卡纸镂空剪纸与炫彩箔夕阳湖景 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Hand-cut layered paper artwork of a tranquil sunset over still water. Black paper silhouettes cut from thick textured cardstock are layered over shimmering iridescent foil that glows through every cut-out window.
+
+SKY: a glowing gradient of turquoise, teal and deep cyan blending into warm burnt-gold and amber sunset light at the horizon, the foil surface crinkled and cracked like hammered metal so it sparkles with broken light. Long thin horizontal black streaks of cut paper slice across the sky as stylized clouds.
+
+HORIZON: a solid black silhouette line of low distant hills and rounded trees, with a small simple rowing boat with one thin mast resting just above the waterline at the center.
+
+MIDGROUND: on the left, a row of nine or ten thin black wooden pier posts of uneven height standing in the water; scattered black cattail reeds and grass blades rise along both shores. A narrow band of golden reflected light runs down the water beneath the boat.
+
+FOREGROUND: the water breaks into stacked horizontal cut bands, each a thin black paper strip alternating with a glowing iridescent teal and gold stripe, cascading in gentle perspective toward the bottom edge.
+
+TEXTURE: visible cut-paper edges, slight drop shadows under each layer for real physical depth, fine paper grain, matte black against glossy iridescent foil. Clean, graphic, decorative, serene, no text.
+```
+
+<a id="scenes-illustration-41"></a>
+### 113. 杂志速写手稿风女孩偷吃西瓜的俏皮插画
+
+作者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-41#scenes-illustration-41)** · [原帖](https://x.com/hey_am_cherry/status/2108424213132697763)
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-41#scenes-illustration-41"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-41.webp" width="320" alt="杂志速写手稿风女孩偷吃西瓜的俏皮插画 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Create an original vertical 9:16 semi-realistic hand-drawn editorial illustration of a quirky young adult woman caught in a funny, spontaneous moment while eating a slice of watermelon. She has realistic human facial anatomy, naturally flushed cheeks, detailed expressive hazel eyes, a few freckles, and messy dark auburn hair loosely tied in a high ponytail with a mustard-yellow ribbon. She wears a vivid plum-purple blouse with loose cream-colored stripes. Her body leans forward over a kitchen table, her head tilted slightly to one side, eyes glancing sideways with a comically suspicious expression, cheeks slightly puffed, and lips pressed together as she tries not to laugh. One hand holds a juicy watermelon slice close to her mouth while the other rests casually on the table beside a small ceramic plate.
+
+The image must look like a traditional artist's expressive sketchbook illustration, with loose charcoal and graphite strokes, rough ink outlines, visible construction marks, scratchy cross-hatching, textured watercolor washes and opaque gouache brushwork. Realistic skin shading and believable human hands, painterly facial details, imperfect sketch lines extending beyond the figure, lively spontaneous brush marks. Background: a loosely sketched muted dusty-lavender kitchen wall with pale mint and warm ivory brush strokes, faint illegible handwritten-style artistic scribbles, and unfinished pencil marks.
+
+Use a fresh, vibrant color palette of plum purple, watermelon red, mustard yellow, dusty lavender, pale mint, and warm peach skin tones. Medium close-up composition, face large and sharply readable, natural human proportions, expressive eyes and mouth, visible paper texture, sophisticated hand-illustrated magazine art aesthetic. Keep the character visually dominant and the background loose and sketchy.
+
+IMPORTANT STYLE: semi-realistic human illustration, NOT cartoon, NOT anime, NOT 3D, NOT glossy digital art, NOT a photograph. Preserve the raw, loose, textured, imperfect hand-drawn quality of traditional editorial sketch art. Original character, original pose, original outfit, original composition.
+```
+
+<a id="scenes-illustration-42"></a>
+### 114. 粘土毛毡质感童话风微缩国家景观
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-42#scenes-illustration-42)** · [原帖](https://x.com/Naiknelofar788/status/2106233142994481153)
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-42#scenes-illustration-42"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-42.webp" width="320" alt="粘土毛毡质感童话风微缩国家景观 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Create a whimsical, highly detailed miniature world inspired by [COUNTRY], as if the entire country has been transformed into a handcrafted storybook landscape.
+
+Rolling hills covered in rich, tactile, velvety vegetation rise from a calm body of water, with clusters of tiny charming buildings inspired by the authentic architecture of [COUNTRY] scattered naturally across the hills. Every building has unique shapes, colors, windows, roofs, balconies, and architectural details characteristic of the country.
+
+Surround the villages with exaggerated ornamental trees, sculpted shrubs, colorful flowers, winding paths, and tiny environmental details, all appearing handcrafted from soft clay, wool, felt, paper and tiny textured beads. Add small boats on the water reflecting the colorful landscape.
+
+The entire scene should feel like a luxury handcrafted miniature diorama, playful yet sophisticated, with surreal proportions, rich saturated colors, intricate surface texture, soft atmospheric lighting, dramatic cloudy sky, cinematic depth, realistic water reflections, and an enchanting storybook atmosphere.
+
+Subtly incorporate recognizable visual elements of [COUNTRY] into the architecture and landscape without using obvious flags, text, or tourist clichés.
+
+Ultra-detailed, tactile textures, miniature photography aesthetic, whimsical fantasy realism, cinematic composition, soft volumetric light, shallow depth of field, highly polished 3D artwork, visually captivating, no people, no text.
+```
+
+<a id="scenes-illustration-43"></a>
+### 115. 实景旅行照与白色手绘涂鸦小人互动
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-43#scenes-illustration-43)** · [原帖](https://x.com/Goodmanprotocol/status/2108112844239892599)
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-43#scenes-illustration-43"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-43.webp" width="320" alt="实景旅行照与白色手绘涂鸦小人互动 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Create a premium 4:5 vertical conceptual travel artwork for [COUNTRY / CITY / LOCATION / SUBJECT].
+
+GENERATIVE IMAGE ONLY.
+Create the complete artwork entirely from the written [COUNTRY / CITY / LOCATION / SUBJECT]. Do not use, request, require, inspect, modify, or reference any existing image. No source image is needed.
+
+CORE CONCEPT:
+Create a highly realistic cinematic travel scene combined with oversized white hand-drawn doodle illustrations. The destination itself forms the complete visual foundation, while imaginative white sketch figures interact with the real architecture, landscape, objects, and atmosphere.
+
+DESTINATION:
+Automatically determine the most recognizable architecture, landscape, streets, structures, transportation, natural features, and cultural details associated with [COUNTRY / CITY / LOCATION / SUBJECT]. Build one coherent scene with accurate perspective, believable materials, natural lighting, and authentic local character.
+
+DOODLE INTERACTION:
+Introduce only one strong visual idea. Create oversized white hand-drawn figures that actively interact with something naturally present in the scene. They may climb, hold, repair, paint, pull, carry, explore, play with, or transform a real environmental element. Their hands, feet, props, and gestures must connect naturally with the surrounding architecture or landscape.
+
+DOODLE STYLE:
+Loose white marker/chalk line drawings, simple expressive figures, minimal facial features, imperfect hand-drawn strokes, varied line thickness, playful proportions, natural gestures, subtle whimsical character. The drawings should feel like elegant hand-drawn lines existing within the scene, never like stickers, clip-art, comic characters, or 3D cartoons.
+
+COMPOSITION:
+Keep the realistic destination as the dominant visual layer. Place the white drawings mainly within natural open areas such as sky, water, roads, walls, or atmospheric space. Allow creative scale differences between the drawings and the environment while maintaining believable perspective and spatial relationships.
+
+COLOR:
+Use the authentic colors and lighting of the chosen destination as the main palette. White linework is the primary graphic accent. Add only a small amount of warm mustard-gold/yellow to selected doodle details such as a prop, light, ribbon, flower, clothing detail, or small object.
+
+VISUAL LANGUAGE:
+Cinematic realism × hand-drawn illustration × surreal scale play × visual metaphor × conceptual travel art × premium editorial advertising.
+
+MOOD:
+Clever, imaginative, minimal, warm, playful, sophisticated, cinematic, and visually memorable. The concept should be immediately understandable but reveal additional details on closer inspection.
+
+AVOID:
+Existing-image editing, image references, source images, copied photographs, image recreation, photo manipulation, collage, altered landmarks, unrelated architecture, excessive characters, full-screen doodles, thick black outlines, sticker effects, 3D cartoon characters, generic cartoon scenery, clutter, excessive effects, text, logos, watermarks, UI elements.
+
+OUTPUT:
+4:5 vertical composition, ultra-detailed realistic environment, seamless white hand-drawn interaction, premium conceptual travel artwork, polished editorial quality.
+```
+
+<a id="scenes-illustration-44"></a>
+### 116. 巨型金属拉链拉开真实地标的超现实照
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-44#scenes-illustration-44)** · [原帖](https://x.com/Naiknelofar788/status/2108558447663071286)
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-44#scenes-illustration-44"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-44.webp" width="320" alt="巨型金属拉链拉开真实地标的超现实照 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Create a breathtaking, photorealistic surrealist photograph of a giant metallic zipper partially opening the surface of an ordinary real-world environment, revealing an actual place from [COUNTRY / CITY / LANDMARK] behind it
+
+A giant, physically realistic silver zipper runs diagonally across the scene. Its metallic teeth separate two edges of the outer surface, creating a large, natural-looking opening. The zipper must look like a real physical object, with brushed metal texture, fine scratches, accurate reflections, and realistic shadows.
+
+INSIDE THE OPENING:
+Reveal a breathtaking, photorealistic view of [COUNTRY / CITY / LANDMARK] as it actually exists in the real world.
+
+If the subject is a country, show an authentic landscape featuring its real geographical features, traditional architecture, recognizable landmarks, and genuine cultural details.
+
+If the subject is a city, show its actual streets, real buildings, recognizable skyline, authentic transportation, and characteristic urban atmosphere.
+
+If the subject is a landmark, reproduce its real architecture with accurate proportions, materials, colors, windows, structural details, and surrounding environment.
+
+Every building, street, vehicle, and architectural feature must look believable and consistent with the real location. Use actual-world architectural references rather than inventing structures.
+
+THE VISUAL MAGIC:
+The only surreal element is the giant zipper opening reality. The location inside must look like an authentic photograph taken by a professional travel photographer.
+
+The real landscape extends naturally behind the zipper opening, with realistic perspective, atmospheric depth, natural sunlight, and physically accurate shadows. The zipper edges cast believable shadows onto the revealed scene, making the illusion convincing.
+
+PHOTOGRAPHIC STYLE:
+Ultra-photorealistic travel photography, natural daylight, realistic atmospheric perspective, true-to-life colors, physically accurate textures, professional full-frame camera quality, sharp architectural details, natural contrast, realistic depth of field, and premium editorial photography.
+
+COMPOSITION:
+Vertical 4:5 composition. The giant zipper occupies the foreground and opens wide enough to reveal the location clearly. The real-world destination is the main subject, immediately recognizable and visually dominant. Clean composition with no unnecessary decorative elements.
+
+STRICT REALISM RULES:
+
+No fantasy architecture or imaginary buildings.
+No cartoon, illustration, painting, or CGI-looking landscapes.
+No exaggerated colors, artificial glowing lights, or magical particles.
+No distorted buildings, melted structures, or impossible roads.
+No invented landmarks or inaccurate architectural details.
+No extra zippers or unrelated objects.
+No text, labels, borders, or watermarks.
+
+Final result: A visually extraordinary yet convincing photorealistic image in which a giant zipper reveals a real place hidden behind reality. The concept is surreal; the destination itself is completely realistic.
 ```
 
 [← 返回 README](../README_zh-CN.md)

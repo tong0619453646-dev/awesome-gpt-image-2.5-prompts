@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-209_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_zh-TW.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](portrait-photography_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Current-111111)](portrait-photography_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](portrait-photography_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](portrait-photography_ja.md)
 
 </div>
 
 # 📷 人像攝影 · Awesome GPT Image 2.5 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 31 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 37 則。提示詞保持原文，未翻譯。
 
 > 像攝影師的拍攝需求一樣寫：鏡頭、光線、皮膚質感與情緒。
 
@@ -51,6 +52,12 @@
 - [海邊修道院的旅行抓拍](#portrait-photography-29)
 - [夜晚城牆上的旅行抓拍](#portrait-photography-30)
 - [極端魚眼近距離自拍](#portrait-photography-31)
+- [黃昏低角度直閃底片風女性人像特寫](#portrait-photography-32)
+- [九零年代末青色調直閃復古數位相機人像](#portrait-photography-33)
+- [復古車後照鏡中的60年代時尚人像](#portrait-photography-34)
+- [日本街頭夜景手機抓拍電影感人像](#portrait-photography-35)
+- [復古素描紙上的黑白鋼筆人物手稿](#portrait-photography-36)
+- [秋日牧場木柵欄旁參考人物寫實照](#portrait-photography-37)
 
 <a id="portrait-photography-01"></a>
 ### 1. 漁船上補網的飽經風霜老水手
@@ -507,6 +514,129 @@ The sky is a deep gray-blue with soft clouds, contrasting naturally with the war
 
 顔を最大限大きく見せ、身体を画面下部に極端に小さく見せる。
 通常のバストアップ、通常のセルフィー距離、均一な身体比率は禁止。レンズの枠なし
+```
+
+<a id="portrait-photography-32"></a>
+### 32. 黃昏低角度直閃底片風女性人像特寫
+
+作者 [@chatgptpaglu](https://x.com/chatgptpaglu) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-32#portrait-photography-32)** · [原帖](https://x.com/chatgptpaglu/status/2105219509791678731)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-32#portrait-photography-32"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-32.webp" width="320" alt="黃昏低角度直閃底片風女性人像特寫 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+A low-angle, close-up photograph capturing a young woman with wavy brown hair outdoors at dusk. She is wearing a grey cropped t-shirt with a blue and white graphic text that reads 'DESTINED' above 'SET 1958' and black denim bottoms. Her head is tilted, and she is looking directly into the camera lens. The dark blue evening sky serves as the background, with silhouetted tree branches visible at the bottom of the frame. Strong flash lighting is directed from the front, illuminating her face and highlighting strands of her hair. The composition has a grainy film photography aesthetic.
+```
+
+<a id="portrait-photography-33"></a>
+### 33. 九零年代末青色調直閃復古數位相機人像
+
+作者 [@Diplomeme](https://x.com/Diplomeme) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-33#portrait-photography-33)** · [原帖](https://x.com/Diplomeme/status/2107149162022375869)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-33#portrait-photography-33"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-33.webp" width="320" alt="九零年代末青色調直閃復古數位相機人像 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Close up shot looking down at a girl with long straight dark hair parted in the middle, wearing oversized narrow oval black sunglasses with thick vintage frames, leaning forward and looking directly at the camera. She wears a white tank top with faded text ‘NOT YOUR ANGEL’ printed across the chest, layered silver necklaces, glossy lips. Muted cool teal cyan film grain lighting, deep soft shadows cast on the plain wall behind, late 90s flash photography aesthetic, grainy digicam look, slight motion blur.
+```
+
+<a id="portrait-photography-34"></a>
+### 34. 復古車後照鏡中的60年代時尚人像
+
+作者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-34#portrait-photography-34)** · [原帖](https://x.com/hey_am_cherry/status/2107334467161641240)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-34#portrait-photography-34"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-34.webp" width="320" alt="復古車後照鏡中的60年代時尚人像 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+{
+  "aspect_ratio": "9:16",
+  "style": "hyperrealistic 1960s vintage editorial photography",
+  "composition": {
+    "concept": "full-body fashion portrait reflected inside a vintage car side mirror",
+    "mirror": "small oval chrome mirror with curved distorted edges",
+    "framing": "woman fully visible inside the reflection with generous background space",
+    "camera_position": "close to the driver's window, angled toward the mirror",
+    "pose": "woman walking toward the rear of the car while turning her head slightly toward the mirror"
+  },
+  "subject": {
+    "description": "beautiful young European woman with authentic skin texture",
+    "hair": "dark hair in a polished vintage updo",
+    "expression": "subtle confident smile",
+    "outfit": "powder-blue tailored midi dress with a slim waist belt",
+    "accessories": [
+      "burgundy silk scarf",
+      "cat-eye sunglasses",
+      "small ivory handbag",
+      "white pointed heels"
+    ]
+  },
+  "environment": {
+    "location": "retro Mediterranean-American street",
+    "background": "palm-lined road, pastel storefronts, vintage station wagon and mountains",
+    "lighting": "bright golden morning sunlight"
+  },
+  "visual_details": {
+    "colors": "powder blue, ivory, burgundy and warm beige",
+    "film": "aged 35mm film",
+    "texture": "natural grain, tiny scratches and realistic mirror reflections",
+    "mood": "chic, nostalgic, mysterious"
+  }
+}
+```
+
+<a id="portrait-photography-35"></a>
+### 35. 日本街頭夜景手機抓拍電影感人像
+
+作者 [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-35#portrait-photography-35)** · [原帖](https://x.com/MissDelulu9/status/2107464677978726696)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-35#portrait-photography-35"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-35.webp" width="320" alt="日本街頭夜景手機抓拍電影感人像 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Candid cinematic iPhone night street portrait of a young woman in Japan, long wavy dark-brown hair with a thin side braid, natural makeup and a subtle smile. She wears a fitted burgundy sleeveless tank top, light-wash loose straight-leg jeans, and a black leather shoulder bag. Quiet Japanese city street with tiled walls, crosswalks, utility poles, glowing signs, apartment buildings, and soft streetlights. Warm ambient lighting mixed with cool city lights, natural skin texture and realistic pores, shallow depth of field, soft bokeh, realistic shadows, slight digital grain, authentic low-light smartphone photography, documentary lifestyle aesthetic, spontaneous candid feeling, natural proportions, realistic hair strands, 35mm equivalent look, ultra-realistic, vertical 9:16.
+```
+
+<a id="portrait-photography-36"></a>
+### 36. 復古素描紙上的黑白鋼筆人物手稿
+
+作者 [@MrGafish](https://x.com/MrGafish) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-36#portrait-photography-36)** · [原帖](https://x.com/MrGafish/status/2108104473235341588)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-36#portrait-photography-36"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-36.webp" width="480" alt="復古素描紙上的黑白鋼筆人物手稿 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+以参考图人物为原型，保留五官特征、神态、服饰与身体姿态，去除原始背景，重新创作成大师级黑白钢笔人物手稿。采用精湛的传统钢笔绘画技法，以灵动流畅的墨线、细密交叉排线、自然断笔与大胆留白塑造人物的立体感和艺术张力。面部精细刻画，服饰线条疏密有致，局部保留起稿痕迹与随性的未完成笔触，呈现真实艺术家亲笔创作的质感。暖象牙色复古素描纸，清晰可见纸张纤维与细腻墨迹，黑白灰层次丰富。极简艺术画册排版，大面积留白，角落点缀手写签名与创作日期。整体优雅、自由、富有艺术收藏价值，拒绝数字描摹与AI滤镜感，9:16竖版高清构图。
+```
+
+<a id="portrait-photography-37"></a>
+### 37. 秋日牧場木柵欄旁參考人物寫實照
+
+作者 [@j_smeaton99](https://x.com/j_smeaton99) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-37#portrait-photography-37)** · [原帖](https://x.com/j_smeaton99/status/2107384596837158947)
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-37#portrait-photography-37"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-37.webp" width="320" alt="秋日牧場木柵欄旁參考人物寫實照 – GPT Image 2.5"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+Create a highly realistic autumn countryside photograph featuring the girl from the attached reference image. Preserve her identity exactly, including her facial structure, distinctive features, natural proportions, hairstyle, and overall appearance.
+
+She is standing beside a weathered wooden fence in an open rural pasture, casually resting one hand on the fence while keeping one leg slightly bent in a relaxed pose. In her other hand, she carries a small black leather handbag.
+
+Her outfit consists of a warm brown jacket layered over a black knitted sweater and a visible white shirt underneath, paired with a short plaid skirt, clean white socks, and tall black leather boots. Keep the clothing realistic with natural folds, stitching, material texture, and subtle signs of everyday wear.
+
+Behind her is a wide autumn meadow with several black cows grazing naturally in the distance. Surround the pasture with a mixture of evergreen conifers and deciduous trees covered in rich yellow, amber, and muted orange foliage. An overcast sky provides soft, diffused daylight across the entire scene.
+
+Aim for the look of an authentic professional outdoor photograph rather than an AI-generated image. Show realistic skin pores, fine facial details, individual strands of hair, natural imperfections, detailed fabric fibers, aged wood grain, grass texture, and believable environmental details. Use physically accurate lighting, shadows, reflections, perspective, and depth of field with natural optical characteristics.
+
+Muted seasonal colors, subtle contrast, realistic exposure, authentic photographic depth, and a slightly editorial countryside aesthetic. Absolutely no artificial skin smoothing, waxy or plastic appearance, excessive sharpening, CGI look, 3D rendering, painterly effects, or blurry/mushy details.
 ```
 
 [← 回到 README](../README_zh-TW.md)

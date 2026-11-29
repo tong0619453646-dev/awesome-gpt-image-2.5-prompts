@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-209_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](image-editing_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](image-editing_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](image-editing_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](image-editing_ja.md)
 
 </div>
 
 # ✏️ 이미지 편집 · Awesome GPT Image 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 19개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 22개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 올린 사진에서 한 가지만 바꾸고 나머지는 그대로 두는 프롬프트입니다.
 
@@ -39,9 +40,12 @@
 - [아이 옷만 아이보리 턱시도로 교체](#image-editing-17)
 - [턴테이블을 반투명 유리 질감으로](#image-editing-18)
 - [후지산 사진에서 수채화로 전후 비교](#image-editing-19)
+- [사진과 손그림 일러스트를 상하로 나눈 에디토리얼 포스터](#image-editing-20)
+- [참조 사진 기반의 플랫 기하학 에디토리얼 캐릭터 포스터](#image-editing-21)
+- [실경과 가을 수채화 여행 저널을 좌우로 나눈 아트워크](#image-editing-22)
 
 <a id="image-editing-01"></a>
-### 191. 인포그래픽을 스페인어로 번역, 레이아웃 유지
+### 213. 인포그래픽을 스페인어로 번역, 레이아웃 유지
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#translate-while-preserving-layout) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-01#image-editing-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#translate-while-preserving-layout)
 
@@ -56,7 +60,7 @@ Translate the text in the infographic to Spanish. Do not change any other aspect
 ```
 
 <a id="image-editing-02"></a>
-### 192. 참조 이미지 스타일로 오토바이 라이더 그리기
+### 214. 참조 이미지 스타일로 오토바이 라이더 그리기
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#transfer-a-visual-style) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-02#image-editing-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#transfer-a-visual-style)
 
@@ -71,7 +75,7 @@ Use the same style from the input image and generate a man riding a motorcycle o
 ```
 
 <a id="image-editing-03"></a>
-### 193. 옷만 바꾸고 얼굴은 그대로
+### 215. 옷만 바꾸고 얼굴은 그대로
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#preserve-identity-and-change-clothing) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-03#image-editing-03)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#preserve-identity-and-change-clothing)
 
@@ -86,7 +90,7 @@ Edit the image to dress the woman using the provided clothing images. Do not cha
 ```
 
 <a id="image-editing-04"></a>
-### 194. 한 사진의 강아지를 다른 거리 장면에 합성
+### 216. 한 사진의 강아지를 다른 거리 장면에 합성
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#combine-references) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-04#image-editing-04)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#combine-references)
 
@@ -101,7 +105,7 @@ Place the dog from the second image into the setting of image 1, right next to t
 ```
 
 <a id="image-editing-05"></a>
-### 195. 제품을 투명 배경으로 누끼 따기
+### 217. 제품을 투명 배경으로 누끼 따기
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-a-transparent-product-cutout) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-05#image-editing-05)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#create-a-transparent-product-cutout)
 
@@ -120,7 +124,7 @@ Do not restyle the product; remove the background and preserve clean alpha trans
 ```
 
 <a id="image-editing-06"></a>
-### 196. 그림을 사실적인 사진으로 바꾸기
+### 218. 그림을 사실적인 사진으로 바꾸기
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-drawing-into-a-realistic-image) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-06#image-editing-06)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-drawing-into-a-realistic-image)
 
@@ -138,7 +142,7 @@ Do not add new elements or text.
 ```
 
 <a id="image-editing-07"></a>
-### 197. 손에 든 꽃 지우기
+### 219. 손에 든 꽃 지우기
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#remove-an-object) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-07#image-editing-07)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#remove-an-object)
 
@@ -153,7 +157,7 @@ Remove the flower from man's hand. Do not change anything else.
 ```
 
 <a id="image-editing-08"></a>
-### 198. 광고판 장면을 눈 오는 겨울밤으로
+### 220. 광고판 장면을 눈 오는 겨울밤으로
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#change-one-condition) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-08#image-editing-08)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#change-one-condition)
 
@@ -168,7 +172,7 @@ Make it look like a winter evening with snowfall.
 ```
 
 <a id="image-editing-09"></a>
-### 199. 흰 의자만 나무 의자로 교체
+### 221. 흰 의자만 나무 의자로 교체
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#change-furniture-in-a-room) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-09#image-editing-09)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#change-furniture-in-a-room)
 
@@ -186,7 +190,7 @@ Photorealistic contact shadows and fabric texture.
 ```
 
 <a id="image-editing-10"></a>
-### 200. 저해상도 이미지를 같은 스타일로 복원
+### 222. 저해상도 이미지를 같은 스타일로 복원
 
 작성자 [@k_matsumaru](https://x.com/k_matsumaru/status/2097506834659893340) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-10#image-editing-10)** · [원본 게시물](https://x.com/k_matsumaru/status/2097506834659893340)
 
@@ -201,7 +205,7 @@ Upscale this low-resolution image. Do not introduce any new artifacts. Preserve 
 ```
 
 <a id="image-editing-11"></a>
-### 201. 스탠드를 옮기고 조명 갱신
+### 223. 스탠드를 옮기고 조명 갱신
 
 작성자 [@higgsfield_ai](https://x.com/higgsfield_ai/status/2097515081802379736) · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-11#image-editing-11)** · [원본 게시물](https://x.com/higgsfield_ai/status/2097515081802379736)
 
@@ -216,7 +220,7 @@ Move the lamp to the right
 ```
 
 <a id="image-editing-12"></a>
-### 202. 이미지의 AI 티 나는 흔적 제거
+### 224. 이미지의 AI 티 나는 흔적 제거
 
 작성자 [@higgsfield_ai](https://x.com/higgsfield_ai/status/2097556101155955113) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-12#image-editing-12)** · [원본 게시물](https://x.com/higgsfield_ai/status/2097556101155955113)
 
@@ -231,7 +235,7 @@ remove slop
 ```
 
 <a id="image-editing-13"></a>
-### 203. 포스터를 새 각도로 다시 촬영, 레이아웃 유지
+### 225. 포스터를 새 각도로 다시 촬영, 레이아웃 유지
 
 작성자 [@ponzponz15](https://x.com/ponzponz15/status/2097513870969688188) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-13#image-editing-13)** · [원본 게시물](https://x.com/ponzponz15/status/2097513870969688188)
 
@@ -246,7 +250,7 @@ Keep the composition and world of the original design on the right, but remake i
 ```
 
 <a id="image-editing-14"></a>
-### 204. 스케치대로 구도 바꾸기
+### 226. 스케치대로 구도 바꾸기
 
 작성자 [@Synthetic_Copy](https://x.com/Synthetic_Copy/status/2097461076866560320) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-14#image-editing-14)** · [원본 게시물](https://x.com/Synthetic_Copy/status/2097461076866560320)
 
@@ -261,7 +265,7 @@ change the composition to this
 ```
 
 <a id="image-editing-15"></a>
-### 205. 스케치를 미래형 건축물로
+### 227. 스케치를 미래형 건축물로
 
 작성자 [@peter6759](https://x.com/peter6759/status/2097503664789430530) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-15#image-editing-15)** · [원본 게시물](https://x.com/peter6759/status/2097503664789430530)
 
@@ -276,7 +280,7 @@ turn it into a future building
 ```
 
 <a id="image-editing-16"></a>
-### 206. 사진 속 침대를 깔끔하게 정리
+### 228. 사진 속 침대를 깔끔하게 정리
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/03-making-bed-after.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-16#image-editing-16)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/03-making-bed-after.md)
 
@@ -301,7 +305,7 @@ Keep the result photorealistic and consistent with the original smartphone photo
 ```
 
 <a id="image-editing-17"></a>
-### 207. 아이 옷만 아이보리 턱시도로 교체
+### 229. 아이 옷만 아이보리 턱시도로 교체
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/05-baby-portrait-after.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-17#image-editing-17)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/05-baby-portrait-after.md)
 
@@ -320,7 +324,7 @@ Make the new clothing look naturally photographed in the original studio portrai
 ```
 
 <a id="image-editing-18"></a>
-### 208. 턴테이블을 반투명 유리 질감으로
+### 230. 턴테이블을 반투명 유리 질감으로
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/094-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-18#image-editing-18)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/094-imported-.md)
 
@@ -335,7 +339,7 @@ Make the new clothing look naturally photographed in the original studio portrai
 ```
 
 <a id="image-editing-19"></a>
-### 209. 후지산 사진에서 수채화로 전후 비교
+### 231. 후지산 사진에서 수채화로 전후 비교
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/109-imported-.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-19#image-editing-19)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/109-imported-.md)
 
@@ -347,6 +351,153 @@ Make the new clothing look naturally photographed in the original studio portrai
 
 ```text
 创建一个垂直的“前后”对比图，展示普通景观如何转变为极简主义的水墨水彩插画。画布：纵向 4:5 比例。布局：水平平分为两个等大的面板，无边框；顶部面板为写实景观照片，底部面板为印在暖色米白色水彩纸上的风格化插画。顶部面板：清晰的日间场景，远景中心为 Mount Fuji，蓝天伴有淡淡的薄云，积雪的山峰，低矮的山脉，中景处有一排白色拱桥，干枯的棕褐色河岸草丛，前景为平静的深蓝色河流及其倒影，色彩自然清晰，细节丰富。底部面板：保持完全相同的构图，但将其简化为精致的极简主义水彩和细线条墨水草图；中心为小型岛屿状景观主题，包含蓝色山脉轮廓和白色雪峰、白色拱桥、棕褐色河岸、下方柔和的蓝色水面倒影，周围留有大量空白，轻盈的色彩渲染，柔和的边缘晕染，稀疏的精细线条，呈现优雅的日式旅行写生感。在插画下方中心处包含一个极小的手写签名式标记，非常隐晦且不可辨认。使用 clear vivid blue、warm ivory 以及 delicate minimalist watercolor and ink。避免添加多余的文字、人物、车辆、边框、厚重的轮廓线或杂乱元素。
+```
+
+<a id="image-editing-20"></a>
+### 232. 사진과 손그림 일러스트를 상하로 나눈 에디토리얼 포스터
+
+작성자 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-20#image-editing-20)** · [원본 게시물](https://x.com/harboriis/status/2107346549542203400)
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-20#image-editing-20"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/image-editing-20.webp" width="320" alt="사진과 손그림 일러스트를 상하로 나눈 에디토리얼 포스터 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create one independent high-end editorial poster for each uploaded photo. Never combine photos.
+
+FORMAT
+Strict 3:4 vertical composition with an exact 50/50 horizontal split. The top and bottom halves must be equal in height and visually connected as one refined editorial cover.
+
+TOP HALF: ORIGINAL PHOTO
+Use the original photo faithfully. Preserve the subject, identity, facial features, proportions, pose, clothing, objects, composition, lighting, shadows, atmosphere, and color mood. Keep it fully photorealistic with only subtle premium editorial color grading. Never stylize, distort, replace, or alter the main subject. Extend only surrounding background when necessary, seamlessly and naturally.
+
+BOTTOM HALF: HAND-DRAWN ILLUSTRATION
+Reinterpret the same scene as a minimalist handmade paper illustration. Preserve the recognizable subject, silhouette, pose, key objects, and main visual story.
+
+Use delicate imperfect lines, simple acrylic-style flat color shapes, visible brush marks, rough paper texture, organic edges, and subtle handmade imperfections. Keep the illustration small and centered, occupying about 10–20% of the bottom half, with generous negative space.
+
+Use a rough white, warm off-white, or pale natural paper background with only minimal environmental details.
+
+COLOR
+Extract colors from the original photo and reduce them to a maximum of 4 restrained, harmonious colors. Use controlled flat color blocks while maintaining subtle paper grain and brush texture.
+
+TYPOGRAPHY
+Optional minimal editorial text only when appropriate, such as a short title, keyword, location, or number. Keep it understated and never force text into the design.
+
+STYLE
+Quiet, poetic, refined, minimal, relaxed, artistic, thoughtful, premium, high-recognition.
+
+FINAL
+Maintain the exact 50/50 split. The top must remain a faithful photograph, while the bottom is a simplified handmade illustration of the same scene. Avoid clutter, excessive colors, heavy typography, artificial effects, or unnecessary details. The result should feel like a premium contemporary independent art publication cover.
+```
+
+<a id="image-editing-21"></a>
+### 233. 참조 사진 기반의 플랫 기하학 에디토리얼 캐릭터 포스터
+
+작성자 [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-21#image-editing-21)** · [원본 게시물](https://x.com/Ziha_ai/status/2108532094796533952)
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-21#image-editing-21"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/image-editing-21.webp" width="320" alt="참조 사진 기반의 플랫 기하학 에디토리얼 캐릭터 포스터 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create a finished editorial character poster inspired by the uploaded reference image. Preserve the recognizable identity, hairstyle, clothing details, pose, and important visual characteristics of the subject while translating them into a sophisticated flat geometric illustration.
+
+FORMAT LOCK
+
+Vertical 3:4 composition. Edge-to-edge warm off-white paper background. One standalone poster. Clean editorial layout.
+
+CHARACTER
+
+One adult character constructed from a few oversized asymmetric geometric shapes. Slightly exaggerated proportions, small head, elongated capsule-like limbs, simple mitten-style hands, and one oversized object integrated naturally into the pose and silhouette. Preserve the subject's recognizable appearance while simplifying details into graphic shapes.
+
+STYLE
+
+Flat geometric illustration, asymmetric proportions, crisp color blocks, soft airbrushed shading, subtle dark-to-color spray gradients where shapes overlap, fine print grain, delicate stippling mostly inside darker areas, refined contemporary editorial poster aesthetic.
+
+FACE & EXPRESSION
+
+Minimal black cut-paper facial features: simple crescent eyes and minimal mouth. The emotion should be communicated primarily through the character's full-body gesture and silhouette rather than detailed facial expression.
+
+PALETTE
+
+Warm off-white #F3F1EB, near-black 10100F, hot pink #F553D2, warm red #F42726, cobalt 293EA1, emerald 13785D. Keep colors flat and graphic with controlled soft gradients only where forms overlap.
+
+Keep the character and oversized object as the main visual focus. Use generous negative space and a balanced editorial arrangement. The object should visibly affect the overall silhouette and feel integrated into the character's pose.
+
+NEGATIVE PROMPT
+
+No extra text, logos, outlined cartoon style, glossy 3D, realistic skin, photorealism, coarse canvas texture, busy background, extra limbs, distorted anatomy, excessive facial detail, photorealistic shading, random objects, clutter, watermark.
+```
+
+<a id="image-editing-22"></a>
+### 234. 실경과 가을 수채화 여행 저널을 좌우로 나눈 아트워크
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-22#image-editing-22)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2108403968372306010)
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-22#image-editing-22"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/image-editing-22.webp" width="320" alt="실경과 가을 수채화 여행 저널을 좌우로 나눈 아트워크 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create a premium 4:5 vertical autumn travel-journal artwork for [COUNTRY / CITY / LOCATION / SUBJECT].
+
+TEXT-TO-IMAGE ONLY — generate every element from the written destination or subject alone. Do not request, upload, use, or depend on any reference image, existing photograph, or source image.
+
+MASTER STYLE LOCK:
+Hand-painted autumn watercolor on warm ivory paper, minimalist travel-editorial illustration, transparent watercolor washes mixed with soft gouache, delicate imperfect ink outlines, visible paper grain, natural pigment blooms, soft edges, muted autumn colors, generous negative space, warm nostalgic atmosphere, premium handcrafted art-book aesthetic.
+
+COMPOSITION:
+Divide the vertical canvas into two equal halves using a precise 50/50 left-right split.
+
+LEFT HALF — REALISTIC DESTINATION:
+Generate an original, natural-looking photograph-style scene of [COUNTRY / CITY / LOCATION / SUBJECT]. Automatically determine its recognizable architecture, scenery, atmosphere, and natural lighting. Preserve realistic textures, authentic colors, and believable perspective. Keep this entire half clean, with no text, labels, illustrations, borders, or decorative elements.
+
+RIGHT HALF — AUTUMN WATERCOLOR JOURNAL:
+Reimagine the same destination as a delicate, handmade autumn watercolor illustration. Use simplified rounded architecture, warm glowing windows, a small tree with dusty rose, apricot, and amber foliage, a few drifting leaves, and subtle watercolor clouds. Include only a few meaningful local details, keeping the composition airy and uncluttered.
+
+COLOR PALETTE:
+Caramel brown, dusty rose, apricot orange, creamy yellow, muted maple red, warm ivory, and faint lavender-grey shadows. Use soft, low-saturation afternoon light. No neon colors or harsh black.
+
+HANDMADE DETAILS:
+Add one or two narrow kraft-brown or dusty-pink washi tape strips, a small pressed autumn leaf, and a few delicate hand-drawn stars or arrows. Integrate these details naturally without overcrowding the illustration.
+
+DESTINATION LABEL:
+Place a small cream-colored paper label near the upper-left corner of the RIGHT HALF.
+
+Main title: [LOCATION NAME]
+Subtitle: [ENGLISH LOCATION NAME]
+
+Use rounded, handwritten Japanese-inspired lettering for the main title and smaller, widely spaced handwritten English lettering for the subtitle. Keep spelling accurate and typography legible.
+
+SIGNATURE LABEL:
+Near the bottom-right corner of the RIGHT HALF, add a small kraft-paper label with exactly this text:
+
+RYOBIYORI
+No. [NUMBER] / [YEAR]
+
+Use subtle, fine dark-brown lettering.
+
+STRICT LAYOUT RULES:
+All text, labels, washi tape, and decorative elements must remain entirely within the right half. The left half must contain only the original generated realistic destination scene. Never reproduce or modify an existing photograph.
+
+PAPER & FINISH:
+Warm ivory watercolor-paper texture, delicate fibers, subtle grain, organic pigment edges, and a carefully assembled travel-journal feeling.
+
+FINAL AESTHETIC:
+Realistic destination imagery × autumn watercolor illustration × handmade travel journal × nostalgic seasonal palette × premium editorial design.
+
+AVOID:
+Reference-image requests, image-editing instructions, existing-photo preservation, unequal panel widths, text crossing the center divider, excessive decoration, oversaturated colors, glossy digital painting, 3D rendering, misspelled text, extra logos, watermarks, and interface elements.
+
+OUTPUT:
+4:5 vertical portrait, exact 50/50 left-right composition, realistic generated destination scene on the left, watercolor travel-journal illustration on the right, ultra-high definition.
 ```
 
 [← README로 돌아가기](../README_ko.md)
