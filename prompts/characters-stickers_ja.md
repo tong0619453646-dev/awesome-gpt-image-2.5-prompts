@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](../README_ja.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ja/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/ja/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🧩 キャラクター・ステッカー · Awesome GPT Image 2.5 プロンプト集
 
-[← README に戻る](../README_ja.md) · このページには 36 件掲載しています。プロンプトは翻訳せず原文のままです。
+[← README に戻る](../README_ja.md) · このページには 43 件掲載しています。プロンプトは翻訳せず原文のままです。
 
 > キャラクター設定画、ちびキャラ、絵文字パック、ドット絵のスプライトシートを決まったグリッドに並べたものです。
 
@@ -57,9 +57,16 @@
 - [魔法少女の30フレーム変身シート](#characters-stickers-34)
 - [LINE 風16フレームのステッカーアニメ](#characters-stickers-35)
 - [参照グワッシュ画風のハイファッション神託キャラクターシート](#characters-stickers-36)
+- [ドタバタなパンケーキ朝食の絵本風水彩イラスト](#characters-stickers-37)
+- [黄金色の湖畔で撮る 35mm フィルム 4 面キャラシート](#characters-stickers-38)
+- [温かな子ども部屋で遊ぶ女の子のアニメシーン](#characters-stickers-39)
+- [番号付き 4×4・16 ポーズのちびキャラシート](#characters-stickers-40)
+- [本を前に額を押さえるコミカルな反応イラスト](#characters-stickers-41)
+- [128px 透過背景の 4×4 格闘ドット絵スプライトシート](#characters-stickers-42)
+- [技を入れ替えられる参照キャラの 128px 4×4 戦闘ドット絵](#characters-stickers-43)
 
 <a id="characters-stickers-01"></a>
-### 38. 絵本の主人公の設定画
+### 60. 絵本の主人公の設定画
 
 作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#establish-the-character) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-01#characters-stickers-01)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting#establish-the-character)
 
@@ -92,7 +99,7 @@ Constraints:
 ```
 
 <a id="characters-stickers-02"></a>
-### 39. 絵本の主人公がリスを救う
+### 61. 絵本の主人公がリスを救う
 
 作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#continue-the-story) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-02#characters-stickers-02)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting#continue-the-story)
 
@@ -125,7 +132,7 @@ Constraints:
 ```
 
 <a id="characters-stickers-03"></a>
-### 40. 透過背景の 3D 絵文字ステッカー9個
+### 62. 透過背景の 3D 絵文字ステッカー9個
 
 作成者 [@BAXSCTO](https://x.com/BAXSCTO/status/2097554076494102704) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-03#characters-stickers-03)** · [元の投稿](https://x.com/BAXSCTO/status/2097554076494102704)
 
@@ -142,7 +149,7 @@ Constraints:
 ```
 
 <a id="characters-stickers-04"></a>
-### 41. ゴブリン弓兵の16フレームスプライトシート
+### 63. ゴブリン弓兵の16フレームスプライトシート
 
 作成者 [@Fomsky_Wei](https://x.com/Fomsky_Wei/status/2097559943075533257) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-04#characters-stickers-04)** · [元の投稿](https://x.com/Fomsky_Wei/status/2097559943075533257)
 
@@ -155,7 +162,7 @@ Constraints:
 ```
 
 <a id="characters-stickers-05"></a>
-### 42. 戦闘アクションのドット絵スプライトシート
+### 64. 戦闘アクションのドット絵スプライトシート
 
 作成者 [@8co28](https://x.com/8co28/status/2097423580229521849) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-05#characters-stickers-05)** · [元の投稿](https://x.com/8co28/status/2097423580229521849)
 
@@ -168,7 +175,7 @@ Create a combat-motion sprite sheet of this character as simplified 128 px pixel
 ```
 
 <a id="characters-stickers-06"></a>
-### 43. アニメ用設定画：GUEST
+### 65. アニメ用設定画：GUEST
 
 作成者 [@EHuanglu](https://x.com/EHuanglu/status/2097519538632024103) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-06#characters-stickers-06)** · [元の投稿](https://x.com/EHuanglu/status/2097519538632024103)
 
@@ -181,7 +188,7 @@ Character-design reference sheet on a clean light cream background, laid out lik
 ```
 
 <a id="characters-stickers-07"></a>
-### 44. アニメ用設定画：CHEF
+### 66. アニメ用設定画：CHEF
 
 作成者 [@EHuanglu](https://x.com/EHuanglu/status/2097519538632024103) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-07#characters-stickers-07)** · [元の投稿](https://x.com/EHuanglu/status/2097519538632024103)
 
@@ -194,7 +201,7 @@ Character-design reference sheet on a clean light cream background, laid out lik
 ```
 
 <a id="characters-stickers-08"></a>
-### 45. キャラクター参照から作るドット絵の待機アニメ
+### 67. キャラクター参照から作るドット絵の待機アニメ
 
 作成者 [@Mayz1169](https://x.com/Mayz1169/status/2097533706022056339) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-08#characters-stickers-08)** · [元の投稿](https://x.com/Mayz1169/status/2097533706022056339)
 
@@ -248,7 +255,7 @@ Before exporting, inspect all 16 frames. Remove stray pixels and any fragments f
 ```
 
 <a id="characters-stickers-09"></a>
-### 46. スケール固定のドット絵アクションポーズ9種
+### 68. スケール固定のドット絵アクションポーズ9種
 
 作成者 [@elle_elle_e](https://x.com/elle_elle_e/status/2097439673308389840) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-09#characters-stickers-09)** · [元の投稿](https://x.com/elle_elle_e/status/2097439673308389840)
 
@@ -261,7 +268,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-10"></a>
-### 47. 2008年の戦略ゲームのヒロインをハイパーリアル 3D で
+### 69. 2008年の戦略ゲームのヒロインをハイパーリアル 3D で
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/040-imported-3d.md) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-10#characters-stickers-10)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/040-imported-3d.md)
 
@@ -274,7 +281,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-11"></a>
-### 48. ミニマルな8ビットのハンバーガーアイコン
+### 70. ミニマルな8ビットのハンバーガーアイコン
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/049-imported-8.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-11#characters-stickers-11)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/049-imported-8.md)
 
@@ -287,7 +294,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-12"></a>
-### 49. 切り絵風の炎の絵文字アイコン
+### 71. 切り絵風の炎の絵文字アイコン
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/054-imported-emoji.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-12#characters-stickers-12)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/054-imported-emoji.md)
 
@@ -300,7 +307,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-13"></a>
-### 50. ボクセル 3D アイコンにしたインスタントカメラ
+### 72. ボクセル 3D アイコンにしたインスタントカメラ
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/058-imported-3d.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-13#characters-stickers-13)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/058-imported-3d.md)
 
@@ -313,7 +320,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-14"></a>
-### 51. 宇宙モチーフを入れた大学マスコットの 3D ちびキャラ
+### 73. 宇宙モチーフを入れた大学マスコットの 3D ちびキャラ
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/061-imported-3d-q.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-14#characters-stickers-14)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/061-imported-3d-q.md)
 
@@ -326,7 +333,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-15"></a>
-### 52. RPG 風のコレクションキャラクターカード
+### 74. RPG 風のコレクションキャラクターカード
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/062-imported-rpg.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-15#characters-stickers-15)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/062-imported-rpg.md)
 
@@ -339,7 +346,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-16"></a>
-### 53. オリジナル忍者アニメのステッカー6枚
+### 75. オリジナル忍者アニメのステッカー6枚
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/071-imported-.md) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-16#characters-stickers-16)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/071-imported-.md)
 
@@ -352,7 +359,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-17"></a>
-### 54. アニメフィギュアと持ち主を1枚に
+### 76. アニメフィギュアと持ち主を1枚に
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/076-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-17#characters-stickers-17)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/076-imported-.md)
 
@@ -365,7 +372,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-18"></a>
-### 55. 花びらのアーチでプロポーズする 3D ちびキャラ
+### 77. 花びらのアーチでプロポーズする 3D ちびキャラ
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/085-imported-q.md) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-18#characters-stickers-18)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/085-imported-q.md)
 
@@ -378,7 +385,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-19"></a>
-### 56. 深夜のプログラマー部屋をちびキャラ 3D で
+### 78. 深夜のプログラマー部屋をちびキャラ 3D で
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/087-imported-3d-q.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-19#characters-stickers-19)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/087-imported-3d-q.md)
 
@@ -391,7 +398,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-20"></a>
-### 57. Pixar 風オリジナルキャラ：引退した手品師のおじいさん
+### 79. Pixar 風オリジナルキャラ：引退した手品師のおじいさん
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/088-imported-3d.md) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-20#characters-stickers-20)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/088-imported-3d.md)
 
@@ -404,7 +411,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-21"></a>
-### 58. 表情9種のちびキャラ絵文字パック
+### 80. 表情9種のちびキャラ絵文字パック
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/089-imported-q.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-21#characters-stickers-21)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/089-imported-q.md)
 
@@ -417,7 +424,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-22"></a>
-### 59. 探偵の Funko Pop 風パッケージ
+### 81. 探偵の Funko Pop 風パッケージ
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/090-imported-funko-pop.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-22#characters-stickers-22)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/090-imported-funko-pop.md)
 
@@ -430,7 +437,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-23"></a>
-### 60. 名画をちびキャラのマトリョーシカに
+### 82. 名画をちびキャラのマトリョーシカに
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/092-imported-q.md) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-23#characters-stickers-23)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/092-imported-q.md)
 
@@ -443,7 +450,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-24"></a>
-### 61. 架空の司書をかわいいエナメルピンに
+### 83. 架空の司書をかわいいエナメルピンに
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/093-imported-.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-24#characters-stickers-24)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/093-imported-.md)
 
@@ -456,7 +463,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-25"></a>
-### 62. 年老いた漁師のボブルヘッド人形の商品写真
+### 84. 年老いた漁師のボブルヘッド人形の商品写真
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/097-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-25#characters-stickers-25)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/097-imported-.md)
 
@@ -469,7 +476,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-26"></a>
-### 63. 特注アニメフィギュアをスマホで気軽に撮影
+### 85. 特注アニメフィギュアをスマホで気軽に撮影
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/098-imported-.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-26#characters-stickers-26)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/098-imported-.md)
 
@@ -482,7 +489,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-27"></a>
-### 64. ネオンのサイバーパンク戦闘に挑む犬耳の女剣士
+### 86. ネオンのサイバーパンク戦闘に挑む犬耳の女剣士
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/118-imported-.md) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-27#characters-stickers-27)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/118-imported-.md)
 
@@ -495,7 +502,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-28"></a>
-### 65. 樹脂フィギュアのターンテーブル分割画面
+### 87. 樹脂フィギュアのターンテーブル分割画面
 
 作成者 [@higgsfield](https://x.com/higgsfield/status/2097486959296057609) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-28#characters-stickers-28)** · [元の投稿](https://x.com/higgsfield/status/2097486959296057609)
 
@@ -508,7 +515,7 @@ Create a continuous 6-second split-screen animation from the supplied image. Pre
 ```
 
 <a id="characters-stickers-29"></a>
-### 66. ドット絵ヒロインのアクションをキーフレームで
+### 88. ドット絵ヒロインのアクションをキーフレームで
 
 作成者 [@higgsfield_ai](https://x.com/higgsfield_ai/status/2097486391613792518) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-29#characters-stickers-29)** · [元の投稿](https://x.com/higgsfield_ai/status/2097486391613792518)
 
@@ -521,7 +528,7 @@ Animate the supplied pixel-art heroine in one continuous 8-second side-view shot
 ```
 
 <a id="characters-stickers-30"></a>
-### 67. 魔導書のハプニングを描く16フレームのループシート
+### 89. 魔導書のハプニングを描く16フレームのループシート
 
 作成者 [@higgsfield](https://x.com/higgsfield/status/2097501257581965739) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-30#characters-stickers-30)** · [元の投稿](https://x.com/higgsfield/status/2097501257581965739)
 
@@ -537,7 +544,7 @@ Same character, same proportions, same colors in all 16 frames, consistent sprit
 ```
 
 <a id="characters-stickers-31"></a>
-### 68. 128px の攻撃と帰還のスプライトシート
+### 90. 128px の攻撃と帰還のスプライトシート
 
 作成者 [@HitPawofficial](https://x.com/HitPawofficial/status/2097570316679884838) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-31#characters-stickers-31)** · [元の投稿](https://x.com/HitPawofficial/status/2097570316679884838)
 
@@ -550,7 +557,7 @@ Same character, same proportions, same colors in all 16 frames, consistent sprit
 ```
 
 <a id="characters-stickers-32"></a>
-### 69. 使い回せる16フレームスプライトシートのテンプレート
+### 91. 使い回せる16フレームスプライトシートのテンプレート
 
 作成者 [@underwoodxie96](https://x.com/underwoodxie96/status/2097554154554314891) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-32#characters-stickers-32)** · [元の投稿](https://x.com/underwoodxie96/status/2097554154554314891)
 
@@ -565,7 +572,7 @@ Create a pixel-art animation sprite sheet of the character in the reference imag
 ```
 
 <a id="characters-stickers-33"></a>
-### 70. 参照写真から作るちびキャラのドット絵待機ループ
+### 92. 参照写真から作るちびキャラのドット絵待機ループ
 
 作成者 [@hahazwei](https://x.com/hahazwei/status/2097591465329488095) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-33#characters-stickers-33)** · [元の投稿](https://x.com/hahazwei/status/2097591465329488095)
 
@@ -610,7 +617,7 @@ Create a pixel-art animation sprite sheet of the character in the reference imag
 ```
 
 <a id="characters-stickers-34"></a>
-### 71. 魔法少女の30フレーム変身シート
+### 93. 魔法少女の30フレーム変身シート
 
 作成者 [@Chengzilhy](https://x.com/Chengzilhy/status/2097663816230478149) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-34#characters-stickers-34)** · [元の投稿](https://x.com/Chengzilhy/status/2097663816230478149)
 
@@ -773,7 +780,7 @@ Frame 14： 新服装第一次明显出现。 Frame 15： 新服装完成约 80�
 ```
 
 <a id="characters-stickers-35"></a>
-### 72. LINE 風16フレームのステッカーアニメ
+### 94. LINE 風16フレームのステッカーアニメ
 
 作成者 [@Gorden_Sun](https://x.com/Gorden_Sun/status/2097508341992083824) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-35#characters-stickers-35)** · [元の投稿](https://x.com/Gorden_Sun/status/2097508341992083824)
 
@@ -790,7 +797,7 @@ Frame 14： 新服装第一次明显出现。 Frame 15： 新服装完成约 80�
 ```
 
 <a id="characters-stickers-36"></a>
-### 73. 参照グワッシュ画風のハイファッション神託キャラクターシート
+### 95. 参照グワッシュ画風のハイファッション神託キャラクターシート
 
 作成者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-36#characters-stickers-36)** · [元の投稿](https://x.com/itsPixieVerse/status/2099712708908319052)
 
@@ -816,6 +823,146 @@ Layout Composition:
 1. LEFT PANEL: METADATA & TURNAROUND — Name "OPHELIA", metadata block ("ROLE: Graviton Oracle", "CORE MOOD: Detached Supremacy", "VISUAL SIGNATURE: Orbital Halo & Gravity Strings"), 3 turnaround figures, 3 silhouettes, 4 expression crops (obscured visor glare, slight chin lift, gold glyphs glowing, cold smirk). 
 2. CENTRAL PANEL: Dominant full-body centerpiece in towering signature pose with trailing strings and floating halo. 
 3. RIGHT PANEL: 4 dynamic pose studies (pulling gravity threads, levitating above ground, cloak billowing wide, adjusting hat) with handwritten labels. 4. BOTTOM RIGHT PANEL: 5 square detail crops (visor gold glyphs, orbital halo sphere, black prosthetic hand/strings, gown drape, platform heels).
+```
+
+<a id="characters-stickers-37"></a>
+### 96. ドタバタなパンケーキ朝食の絵本風水彩イラスト
+
+作成者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-37#characters-stickers-37)** · [元の投稿](https://x.com/hey_am_cherry/status/2128356878086512755)
+
+陽光の差すキッチンでパンケーキを空中に飛ばすカップルとつまみ食いを狙う犬を、温かな手描き水彩・ガッシュ調で描いた 4:3 の物語イラストです。
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-37#characters-stickers-37"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/characters-stickers-37.webp" width="480" alt="ドタバタなパンケーキ朝食の絵本風水彩イラスト – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+{
+  "prompt": "A hilarious, heartwarming hand-drawn cartoon storybook illustration of a young couple having a chaotic breakfast morning in their cozy kitchen. A cute blonde woman with messy hair and oversized round glasses is happily mixing pancake batter in a large bowl. Beside her, a funny-looking bearded man wearing a red apron is flipping a pancake in a frying pan, looking completely shocked as the pancake flies high into the air. Their mischievous fluffy dog is secretly trying to steal food from the kitchen counter, with an innocent but suspicious expression. Flour scattered everywhere, spilled milk, broken eggshells, strawberries, blueberries and a stack of pancakes on the table. The entire kitchen looks hilariously messy. Exaggerated facial expressions, expressive cartoon characters, dynamic storytelling, beautiful hand-drawn pencil outlines, soft watercolor and gouache textures, warm sunlight through the kitchen window, teal kitchen cabinets, cozy atmosphere, detailed background, cinematic storybook composition, premium animated movie illustration, charming imperfect sketch details. Wide 4:3 composition."
+}
+```
+
+<a id="characters-stickers-38"></a>
+### 97. 黄金色の湖畔で撮る 35mm フィルム 4 面キャラシート
+
+作成者 [@abxxai](https://x.com/abxxai) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-38#characters-stickers-38)** · [元の投稿](https://x.com/abxxai/status/2098061897702805800)
+
+逆光が差す公園の湖畔を背景に、グレーのカーディガンとカーゴパンツ姿の女性を 4 角度とも同じ 35mm フィルム質感で揃えた設定シートです。
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-38#characters-stickers-38"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/characters-stickers-38.webp" width="480" alt="黄金色の湖畔で撮る 35mm フィルム 4 面キャラシート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Multi-panel film character reference sheet of the same real woman across four panels: front-facing, three-quarter turn, full profile, and a rear view over the shoulder, matching the exact reference photo. Long straight golden-brown hair with warm honey balayage, oval face, warm brown eyes, faint natural freckling across the nose and cheeks, softly tanned olive-warm skin, full lips. She wears a heather-grey lace-trimmed tank top under a loosely draped grey knit cardigan slipping off one shoulder, low-slung olive cargo trousers with a black leather belt and chain detail, a black leather slouchy shoulder bag strap over one shoulder.
+
+Every panel keeps the identical lighting setup as the reference: low golden-hour sun positioned behind her, burning through overhanging tree leaves and rim-lighting the edge of her hair with a warm halo, her face falling into soft warm shade with a gentle glow on the cheekbones, a tree-lined gravel park path and a glittering sun-struck lake with a small sailboat and distant hazy hills softly blurred behind her in every panel. Same warm golden color temperature, same sun flare quality breaking through the canopy, same soft background blur, same skin tone and light direction held constant across all four panels.
+
+Shot on 35mm film, fine warm grain visible in both light and shadow, visible skin pores and natural texture, faint natural sheen where the sun catches, no smoothing, no retouching, no beauty filter, no studio backdrop, no neutral lighting. Natural film-still photograph quality, candid unposed stance in every panel.
+```
+
+<a id="characters-stickers-39"></a>
+### 98. 温かな子ども部屋で遊ぶ女の子のアニメシーン
+
+作成者 [@KrishnaBio1](https://x.com/KrishnaBio1) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-39#characters-stickers-39)** · [元の投稿](https://x.com/KrishnaBio1/status/2097980339490574356)
+
+2 枚の参照画像を統合し、ウサギ柄ニットの幼い女の子が星型ライト付きティピーのある寝室で木製おもちゃと遊ぶ心温まる場面を描きます。
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-39#characters-stickers-39"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/characters-stickers-39.webp" width="320" alt="温かな子ども部屋で遊ぶ女の子のアニメシーン – GPT Image 2.5"></a>
+
+> 📎 この事例では参照用の画像を自分でアップロードする必要があります。
+
+**プロンプト:**
+
+```text
+Turn the two reference images into one adorable, heartwarming animated scene of a little girl playing peacefully in her cozy dream bedroom.
+
+CHARACTER
+A cute toddler girl with soft fair skin, round adorable features, rosy cheeks, large expressive eyes, and long dark brown hair styled in a messy high bun with loose wispy strands around her face. Add a delicate pastel flower hair clip with a small ribbon. She wears a cozy cream-colored knitted sweater featuring a cute bunny illustration with a pink bow, soft pink floral-patterned pants, and warm white socks. Preserve the same cute hairstyle, outfit details, proportions, and gentle innocent appearance throughout all frames.
+
+SCENE
+Combine both reference images into one beautiful cozy children's bedroom. Place the girl sitting cross-legged on a thick fluffy cream rug while playing with colorful wooden stacking rings and small wooden toys.
+
+Surround her with pastel pink, cream, sage-green and natural wooden toys, tiny bunny figures, wooden blocks, toy cars, soft teddy bears and children's storybooks.
+
+In the background, include a large bright window with soft morning sunlight, green hanging plants, potted flowers, a warm decorative lantern, framed children's pictures, a cute “Little Girl Big Dreams” style wall decoration, and a small cream-colored teepee decorated with glowing star-shaped fairy lights and soft cushions.
+
+Add warm knitted blankets, pastel pillows and plush toys to create a magical, safe and cozy nursery atmosphere.
+
+ANIMATION
+Create 16 consecutive frames of a seamless gentle loop. The little girl slowly moves her hand while placing and adjusting a wooden stacking ring, then gently looks down at her toy with a tiny smile. Her loose hair strands move subtly. Fairy lights
+```
+
+<a id="characters-stickers-40"></a>
+### 99. 番号付き 4×4・16 ポーズのちびキャラシート
+
+作成者 [@zibxx](https://x.com/zibxx) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-40#characters-stickers-40)** · [元の投稿](https://x.com/zibxx/status/2098026042946400703)
+
+白背景の 4×4 グリッドに待機・走行・攻撃・睡眠など同じちびキャラの 16 ポーズを 1〜16 の番号付きで一貫して描きます。
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-40#characters-stickers-40"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/characters-stickers-40.webp" width="480" alt="番号付き 4×4・16 ポーズのちびキャラシート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a chibi character sprite sheet with 16 poses in a 4x4 grid. Character: [describe tu personaje]. Poses: idle, walking, running, jumping, waving, dancing, attacking, defending, happy, sad, angry, surprised, sitting, sleeping, pointing, spinning. White background. Consistent style across all 16 poses. Number each pose 1-16."
+
+GPT Image 2.5 genera UNA SOLA imagen con 16 poses del MISMO personaje. Consistencia perfecta.
+```
+
+<a id="characters-stickers-41"></a>
+### 100. 本を前に額を押さえるコミカルな反応イラスト
+
+作成者 [@letsgen_daily](https://x.com/letsgen_daily) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-41#characters-stickers-41)** · [元の投稿](https://x.com/letsgen_daily/status/2128535394153328917)
+
+本をきっかけに思わず額に手を当ててしまう、表情豊かなキャラクターのリアクション瞬間を切り取った一枚です。
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-41#characters-stickers-41"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/characters-stickers-41.webp" width="320" alt="本を前に額を押さえるコミカルな反応イラスト – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+The book got a full forehead-in-hand moment 📖
+
+Made with GPT Image 2.5.
+
+🎨 by 𝕹𝖔𝖙𝖞 (character-noty) on LetsGen
+🔗 
+
+👉
+```
+
+<a id="characters-stickers-42"></a>
+### 101. 128px 透過背景の 4×4 格闘ドット絵スプライトシート
+
+作成者 [@Studio_Tora_lab](https://x.com/Studio_Tora_lab) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-42#characters-stickers-42)** · [元の投稿](https://x.com/Studio_Tora_lab/status/2097825288868499882)
+
+構え 4・パンチ 4・キック 4・被弾 4 の計 16 コマを 4×4 に並べた、128px 簡易ドット絵・透過背景の戦闘スプライトシートです。
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-42#characters-stickers-42"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/characters-stickers-42.webp" width="480" alt="128px 透過背景の 4×4 格闘ドット絵スプライトシート – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a sprite sheet of this character's battle motion. 128px simplified pixel art, 4x4=16 frames, transparent background. Stance 4 / Punch 4 / Kick 4 / Hit 4
+```
+
+<a id="characters-stickers-43"></a>
+### 102. 技を入れ替えられる参照キャラの 128px 4×4 戦闘ドット絵
+
+作成者 [@Re7_AI](https://x.com/Re7_AI) · 5:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-43#characters-stickers-43)** · [元の投稿](https://x.com/Re7_AI/status/2097595063153090824)
+
+参照キャラを透過背景の 128px・4×4 戦闘スプライトシート化し、剣撃・チャージ・回避など好みのアクションに差し替えられるプロンプトです。
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-43#characters-stickers-43"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/characters-stickers-43.webp" width="480" alt="技を入れ替えられる参照キャラの 128px 4×4 戦闘ドット絵 – GPT Image 2.5"></a>
+
+> 📎 この事例では参照用の画像を自分でアップロードする必要があります。
+
+**プロンプト:**
+
+```text
+为这个角色制作一个128px的简化像素艺术战斗动作的精灵图集。请做到透明。以4x4的格式排列
+(战斗动作可按需替换，比如：挥剑、蓄力、闪避)
 ```
 
 [← README に戻る](../README_ja.md)

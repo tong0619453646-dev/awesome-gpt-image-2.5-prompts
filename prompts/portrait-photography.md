@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](../README.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 📷 Portrait photography · Awesome GPT Image 2.5 Prompts
 
-[← Back to the README](../README.md) · 37 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 59 cases on this page. The prompts are not translated.
 
 > People and candid scenes written like a photographer's brief: lens, light, skin texture and mood.
 
@@ -58,6 +58,28 @@
 - [Candid night street portrait in Japan with smartphone look](#portrait-photography-35)
 - [Black-and-white fountain pen portrait sketch on ivory paper](#portrait-photography-36)
 - [Autumn countryside portrait beside a wooden pasture fence](#portrait-photography-37)
+- [Clay stop-motion Charmander hatching sequence](#portrait-photography-38)
+- [Two-image medium and palette style transfer](#portrait-photography-39)
+- [1985 analog snapshot with retro date stamp](#portrait-photography-40)
+- [Four-angle studio turnaround in terracotta linen](#portrait-photography-41)
+- [Low-angle soft-light CCD portrait in silk qipao](#portrait-photography-42)
+- [Pastel 3D souvenir diorama of a city landmark](#portrait-photography-43)
+- [85mm portrait on a custom café-racer motorcycle](#portrait-photography-44)
+- [9:16 feline-featured East Asian beauty close-up](#portrait-photography-45)
+- [4-row 256px pixel-art action sprite sheet](#portrait-photography-46)
+- [Snowboarder summit arrival scenic shot](#portrait-photography-47)
+- [0.5x ultra-wide iPhone parking-lot Tesla shot](#portrait-photography-48)
+- [1960s mechanical cutaway blueprint of espresso maker](#portrait-photography-49)
+- [Bold sketch-to-original-art reimagination prompt](#portrait-photography-50)
+- [Macro lotus-leaf island with tiny Hanfu figures](#portrait-photography-51)
+- [128px 4x4 transparent pixel combat sprite sheet](#portrait-photography-52)
+- [Weathered face beside a rooftop radio before dawn](#portrait-photography-53)
+- [Dating app promotional advertisement concept](#portrait-photography-54)
+- [Healing storybook 'Cloud Post Office' with animals](#portrait-photography-55)
+- [Hyper-photorealistic rendering of pure surrealism](#portrait-photography-56)
+- [Manga panel: chattering girl and boy pretending not to hear](#portrait-photography-57)
+- [1990s cel-shaded anime duel amid cherry blossoms](#portrait-photography-58)
+- [Manga gag: fierce girl biting boy's speech bubble](#portrait-photography-59)
 
 <a id="portrait-photography-01"></a>
 ### 1. Weathered sailor mending a net on a fishing boat
@@ -637,6 +659,386 @@ Behind her is a wide autumn meadow with several black cows grazing naturally in 
 Aim for the look of an authentic professional outdoor photograph rather than an AI-generated image. Show realistic skin pores, fine facial details, individual strands of hair, natural imperfections, detailed fabric fibers, aged wood grain, grass texture, and believable environmental details. Use physically accurate lighting, shadows, reflections, perspective, and depth of field with natural optical characteristics.
 
 Muted seasonal colors, subtle contrast, realistic exposure, authentic photographic depth, and a slightly editorial countryside aesthetic. Absolutely no artificial skin smoothing, waxy or plastic appearance, excessive sharpening, CGI look, 3D rendering, painterly effects, or blurry/mushy details.
+```
+
+<a id="portrait-photography-38"></a>
+### 38. Clay stop-motion Charmander hatching sequence
+
+by [@cheerselflin](https://x.com/cheerselflin) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-38#portrait-photography-38)** · [Original post](https://x.com/cheerselflin/status/2097903279506125119)
+
+Plans a 36-frame claymation stop-motion sequence showing Charmander cracking out of its egg and breathing fire for a 3-second GIF loop.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-38#portrait-photography-38"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-38.webp" width="480" alt="Clay stop-motion Charmander hatching sequence – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+我要做stop motion animation
+粘土风格
+小火龙从蛋里面孵化成功，破壳而出，然后喷火。 规划好，输出36张图，然后合并在一起输出3s gif。
+```
+
+<a id="portrait-photography-39"></a>
+### 39. Two-image medium and palette style transfer
+
+by [@thefinnmckenty](https://x.com/thefinnmckenty) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-39#portrait-photography-39)** · [Original post](https://x.com/thefinnmckenty/status/2097681378657911195)
+
+Recreates the content of the first image using the exact artistic medium, color palette, mood, and texture of the second reference image.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-39#portrait-photography-39"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-39.webp" width="320" alt="Two-image medium and palette style transfer – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create an image of the content as shown in [image 1] but with the same medium, color palette, mood, rendering technique, saturation level, textures, and overall style of [image 2]. Objective: Style transfer from [image 1] to [image 2]
+```
+
+<a id="portrait-photography-40"></a>
+### 40. 1985 analog snapshot with retro date stamp
+
+by [@miratechtool](https://x.com/miratechtool) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-40#portrait-photography-40)** · [Original post](https://x.com/miratechtool/status/2097712223044907454)
+
+Reimagines the uploaded person in authentic 1985 hair and wardrobe with direct on-camera flash, faded film tones, and a red-orange corner date stamp.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-40#portrait-photography-40"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-40.webp" width="320" alt="1985 analog snapshot with retro date stamp – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Using my uploaded photo, show me what I would have looked like around 1985. Preserve my identity, facial features, skin tone, age, and recognizable appearance.  Reimagine my hair, clothing, accessories, and surroundings with bold, unmistakably mid-1980s styling—expressive silhouettes, statement accessories, layered details, distinctive colors, and textures. Make it feel like a genuine 1985 photograph with analog grain, faded color, direct flash, and subtle softness. Add a period-accurate 1980s red-orange date stamp in the lower corner. No modern objects or text.
+```
+
+<a id="portrait-photography-41"></a>
+### 41. Four-angle studio turnaround in terracotta linen
+
+by [@abxxai](https://x.com/abxxai) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-41#portrait-photography-41)** · [Original post](https://x.com/abxxai/status/2097698712978087966)
+
+Four-panel studio reference sheet showing front, three-quarter, profile, and rear views of a woman in a rust-terracotta linen wrap set with natural skin texture.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-41#portrait-photography-41"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-41.webp" width="320" alt="Four-angle studio turnaround in terracotta linen – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Multi-panel studio photographs of the same real woman across four panels: front-facing, three-quarter turn, full profile, and a rear view, all on a seamless neutral studio backdrop with soft even lighting. She has long straight golden-brown hair with warm honey-blonde balayage, loosely swept back with soft face-framing pieces, an oval face, warm brown eyes, softly tanned olive-warm skin, full lips, small stud earrings. She wears a rust-terracotta linen strapless wrap top tied at the back, matching wide-leg rust-terracotta linen trousers, and a woven raffia belt cinched at the waist. Same lighting, same skin texture, same wardrobe in every panel. Natural film-still photograph quality, visible skin pores and texture, no retouching, no beauty filter.
+```
+
+<a id="portrait-photography-42"></a>
+### 42. Low-angle soft-light CCD portrait in silk qipao
+
+by [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-42#portrait-photography-42)** · [Original post](https://x.com/BubbleBrain/status/2097643392016777244)
+
+9:16 low-angle CCD portrait using a black mist filter for subtle facial bloom, capturing a Taiwanese woman in a silk qipao holding red Chinese leather heels.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-42#portrait-photography-42"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-42.webp" width="320" alt="Low-angle soft-light CCD portrait in silk qipao – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+https://youvibe.run/s/xneas4DKrlPa 
+
+You can also get it ⤵️  
+
+Black mist filter, overlay mask, soft-light CCD portrait photography, subtle highlight bloom on the face, Taiwanese woman, medium-short hair, soft Wu-dialect speaking manner, precise photorealistic recreation, faint freckles on the face, wearing a distinctive silk qipao, delicate peach-pink lips, light blush, holding a pair of red Chinese-style leather high heels with both hands, barefoot with one leg crossed over the other, 9:16, low-angle shot from below to emphasize long legs.
+```
+
+<a id="portrait-photography-43"></a>
+### 43. Pastel 3D souvenir diorama of a city landmark
+
+by [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-43#portrait-photography-43)** · [Original post](https://x.com/Naiknelofar788/status/2097580884098764800)
+
+Cute handcrafted 3D miniature diorama of a famous structure with soft pastel tones, gentle daylight, and a minimal travel-souvenir caption.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-43#portrait-photography-43"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-43.webp" width="320" alt="Pastel 3D souvenir diorama of a city landmark – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a premium cute miniature 3D diorama of [STRUCTURE NAME], [CITY, COUNTRY]. Keep the landmark recognizable, elegant, and charming, with clean composition, soft pastel tones, subtle handcrafted details, gentle natural lighting, and a refined travel-souvenir aesthetic.
+
+Include minimal, tasteful text:
+[STRUCTURE NAME]
+[CITY, COUNTRY]
+Famous for: [SHORT DESCRIPTION]
+```
+
+<a id="portrait-photography-44"></a>
+### 44. 85mm portrait on a custom café-racer motorcycle
+
+by [@Xaroon_x](https://x.com/Xaroon_x) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-44#portrait-photography-44)** · [Original post](https://x.com/Xaroon_x/status/2098052790421713400)
+
+Shallow-depth-of-field DSLR portrait of a bearded man in sunglasses and white tee seated on a dark café-racer bike in warm urban daylight.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-44#portrait-photography-44"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-44.webp" width="320" alt="85mm portrait on a custom café-racer motorcycle – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+A hyper-realistic cinematic portrait of a stylish young bearded man wearing dark sunglasses, a fitted white T-shirt, ripped dark jeans, rugged boots, and subtle accessories, sitting confidently on a dark custom café-racer motorcycle. He leans slightly forward with his hands naturally positioned together, looking thoughtfully to the side. Outdoor urban setting with soft blurred greenery and concrete structures in the background, warm natural daylight, realistic shadows and reflections, shallow depth of field, DSLR photography, 85mm lens, f/1.8, ultra-detailed realistic skin texture, natural pores and facial hair, authentic clothing folds, cinematic color grading, sharp focus on the subject, realistic motorcycle details, premium lifestyle photography, photorealistic, no AI artifacts.
+```
+
+<a id="portrait-photography-45"></a>
+### 45. 9:16 feline-featured East Asian beauty close-up
+
+by [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-45#portrait-photography-45)** · [Original post](https://x.com/BubbleBrain/status/2097880651714441590)
+
+Softly lit 9:16 close-up beauty portrait featuring subtle cat-like facial proportions, innocent lifted eyeliner, pastel pink blush, and luminous skin.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-45#portrait-photography-45"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-45.webp" width="320" alt="9:16 feline-featured East Asian beauty close-up – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+9:16 vertical, photorealistic beauty portrait, close-up composition, soft natural lighting, high-detail skin texture, subtle glow, shallow depth of field, clean softly blurred background, intimate and delicate mood.
+
+A clearly adult young East Asian woman with a distinctive cat-like face: a small soft-oval face, slightly rounded cheekbones, a tapered but not overly sharp jawline, elongated cat-shaped eyes with subtly lifted outer corners, narrow natural double eyelids, a faint hint of lower sclera, deep dark-brown irises, slightly arched delicate brows, a slim straight nose with a softly rounded tip, a defined cupid’s bow, a fuller lower lip, and naturally upturned mouth corners. Subtle facial asymmetry, a tiny beauty mark beneath one eye, distinctive rather than conventionally perfect.
+
+Her expression feels soft, innocent, and slightly shy, while still retaining a faint teasing quality. She looks directly at the camera with relaxed half-lidded eyes, creating a contrast between an innocent mood and a naturally feline gaze.
+
+Makeup: innocent cat-eye makeup, soft pastel pink blush placed high on the cheeks and lightly under the eyes, very subtle rosy-beige eyeshadow, a thin elongated eyeliner with a gentle lifted outer wing, soft lower lash definition, a delicate aegyo-sal effect, bright inner-corner highlight, fine separated lashes, naturally soft brows, clear luminous skin, and soft pink glossy lips with a fresh youthful finish. The makeup should feel sweet, airy, clean, and slightly doll-like, while preserving the natural cat-like eye shape.
+
+Long dark hair with a soft natural texture, slightly tousled and gently framing the face. The overall aesthetic is soft, innocent, pretty, and feminine, with a subtle contrast between sweetness and feline sharpness.
+```
+
+<a id="portrait-photography-46"></a>
+### 46. 4-row 256px pixel-art action sprite sheet
+
+by [@npaka123](https://x.com/npaka123) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-46#portrait-photography-46)** · [Original post](https://x.com/npaka123/status/2097574111518375970)
+
+Crisp 256x256 pixel-art sprite sheet organizing run, jump, spin attack, and fall animations across four aligned rows with zero anti-aliasing.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-46#portrait-photography-46"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-46.webp" width="480" alt="4-row 256px pixel-art action sprite sheet – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+添付キャラクターの顔・髪型・衣装・配色・体格を統一し、ゲームで映える4種類のドット絵モーションを、各最大4フレームで1枚のスプライトシート画像に生成して。1フレームのサイズは256x256px。
+・走る：体を前傾させ、手足を大きく交互に動かす。
+・ジャンプ：しゃがむ → 跳び上がる → 空中で手足を広げる → 着地。
+・回転攻撃：正面 → 横向き → 後ろ向き → 反対の横向きと、全身を一回転。
+・倒れる：よろめく → 横に傾く → 寝転ぶ → 目を閉じて動かなくなる。
+1行に1動作を横一列で配置し、全セルの大きさ、足元、中心、縮尺を揃える。背景は完全な単色とし、影、文字、枠、番号、UI、ぼかし、半透明、グラデーション、アンチエイリアスは使用しない。ループ動作は最初と最後が自然につながるようにする。
+```
+
+<a id="portrait-photography-47"></a>
+### 47. Snowboarder summit arrival scenic shot
+
+by [@letsgen_daily](https://x.com/letsgen_daily) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-47#portrait-photography-47)** · [Original post](https://x.com/letsgen_daily/status/2128535334409675247)
+
+Dynamic mountain-top snowboarding moment highlighting the dramatic ridge climb and snowy vista before the descent.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-47#portrait-photography-47"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-47.webp" width="320" alt="Snowboarder summit arrival scenic shot – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+The easy part was getting up here 🏂
+
+Made with GPT Image 2.5.
+
+🎨 by SpaceAce (spaceace) on LetsGen
+🔗 
+
+👉
+```
+
+<a id="portrait-photography-48"></a>
+### 48. 0.5x ultra-wide iPhone parking-lot Tesla shot
+
+by [@blueemi99](https://x.com/blueemi99) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-48#portrait-photography-48)** · [Original post](https://x.com/blueemi99/status/2097628444926357859)
+
+Unstaged realistic smartphone photo taken with a 0.5x ultra-wide lens capturing a Tesla Model Y parked in an everyday lot.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-48#portrait-photography-48"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-48.webp" width="480" alt="0.5x ultra-wide iPhone parking-lot Tesla shot – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+realistic iphone photo of a tesla model y from parking lot, done with 0.5x camera
+```
+
+<a id="portrait-photography-49"></a>
+### 49. 1960s mechanical cutaway blueprint of espresso maker
+
+by [@3three_AI](https://x.com/3three_AI) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-49#portrait-photography-49)** · [Original post](https://x.com/3three_AI/status/2097575614341628370)
+
+Cream-paper 1960s technical drafting diagram of an espresso machine featuring crisp black lines, 14 numbered cutaway callouts, a part list, and cm scale.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-49#portrait-photography-49"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-49.webp" width="480" alt="1960s mechanical cutaway blueprint of espresso maker – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+一款国产的浓缩咖啡机，采用 1960 年代的机械制图风格设计，线条精细，黑色线条描绘清晰，背景为奶油色纸张。有 14 条编号的剖面线，右侧列出了所有 14 个部件的名称，还有一个以厘米为单位的比例尺条，标题块上写着“图 3：C2 模型剖面图
+```
+
+<a id="portrait-photography-50"></a>
+### 50. Bold sketch-to-original-art reimagination prompt
+
+by [@DeepBlueX0](https://x.com/DeepBlueX0) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-50#portrait-photography-50)** · [Original post](https://x.com/DeepBlueX0/status/2097507374634520577)
+
+Reinterprets an attached sketch's subject, emotion, and gesture into a rich original artwork through new materials, lighting, and form without tracing lines.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-50#portrait-photography-50"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-50.webp" width="320" alt="Bold sketch-to-original-art reimagination prompt – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create an original artwork inspired by the attached sketch. Preserve its subject, emotion, and gesture—not its exact strokes or shapes. Boldly reimagine its forms, proportions, colors, materials, and details. Never trace or retain the original lines; integrate their ideas naturally through texture, lighting, and color. For simple sketches, invent a richer interpretation. Ask me about preferred artistic style with a few options.
+```
+
+<a id="portrait-photography-51"></a>
+### 51. Macro lotus-leaf island with tiny Hanfu figures
+
+by [@JohnnyWang8802](https://x.com/JohnnyWang8802) · 21:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-51#portrait-photography-51)** · [Original post](https://x.com/JohnnyWang8802/status/2097778188038643835)
+
+Water-level 2.39:1 Kodak Vision3 macro shot of a 40cm lotus leaf carrying three 2cm Hanfu figures beside giant lens-like mercury water droplets.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-51#portrait-photography-51"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-51.webp" width="480" alt="Macro lotus-leaf island with tiny Hanfu figures – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Water-level macro cinematography among lotus leaves in a small pond, with the camera almost touching the water. A lotus leaf approximately forty centimeters wide becomes an island.
+
+Three figures, each about two centimeters tall and dressed in plain Hanfu, inhabit the leaf: one crouches at the edge washing a piece of cloth in the pond; one holds a fallen flower petal as an umbrella; and one sits cross-legged beside a small bundle.
+
+Droplets on the waxy surface form perfect mercury-like hemispheres, several larger than the figures’ heads. Each behaves like a lens, casting a bright, focused point of light onto the leaf. The wet edge curls upward and becomes slightly translucent where it is thin.
+
+The only illumination is soft, directionless skylight filtered through a continuous layer of thin cloud. No hard shadows—only subtle contact shadows beneath objects. The backlit side of the leaf falls into deep cyan-green shadow with no fill light. More lotus leaves fade into soft green light in the background, with a defocused pink lotus flower.
+
+Anamorphic 2.39:1, anamorphic lens with macro adapter, f/4. The distant lotus produces vertically oval bokeh with subtle horizontal anamorphic stretch. Deep focus and focus stacking across the foreground leaf; only the background is soft.
+
+Kodak Vision3 250D daylight film stock, with warm, clean highlights and cyan-green shadows. Black Pro-Mist 1/4, producing delicate diffusion around droplet highlights. Overall exposure reduced by two-thirds of a stop, with fine film grain.
+
+No digital sharpening, no HDR, no orange-and-teal grading, no lens-flare effects, no artificial glow, and no CGI plastic texture.
+```
+
+<a id="portrait-photography-52"></a>
+### 52. 128px 4x4 transparent pixel combat sprite sheet
+
+by [@biancab11f](https://x.com/biancab11f) · 5:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-52#portrait-photography-52)** · [Original post](https://x.com/biancab11f/status/2097715366965231685)
+
+Portuguese-language prompt generating a 128px simplified 4x4 pixel-art combat sprite sheet on a transparent background (stance, punch, kick, damage).
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-52#portrait-photography-52"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-52.webp" width="480" alt="128px 4x4 transparent pixel combat sprite sheet – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Crie um sprite sheet de animação de combate para este personagem. Pixel art simplificado de 128px, 4x4=16 frames, fundo transparente. Postura 4／Soco 4／Chute 4／Dano 4
+```
+
+<a id="portrait-photography-53"></a>
+### 53. Weathered face beside a rooftop radio before dawn
+
+by [@morphedai](https://x.com/morphedai) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-53#portrait-photography-53)** · [Original post](https://x.com/morphedai/status/2097867664861384778)
+
+Raw, unpolished character portrait capturing a face etched with life experience illuminated by a rooftop radio just before sunrise.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-53#portrait-photography-53"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-53.webp" width="480" alt="Weathered face beside a rooftop radio before dawn – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+A face with a lifetime in it. No polished skin, no studio backdrop. Just a rooftop radio before sunrise.
+
+1. GPT Image 2
+2. GPT Image 2.5 Flare
+3. GPT Image 2.5 Sunburst
+```
+
+<a id="portrait-photography-54"></a>
+### 54. Dating app promotional advertisement concept
+
+by [@Egline_Samoei](https://x.com/Egline_Samoei) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-54#portrait-photography-54)** · [Original post](https://x.com/Egline_Samoei/status/2097720789009109025)
+
+Commercial app advertisement prompt designed for TilingiTinder, a social platform connecting users with romantic matches.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-54#portrait-photography-54"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-54.webp" width="480" alt="Dating app promotional advertisement concept – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create an advertisement for TilingiTinder an app, that connects people with lovers. Tagline is
+```
+
+<a id="portrait-photography-55"></a>
+### 55. Healing storybook 'Cloud Post Office' with animals
+
+by [@DeepBlueX0](https://x.com/DeepBlueX0) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-55#portrait-photography-55)** · [Original post](https://x.com/DeepBlueX0/status/2098058051140067606)
+
+Pastel picture-book illustration of a giant fluffy cloud post office where tiny uniformed animals sort 'Good Night', 'Good Luck', and 'Hug' letters in sunbeams.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-55#portrait-photography-55"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-55.webp" width="320" alt="Healing storybook 'Cloud Post Office' with animals – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+【云朵邮局】
+    巨大的柔软云朵变成邮局，小动物穿着迷你制服认真分拣“晚安”“好运”“抱抱”信件。粉蓝、奶油白、淡黄色，柔软云雾，阳光穿透云层。整体像一本治愈系绘本。
+```
+
+<a id="portrait-photography-56"></a>
+### 56. Hyper-photorealistic rendering of pure surrealism
+
+by [@icreatelife](https://x.com/icreatelife) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-56#portrait-photography-56)** · [Original post](https://x.com/icreatelife/status/2097860435366048106)
+
+Open-ended benchmark prompt challenging the model to render the most surreal imaginable concept with absolute photographic realism.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-56#portrait-photography-56"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-56.webp" width="320" alt="Hyper-photorealistic rendering of pure surrealism – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+create the most realistic possible image of the most surreal thing you can imagine
+```
+
+<a id="portrait-photography-57"></a>
+### 57. Manga panel: chattering girl and boy pretending not to hear
+
+by [@kabumira862571](https://x.com/kabumira862571) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-57#portrait-photography-57)** · [Original post](https://x.com/kabumira862571/status/2098251497385721990)
+
+4:5 vertical manga scene where a girl chatters excitedly while the boy overlays her speech bubble with a rectangular inner-thought box pretending not to listen.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-57#portrait-photography-57"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-57.webp" width="320" alt="Manga panel: chattering girl and boy pretending not to hear – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+ねぇねぇ、聞いてよ！”という女の子と、その吹き出しに男の子は心の中で“聞こえないフリしとこう”という四角い吹き出しをかぶせる。
+アスペクト比は縦長（4:5）で描画
+```
+
+<a id="portrait-photography-58"></a>
+### 58. 1990s cel-shaded anime duel amid cherry blossoms
+
+by [@3three_AI](https://x.com/3three_AI) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-58#portrait-photography-58)** · [Original post](https://x.com/3three_AI/status/2097575618166788158)
+
+Late-1990s hand-drawn cel-animation still over watercolor backgrounds showing a katana-wielding woman facing a swordsman as sakura petals drift left.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-58#portrait-photography-58"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-58.webp" width="480" alt="1990s cel-shaded anime duel amid cherry blossoms – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+来自一部手绘日本动画电影的片段，拍摄于 1990 年代末，采用实色风格绘制，背景为水彩颜料绘制。画面中，一名女子手持绘制的武士刀，与一名持剑的男子对峙；樱花从右向左飘落
+```
+
+<a id="portrait-photography-59"></a>
+### 59. Manga gag: fierce girl biting boy's speech bubble
+
+by [@kabumira862571](https://x.com/kabumira862571) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-59#portrait-photography-59)** · [Original post](https://x.com/kabumira862571/status/2098248262713286905)
+
+4:5 vertical manga panel where a calm boy asks 'We won't fight, right?' while an aggressive-looking girl literally chomps onto his speech bubble.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-59#portrait-photography-59"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-59.webp" width="320" alt="Manga gag: fierce girl biting boy's speech bubble – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+ケンカなんかしないよ？”という男の子と、その吹き出しに噛みつく凶暴そうな女の子。
+アスペクト比は縦長（4:5）で描画
 ```
 
 [← Back to the README](../README.md)

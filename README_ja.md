@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="assets/banner.jpg" alt="Awesome GPT Image 2.5 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](README_ja.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ja/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/ja/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -20,7 +20,7 @@
 <a id="introduction"></a>
 ## 🌟 はじめに
 
-**GPT Image 2.5 のプロンプト集。そのままコピーできる作例234件を生成画像付きで掲載。ポートレートやポスターから UI モックアップ、スプライトシート、画像編集まで揃えています。**
+**GPT Image 2.5 のプロンプト集。そのままコピーできる作例324件を生成画像付きで掲載。ポートレートやポスターから UI モックアップ、スプライトシート、画像編集まで揃えています。**
 
 実際に良い画像が生成できた GPT Image 2.5 のプロンプトです。コピーするか、プレイグラウンドに送って細部を変えて使えます。
 
@@ -87,14 +87,14 @@ done
 ## 📑 目次
 
 - [⭐ おすすめ](#featured) (6)
-- [📷 ポートレート写真](prompts/portrait-photography_ja.md) (37) — レンズ、光、肌の質感、雰囲気まで、写真家への指示書のように書いた人物やスナップです。
-- [🧩 キャラクター・ステッカー](prompts/characters-stickers_ja.md) (36) — キャラクター設定画、ちびキャラ、絵文字パック、ドット絵のスプライトシートを決まったグリッドに並べたものです。
-- [🏞️ 風景・イラスト](prompts/scenes-illustration_ja.md) (43) — 画材や時代を指定した街並み、ミニチュア、絵画、シュールな場面です。
-- [🪧 ポスター・ブランディング](prompts/poster-branding_ja.md) (33) — 文言を正確に出す必要があるポスター、表紙、ロゴ、カードです。
-- [📣 商品・広告](prompts/product-ads_ja.md) (23) — 商品写真、パッケージ、看板、広告コンセプト。絵文字を立体物にしたものも含みます。
-- [🖥️ UI・Web デザイン](prompts/ui-web_ja.md) (24) — アプリ画面、ランディングページのセクション、デスクトップ画面をコンポーネント単位で描写します。
-- [📊 インフォグラフィック](prompts/infographics_ja.md) (16) — ラベルとレイアウトまで書き込んだ図解、教材、レシピ、スライドです。
-- [✏️ 画像編集](prompts/image-editing_ja.md) (22) — アップロードした写真の1か所だけを変え、ほかはそのまま残すプロンプトです。
+- [📷 ポートレート写真](prompts/portrait-photography_ja.md) (59) — レンズ、光、肌の質感、雰囲気まで、写真家への指示書のように書いた人物やスナップです。
+- [🧩 キャラクター・ステッカー](prompts/characters-stickers_ja.md) (43) — キャラクター設定画、ちびキャラ、絵文字パック、ドット絵のスプライトシートを決まったグリッドに並べたものです。
+- [🏞️ 風景・イラスト](prompts/scenes-illustration_ja.md) (49) — 画材や時代を指定した街並み、ミニチュア、絵画、シュールな場面です。
+- [🪧 ポスター・ブランディング](prompts/poster-branding_ja.md) (69) — 文言を正確に出す必要があるポスター、表紙、ロゴ、カードです。
+- [📣 商品・広告](prompts/product-ads_ja.md) (29) — 商品写真、パッケージ、看板、広告コンセプト。絵文字を立体物にしたものも含みます。
+- [🖥️ UI・Web デザイン](prompts/ui-web_ja.md) (29) — アプリ画面、ランディングページのセクション、デスクトップ画面をコンポーネント単位で描写します。
+- [📊 インフォグラフィック](prompts/infographics_ja.md) (19) — ラベルとレイアウトまで書き込んだ図解、教材、レシピ、スライドです。
+- [✏️ 画像編集](prompts/image-editing_ja.md) (27) — アップロードした写真の1か所だけを変え、ほかはそのまま残すプロンプトです。
 - [❓ よくある質問](#faq)
 - [🔗 関連リンク](#related)
 
@@ -102,7 +102,7 @@ done
 ## ⭐ おすすめ
 
 <a id="poster-branding-05"></a>
-### 121. 昭和の日本の旅行ポスター
+### 156. 昭和の日本の旅行ポスター
 
 作成者 [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2097542746273726753) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-05#poster-branding-05)** · [元の投稿](https://x.com/Goodmanprotocol/status/2097542746273726753)
 
@@ -161,7 +161,7 @@ IMPORTANT: Make [LOCATION] immediately recognizable. Prioritize iconic local lan
 ```
 
 <a id="scenes-illustration-13"></a>
-### 86. LEGO ブロックで作る上海・外灘
+### 115. LEGO ブロックで作る上海・外灘
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-13#scenes-illustration-13)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md)
 
@@ -174,7 +174,7 @@ IMPORTANT: Make [LOCATION] immediately recognizable. Prioritize iconic local lan
 ```
 
 <a id="characters-stickers-03"></a>
-### 40. 透過背景の 3D 絵文字ステッカー9個
+### 62. 透過背景の 3D 絵文字ステッカー9個
 
 作成者 [@BAXSCTO](https://x.com/BAXSCTO/status/2097554076494102704) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-03#characters-stickers-03)** · [元の投稿](https://x.com/BAXSCTO/status/2097554076494102704)
 
@@ -208,7 +208,7 @@ The image should feel honest and unposed, with real skin texture, worn materials
 ```
 
 <a id="poster-branding-08"></a>
-### 124. ミッドセンチュリー風 3 x 3 ポスターグリッド
+### 159. ミッドセンチュリー風 3 x 3 ポスターグリッド
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/06-mid-century-modern-posters.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-08#poster-branding-08)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/06-mid-century-modern-posters.md)
 
@@ -223,7 +223,7 @@ Flat printed poster aesthetic, equal gutters, no mockup frames.
 ```
 
 <a id="scenes-illustration-04"></a>
-### 77. 印象派風ガッシュの街並み
+### 106. 印象派風ガッシュの街並み
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-04#scenes-illustration-04)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md)
 
@@ -239,14 +239,14 @@ Joyful saturated palette, loose confident brushwork, visible thick paint texture
 Mid-century California plein-air painting feeling. 3:4. No text. No photographic rendering.
 ```
 
-- **[📷 「ポートレート写真」の全 37 件を見る](prompts/portrait-photography_ja.md)**
-- **[🧩 「キャラクター・ステッカー」の全 36 件を見る](prompts/characters-stickers_ja.md)**
-- **[🏞️ 「風景・イラスト」の全 43 件を見る](prompts/scenes-illustration_ja.md)**
-- **[🪧 「ポスター・ブランディング」の全 33 件を見る](prompts/poster-branding_ja.md)**
-- **[📣 「商品・広告」の全 23 件を見る](prompts/product-ads_ja.md)**
-- **[🖥️ 「UI・Web デザイン」の全 24 件を見る](prompts/ui-web_ja.md)**
-- **[📊 「インフォグラフィック」の全 16 件を見る](prompts/infographics_ja.md)**
-- **[✏️ 「画像編集」の全 22 件を見る](prompts/image-editing_ja.md)**
+- **[📷 「ポートレート写真」の全 59 件を見る](prompts/portrait-photography_ja.md)**
+- **[🧩 「キャラクター・ステッカー」の全 43 件を見る](prompts/characters-stickers_ja.md)**
+- **[🏞️ 「風景・イラスト」の全 49 件を見る](prompts/scenes-illustration_ja.md)**
+- **[🪧 「ポスター・ブランディング」の全 69 件を見る](prompts/poster-branding_ja.md)**
+- **[📣 「商品・広告」の全 29 件を見る](prompts/product-ads_ja.md)**
+- **[🖥️ 「UI・Web デザイン」の全 29 件を見る](prompts/ui-web_ja.md)**
+- **[📊 「インフォグラフィック」の全 19 件を見る](prompts/infographics_ja.md)**
+- **[✏️ 「画像編集」の全 27 件を見る](prompts/image-editing_ja.md)**
 
 <a id="faq"></a>
 ## ❓ よくある質問

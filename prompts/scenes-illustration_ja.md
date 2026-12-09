@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](../README_ja.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ja/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/ja/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🏞️ 風景・イラスト · Awesome GPT Image 2.5 プロンプト集
 
-[← README に戻る](../README_ja.md) · このページには 43 件掲載しています。プロンプトは翻訳せず原文のままです。
+[← README に戻る](../README_ja.md) · このページには 49 件掲載しています。プロンプトは翻訳せず原文のままです。
 
 > 画材や時代を指定した街並み、ミニチュア、絵画、シュールな場面です。
 
@@ -64,9 +64,15 @@
 - [粘土やフェルトで手作りしたような絵本風ミニチュアの国の風景](#scenes-illustration-42)
 - [実景の旅風景に白い手描き落書きキャラが絡むコンセプトアート](#scenes-illustration-43)
 - [巨大な金属ジッパーを開くと本物の名所が現れるシュール写真](#scenes-illustration-44)
+- [温かな質感のある紙の上の手作りミニチュア名所](#scenes-illustration-45)
+- [南国ビーチフロントカフェの 9:16 トラベルポートレート](#scenes-illustration-46)
+- [早春の日本庭園を Kodak Portra 400 風に無改変カラー調整](#scenes-illustration-47)
+- [水面に異界の巨大構造物が映り込む薄暮の映画スチール](#scenes-illustration-48)
+- [光の剣の勇者と巨大溶岩ゴーレムが対峙するトゥーン調場面](#scenes-illustration-49)
+- [雨のホームと街の上空を泳ぐ鯉の架空アニメスチル](#scenes-illustration-50)
 
 <a id="scenes-illustration-01"></a>
-### 74. 留守番するペットの4コマ漫画
+### 103. 留守番するペットの4コマ漫画
 
 作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-story-into-a-comic-strip) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-01#scenes-illustration-01)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-story-into-a-comic-strip)
 
@@ -83,7 +89,7 @@ Panel 4: The door opens. The pet is seated perfectly by the entrance, alert and 
 ```
 
 <a id="scenes-illustration-02"></a>
-### 75. 人のいない暗く壮大な巨大建造物
+### 104. 人のいない暗く壮大な巨大建造物
 
 作成者 [@VoxcatAI](https://x.com/VoxcatAI/status/2097421155292660066) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-02#scenes-illustration-02)** · [元の投稿](https://x.com/VoxcatAI/status/2097421155292660066)
 
@@ -108,7 +114,7 @@ Panel 4: The door opens. The pet is seated perfectly by the entrance, alert and 
 ```
 
 <a id="scenes-illustration-03"></a>
-### 76. 高密度描写：1990年代セルアニメの決闘
+### 105. 高密度描写：1990年代セルアニメの決闘
 
 作成者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-03#scenes-illustration-03)** · [元の投稿](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -121,7 +127,7 @@ a still from a hand drawn Japanese animated film, late 1990s cel style, painted 
 ```
 
 <a id="scenes-illustration-04"></a>
-### 77. 印象派風ガッシュの街並み
+### 106. 印象派風ガッシュの街並み
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-04#scenes-illustration-04)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md)
 
@@ -138,7 +144,7 @@ Mid-century California plein-air painting feeling. 3:4. No text. No photographic
 ```
 
 <a id="scenes-illustration-05"></a>
-### 78. 抑えたトーンのサイバーパンク巨大都市の夜景
+### 107. 抑えたトーンのサイバーパンク巨大都市の夜景
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/12-cyberpunk.md) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-05#scenes-illustration-05)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/12-cyberpunk.md)
 
@@ -153,7 +159,7 @@ Restrained cyberpunk rather than colorful neon overload. 16:9. No text. No rainb
 ```
 
 <a id="scenes-illustration-06"></a>
-### 79. 1950年代風レトロフューチャーの軌道コロニー
+### 108. 1950年代風レトロフューチャーの軌道コロニー
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/13-retrofuturism.md) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-06#scenes-illustration-06)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/13-retrofuturism.md)
 
@@ -168,7 +174,7 @@ No modern clothing, no dystopia, no cyberpunk.
 ```
 
 <a id="scenes-illustration-07"></a>
-### 80. 宇宙に浮かぶ逆さまの都市
+### 109. 宇宙に浮かぶ逆さまの都市
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/14-sci-fi-surrealism.md) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-07#scenes-illustration-07)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/14-sci-fi-surrealism.md)
 
@@ -189,7 +195,7 @@ The surreal geometry should feel physically convincing despite being impossible.
 ```
 
 <a id="scenes-illustration-08"></a>
-### 81. 手作りの陶器モザイクで描く地球
+### 110. 手作りの陶器モザイクで描く地球
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/16-mosaic.md) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-08#scenes-illustration-08)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/16-mosaic.md)
 
@@ -209,7 +215,7 @@ Straight-on photograph of the finished mosaic wall, even museum lighting, extrem
 ```
 
 <a id="scenes-illustration-09"></a>
-### 82. 砂漠の天文台のシネマティックなキーフレーム
+### 111. 砂漠の天文台のシネマティックなキーフレーム
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/18-desert-observatory-keyframe.md) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-09#scenes-illustration-09)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/18-desert-observatory-keyframe.md)
 
@@ -222,7 +228,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-10"></a>
-### 83. すりガラス越しのコーギーのシルエット
+### 112. すりガラス越しのコーギーのシルエット
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/021-imported-.md) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-10#scenes-illustration-10)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/021-imported-.md)
 
@@ -235,7 +241,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-11"></a>
-### 84. 印刷できる子ども向けぬりえ
+### 113. 印刷できる子ども向けぬりえ
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/025-imported-.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-11#scenes-illustration-11)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/025-imported-.md)
 
@@ -248,7 +254,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-12"></a>
-### 85. 鉛筆画のライオンとフルカラーの金魚
+### 114. 鉛筆画のライオンとフルカラーの金魚
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/028-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-12#scenes-illustration-12)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/028-imported-.md)
 
@@ -261,7 +267,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-13"></a>
-### 86. LEGO ブロックで作る上海・外灘
+### 115. LEGO ブロックで作る上海・外灘
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-13#scenes-illustration-13)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md)
 
@@ -274,7 +280,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-14"></a>
-### 87. スノードーム型水晶玉の中の物語
+### 116. スノードーム型水晶玉の中の物語
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/034-imported-.md) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-14#scenes-illustration-14)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/034-imported-.md)
 
@@ -287,7 +293,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-15"></a>
-### 88. ティルトシフトで撮るミニチュアのサイバーパンク都市
+### 117. ティルトシフトで撮るミニチュアのサイバーパンク都市
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/037-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-15#scenes-illustration-15)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/037-imported-.md)
 
@@ -300,7 +306,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-16"></a>
-### 89. 黄色地に真鍮の望遠鏡のシルエット
+### 118. 黄色地に真鍮の望遠鏡のシルエット
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/038-imported-.md) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-16#scenes-illustration-16)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/038-imported-.md)
 
@@ -313,7 +319,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-17"></a>
-### 90. 柔らかなシルクになった雪の結晶の絵文字
+### 119. 柔らかなシルクになった雪の結晶の絵文字
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/041-imported-.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-17#scenes-illustration-17)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/041-imported-.md)
 
@@ -326,7 +332,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-18"></a>
-### 91. 真鍮の歯車で動くスチームパンクの機械魚
+### 120. 真鍮の歯車で動くスチームパンクの機械魚
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/043-imported-.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-18#scenes-illustration-18)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/043-imported-.md)
 
@@ -339,7 +345,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-19"></a>
-### 92. 青海湖の上に浮かぶクジラ形の雲
+### 121. 青海湖の上に浮かぶクジラ形の雲
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/048-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-19#scenes-illustration-19)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/048-imported-.md)
 
@@ -352,7 +358,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-20"></a>
-### 93. ミニカフェになった巨大なテイクアウトカップ
+### 122. ミニカフェになった巨大なテイクアウトカップ
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-20#scenes-illustration-20)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md)
 
@@ -365,7 +371,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-21"></a>
-### 94. ちびキャラ西遊記のティルトシフトジオラマ
+### 123. ちびキャラ西遊記のティルトシフトジオラマ
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/063-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-21#scenes-illustration-21)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/063-imported-.md)
 
@@ -378,7 +384,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-22"></a>
-### 95. 頭がブラウン管モニターのカートゥーンキャラ
+### 124. 頭がブラウン管モニターのカートゥーンキャラ
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/064-imported-.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-22#scenes-illustration-22)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/064-imported-.md)
 
@@ -391,7 +397,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-23"></a>
-### 96. Markdown の仕様から作るミニマルな 3D トイレのイラスト
+### 125. Markdown の仕様から作るミニマルな 3D トイレのイラスト
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/067-imported-3d-markdown.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-23#scenes-illustration-23)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/067-imported-3d-markdown.md)
 
@@ -404,7 +410,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-24"></a>
-### 97. 切り絵の飛び出す絵本：ナタ海を騒がす
+### 126. 切り絵の飛び出す絵本：ナタ海を騒がす
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/070-imported-.md) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-24#scenes-illustration-24)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/070-imported-.md)
 
@@ -417,7 +423,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-25"></a>
-### 98. 35mm フィルムで撮るリスボン上空の浮遊島
+### 127. 35mm フィルムで撮るリスボン上空の浮遊島
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/072-imported-35mm.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-25#scenes-illustration-25)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/072-imported-35mm.md)
 
@@ -430,7 +436,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-27"></a>
-### 99. 都会の夜景が見えるかわいい 3D の理想の部屋
+### 128. 都会の夜景が見えるかわいい 3D の理想の部屋
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/083-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-27#scenes-illustration-27)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/083-imported-.md)
 
@@ -443,7 +449,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-28"></a>
-### 100. 少女と猫がいるジブリ風の夏の草原
+### 129. 少女と猫がいるジブリ風の夏の草原
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/086-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-28#scenes-illustration-28)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/086-imported-.md)
 
@@ -456,7 +462,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-29"></a>
-### 101. 羊皮紙に描いた架空の島の宝の地図
+### 130. 羊皮紙に描いた架空の島の宝の地図
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/096-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-29#scenes-illustration-29)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/096-imported-.md)
 
@@ -469,7 +475,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-30"></a>
-### 102. 料理の場面を手描きスケッチの連続で
+### 131. 料理の場面を手描きスケッチの連続で
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-30#scenes-illustration-30)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md)
 
@@ -488,7 +494,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-31"></a>
-### 103. 朝日のフレアが差すアニメの街
+### 132. 朝日のフレアが差すアニメの街
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/123-imported-.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-31#scenes-illustration-31)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/123-imported-.md)
 
@@ -501,7 +507,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-32"></a>
-### 104. 雨の中のハムスターを描いたリバースペイントのステンドグラス
+### 133. 雨の中のハムスターを描いたリバースペイントのステンドグラス
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/124-imported-.md) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-32#scenes-illustration-32)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/124-imported-.md)
 
@@ -514,7 +520,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-33"></a>
-### 105. 突進する双頭の地獄の番犬、モノクロ
+### 134. 突進する双頭の地獄の番犬、モノクロ
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/125-imported-.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-33#scenes-illustration-33)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/125-imported-.md)
 
@@ -527,7 +533,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-34"></a>
-### 106. 巨大な牡丹の中のティーパーティー
+### 135. 巨大な牡丹の中のティーパーティー
 
 作成者 [@johnAGI168](https://x.com/johnAGI168/status/2097523873059147957) · 21:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-34#scenes-illustration-34)** · [元の投稿](https://x.com/johnAGI168/status/2097523873059147957)
 
@@ -548,7 +554,7 @@ Captured with a wide-latitude cinema look and a vintage 2x anamorphic character 
 ```
 
 <a id="scenes-illustration-35"></a>
-### 107. アイソメトリックな国のミニチュアポスター
+### 136. アイソメトリックな国のミニチュアポスター
 
 作成者 [@abxxai](https://x.com/abxxai/status/2097651231569399814) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-35#scenes-illustration-35)** · [元の投稿](https://x.com/abxxai/status/2097651231569399814)
 
@@ -571,7 +577,7 @@ Minimalist editorial poster aesthetic, premium print quality, 4:5 aspect ratio.�
 ```
 
 <a id="scenes-illustration-36"></a>
-### 108. コピー印刷風のドラゴン対侍
+### 137. コピー印刷風のドラゴン対侍
 
 作成者 [@higgsfield](https://x.com/higgsfield/status/2097520952242524190) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-36#scenes-illustration-36)** · [元の投稿](https://x.com/higgsfield/status/2097520952242524190)
 
@@ -603,7 +609,7 @@ No smooth gradients, glossy CGI, clean anime shading, soft lighting, orange-red 
 ```
 
 <a id="scenes-illustration-37"></a>
-### 109. 参照写真の古い家を1:24スケールで再現した博物館級ミニチュア模型
+### 138. 参照写真の古い家を1:24スケールで再現した博物館級ミニチュア模型
 
 作成者 [@MrGafish](https://x.com/MrGafish) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-37#scenes-illustration-37)** · [元の投稿](https://x.com/MrGafish/status/2108382775191757286)
 
@@ -616,7 +622,7 @@ No smooth gradients, glossy CGI, clean anime shading, soft lighting, orange-red 
 ```
 
 <a id="scenes-illustration-38"></a>
-### 110. 力強い筆致で描くヴィンテージヨーロッパのカフェ油絵風イラスト
+### 139. 力強い筆致で描くヴィンテージヨーロッパのカフェ油絵風イラスト
 
 作成者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-38#scenes-illustration-38)** · [元の投稿](https://x.com/hey_am_cherry/status/2106245541508382774)
 
@@ -676,7 +682,7 @@ No smooth gradients, glossy CGI, clean anime shading, soft lighting, orange-red 
 ```
 
 <a id="scenes-illustration-39"></a>
-### 111. インクの輪郭線で描く自撮りポーズのファッションイラスト
+### 140. インクの輪郭線で描く自撮りポーズのファッションイラスト
 
 作成者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-39#scenes-illustration-39)** · [元の投稿](https://x.com/hey_am_cherry/status/2107687505248256083)
 
@@ -788,7 +794,7 @@ No smooth gradients, glossy CGI, clean anime shading, soft lighting, orange-red 
 ```
 
 <a id="scenes-illustration-40"></a>
-### 112. 玉虫色のホイルに黒紙の切り絵を重ねた夕暮れの水辺アート
+### 141. 玉虫色のホイルに黒紙の切り絵を重ねた夕暮れの水辺アート
 
 作成者 [@churvikv](https://x.com/churvikv) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-40#scenes-illustration-40)** · [元の投稿](https://x.com/churvikv/status/2107542566191419650)
 
@@ -811,7 +817,7 @@ TEXTURE: visible cut-paper edges, slight drop shadows under each layer for real 
 ```
 
 <a id="scenes-illustration-41"></a>
-### 113. スイカを食べる女性を表情豊かに描いたスケッチブック風イラスト
+### 142. スイカを食べる女性を表情豊かに描いたスケッチブック風イラスト
 
 作成者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-41#scenes-illustration-41)** · [元の投稿](https://x.com/hey_am_cherry/status/2108424213132697763)
 
@@ -830,7 +836,7 @@ IMPORTANT STYLE: semi-realistic human illustration, NOT cartoon, NOT anime, NOT 
 ```
 
 <a id="scenes-illustration-42"></a>
-### 114. 粘土やフェルトで手作りしたような絵本風ミニチュアの国の風景
+### 143. 粘土やフェルトで手作りしたような絵本風ミニチュアの国の風景
 
 作成者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-42#scenes-illustration-42)** · [元の投稿](https://x.com/Naiknelofar788/status/2106233142994481153)
 
@@ -853,7 +859,7 @@ Ultra-detailed, tactile textures, miniature photography aesthetic, whimsical fan
 ```
 
 <a id="scenes-illustration-43"></a>
-### 115. 実景の旅風景に白い手描き落書きキャラが絡むコンセプトアート
+### 144. 実景の旅風景に白い手描き落書きキャラが絡むコンセプトアート
 
 作成者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-43#scenes-illustration-43)** · [元の投稿](https://x.com/Goodmanprotocol/status/2108112844239892599)
 
@@ -899,7 +905,7 @@ OUTPUT:
 ```
 
 <a id="scenes-illustration-44"></a>
-### 116. 巨大な金属ジッパーを開くと本物の名所が現れるシュール写真
+### 145. 巨大な金属ジッパーを開くと本物の名所が現れるシュール写真
 
 作成者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-44#scenes-illustration-44)** · [元の投稿](https://x.com/Naiknelofar788/status/2108558447663071286)
 
@@ -945,6 +951,121 @@ No extra zippers or unrelated objects.
 No text, labels, borders, or watermarks.
 
 Final result: A visually extraordinary yet convincing photorealistic image in which a giant zipper reveals a real place hidden behind reality. The concept is surreal; the destination itself is completely realistic.
+```
+
+<a id="scenes-illustration-45"></a>
+### 146. 温かな質感のある紙の上の手作りミニチュア名所
+
+作成者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-45#scenes-illustration-45)** · [元の投稿](https://x.com/Naiknelofar788/status/2097646788258021837)
+
+象徴的なランドマークを温もりある手作り 3D ミニチュアとして造形し、余白のある白紙の上に旅のプレートと並べた絵本調の場面です。
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-45#scenes-illustration-45"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-45.webp" width="320" alt="温かな質感のある紙の上の手作りミニチュア名所 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Create a charming handcrafted miniature travel scene featuring [ICONIC STRUCTURE] as the main focal point.
+Show the landmark as a beautifully sculpted tiny 3D model, with soft rounded details, handmade textures, delicate imperfections, and a whimsical storybook feeling. Surround it with a few subtle elements that represent its location—such as tiny trees, flowers, streets, boats, mountains, clouds, or local objects—without making the scene crowded.
+
+Place everything on a clean warm-white textured paper background, with plenty of elegant negative space. Add a small tasteful wooden or paper travel plaque containing:
+
+[STRUCTURE NAME]
+[CITY, COUNTRY]
+Famous for: [SHORT UNIQUE FACT]
+
+Use soft natural lighting, gentle shadows, pastel yet realistic colors, miniature diorama depth, handcrafted clay/paper textures, and a premium cute travel-journal aesthetic. Centered composition, highly detailed landmark, adorable but sophisticated, clean and collectible travel-card design, no photorealistic people, no clutter.
+```
+
+<a id="scenes-illustration-46"></a>
+### 147. 南国ビーチフロントカフェの 9:16 トラベルポートレート
+
+作成者 [@abs_crea8or](https://x.com/abs_crea8or) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-46#scenes-illustration-46)** · [元の投稿](https://x.com/abs_crea8or/status/2097491929990844513)
+
+参照人物の顔立ちを保ち、白 T シャツとサングラス姿でヤシの木とエメラルド色の海を望む海辺カフェの木製カウンターに寛ぐ縦長旅写真です。
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-46#scenes-illustration-46"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-46.webp" width="320" alt="南国ビーチフロントカフェの 9:16 トラベルポートレート – GPT Image 2.5"></a>
+
+> 📎 この事例では参照用の画像を自分でアップロードする必要があります。
+
+**プロンプト:**
+
+```text
+Use the uploaded image as the facial identity and composition reference. Preserve the subject’s recognizable facial features, skin tone, facial proportions, and natural appearance accurately.
+
+Create a highly realistic lifestyle travel portrait of an adult man relaxing at a tropical beachfront café. He is seated sideways on a wooden stool beside a rustic wooden railing, with both forearms resting casually on the counter.
+
+Dress him in a clean plain white fitted crew-neck T-shirt, dark olive-green cargo shorts, a black outdoor baseball cap, and stylish black rectangular sunglasses. Keep the overall look simple, casual, and masculine.
+
+Place a tall glass of iced chocolate or coffee drink on the wooden counter beside him, topped with cream and served with a black straw.
+
+Set the scene directly beside a beautiful tropical beach with crystal-clear turquoise water, soft white sand, blue sky, and lush palm trees. Position a large coconut palm trunk directly behind him, with palm leaves naturally framing the upper part of the image.
+
+Pose him looking calmly toward the ocean with a relaxed, peaceful expression. Use bright natural tropical daylight, realistic skin texture, soft shadows, vibrant but natural colors, subtle background depth, crisp photographic detail, premium vacation photography, photorealistic DSLR quality, vertical portrait composition, 9:16 aspect ratio.
+```
+
+<a id="scenes-illustration-47"></a>
+### 148. 早春の日本庭園を Kodak Portra 400 風に無改変カラー調整
+
+作成者 [@HoodyLiu](https://x.com/HoodyLiu) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-47#scenes-illustration-47)** · [元の投稿](https://x.com/HoodyLiu/status/2099115784417251690)
+
+構図や被写体を一切変えず、桜の淡い発色と深い青緑の池、穏やかな灰青の空、微細な 35mm フィルム粒子を引き出す日本映画調レタッチです。
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-47#scenes-illustration-47"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-47.webp" width="320" alt="早春の日本庭園を Kodak Portra 400 風に無改変カラー調整 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+请仅对原照片进行专业调色和光影优化，严格保留原始构图、景物位置、樱花、树木、水面倒影及画面比例，不添加、删除或改变任何物体。整体调成高级、克制、安静的日系电影胶片风格，呈现早春日本庭园的清寂氛围。适度提亮树林、水岸和池塘中的暗部细节，恢复树干、灌木与水面层次，但保留幽深阴影，不要把黑色区域提成灰色。压低天空高光和蓝色饱和度，将天空调整为通透、沉静的灰蓝色，避免过度艳丽和HDR效果。突出画面中央樱花，使花朵呈自然的淡粉白色，增加柔和的阳光通透感和细腻层次，不要变成纯白或荧光粉。绿色植物调整为低饱和的苔藓绿、森林绿和轻微橄榄绿，减少黄绿色和数码感。水面维持深青黑色，增强细微反光和落樱的层次，让倒影清晰但不锐利。整体采用柔和高光、深邃阴影、中等偏强对比，略微增加暖色阳光与冷色阴影的冷暖对比。加入轻微胶片灰雾、自然光晕、细腻35mm胶片颗粒和柔和锐化，色彩参考 Kodak Portra 400 与日系电影摄影，真实、自然、含蓄、有空气感和高级感。禁止改变构图，禁止增加樱花、云朵、建筑、人物或灯光，禁止生成新的树枝，禁止改变季节，禁止过曝、死黑、HDR、过度锐化、荧光绿、艳蓝天空、浓重滤镜、油画感、插画感和AI重绘感。最终效果必须像对原始RAW照片进行专业调色，而不是重新生成一张图片。
+```
+
+<a id="scenes-illustration-48"></a>
+### 149. 水面に異界の巨大構造物が映り込む薄暮の映画スチール
+
+作成者 [@JohnnyWang8802](https://x.com/JohnnyWang8802) · 21:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-48#scenes-illustration-48)** · [元の投稿](https://x.com/JohnnyWang8802/status/2097458513702515165)
+
+2.39:1 アナモフィック 35mm で撮られた薄暮の冠水平原で、灰色の空ではなく水底に巨大なリブ構造物が静かに映り込む超現実的な一コマです。
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-48#scenes-illustration-48"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-48.webp" width="480" alt="水面に異界の巨大構造物が映り込む薄暮の映画スチール – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+A film still, 2.39:1. A flooded plain at civil twilight, water 20 cm deep and mirror-still to the horizon, a farmhouse and three poplars standing in it. Ordinary, terrestrial, quiet. The reflection does not match: in the water lies not this sky but a different one, deeper, containing the underside of an immense ribbed surface receding to a vanishing point below the viewer. The real sky above is featureless pale grey. Light is doing real work: the pale sky lights the scene from above, while the reflected structure's distant apertures throw a second, weaker, cooler light upward, so the poplars' undersides are lit from below and cast faint inverted shadows on their own foliage. A child in a dark coat walks toward the farmhouse, knee-deep, occupying 1/1200 of the frame. Her wake breaks only her own reflection; the structure's reflection remains perfectly still. Anamorphic, natural light only, desaturated to near-monochrome, slight halation, 35mm grain, no digital sharpening.
+```
+
+<a id="scenes-illustration-49"></a>
+### 150. 光の剣の勇者と巨大溶岩ゴーレムが対峙するトゥーン調場面
+
+作成者 [@superpromptspro](https://x.com/superpromptspro) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-49#scenes-illustration-49)** · [元の投稿](https://x.com/superpromptspro/status/2129516454672277631)
+
+太い黒線とアニメ調セルシェーディングで、円形遺跡で光の剣を構える小さな勇者と溶岩の亀裂が走る巨大石像ボスの決戦瞬間を描きます。
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-49#scenes-illustration-49"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-49.webp" width="480" alt="光の剣の勇者と巨大溶岩ゴーレムが対峙するトゥーン調場面 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+Cel-shaded action game key moment: a small hero with a glowing sword faces a colossal stone golem boss rising from a ruined circular arena, cracks of molten light running through its body. Anime cel shading with bold black…
+```
+
+<a id="scenes-illustration-50"></a>
+### 151. 雨のホームと街の上空を泳ぐ鯉の架空アニメスチル
+
+作成者 [@morphedai](https://x.com/morphedai) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-50#scenes-illustration-50)** · [元の投稿](https://x.com/morphedai/status/2097912956189048939)
+
+存在しないアニメ映画の一幕のように、雨の駅ホームに入線する電車と都市の空をゆったり漂う錦鯉を描いた詩的な一枚です。
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-50#scenes-illustration-50"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-50.webp" width="480" alt="雨のホームと街の上空を泳ぐ鯉の架空アニメスチル – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+A frame from an anime that doesn't exist. Rain on the platform, a train pulling in, and a koi drifting over the city.
+
+1. GPT Image 2
+2. GPT Image 2.5 Flare
+3. GPT Image 2.5 Sunburst
 ```
 
 [← README に戻る](../README_ja.md)

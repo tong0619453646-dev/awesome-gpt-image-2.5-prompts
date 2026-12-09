@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](../README_zh-TW.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 📷 人像攝影 · Awesome GPT Image 2.5 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 37 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 59 則。提示詞保持原文，未翻譯。
 
 > 像攝影師的拍攝需求一樣寫：鏡頭、光線、皮膚質感與情緒。
 
@@ -58,6 +58,28 @@
 - [日本街頭夜景手機抓拍電影感人像](#portrait-photography-35)
 - [復古素描紙上的黑白鋼筆人物手稿](#portrait-photography-36)
 - [秋日牧場木柵欄旁參考人物寫實照](#portrait-photography-37)
+- [黏土定格動畫：小火龍破殼與噴火 36 幀](#portrait-photography-38)
+- [雙圖參考的跨媒介風格轉換提示詞](#portrait-photography-39)
+- [重返 1985 年代直閃底片與日期浮水印照片](#portrait-photography-40)
+- [四視角陶土紅亞麻套裝攝影棚人物設定照](#portrait-photography-41)
+- [黑柔焦低機位絲綢旗袍 CCD 寫實人像](#portrait-photography-42)
+- [粉彩旅途紀念品風微縮 3D 地標模型](#portrait-photography-43)
+- [咖啡騎士重機上的 85mm 都會寫實男像](#portrait-photography-44)
+- [9:16 清透貓系五官純欲美妝特寫人像](#portrait-photography-45)
+- [256px 四動作對齊像素遊戲角色精靈圖集](#portrait-photography-46)
+- [單板滑雪登頂雪山之巔的瞬間定格](#portrait-photography-47)
+- [iPhone 0.5x 超廣角停車場特斯拉實拍](#portrait-photography-48)
+- [1960 年代奶油紙機械製圖義式咖啡機剖面圖](#portrait-photography-49)
+- [保留草圖神韻的大膽跨媒介原創再創作](#portrait-photography-50)
+- [水珠如鏡的荷葉孤島袖珍漢服微距電影幀](#portrait-photography-51)
+- [葡語 128px 透明背景 4×4 像素戰鬥精靈圖集](#portrait-photography-52)
+- [拂曉前天台收音機旁的滄桑歲月臉龐寫實人像](#portrait-photography-53)
+- [情侶交友 App TilingiTinder 品牌宣傳廣告](#portrait-photography-54)
+- [軟綿雲朵郵局小動物分揀晚安信療癒繪本](#portrait-photography-55)
+- [極致寫實攝影質感呈現最天馬行空的超現實](#portrait-photography-56)
+- [直式漫畫：女生喋喋不休與男生裝作沒聽見內心框](#portrait-photography-57)
+- [90 年代水彩背景手繪日漫櫻花持刀對峙影格](#portrait-photography-58)
+- [直式搞笑漫畫：兇悍少女一口咬住男生對話框](#portrait-photography-59)
 
 <a id="portrait-photography-01"></a>
 ### 1. 漁船上補網的飽經風霜老水手
@@ -637,6 +659,386 @@ Behind her is a wide autumn meadow with several black cows grazing naturally in 
 Aim for the look of an authentic professional outdoor photograph rather than an AI-generated image. Show realistic skin pores, fine facial details, individual strands of hair, natural imperfections, detailed fabric fibers, aged wood grain, grass texture, and believable environmental details. Use physically accurate lighting, shadows, reflections, perspective, and depth of field with natural optical characteristics.
 
 Muted seasonal colors, subtle contrast, realistic exposure, authentic photographic depth, and a slightly editorial countryside aesthetic. Absolutely no artificial skin smoothing, waxy or plastic appearance, excessive sharpening, CGI look, 3D rendering, painterly effects, or blurry/mushy details.
+```
+
+<a id="portrait-photography-38"></a>
+### 38. 黏土定格動畫：小火龍破殼與噴火 36 幀
+
+作者 [@cheerselflin](https://x.com/cheerselflin) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-38#portrait-photography-38)** · [原帖](https://x.com/cheerselflin/status/2097903279506125119)
+
+規劃並生成 36 幀黏土定格動畫序列，完整呈現小火龍從蛋殼孵化破殼而出到噴火的 3 秒動圖過程。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-38#portrait-photography-38"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-38.webp" width="480" alt="黏土定格動畫：小火龍破殼與噴火 36 幀 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+我要做stop motion animation
+粘土风格
+小火龙从蛋里面孵化成功，破壳而出，然后喷火。 规划好，输出36张图，然后合并在一起输出3s gif。
+```
+
+<a id="portrait-photography-39"></a>
+### 39. 雙圖參考的跨媒介風格轉換提示詞
+
+作者 [@thefinnmckenty](https://x.com/thefinnmckenty) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-39#portrait-photography-39)** · [原帖](https://x.com/thefinnmckenty/status/2097681378657911195)
+
+保留第一張參考圖的畫面內容，並將其完整轉換為第二張參考圖的繪畫媒介、配色方案、質感紋理與整體氛圍。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-39#portrait-photography-39"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-39.webp" width="320" alt="雙圖參考的跨媒介風格轉換提示詞 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Create an image of the content as shown in [image 1] but with the same medium, color palette, mood, rendering technique, saturation level, textures, and overall style of [image 2]. Objective: Style transfer from [image 1] to [image 2]
+```
+
+<a id="portrait-photography-40"></a>
+### 40. 重返 1985 年代直閃底片與日期浮水印照片
+
+作者 [@miratechtool](https://x.com/miratechtool) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-40#portrait-photography-40)** · [原帖](https://x.com/miratechtool/status/2097712223044907454)
+
+保留參考人物真實五官，置入 1985 年代復古髮型、穿搭與懷舊場景，配合直閃柔和曝光與右下角紅橙色底片日期印記。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-40#portrait-photography-40"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-40.webp" width="320" alt="重返 1985 年代直閃底片與日期浮水印照片 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Using my uploaded photo, show me what I would have looked like around 1985. Preserve my identity, facial features, skin tone, age, and recognizable appearance.  Reimagine my hair, clothing, accessories, and surroundings with bold, unmistakably mid-1980s styling—expressive silhouettes, statement accessories, layered details, distinctive colors, and textures. Make it feel like a genuine 1985 photograph with analog grain, faded color, direct flash, and subtle softness. Add a period-accurate 1980s red-orange date stamp in the lower corner. No modern objects or text.
+```
+
+<a id="portrait-photography-41"></a>
+### 41. 四視角陶土紅亞麻套裝攝影棚人物設定照
+
+作者 [@abxxai](https://x.com/abxxai) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-41#portrait-photography-41)** · [原帖](https://x.com/abxxai/status/2097698712978087966)
+
+四格無接縫中性攝影棚攝影，從正面、四分之三側、正側與背面四個角度統一呈現身穿鏽紅亞麻綁帶套裝的寫實女性人像。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-41#portrait-photography-41"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-41.webp" width="320" alt="四視角陶土紅亞麻套裝攝影棚人物設定照 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Multi-panel studio photographs of the same real woman across four panels: front-facing, three-quarter turn, full profile, and a rear view, all on a seamless neutral studio backdrop with soft even lighting. She has long straight golden-brown hair with warm honey-blonde balayage, loosely swept back with soft face-framing pieces, an oval face, warm brown eyes, softly tanned olive-warm skin, full lips, small stud earrings. She wears a rust-terracotta linen strapless wrap top tied at the back, matching wide-leg rust-terracotta linen trousers, and a woven raffia belt cinched at the waist. Same lighting, same skin texture, same wardrobe in every panel. Natural film-still photograph quality, visible skin pores and texture, no retouching, no beauty filter.
+```
+
+<a id="portrait-photography-42"></a>
+### 42. 黑柔焦低機位絲綢旗袍 CCD 寫實人像
+
+作者 [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-42#portrait-photography-42)** · [原帖](https://x.com/BubbleBrain/status/2097643392016777244)
+
+9:16 仰拍低機位人像，搭配黑柔濾鏡帶來的高光柔暈與輕巧 CCD 質感，呈現身穿絲綢旗袍、手拎中式紅皮高跟鞋的溫婉台灣女性。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-42#portrait-photography-42"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-42.webp" width="320" alt="黑柔焦低機位絲綢旗袍 CCD 寫實人像 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+https://youvibe.run/s/xneas4DKrlPa 
+
+You can also get it ⤵️  
+
+Black mist filter, overlay mask, soft-light CCD portrait photography, subtle highlight bloom on the face, Taiwanese woman, medium-short hair, soft Wu-dialect speaking manner, precise photorealistic recreation, faint freckles on the face, wearing a distinctive silk qipao, delicate peach-pink lips, light blush, holding a pair of red Chinese-style leather high heels with both hands, barefoot with one leg crossed over the other, 9:16, low-angle shot from below to emphasize long legs.
+```
+
+<a id="portrait-photography-43"></a>
+### 43. 粉彩旅途紀念品風微縮 3D 地標模型
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-43#portrait-photography-43)** · [原帖](https://x.com/Naiknelofar788/status/2097580884098764800)
+
+以柔和粉彩色調與精緻手作質感打造高辨識度地標的 3D 微縮景觀模型，搭配克制簡潔的地名與特色說明銘文。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-43#portrait-photography-43"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-43.webp" width="320" alt="粉彩旅途紀念品風微縮 3D 地標模型 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Create a premium cute miniature 3D diorama of [STRUCTURE NAME], [CITY, COUNTRY]. Keep the landmark recognizable, elegant, and charming, with clean composition, soft pastel tones, subtle handcrafted details, gentle natural lighting, and a refined travel-souvenir aesthetic.
+
+Include minimal, tasteful text:
+[STRUCTURE NAME]
+[CITY, COUNTRY]
+Famous for: [SHORT DESCRIPTION]
+```
+
+<a id="portrait-photography-44"></a>
+### 44. 咖啡騎士重機上的 85mm 都會寫實男像
+
+作者 [@Xaroon_x](https://x.com/Xaroon_x) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-44#portrait-photography-44)** · [原帖](https://x.com/Xaroon_x/status/2098052790421713400)
+
+85mm f/1.8 淺景深單眼拍攝，身穿白 T 與刷破牛仔褲的蓄鬍墨鏡男士跨坐黑色改裝重機，在溫暖都會日光下展現真實肌膚紋理。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-44#portrait-photography-44"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-44.webp" width="320" alt="咖啡騎士重機上的 85mm 都會寫實男像 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+A hyper-realistic cinematic portrait of a stylish young bearded man wearing dark sunglasses, a fitted white T-shirt, ripped dark jeans, rugged boots, and subtle accessories, sitting confidently on a dark custom café-racer motorcycle. He leans slightly forward with his hands naturally positioned together, looking thoughtfully to the side. Outdoor urban setting with soft blurred greenery and concrete structures in the background, warm natural daylight, realistic shadows and reflections, shallow depth of field, DSLR photography, 85mm lens, f/1.8, ultra-detailed realistic skin texture, natural pores and facial hair, authentic clothing folds, cinematic color grading, sharp focus on the subject, realistic motorcycle details, premium lifestyle photography, photorealistic, no AI artifacts.
+```
+
+<a id="portrait-photography-45"></a>
+### 45. 9:16 清透貓系五官純欲美妝特寫人像
+
+作者 [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-45#portrait-photography-45)** · [原帖](https://x.com/BubbleBrain/status/2097880651714441590)
+
+9:16 直式柔和自然光美妝特寫，細膩刻畫微翹貓眼線、眼下淡粉腮紅、臥蠶提亮與清透水光肌理的東亞女性臉龐。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-45#portrait-photography-45"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-45.webp" width="320" alt="9:16 清透貓系五官純欲美妝特寫人像 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+9:16 vertical, photorealistic beauty portrait, close-up composition, soft natural lighting, high-detail skin texture, subtle glow, shallow depth of field, clean softly blurred background, intimate and delicate mood.
+
+A clearly adult young East Asian woman with a distinctive cat-like face: a small soft-oval face, slightly rounded cheekbones, a tapered but not overly sharp jawline, elongated cat-shaped eyes with subtly lifted outer corners, narrow natural double eyelids, a faint hint of lower sclera, deep dark-brown irises, slightly arched delicate brows, a slim straight nose with a softly rounded tip, a defined cupid’s bow, a fuller lower lip, and naturally upturned mouth corners. Subtle facial asymmetry, a tiny beauty mark beneath one eye, distinctive rather than conventionally perfect.
+
+Her expression feels soft, innocent, and slightly shy, while still retaining a faint teasing quality. She looks directly at the camera with relaxed half-lidded eyes, creating a contrast between an innocent mood and a naturally feline gaze.
+
+Makeup: innocent cat-eye makeup, soft pastel pink blush placed high on the cheeks and lightly under the eyes, very subtle rosy-beige eyeshadow, a thin elongated eyeliner with a gentle lifted outer wing, soft lower lash definition, a delicate aegyo-sal effect, bright inner-corner highlight, fine separated lashes, naturally soft brows, clear luminous skin, and soft pink glossy lips with a fresh youthful finish. The makeup should feel sweet, airy, clean, and slightly doll-like, while preserving the natural cat-like eye shape.
+
+Long dark hair with a soft natural texture, slightly tousled and gently framing the face. The overall aesthetic is soft, innocent, pretty, and feminine, with a subtle contrast between sweetness and feline sharpness.
+```
+
+<a id="portrait-photography-46"></a>
+### 46. 256px 四動作對齊像素遊戲角色精靈圖集
+
+作者 [@npaka123](https://x.com/npaka123) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-46#portrait-photography-46)** · [原帖](https://x.com/npaka123/status/2097574111518375970)
+
+嚴格保持角色外觀統一，按每列 4 幀生成奔跑、跳躍、旋轉攻擊與倒地四排 256×256 像素動作序列，純色背景且無反鋸齒。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-46#portrait-photography-46"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-46.webp" width="480" alt="256px 四動作對齊像素遊戲角色精靈圖集 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+添付キャラクターの顔・髪型・衣装・配色・体格を統一し、ゲームで映える4種類のドット絵モーションを、各最大4フレームで1枚のスプライトシート画像に生成して。1フレームのサイズは256x256px。
+・走る：体を前傾させ、手足を大きく交互に動かす。
+・ジャンプ：しゃがむ → 跳び上がる → 空中で手足を広げる → 着地。
+・回転攻撃：正面 → 横向き → 後ろ向き → 反対の横向きと、全身を一回転。
+・倒れる：よろめく → 横に傾く → 寝転ぶ → 目を閉じて動かなくなる。
+1行に1動作を横一列で配置し、全セルの大きさ、足元、中心、縮尺を揃える。背景は完全な単色とし、影、文字、枠、番号、UI、ぼかし、半透明、グラデーション、アンチエイリアスは使用しない。ループ動作は最初と最後が自然につながるようにする。
+```
+
+<a id="portrait-photography-47"></a>
+### 47. 單板滑雪登頂雪山之巔的瞬間定格
+
+作者 [@letsgen_daily](https://x.com/letsgen_daily) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-47#portrait-photography-47)** · [原帖](https://x.com/letsgen_daily/status/2128535334409675247)
+
+展現單板滑雪者登上高海拔雪山頂峰、俯瞰壯闊雪景準備出發的動感戶外時刻。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-47#portrait-photography-47"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-47.webp" width="320" alt="單板滑雪登頂雪山之巔的瞬間定格 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+The easy part was getting up here 🏂
+
+Made with GPT Image 2.5.
+
+🎨 by SpaceAce (spaceace) on LetsGen
+🔗 
+
+👉
+```
+
+<a id="portrait-photography-48"></a>
+### 48. iPhone 0.5x 超廣角停車場特斯拉實拍
+
+作者 [@blueemi99](https://x.com/blueemi99) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-48#portrait-photography-48)** · [原帖](https://x.com/blueemi99/status/2097628444926357859)
+
+用極簡短句還原手機 0.5 倍超廣角鏡頭在普通停車場隨手拍下一輛 Tesla Model Y 的自然日常質感。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-48#portrait-photography-48"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-48.webp" width="480" alt="iPhone 0.5x 超廣角停車場特斯拉實拍 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+realistic iphone photo of a tesla model y from parking lot, done with 0.5x camera
+```
+
+<a id="portrait-photography-49"></a>
+### 49. 1960 年代奶油紙機械製圖義式咖啡機剖面圖
+
+作者 [@3three_AI](https://x.com/3three_AI) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-49#portrait-photography-49)** · [原帖](https://x.com/3three_AI/status/2097575614341628370)
+
+復古精細黑線工程製圖，在奶油色紙張上標註 14 條編號剖面引線、右側完整零件名錄、公分比例尺及「圖 3：C2 模型剖面圖」標題塊。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-49#portrait-photography-49"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-49.webp" width="480" alt="1960 年代奶油紙機械製圖義式咖啡機剖面圖 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+一款国产的浓缩咖啡机，采用 1960 年代的机械制图风格设计，线条精细，黑色线条描绘清晰，背景为奶油色纸张。有 14 条编号的剖面线，右侧列出了所有 14 个部件的名称，还有一个以厘米为单位的比例尺条，标题块上写着“图 3：C2 模型剖面图
+```
+
+<a id="portrait-photography-50"></a>
+### 50. 保留草圖神韻的大膽跨媒介原創再創作
+
+作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-50#portrait-photography-50)** · [原帖](https://x.com/DeepBlueX0/status/2097507374634520577)
+
+不描摹原草圖線條，僅保留主題、情緒與動態手勢，以全新質感、光影與比例大膽重構為原創藝術作品，並主動詢問偏好畫風。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-50#portrait-photography-50"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-50.webp" width="320" alt="保留草圖神韻的大膽跨媒介原創再創作 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Create an original artwork inspired by the attached sketch. Preserve its subject, emotion, and gesture—not its exact strokes or shapes. Boldly reimagine its forms, proportions, colors, materials, and details. Never trace or retain the original lines; integrate their ideas naturally through texture, lighting, and color. For simple sketches, invent a richer interpretation. Ask me about preferred artistic style with a few options.
+```
+
+<a id="portrait-photography-51"></a>
+### 51. 水珠如鏡的荷葉孤島袖珍漢服微距電影幀
+
+作者 [@JohnnyWang8802](https://x.com/JohnnyWang8802) · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-51#portrait-photography-51)** · [原帖](https://x.com/JohnnyWang8802/status/2097778188038643835)
+
+貼近水面的 2.39:1 變形寬銀幕微距攝影，40 公分寬荷葉化作小島，三位兩公分高漢服小人置身如水銀透鏡般的巨型露珠旁。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-51#portrait-photography-51"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-51.webp" width="480" alt="水珠如鏡的荷葉孤島袖珍漢服微距電影幀 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Water-level macro cinematography among lotus leaves in a small pond, with the camera almost touching the water. A lotus leaf approximately forty centimeters wide becomes an island.
+
+Three figures, each about two centimeters tall and dressed in plain Hanfu, inhabit the leaf: one crouches at the edge washing a piece of cloth in the pond; one holds a fallen flower petal as an umbrella; and one sits cross-legged beside a small bundle.
+
+Droplets on the waxy surface form perfect mercury-like hemispheres, several larger than the figures’ heads. Each behaves like a lens, casting a bright, focused point of light onto the leaf. The wet edge curls upward and becomes slightly translucent where it is thin.
+
+The only illumination is soft, directionless skylight filtered through a continuous layer of thin cloud. No hard shadows—only subtle contact shadows beneath objects. The backlit side of the leaf falls into deep cyan-green shadow with no fill light. More lotus leaves fade into soft green light in the background, with a defocused pink lotus flower.
+
+Anamorphic 2.39:1, anamorphic lens with macro adapter, f/4. The distant lotus produces vertically oval bokeh with subtle horizontal anamorphic stretch. Deep focus and focus stacking across the foreground leaf; only the background is soft.
+
+Kodak Vision3 250D daylight film stock, with warm, clean highlights and cyan-green shadows. Black Pro-Mist 1/4, producing delicate diffusion around droplet highlights. Overall exposure reduced by two-thirds of a stop, with fine film grain.
+
+No digital sharpening, no HDR, no orange-and-teal grading, no lens-flare effects, no artificial glow, and no CGI plastic texture.
+```
+
+<a id="portrait-photography-52"></a>
+### 52. 葡語 128px 透明背景 4×4 像素戰鬥精靈圖集
+
+作者 [@biancab11f](https://x.com/biancab11f) · 5:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-52#portrait-photography-52)** · [原帖](https://x.com/biancab11f/status/2097715366965231685)
+
+使用葡萄牙語指令生成 128px 簡化像素風 4×4 戰鬥動作表，透明背景中包含待機、出拳、踢腿與受擊各 4 幀連續動作。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-52#portrait-photography-52"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-52.webp" width="480" alt="葡語 128px 透明背景 4×4 像素戰鬥精靈圖集 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Crie um sprite sheet de animação de combate para este personagem. Pixel art simplificado de 128px, 4x4=16 frames, fundo transparente. Postura 4／Soco 4／Chute 4／Dano 4
+```
+
+<a id="portrait-photography-53"></a>
+### 53. 拂曉前天台收音機旁的滄桑歲月臉龐寫實人像
+
+作者 [@morphedai](https://x.com/morphedai) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-53#portrait-photography-53)** · [原帖](https://x.com/morphedai/status/2097867664861384778)
+
+摒棄修皮與棚拍光影，以極簡寫實筆觸捕捉一張刻滿人生故事的臉龐，在日出前微涼的天台與一台舊收音機安靜相伴。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-53#portrait-photography-53"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-53.webp" width="480" alt="拂曉前天台收音機旁的滄桑歲月臉龐寫實人像 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+A face with a lifetime in it. No polished skin, no studio backdrop. Just a rooftop radio before sunrise.
+
+1. GPT Image 2
+2. GPT Image 2.5 Flare
+3. GPT Image 2.5 Sunburst
+```
+
+<a id="portrait-photography-54"></a>
+### 54. 情侶交友 App TilingiTinder 品牌宣傳廣告
+
+作者 [@Egline_Samoei](https://x.com/Egline_Samoei) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-54#portrait-photography-54)** · [原帖](https://x.com/Egline_Samoei/status/2097720789009109025)
+
+為戀愛配對社群 App TilingiTinder 打造的商業廣告視覺提示詞，聚焦拉近人與人之間心動連結的品牌調性。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-54#portrait-photography-54"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-54.webp" width="480" alt="情侶交友 App TilingiTinder 品牌宣傳廣告 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Create an advertisement for TilingiTinder an app, that connects people with lovers. Tagline is
+```
+
+<a id="portrait-photography-55"></a>
+### 55. 軟綿雲朵郵局小動物分揀晚安信療癒繪本
+
+作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-55#portrait-photography-55)** · [原帖](https://x.com/DeepBlueX0/status/2098058051140067606)
+
+粉藍、奶油白與淡黃交織的療癒系繪本畫面，迷你制服小動物在穿透陽光的蓬鬆雲朵郵局裡認真分揀寫著「晚安」「好運」「抱抱」的信件。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-55#portrait-photography-55"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-55.webp" width="320" alt="軟綿雲朵郵局小動物分揀晚安信療癒繪本 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+【云朵邮局】
+    巨大的柔软云朵变成邮局，小动物穿着迷你制服认真分拣“晚安”“好运”“抱抱”信件。粉蓝、奶油白、淡黄色，柔软云雾，阳光穿透云层。整体像一本治愈系绘本。
+```
+
+<a id="portrait-photography-56"></a>
+### 56. 極致寫實攝影質感呈現最天馬行空的超現實
+
+作者 [@icreatelife](https://x.com/icreatelife) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-56#portrait-photography-56)** · [原帖](https://x.com/icreatelife/status/2097860435366048106)
+
+極簡開放式基準測試提示詞，挑戰模型用毫無破綻的寫實攝影光影與物理細節呈現所能想像到的最超現實奇觀。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-56#portrait-photography-56"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-56.webp" width="320" alt="極致寫實攝影質感呈現最天馬行空的超現實 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+create the most realistic possible image of the most surreal thing you can imagine
+```
+
+<a id="portrait-photography-57"></a>
+### 57. 直式漫畫：女生喋喋不休與男生裝作沒聽見內心框
+
+作者 [@kabumira862571](https://x.com/kabumira862571) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-57#portrait-photography-57)** · [原帖](https://x.com/kabumira862571/status/2098251497385721990)
+
+4:5 直式日式漫畫分鏡，女生熱情喊著「欸欸，聽我說嘛！」，男生默默用「裝作沒聽見好了」的方形心理氣泡疊壓住她的對話框。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-57#portrait-photography-57"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-57.webp" width="320" alt="直式漫畫：女生喋喋不休與男生裝作沒聽見內心框 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+ねぇねぇ、聞いてよ！”という女の子と、その吹き出しに男の子は心の中で“聞こえないフリしとこう”という四角い吹き出しをかぶせる。
+アスペクト比は縦長（4:5）で描画
+```
+
+<a id="portrait-photography-58"></a>
+### 58. 90 年代水彩背景手繪日漫櫻花持刀對峙影格
+
+作者 [@3three_AI](https://x.com/3three_AI) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-58#portrait-photography-58)** · [原帖](https://x.com/3three_AI/status/2097575618166788158)
+
+1990 年代末手繪日本動畫電影截圖質感，實色賽璐珞人物與水彩手繪背景交融，手持武士刀的女子與劍客在從右向左飄落的櫻花中對峙。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-58#portrait-photography-58"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-58.webp" width="480" alt="90 年代水彩背景手繪日漫櫻花持刀對峙影格 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+来自一部手绘日本动画电影的片段，拍摄于 1990 年代末，采用实色风格绘制，背景为水彩颜料绘制。画面中，一名女子手持绘制的武士刀，与一名持剑的男子对峙；樱花从右向左飘落
+```
+
+<a id="portrait-photography-59"></a>
+### 59. 直式搞笑漫畫：兇悍少女一口咬住男生對話框
+
+作者 [@kabumira862571](https://x.com/kabumira862571) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-59#portrait-photography-59)** · [原帖](https://x.com/kabumira862571/status/2098248262713286905)
+
+4:5 直式喜劇漫畫分鏡，男生小心翼翼問「不會吵架吧？」，一旁看起來超兇的女生直接張口咬住他的文字氣泡。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-59#portrait-photography-59"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-59.webp" width="320" alt="直式搞笑漫畫：兇悍少女一口咬住男生對話框 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+ケンカなんかしないよ？”という男の子と、その吹き出しに噛みつく凶暴そうな女の子。
+アスペクト比は縦長（4:5）で描画
 ```
 
 [← 回到 README](../README_zh-TW.md)

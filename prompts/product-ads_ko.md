@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 📣 제품과 광고 · Awesome GPT Image 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 23개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 29개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 제품 컷, 패키지, 광고판, 광고 콘셉트와 이모지를 사물로 바꾼 예시입니다.
 
@@ -44,9 +44,15 @@
 - [SaaS 광고용 시네마틱 스토리보드](#product-ads-21)
 - [쇼윈도 반사와 에칭 문구 광고 사진](#product-ads-22)
 - [나무 체스 나이트 턴테이블 샷](#product-ads-23)
+- [애니풍 코스어들과 찍은 플래시 거울 셀카](#product-ads-24)
+- [밤 거실 러그 위 파스텔 핑크 라운지웨어 스냅](#product-ads-25)
+- [분홍 꽃가지에 둘러싸인 블루 코르셋 인물 사진](#product-ads-26)
+- [참조 인물 기반 골드 에나멜 핀 8종 컬렉션](#product-ads-27)
+- [햇살 가득한 모던 주방의 아침 커피 인물 사진](#product-ads-28)
+- [블러시 핑크 새틴 파자마 차림의 4:3 밤 침실 셀카](#product-ads-29)
 
 <a id="product-ads-01"></a>
-### 150. 고속도로 샴푸 광고판
+### 221. 고속도로 샴푸 광고판
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-01#product-ads-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image)
 
@@ -64,7 +70,7 @@ No watermarks, no logos.
 ```
 
 <a id="product-ads-02"></a>
-### 151. 빈티지 장난감 비행기 컬렉터 패키지
+### 222. 빈티지 장난감 비행기 컬렉터 패키지
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-02#product-ads-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise)
 
@@ -96,7 +102,7 @@ Include ONLY this packaging text (verbatim):
 ```
 
 <a id="product-ads-03"></a>
-### 152. JSON 참조로 제품을 든 인물 만들기
+### 223. JSON 참조로 제품을 든 인물 만들기
 
 작성자 [@Mho_23](https://x.com/Mho_23/status/2097483045221917131) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-03#product-ads-03)** · [원본 게시물](https://x.com/Mho_23/status/2097483045221917131)
 
@@ -109,7 +115,7 @@ Using this JSON as reference, generate a person holding my product.
 ```
 
 <a id="product-ads-04"></a>
-### 153. UGC 첫 프레임: 앱 화면을 보여 주는 휴대폰
+### 224. UGC 첫 프레임: 앱 화면을 보여 주는 휴대폰
 
 작성자 [@eptwts](https://x.com/eptwts/status/2097477534057128376) · 2:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-04#product-ads-04)** · [원본 게시물](https://x.com/eptwts/status/2097477534057128376)
 
@@ -122,7 +128,7 @@ create a HQ hyper-realistic photo of a gen Z girl holding a phone up with this s
 ```
 
 <a id="product-ads-05"></a>
-### 154. 고밀도 프레임: 1994년 홈쇼핑 캡처
+### 225. 고밀도 프레임: 1994년 홈쇼핑 캡처
 
 작성자 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-05#product-ads-05)** · [원본 게시물](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -135,7 +141,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-06"></a>
-### 155. 실물 레트로 카메라와 손그림 낙서 광고
+### 226. 실물 레트로 카메라와 손그림 낙서 광고
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/019-imported-.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-06#product-ads-06)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/019-imported-.md)
 
@@ -148,7 +154,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-07"></a>
-### 156. 전시 카드 위 크롬 별 배지
+### 227. 전시 카드 위 크롬 별 배지
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/024-imported-emoji.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-07#product-ads-07)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/024-imported-emoji.md)
 
@@ -161,7 +167,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-08"></a>
-### 157. 판다 실리콘 손목 받침 제품컷
+### 228. 판다 실리콘 손목 받침 제품컷
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/029-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-08#product-ads-08)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/029-imported-.md)
 
@@ -174,7 +180,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-09"></a>
-### 158. 무한대 기호 모양 책장
+### 229. 무한대 기호 모양 책장
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/036-imported-logo.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-09#product-ads-09)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/036-imported-logo.md)
 
@@ -187,7 +193,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-10"></a>
-### 159. 아이스바 속에 담긴 환상의 바닷속
+### 230. 아이스바 속에 담긴 환상의 바닷속
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/042-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-10#product-ads-10)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/042-imported-.md)
 
@@ -200,7 +206,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-11"></a>
-### 160. 딸기 이모지 아이스크림 바
+### 231. 딸기 이모지 아이스크림 바
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/044-imported-emoji.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-11#product-ads-11)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/044-imported-emoji.md)
 
@@ -213,7 +219,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-12"></a>
-### 161. 공룡 이모지 터프팅 러그
+### 232. 공룡 이모지 터프팅 러그
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/046-imported-emoji.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-12#product-ads-12)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/046-imported-emoji.md)
 
@@ -226,7 +232,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-13"></a>
-### 162. 시바견 모양 도자기 다육이 화분
+### 233. 시바견 모양 도자기 다육이 화분
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/051-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-13#product-ads-13)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/051-imported-.md)
 
@@ -239,7 +245,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-14"></a>
-### 163. 공기로 부푼 눈물 이모지 쿠션
+### 234. 공기로 부푼 눈물 이모지 쿠션
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/053-imported-emoji.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-14#product-ads-14)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/053-imported-emoji.md)
 
@@ -252,7 +258,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-15"></a>
-### 164. ESC 키캡 속 미니 작업 공간
+### 235. ESC 키캡 속 미니 작업 공간
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/059-imported-esc.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-15#product-ads-15)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/059-imported-esc.md)
 
@@ -265,7 +271,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-16"></a>
-### 165. 커피색 '행복 캡슐' 콘셉트 광고
+### 236. 커피색 '행복 캡슐' 콘셉트 광고
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/060-imported-.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-16#product-ads-16)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/060-imported-.md)
 
@@ -278,7 +284,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-17"></a>
-### 166. 부드러운 클레이 질감 3D 이어폰 광고
+### 237. 부드러운 클레이 질감 3D 이어폰 광고
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/066-imported-3d.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-17#product-ads-17)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/066-imported-3d.md)
 
@@ -291,7 +297,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-18"></a>
-### 167. 호박 이모지를 보송한 오브제로
+### 238. 호박 이모지를 보송한 오브제로
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/068-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-18#product-ads-18)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/068-imported-.md)
 
@@ -304,7 +310,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-19"></a>
-### 168. 종이 상자 속 3D 프린팅 중국 미니어처
+### 239. 종이 상자 속 3D 프린팅 중국 미니어처
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/077-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-19#product-ads-19)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/077-imported-.md)
 
@@ -317,7 +323,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-20"></a>
-### 169. 명화 속 인물이 나오는 시리얼 광고
+### 240. 명화 속 인물이 나오는 시리얼 광고
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/091-imported-.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-20#product-ads-20)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/091-imported-.md)
 
@@ -330,7 +336,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-21"></a>
-### 170. SaaS 광고용 시네마틱 스토리보드
+### 241. SaaS 광고용 시네마틱 스토리보드
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/139-adrevival-storyboard.md) · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-21#product-ads-21)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/139-adrevival-storyboard.md)
 
@@ -485,7 +491,7 @@ Extremely polished, coherent art direction, readable typography, consistent logo
 ```
 
 <a id="product-ads-22"></a>
-### 171. 쇼윈도 반사와 에칭 문구 광고 사진
+### 242. 쇼윈도 반사와 에칭 문구 광고 사진
 
 작성자 [@opener_ai](https://x.com/opener_ai/status/2097692821272862944) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-22#product-ads-22)** · [원본 게시물](https://x.com/opener_ai/status/2097692821272862944)
 
@@ -500,7 +506,7 @@ An advertising photo of a flagship store's glass display window at dusk, showing
 ```
 
 <a id="product-ads-23"></a>
-### 172. 나무 체스 나이트 턴테이블 샷
+### 243. 나무 체스 나이트 턴테이블 샷
 
 작성자 [@higgsfield](https://x.com/higgsfield/status/2097519422407872858) · 2:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-23#product-ads-23)** · [원본 게시물](https://x.com/higgsfield/status/2097519422407872858)
 
@@ -522,6 +528,141 @@ Keep the camera completely stationary, looking slightly downward at the piece. S
 Duration: 3 seconds. Frame rate: 30 fps. Square 1:1 composition.
 
 No camera movement, zoom, cuts, wobbling, floating, deformation, changing proportions, sliding wood textures, flickering, additional objects, text, or logos."
+```
+
+<a id="product-ads-24"></a>
+### 244. 애니풍 코스어들과 찍은 플래시 거울 셀카
+
+작성자 [@underwoodxie96](https://x.com/underwoodxie96) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-24#product-ads-24)** · [원본 게시물](https://x.com/underwoodxie96/status/2097536477500452937)
+
+아늑한 방에서 폰 플래시를 켜고 찍은 거울 셀카 속에 비키니 차림의 실사형 애니 코스어들이 둘러싼 반실사 틱톡 감성 장면입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-24#product-ads-24"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-24.webp" width="320" alt="애니풍 코스어들과 찍은 플래시 거울 셀카 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Holding a phone with the flash on, taking a mirror selfie in a slightly messy, casually lit room. Surrounded by multiple anime-style characters, designed similarly to characters from Female characters in dead or Alive Xtreme Beach Volleyball game. They were wearing bikinis and standing very close, gathered intimately around me — some gently touching my face, others leaning in closely.  The makeup style is soft and natural, while the facial features are clearly inspired by anime aesthetics.  The scene has a warm, cozy atmosphere with soft shadows and a visible flash reflection in the mirror. The visual style is semi-realistic with cinematic lighting, a slightly grainy texture, and a modern TikTok-style aesthetic.  The characters look like real people in high-quality cosplay rather than fully animated figures.
+```
+
+<a id="product-ads-25"></a>
+### 245. 밤 거실 러그 위 파스텔 핑크 라운지웨어 스냅
+
+작성자 [@Aimi_kute](https://x.com/Aimi_kute) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-25#product-ads-25)** · [원본 게시물](https://x.com/Aimi_kute/status/2097832705711018120)
+
+포근한 파스텔 핑크 가디건과 면 반바지를 입은 여성이 밤 거실 러그에 앉아 살짝 토라진 듯 올려다보는 친밀한 일상 스냅 사진입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-25#product-ads-25"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-25.webp" width="320" alt="밤 거실 러그 위 파스텔 핑크 라운지웨어 스냅 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+A photorealistic candid photo in a 9:16 aspect ratio, featuring an adult East Asian woman around 25 years old sitting on a soft rug beside a coffee table in a cozy living room at night, capturing an intimate, private everyday moment between her and her boyfriend.
+
+She has a delicate oval-shaped face, large natural almond-shaped eyes, soft eyebrows, and long, slightly wavy black hair falling naturally around her shoulders, with a few loose strands gently framing her face. Very light makeup, natural skin texture, and subtly glossy lips.
+
+She is wearing a cute casual loungewear outfit consisting of a cropped pastel-pink cardigan with a soft, slightly fluffy texture, layered over a simple white camisole, paired with cream-colored cotton shorts featuring a small drawstring at the waist. The outfit looks youthful, cute, soft, and cozy, and is clearly visible within the frame, with natural fabric folds and realistic material texture.
+
+She is sitting slightly turned on the rug, with one leg gently bent and the other resting naturally to the side, both hands placed near her knees. Her shoulders are slightly drawn inward, her head tilted slightly downward while her eyes look upward toward her boyfriend.
+
+Her expression is softly pouty and slightly upset, as if she feels hurt and is about to cry, with slightly glossy eyes, gently furrowed eyebrows, and a very subtle pout. She looks like she was just teased by her boyfriend or made slightly upset by him and is now waiting to be comforted. No actual crying, no tears running down her face; the expression remains cute, soft, natural, and emotionally believable.
+
+The camera position is fairly close and slightly higher than her, looking diagonally downward, as if her boyfriend is standing directly in front of her and casually capturing the moment when she is being pouty. No phone or camera is visible anywhere in the frame. She looks toward the photographer, creating a sense of direct emotional communication between the two.
+
+The framing extends from the top of her head to approximately mid-thigh. She occupies most of the frame, with her face, pink cardigan, inner camisole, shorts, and part of the living-room environment clearly visible. Natural perspective equivalent to approximately 28–30mm, without distorting her facial features.
+
+The setting is a cozy apartment living room at night: a sofa in the background, a low coffee table, a floor lamp casting warm golden light, several soft cushions, and a large area rug. A few ordinary household items are naturally scattered around the room without making the composition cluttered.
+
+The nighttime lighting is warm, soft, and gentle. The main light comes softly from the side, creating subtle highlights on her hair and face. The background is slightly blurred while remaining recognizable as a real living room.
+
+Photorealistic, natural skin texture, fine individual hair strands, realistic knit fabric, realistic cotton folds, subtle smartphone-like grain, soft background separation, authentic candid couple moment, intimate everyday atmosphere, slightly imperfect composition, no studio lighting, no beauty filter, no plastic skin, no excessive retouching, no exaggerated crying, no posing.
+```
+
+<a id="product-ads-26"></a>
+### 246. 분홍 꽃가지에 둘러싸인 블루 코르셋 인물 사진
+
+작성자 [@dreamydigiarts](https://x.com/dreamydigiarts) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-26#product-ads-26)** · [원본 게시물](https://x.com/dreamydigiarts/status/2097520379791135019)
+
+프레임 가장자리까지 겹쳐 핀 짙은 분홍 꽃가지 사이에서 블루 오프숄더 코르셋 탑을 입은 여성이 한 손으로 뺨을 짚은 정면 인물 사진입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-26#product-ads-26"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-26.webp" width="320" alt="분홍 꽃가지에 둘러싸인 블루 코르셋 인물 사진 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+A photograph of a woman among dense branches with pink flowers. The woman stands surrounded by flowering branches that fill the foreground and background. The composition is arranged so that the flowers partially overlap the edges of the frame, creating an immersive effect. The camera is positioned straight ahead, not tilted. The frame is medium-wide, with the woman shown from the upper hips upward.
+The woman stands upright, her body facing the camera. Her head is slightly tilted upward. One hand is raised and gently touches her cheek, fingers positioned naturally. The pose is relaxed, without tension. The gaze is directed upward or slightly to the side, and the facial expression is soft.
+Hairstyle: The hair is styled with soft volume at the roots, with individual strands neatly framing the face.
+The hair reflects the light softly, without excessive shine. The skin appears natural, with soft highlights on the cheekbones and cheeks.
+Eyeshadow in soft pastel shades (peach, beige, light pink) with a smooth transition to a darker tone at the outer corner of the eye. Black eyeliner with a subtle wing accentuates the shape of the eyes. Eyelashes are long and voluminous, thickly coated with black mascara. Lips are coated with a soft pink gloss with a subtle shimmer.
+The skin looks perfectly smooth and matte.
+The woman is wearing a blue off-the-shoulder corset top. The material is thick and holds its shape. The sleeves are voluminous, made of a translucent fabric that softly diffuses the light. The bottom is a white miniskirt with a small side slit. The fabric of the skirt is smooth, without any pronounced texture. Embellishments are minimal or absent.
+The setting is a garden or park with flowering trees. The flowers are pink, dense, with green leaves. The foreground is partially blurred due to the depth of field. The background is also softened, but remains recognizable as a continuation of the floral space.
+The lighting is natural, warm, and diffused, typical of sunset. The light is evenly distributed, creating soft shadows without sharp edges. The warm tones enhance the skin tone and petals.
+The depth of field is shallow: the woman and nearby branches are in focus, while the background and foreground are blurred. The color palette is built on a combination of pink flowers, green foliage, a blue corset, and a white skirt.
+Textures are clearly visible: smooth skin, straight hair, the dense material of the corset, translucent sleeves, delicate flower petals, and leaves.
+The photorealism is high
+```
+
+<a id="product-ads-27"></a>
+### 247. 참조 인물 기반 골드 에나멜 핀 8종 컬렉션
+
+작성자 [@miratechtool](https://x.com/miratechtool) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-27#product-ads-27)** · [원본 게시물](https://x.com/miratechtool/status/2097710852413497646)
+
+어두운 질감 배경 위 중앙의 참조 인물 초상 핀을 중심으로 이름·성격 문구 핀과 5개의 라이프스타일 심볼 핀을 스튜디오 조명으로 배치했습니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-27#product-ads-27"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-27.webp" width="320" alt="참조 인물 기반 골드 에나멜 핀 8종 컬렉션 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create a hyper-realistic enamel pin collection in a vertical 4:5 composition on a dark textured background. Design exactly 8 separate premium pins with polished gold-metal outlines, glossy hard-enamel surfaces, subtle raised edges, realistic reflections, and soft shadows. The main medium-sized center pin is a portrait of [CHARACTER], preserving the reference image’s recognizable face, hairstyle, skin tone, expression, clothing, and key features while translating them into a detailed premium enamel illustration. Add 1 small name pin reading “[NAME]” and 1 small personality-word pin reading “[WORD]”. The remaining 5 pins should represent [CHARACTER]’s interests and lifestyle, such as creative work, AI/technology, visual creation, photography, travel, friendship, hobbies, or everyday objects, using clever symbolic illustrations rather than excessive text. Arrange everything organically around the portrait with varied pin shapes and sizes, generous spacing, and no rigid grid. Use bold, flat, bright colors with sophisticated contrast, crisp details, realistic metallic depth, and high-end commercial product lighting. Make it feel like a limited-edition designer pin set photographed in a studio—modern, vibrant, personal, collectible, and instantly eye-catching. No city names or specific landmarks, no duplicated pins, no clutter, no random text, no misspellings, no cheap cartoon or plastic appearance.
+```
+
+<a id="product-ads-28"></a>
+### 248. 햇살 가득한 모던 주방의 아침 커피 인물 사진
+
+작성자 [@Ankit_patel211](https://x.com/Ankit_patel211) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-28#product-ads-28)** · [원본 게시물](https://x.com/Ankit_patel211/status/2097479641053463004)
+
+크림색 라운지웨어를 입은 적갈색 웨이브 헤어 여성이 햇살 드는 모던 주방에서 커피를 내리며 미소 짓는 무보정 스마트폰 스타일 4:5 사진입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-28#product-ads-28"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-28.webp" width="320" alt="햇살 가득한 모던 주방의 아침 커피 인물 사진 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Photorealistic 4:5 morning lifestyle photograph of the same young adult woman, preserving her recognizable facial features and overall appearance. She has long, naturally wavy auburn-red hair, realistic individual hair strands, natural skin texture, subtle pores, tiny imperfections, realistic eyes with natural catchlights, and a genuine relaxed smile while looking directly into the camera. She is wearing modest, comfortable cream-colored home loungewear with a soft cardigan and neutral lounge pants, making fresh coffee in a sleek modern kitchen.
+
+Photography: professional cinematic smartphone photography, raw unretouched realism, natural morning sunlight, realistic skin tones, physically accurate shadows, subtle lens imperfections, authentic exposure, fine facial detail, natural depth of field, no beauty-filter effect, no plastic skin, no CGI appearance, no overly smooth face, no artificial eyes. Full head completely inside the frame with comfortable space above her hair, natural proportions, sharp facial focus.
+
+Environment: large luxury-modern kitchen with warm wood cabinetry, marble countertops, stainless-steel appliances, espresso machine, coffee beans, ceramic mug, croissant, fresh berries, flowers, indoor plants, tasteful minimalist décor, pendant lighting, large windows with a bright morning city view. Natural candid atmosphere, elegant architectural composition, realistic household details, premium editorial lifestyle photography, cinematic but believable.
+```
+
+<a id="product-ads-29"></a>
+### 249. 블러시 핑크 새틴 파자마 차림의 4:3 밤 침실 셀카
+
+작성자 [@listudio](https://x.com/listudio) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-29#product-ads-29)** · [원본 게시물](https://x.com/listudio/status/2098007812228120782)
+
+조용한 밤 침실에서 연분홍 새틴 투피스 파자마를 입은 동아시아 여성이 침대 위에 편안히 기대어 나른하게 미소 짓는 4:3 스마트폰 셀카입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-29#product-ads-29"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-29.webp" width="480" alt="블러시 핑크 새틴 파자마 차림의 4:3 밤 침실 셀카 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+A photorealistic 4:3 landscape smartphone selfie of an adult East Asian woman around 25 years old relaxing on a bed in a quiet bedroom at night, capturing an ordinary, comfortable everyday moment.
+
+She has an oval-shaped face, large natural almond-shaped eyes, soft eyebrows, and long, slightly wavy black hair that is naturally a little tousled, with a few loose strands falling softly around her face. She wears very light makeup with realistic natural skin texture, a subtle rosy blush, and slightly glossy lips.
+
+She is dressed in a cute blush-pink satin two-piece sleepwear set: a soft camisole top with thin spaghetti straps, a neat neckline, gentle satin sheen, and natural fabric creases, paired with matching moderately short sleep shorts with a narrow elastic waistband and a slightly loose, comfortable fit. The frame clearly shows the sleepwear from her shoulders through the shorts, with recognizable color, satin texture, and natural folds.
+
+She is lying naturally and elegantly across the bed in a relaxed horizontal pose, with her head and upper body slightly raised and gently turned toward the camera. Her posture is open, comfortable, and non-suggestive, conveying calm rest and quiet relaxation. She looks toward the camera with a soft, slightly sleepy expression and a small natural smile.
+
+The composition is spacious and balanced in a 4:3 horizontal frame, showing her upper body, sleepwear, rumpled bedsheets, pillows, and part of the surrounding bedroom. Natural smartphone perspective, approximately 26–28mm equivalent focal length, with authentic proportions and no facial or clothing distortion.
+
+A warm bedside lamp provides soft side lighting, gently illuminating her face, tousled hair, and satin sleepwear while preserving the peaceful nighttime atmosphere. Photorealistic candid selfie, realistic skin texture, fine hair strands, subtle smartphone grain, realistic low-light exposure, natural satin sheen, soft background separation, no studio lighting, no beauty filter, no plastic skin, no excessive retouching.
 ```
 
 [← README로 돌아가기](../README_ko.md)

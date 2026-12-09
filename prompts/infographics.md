@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](../README.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 📊 Infographics · Awesome GPT Image 2.5 Prompts
 
-[← Back to the README](../README.md) · 16 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 19 cases on this page. The prompts are not translated.
 
 > Diagrams, teaching charts, recipes and slides with labels and layout spelled out.
 
@@ -37,9 +37,12 @@
 - [45-degree isometric teardown infographic](#infographics-15)
 - [Continuous single-line city panorama in pencil and wax crayon](#infographics-16)
 - [Editorial food poster pairing dish photography and ingredient sketches](#infographics-17)
+- [Maps alert phone above a papercraft mini-world](#infographics-18)
+- [Eversor Assassin breaching a steel bunker](#infographics-19)
+- [Heroic illustrated athlete legacy tribute poster](#infographics-20)
 
 <a id="infographics-01"></a>
-### 197. Coffee machine workflow infographic
+### 279. Coffee machine workflow infographic
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-01#infographics-01)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually)
 
@@ -54,7 +57,7 @@ I'd like to understand technically and visually the flow.
 ```
 
 <a id="infographics-02"></a>
-### 198. Cellular respiration teaching diagram
+### 280. Cellular respiration teaching diagram
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-02#infographics-02)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals)
 
@@ -73,7 +76,7 @@ Avoid tiny text, extra decoration, or anything that makes the diagram hard to un
 ```
 
 <a id="infographics-03"></a>
-### 199. Market opportunity pitch-deck slide
+### 281. Market opportunity pitch-deck slide
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-03#infographics-03)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts)
 
@@ -102,7 +105,7 @@ Avoid clip art, stock photography, gradients, shadows, decorative elements, or a
 ```
 
 <a id="infographics-04"></a>
-### 200. Dense frame: espresso machine cutaway manual
+### 282. Dense frame: espresso machine cutaway manual
 
 by [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-04#infographics-04)** · [Original post](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -115,7 +118,7 @@ a domestic espresso machine drawn in section, 1960s service manual style, fine b
 ```
 
 <a id="infographics-05"></a>
-### 201. Dense frame: six-panel Sunday comic
+### 283. Dense frame: six-panel Sunday comic
 
 by [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-05#infographics-05)** · [Original post](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -128,7 +131,7 @@ a 1960s Sunday newspaper comic strip on yellowed newsprint, six panels in two ro
 ```
 
 <a id="infographics-06"></a>
-### 202. Dense frame: Welsh post office notice board
+### 284. Dense frame: Welsh post office notice board
 
 by [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-06#infographics-06)** · [Original post](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -141,7 +144,7 @@ a cork notice board outside a Welsh village post office, overcast light, seven p
 ```
 
 <a id="infographics-07"></a>
-### 203. Slides deck screenshot on a science topic
+### 285. Slides deck screenshot on a science topic
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-07#infographics-07)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md)
 
@@ -156,7 +159,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-08"></a>
-### 204. Albatross anatomy in glowing blue lines
+### 286. Albatross anatomy in glowing blue lines
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-08#infographics-08)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md)
 
@@ -169,7 +172,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="infographics-09"></a>
-### 205. Shanghai miniature that shows the weather
+### 287. Shanghai miniature that shows the weather
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-09#infographics-09)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md)
 
@@ -182,7 +185,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="infographics-10"></a>
-### 206. Business card styled as a JSON file
+### 288. Business card styled as a JSON file
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-10#infographics-10)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md)
 
@@ -195,7 +198,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="infographics-11"></a>
-### 207. Hand-drawn 9:16 deep-work info card
+### 289. Hand-drawn 9:16 deep-work info card
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-11#infographics-11)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md)
 
@@ -208,7 +211,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="infographics-12"></a>
-### 208. Black-and-white English editorial layout
+### 290. Black-and-white English editorial layout
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-12#infographics-12)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md)
 
@@ -235,7 +238,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="infographics-13"></a>
-### 209. Four-panel banana smoothie recipe
+### 291. Four-panel banana smoothie recipe
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-13#infographics-13)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md)
 
@@ -258,7 +261,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="infographics-15"></a>
-### 210. 45-degree isometric teardown infographic
+### 292. 45-degree isometric teardown infographic
 
 by [@TechieBySA](https://x.com/TechieBySA/status/2097692061554118999) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-15#infographics-15)** · [Original post](https://x.com/TechieBySA/status/2097692061554118999)
 
@@ -284,7 +287,7 @@ Output: 1080×1080, ultra-crisp, social-feed optimized.”
 ```
 
 <a id="infographics-16"></a>
-### 211. Continuous single-line city panorama in pencil and wax crayon
+### 293. Continuous single-line city panorama in pencil and wax crayon
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-16#infographics-16)** · [Original post](https://x.com/Naiknelofar788/status/2108048878234673467)
 
@@ -297,7 +300,7 @@ Create a visually stunning minimalist colored-pencil and wax-crayon artwork of [
 ```
 
 <a id="infographics-17"></a>
-### 212. Editorial food poster pairing dish photography and ingredient sketches
+### 294. Editorial food poster pairing dish photography and ingredient sketches
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-17#infographics-17)** · [Original post](https://x.com/Goodmanprotocol/status/2108555814604812483)
 
@@ -346,6 +349,95 @@ Multiple dishes, duplicate plates, mixed meals, inaccurate ingredients, excessiv
 
 FORMAT:
 3:4 vertical portrait, approximately 48% photographic food scene above and 52% illustrated ingredient-observation sheet below, crisp horizontal separation, generous negative space, premium publication quality, ultra-high definition.
+```
+
+<a id="infographics-18"></a>
+### 295. Maps alert phone above a papercraft mini-world
+
+by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-18#infographics-18)** · [Original post](https://x.com/Goodmanprotocol/status/2097890291860865291)
+
+4:5 Instagram travel ad uniting a photorealistic smartphone Maps banner with a folded hand-cut paper and clay miniature landscape unfolding below.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-18#infographics-18"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-18.webp" width="320" alt="Maps alert phone above a papercraft mini-world – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+[LOCATION] =
+
+Create a premium, scroll-stopping Instagram travel campaign for [LOCATION] in a 4:5 vertical portrait format.
+
+A large modern smartphone stands vertically near the upper center, acting as the main visual anchor. A single elegant map-navigation notification card overlaps the upper-middle of the phone, integrated naturally with realistic depth, soft shadows, and subtle reflections.
+
+The notification should feature a warm-white, lightly frosted rounded rectangle with a refined mobile UI aesthetic and perfectly legible typography:
+
+[map icon] MAPS — now
+You keep searching.
+Come visit [LOCATION] instead.
+
+Keep the notification within the upper 25–40% of the composition. It should feel physically connected to the phone and must not cover the miniature destination scene.
+
+Below the smartphone, a folded papercraft map labeled “[LOCATION]” unfolds into a handcrafted miniature world. Include only 4–6 highly recognizable elements that naturally represent the destination—such as iconic architecture, landscapes, nature, food, culture, or atmosphere.
+
+Visual Materials
+
+- Phone & distant background: realistic photography
+- Buildings & landmarks: handcrafted painted 3D clay
+- Map, terrain, roads & water: layered hand-cut paper
+- Vegetation & small details: miniature clay and paper
+
+Make the physical materials clearly visible through paper fibers, cut edges, layered surfaces, subtle clay texture, tiny imperfections, and soft dimensional shadows.
+
+Add one large location pin and a tiny backpacked traveler standing on the map, looking toward the miniature world. Keep the traveler small and secondary, like a hidden discovery detail.
+
+Use only 2–3 subtle travel doodles, such as a paper airplane with a dotted path, a tiny heart, and a simple hand-drawn route arrow. Keep them thin, imperfect, and journal-like.
+
+Visual Hierarchy
+
+1. Notification
+2. Miniature [LOCATION] world
+3. Location pin
+4. Tiny traveler
+5. Folded map
+
+Maintain generous negative space and avoid clutter, excessive landmarks, unnecessary text, icons, props, or competing focal points.
+
+Use a refined 3–5 color palette inspired by [LOCATION], warm cinematic or golden-hour lighting, shallow depth of field, realistic miniature photography, tactile materials, and sophisticated editorial advertising composition.
+
+The final image should feel like a world-class handcrafted travel campaign-instantly recognizable, destination-specific, clean, emotionally inviting, and rich with subtle details worth discovering.
+```
+
+<a id="infographics-19"></a>
+### 296. Eversor Assassin breaching a steel bunker
+
+by [@HairnetNation](https://x.com/HairnetNation) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-19#infographics-19)** · [Original post](https://x.com/HairnetNation/status/2130444912575590770)
+
+High-detail sci-fi grimdark battle scene capturing a skull-masked Eversor Assassin bursting through blown-open ferrocrete bunker doors faster than gunfire.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-19#infographics-19"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-19.webp" width="480" alt="Eversor Assassin breaching a steel bunker – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+The Eversor Unleashed
+The general thought his bunker was the safest place on the planet. Ferrocrete walls ten feet thick, a hand-picked guard and a war map showing a rebellion he was winning. Then the doors blew in, and something came through them faster than anyone could aim. The Officio Assassinorum doesn't send an Eversor to be subtle. It thaws one out of stasis, floods its veins with Frenzon and Fury, and points it at a target. The guards fire and hit only the wall behind him. The general raises his pistol with a shaking hand. Behind the skull mask, the Eversor has already decided how this ends.
+"Fear me, for I am your apocalypse."
+Made with GPT Image 2.5 Sunburst Extra High Detail
+```
+
+<a id="infographics-20"></a>
+### 297. Heroic illustrated athlete legacy tribute poster
+
+by [@Gdgtify](https://x.com/Gdgtify) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-20#infographics-20)** · [Original post](https://x.com/Gdgtify/status/2098095155576246642)
+
+Modular 9:16 tribute poster formula combining a giant portrait, career action echoes, championship trophies, home arena landmarks, and inspirational quotes.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-20#infographics-20"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-20.webp" width="320" alt="Heroic illustrated athlete legacy tribute poster – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+2x2 grid, 9:16, 4 goat chess players who passed away [SUBJECT] :: single standalone vertical tribute poster, not a grid    Create a heroic illustrated legacy poster for [SUBJECT], showing them as a larger-than-life cultural icon. The poster should combine a giant emotional portrait, multiple smaller action poses, milestone trophies/medals, symbolic locations, fan signs, handwritten quotes, and inspirational typography into one dense but readable composition.    CORE FORMULA ::  GIANT_PORTRAIT([SUBJECT])  + ACTION_ECHOES([career moments])  + ACHIEVEMENT_OBJECTS([trophies / medals / records])  + HOME_SYMBOLS([city / country / team / arena])  + FAN_MEMORY([signs / banners / handwritten notes])  + LEGACY_TEXT([values / slogans / future impact])  = premium inspirational athlete collage poster    AI-INFERENCE RULES ::  - infer the sport, uniform, colors, trophies, signature pose, and visual symbols of [SUBJECT]  - infer 4–8 smaller action poses showing iconic movements or career moments  - infer the most meaningful achievement object: trophy, medal, championship, record, title, crown, ball, apparatus, etc.  - infer background landmarks: home city, national flag colors, stadium, court, arena, skyline, mountains, track, field, or stage  - infer 5–10 short text fragments: slogan, values, stats, fan signs, handwritten quote, legacy phrase  - make the subject feel inspirational, mythic, beloved, and larger than the sport  - keep the poster as ONE finished image, not a 2x2 sheet    STYLE ::  luxury sports tribute poster ::5  maximal illustrated collage ::5  watercolor + gouache + pencil texture ::4  premium magazine cover energy ::4  heroic portrait realism mixed with painterly poster art ::5  large elegant typography ::4  scrapbook/fan-art emotional layering ::4  soft atmospheric glow and paper grain ::4  national/team color palette inferred from subject ::3  dense but readable hierarchy ::5    COMPOSITION ::  top = bold inspirational headline or name  upper center = huge close-up portrait looking upward / determined / visionary  middle = smaller action poses wrapping around the portrait  lower center = trophy, medal, ball, apparatus, or iconic achievement object  bottom = crowd, stadium, city, flag, court, field, or homeland scene  edges = flowers, paint splashes, smoke, stars, signatures, banners, handwritten notes    TEXT LOGIC ::  Use large readable title text:  [SUBJECT NAME]  [LEGACY PHRASE]    Add short inferred phrases like:  “MORE THAN A CHAMPION”  “REDEFINING WHAT’S POSSIBLE”  “THE BEAUTIFUL GAME LIVES ON”  “FLY HIGHER”  “COURAGE LOOKS GOOD ON YOU”  “DREAMS HAVE NO BORDERS”    NEGATIVE ::  no 2x2 grid, no plain portrait, no empty background, no corporate infographic, no photorealistic Photoshop collage, no flat vector, no random unrelated objects, no illegible text, no generic athlete, no watermark
 ```
 
 [← Back to the README](../README.md)

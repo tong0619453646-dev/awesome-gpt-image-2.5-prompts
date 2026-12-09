@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 📣 产品与广告 · Awesome GPT Image 2.5 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 23 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 29 条。提示词保持原文，未翻译。
 
 > 产品图、包装、广告牌和广告创意，包括把 emoji 变成实物。
 
@@ -44,9 +44,15 @@
 - [SaaS 广告的电影分镜总览板](#product-ads-21)
 - [橱窗倒影与蚀刻字的广告照](#product-ads-22)
 - [木质国际象棋骑士转台展示](#product-ads-23)
+- [房间闪光灯对镜自拍与二次元风角色](#product-ads-24)
+- [夜间客厅地毯上的居家针织睡衣抓拍](#product-ads-25)
+- [繁密粉花簇拥中的蓝衣露肩少女摄影](#product-ads-26)
+- [参考人像定制 8 枚镀金硬珐琅徽章套装](#product-ads-27)
+- [现代厨房清晨手冲咖啡暖阳居家写实照](#product-ads-28)
+- [夜色卧室淡粉缎面睡衣 4:3 横屏自然自拍](#product-ads-29)
 
 <a id="product-ads-01"></a>
-### 150. 高速公路旁的洗发水广告牌
+### 221. 高速公路旁的洗发水广告牌
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-01#product-ads-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image)
 
@@ -64,7 +70,7 @@ No watermarks, no logos.
 ```
 
 <a id="product-ads-02"></a>
-### 151. 复古玩具飞机收藏包装
+### 222. 复古玩具飞机收藏包装
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-02#product-ads-02)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise)
 
@@ -96,7 +102,7 @@ Include ONLY this packaging text (verbatim):
 ```
 
 <a id="product-ads-03"></a>
-### 152. 参考 JSON 风格生成手持产品的人物
+### 223. 参考 JSON 风格生成手持产品的人物
 
 作者 [@Mho_23](https://x.com/Mho_23/status/2097483045221917131) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-03#product-ads-03)** · [原帖](https://x.com/Mho_23/status/2097483045221917131)
 
@@ -109,7 +115,7 @@ Using this JSON as reference, generate a person holding my product.
 ```
 
 <a id="product-ads-04"></a>
-### 153. UGC 首帧：手机展示应用画面
+### 224. UGC 首帧：手机展示应用画面
 
 作者 [@eptwts](https://x.com/eptwts/status/2097477534057128376) · 2:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-04#product-ads-04)** · [原帖](https://x.com/eptwts/status/2097477534057128376)
 
@@ -122,7 +128,7 @@ create a HQ hyper-realistic photo of a gen Z girl holding a phone up with this s
 ```
 
 <a id="product-ads-05"></a>
-### 154. 高密度画面：1994 年电视购物截图
+### 225. 高密度画面：1994 年电视购物截图
 
 作者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-05#product-ads-05)** · [原帖](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -135,7 +141,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-06"></a>
-### 155. 真实复古相机配手绘涂鸦广告
+### 226. 真实复古相机配手绘涂鸦广告
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/019-imported-.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-06#product-ads-06)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/019-imported-.md)
 
@@ -148,7 +154,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-07"></a>
-### 156. 展示卡上的镀铬星星徽章
+### 227. 展示卡上的镀铬星星徽章
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/024-imported-emoji.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-07#product-ads-07)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/024-imported-emoji.md)
 
@@ -161,7 +167,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-08"></a>
-### 157. 熊猫硅胶护腕托产品图
+### 228. 熊猫硅胶护腕托产品图
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/029-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-08#product-ads-08)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/029-imported-.md)
 
@@ -174,7 +180,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-09"></a>
-### 158. 无穷符号造型的书架
+### 229. 无穷符号造型的书架
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/036-imported-logo.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-09#product-ads-09)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/036-imported-logo.md)
 
@@ -187,7 +193,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-10"></a>
-### 159. 冰棒里封存的奇幻水下世界
+### 230. 冰棒里封存的奇幻水下世界
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/042-imported-.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-10#product-ads-10)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/042-imported-.md)
 
@@ -200,7 +206,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-11"></a>
-### 160. 草莓 emoji 奶油雪糕
+### 231. 草莓 emoji 奶油雪糕
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/044-imported-emoji.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-11#product-ads-11)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/044-imported-emoji.md)
 
@@ -213,7 +219,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-12"></a>
-### 161. 恐龙 emoji 簇绒地毯
+### 232. 恐龙 emoji 簇绒地毯
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/046-imported-emoji.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-12#product-ads-12)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/046-imported-emoji.md)
 
@@ -226,7 +232,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-13"></a>
-### 162. 柴犬造型陶瓷多肉花盆
+### 233. 柴犬造型陶瓷多肉花盆
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/051-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-13#product-ads-13)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/051-imported-.md)
 
@@ -239,7 +245,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-14"></a>
-### 163. 充气泪眼 emoji 靠垫
+### 234. 充气泪眼 emoji 靠垫
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/053-imported-emoji.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-14#product-ads-14)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/053-imported-emoji.md)
 
@@ -252,7 +258,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-15"></a>
-### 164. ESC 键帽里的迷你工作空间
+### 235. ESC 键帽里的迷你工作空间
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/059-imported-esc.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-15#product-ads-15)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/059-imported-esc.md)
 
@@ -265,7 +271,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-16"></a>
-### 165. 咖啡色“快乐胶囊”概念广告
+### 236. 咖啡色“快乐胶囊”概念广告
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/060-imported-.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-16#product-ads-16)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/060-imported-.md)
 
@@ -278,7 +284,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-17"></a>
-### 166. 柔和黏土质感的 3D 耳机广告
+### 237. 柔和黏土质感的 3D 耳机广告
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/066-imported-3d.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-17#product-ads-17)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/066-imported-3d.md)
 
@@ -291,7 +297,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-18"></a>
-### 167. 南瓜 emoji 变成毛茸茸物体
+### 238. 南瓜 emoji 变成毛茸茸物体
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/068-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-18#product-ads-18)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/068-imported-.md)
 
@@ -304,7 +310,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-19"></a>
-### 168. 纸盒里的 3D 打印中国微缩模型
+### 239. 纸盒里的 3D 打印中国微缩模型
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/077-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-19#product-ads-19)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/077-imported-.md)
 
@@ -317,7 +323,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-20"></a>
-### 169. 名画人物出演的麦片广告
+### 240. 名画人物出演的麦片广告
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/091-imported-.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-20#product-ads-20)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/091-imported-.md)
 
@@ -330,7 +336,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-21"></a>
-### 170. SaaS 广告的电影分镜总览板
+### 241. SaaS 广告的电影分镜总览板
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/139-adrevival-storyboard.md) · 21:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-21#product-ads-21)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/139-adrevival-storyboard.md)
 
@@ -485,7 +491,7 @@ Extremely polished, coherent art direction, readable typography, consistent logo
 ```
 
 <a id="product-ads-22"></a>
-### 171. 橱窗倒影与蚀刻字的广告照
+### 242. 橱窗倒影与蚀刻字的广告照
 
 作者 [@opener_ai](https://x.com/opener_ai/status/2097692821272862944) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-22#product-ads-22)** · [原帖](https://x.com/opener_ai/status/2097692821272862944)
 
@@ -500,7 +506,7 @@ An advertising photo of a flagship store's glass display window at dusk, showing
 ```
 
 <a id="product-ads-23"></a>
-### 172. 木质国际象棋骑士转台展示
+### 243. 木质国际象棋骑士转台展示
 
 作者 [@higgsfield](https://x.com/higgsfield/status/2097519422407872858) · 2:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-23#product-ads-23)** · [原帖](https://x.com/higgsfield/status/2097519422407872858)
 
@@ -522,6 +528,141 @@ Keep the camera completely stationary, looking slightly downward at the piece. S
 Duration: 3 seconds. Frame rate: 30 fps. Square 1:1 composition.
 
 No camera movement, zoom, cuts, wobbling, floating, deformation, changing proportions, sliding wood textures, flickering, additional objects, text, or logos."
+```
+
+<a id="product-ads-24"></a>
+### 244. 房间闪光灯对镜自拍与二次元风角色
+
+作者 [@underwoodxie96](https://x.com/underwoodxie96) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-24#product-ads-24)** · [原帖](https://x.com/underwoodxie96/status/2097536477500452937)
+
+在略显随性的温馨房间内开启手机闪光灯对镜自拍，周围环绕真人化精致 Cosplay 质感的动漫风角色，带细腻胶片颗粒。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-24#product-ads-24"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-24.webp" width="320" alt="房间闪光灯对镜自拍与二次元风角色 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Holding a phone with the flash on, taking a mirror selfie in a slightly messy, casually lit room. Surrounded by multiple anime-style characters, designed similarly to characters from Female characters in dead or Alive Xtreme Beach Volleyball game. They were wearing bikinis and standing very close, gathered intimately around me — some gently touching my face, others leaning in closely.  The makeup style is soft and natural, while the facial features are clearly inspired by anime aesthetics.  The scene has a warm, cozy atmosphere with soft shadows and a visible flash reflection in the mirror. The visual style is semi-realistic with cinematic lighting, a slightly grainy texture, and a modern TikTok-style aesthetic.  The characters look like real people in high-quality cosplay rather than fully animated figures.
+```
+
+<a id="product-ads-25"></a>
+### 245. 夜间客厅地毯上的居家针织睡衣抓拍
+
+作者 [@Aimi_kute](https://x.com/Aimi_kute) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-25#product-ads-25)** · [原帖](https://x.com/Aimi_kute/status/2097832705711018120)
+
+9:16 竖屏夜间居家纪实抓拍，身穿淡粉毛绒开衫与米白棉短裤的年轻女性坐在柔和地毯上，微微嘟嘴抬头展现亲密生活感。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-25#product-ads-25"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-25.webp" width="320" alt="夜间客厅地毯上的居家针织睡衣抓拍 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+A photorealistic candid photo in a 9:16 aspect ratio, featuring an adult East Asian woman around 25 years old sitting on a soft rug beside a coffee table in a cozy living room at night, capturing an intimate, private everyday moment between her and her boyfriend.
+
+She has a delicate oval-shaped face, large natural almond-shaped eyes, soft eyebrows, and long, slightly wavy black hair falling naturally around her shoulders, with a few loose strands gently framing her face. Very light makeup, natural skin texture, and subtly glossy lips.
+
+She is wearing a cute casual loungewear outfit consisting of a cropped pastel-pink cardigan with a soft, slightly fluffy texture, layered over a simple white camisole, paired with cream-colored cotton shorts featuring a small drawstring at the waist. The outfit looks youthful, cute, soft, and cozy, and is clearly visible within the frame, with natural fabric folds and realistic material texture.
+
+She is sitting slightly turned on the rug, with one leg gently bent and the other resting naturally to the side, both hands placed near her knees. Her shoulders are slightly drawn inward, her head tilted slightly downward while her eyes look upward toward her boyfriend.
+
+Her expression is softly pouty and slightly upset, as if she feels hurt and is about to cry, with slightly glossy eyes, gently furrowed eyebrows, and a very subtle pout. She looks like she was just teased by her boyfriend or made slightly upset by him and is now waiting to be comforted. No actual crying, no tears running down her face; the expression remains cute, soft, natural, and emotionally believable.
+
+The camera position is fairly close and slightly higher than her, looking diagonally downward, as if her boyfriend is standing directly in front of her and casually capturing the moment when she is being pouty. No phone or camera is visible anywhere in the frame. She looks toward the photographer, creating a sense of direct emotional communication between the two.
+
+The framing extends from the top of her head to approximately mid-thigh. She occupies most of the frame, with her face, pink cardigan, inner camisole, shorts, and part of the living-room environment clearly visible. Natural perspective equivalent to approximately 28–30mm, without distorting her facial features.
+
+The setting is a cozy apartment living room at night: a sofa in the background, a low coffee table, a floor lamp casting warm golden light, several soft cushions, and a large area rug. A few ordinary household items are naturally scattered around the room without making the composition cluttered.
+
+The nighttime lighting is warm, soft, and gentle. The main light comes softly from the side, creating subtle highlights on her hair and face. The background is slightly blurred while remaining recognizable as a real living room.
+
+Photorealistic, natural skin texture, fine individual hair strands, realistic knit fabric, realistic cotton folds, subtle smartphone-like grain, soft background separation, authentic candid couple moment, intimate everyday atmosphere, slightly imperfect composition, no studio lighting, no beauty filter, no plastic skin, no excessive retouching, no exaggerated crying, no posing.
+```
+
+<a id="product-ads-26"></a>
+### 246. 繁密粉花簇拥中的蓝衣露肩少女摄影
+
+作者 [@dreamydigiarts](https://x.com/dreamydigiarts) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-26#product-ads-26)** · [原帖](https://x.com/dreamydigiarts/status/2097520379791135019)
+
+平视中景写实人像，身穿蓝色露肩束腰上衣的女性立于前景与背景交错的盛放粉花枝桠间，抬手轻抚脸颊，温柔松弛。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-26#product-ads-26"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-26.webp" width="320" alt="繁密粉花簇拥中的蓝衣露肩少女摄影 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+A photograph of a woman among dense branches with pink flowers. The woman stands surrounded by flowering branches that fill the foreground and background. The composition is arranged so that the flowers partially overlap the edges of the frame, creating an immersive effect. The camera is positioned straight ahead, not tilted. The frame is medium-wide, with the woman shown from the upper hips upward.
+The woman stands upright, her body facing the camera. Her head is slightly tilted upward. One hand is raised and gently touches her cheek, fingers positioned naturally. The pose is relaxed, without tension. The gaze is directed upward or slightly to the side, and the facial expression is soft.
+Hairstyle: The hair is styled with soft volume at the roots, with individual strands neatly framing the face.
+The hair reflects the light softly, without excessive shine. The skin appears natural, with soft highlights on the cheekbones and cheeks.
+Eyeshadow in soft pastel shades (peach, beige, light pink) with a smooth transition to a darker tone at the outer corner of the eye. Black eyeliner with a subtle wing accentuates the shape of the eyes. Eyelashes are long and voluminous, thickly coated with black mascara. Lips are coated with a soft pink gloss with a subtle shimmer.
+The skin looks perfectly smooth and matte.
+The woman is wearing a blue off-the-shoulder corset top. The material is thick and holds its shape. The sleeves are voluminous, made of a translucent fabric that softly diffuses the light. The bottom is a white miniskirt with a small side slit. The fabric of the skirt is smooth, without any pronounced texture. Embellishments are minimal or absent.
+The setting is a garden or park with flowering trees. The flowers are pink, dense, with green leaves. The foreground is partially blurred due to the depth of field. The background is also softened, but remains recognizable as a continuation of the floral space.
+The lighting is natural, warm, and diffused, typical of sunset. The light is evenly distributed, creating soft shadows without sharp edges. The warm tones enhance the skin tone and petals.
+The depth of field is shallow: the woman and nearby branches are in focus, while the background and foreground are blurred. The color palette is built on a combination of pink flowers, green foliage, a blue corset, and a white skirt.
+Textures are clearly visible: smooth skin, straight hair, the dense material of the corset, translucent sleeves, delicate flower petals, and leaves.
+The photorealism is high
+```
+
+<a id="product-ads-27"></a>
+### 247. 参考人像定制 8 枚镀金硬珐琅徽章套装
+
+作者 [@miratechtool](https://x.com/miratechtool) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-27#product-ads-27)** · [原帖](https://x.com/miratechtool/status/2097710852413497646)
+
+4:5 深色纹理背景影棚产品图，围绕锁定参考人物五官的中央人像徽章，搭配姓名牌、性格词牌与 5 枚兴趣主题亮面镀金珐琅胸针。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-27#product-ads-27"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-27.webp" width="320" alt="参考人像定制 8 枚镀金硬珐琅徽章套装 – GPT Image 2.5"></a>
+
+> 📎 这条需要你自己上传参考图。
+
+**提示词:**
+
+```text
+Create a hyper-realistic enamel pin collection in a vertical 4:5 composition on a dark textured background. Design exactly 8 separate premium pins with polished gold-metal outlines, glossy hard-enamel surfaces, subtle raised edges, realistic reflections, and soft shadows. The main medium-sized center pin is a portrait of [CHARACTER], preserving the reference image’s recognizable face, hairstyle, skin tone, expression, clothing, and key features while translating them into a detailed premium enamel illustration. Add 1 small name pin reading “[NAME]” and 1 small personality-word pin reading “[WORD]”. The remaining 5 pins should represent [CHARACTER]’s interests and lifestyle, such as creative work, AI/technology, visual creation, photography, travel, friendship, hobbies, or everyday objects, using clever symbolic illustrations rather than excessive text. Arrange everything organically around the portrait with varied pin shapes and sizes, generous spacing, and no rigid grid. Use bold, flat, bright colors with sophisticated contrast, crisp details, realistic metallic depth, and high-end commercial product lighting. Make it feel like a limited-edition designer pin set photographed in a studio—modern, vibrant, personal, collectible, and instantly eye-catching. No city names or specific landmarks, no duplicated pins, no clutter, no random text, no misspellings, no cheap cartoon or plastic appearance.
+```
+
+<a id="product-ads-28"></a>
+### 248. 现代厨房清晨手冲咖啡暖阳居家写实照
+
+作者 [@Ankit_patel211](https://x.com/Ankit_patel211) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-28#product-ads-28)** · [原帖](https://x.com/Ankit_patel211/status/2097479641053463004)
+
+4:5 竖幅无修图感手机自然光人像，赤褐波浪长发女性身穿奶油色居家针织套装，在通透木质大理石厨房中微笑现煮咖啡。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-28#product-ads-28"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-28.webp" width="320" alt="现代厨房清晨手冲咖啡暖阳居家写实照 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Photorealistic 4:5 morning lifestyle photograph of the same young adult woman, preserving her recognizable facial features and overall appearance. She has long, naturally wavy auburn-red hair, realistic individual hair strands, natural skin texture, subtle pores, tiny imperfections, realistic eyes with natural catchlights, and a genuine relaxed smile while looking directly into the camera. She is wearing modest, comfortable cream-colored home loungewear with a soft cardigan and neutral lounge pants, making fresh coffee in a sleek modern kitchen.
+
+Photography: professional cinematic smartphone photography, raw unretouched realism, natural morning sunlight, realistic skin tones, physically accurate shadows, subtle lens imperfections, authentic exposure, fine facial detail, natural depth of field, no beauty-filter effect, no plastic skin, no CGI appearance, no overly smooth face, no artificial eyes. Full head completely inside the frame with comfortable space above her hair, natural proportions, sharp facial focus.
+
+Environment: large luxury-modern kitchen with warm wood cabinetry, marble countertops, stainless-steel appliances, espresso machine, coffee beans, ceramic mug, croissant, fresh berries, flowers, indoor plants, tasteful minimalist décor, pendant lighting, large windows with a bright morning city view. Natural candid atmosphere, elegant architectural composition, realistic household details, premium editorial lifestyle photography, cinematic but believable.
+```
+
+<a id="product-ads-29"></a>
+### 249. 夜色卧室淡粉缎面睡衣 4:3 横屏自然自拍
+
+作者 [@listudio](https://x.com/listudio) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-29#product-ads-29)** · [原帖](https://x.com/listudio/status/2098007812228120782)
+
+4:3 横幅夜间卧室手机抓拍自拍，东亚年轻女性身穿柔和腮红粉缎面两件套睡衣舒展惬意地侧卧床铺，眼神微倦含笑。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-29#product-ads-29"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-29.webp" width="480" alt="夜色卧室淡粉缎面睡衣 4:3 横屏自然自拍 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+A photorealistic 4:3 landscape smartphone selfie of an adult East Asian woman around 25 years old relaxing on a bed in a quiet bedroom at night, capturing an ordinary, comfortable everyday moment.
+
+She has an oval-shaped face, large natural almond-shaped eyes, soft eyebrows, and long, slightly wavy black hair that is naturally a little tousled, with a few loose strands falling softly around her face. She wears very light makeup with realistic natural skin texture, a subtle rosy blush, and slightly glossy lips.
+
+She is dressed in a cute blush-pink satin two-piece sleepwear set: a soft camisole top with thin spaghetti straps, a neat neckline, gentle satin sheen, and natural fabric creases, paired with matching moderately short sleep shorts with a narrow elastic waistband and a slightly loose, comfortable fit. The frame clearly shows the sleepwear from her shoulders through the shorts, with recognizable color, satin texture, and natural folds.
+
+She is lying naturally and elegantly across the bed in a relaxed horizontal pose, with her head and upper body slightly raised and gently turned toward the camera. Her posture is open, comfortable, and non-suggestive, conveying calm rest and quiet relaxation. She looks toward the camera with a soft, slightly sleepy expression and a small natural smile.
+
+The composition is spacious and balanced in a 4:3 horizontal frame, showing her upper body, sleepwear, rumpled bedsheets, pillows, and part of the surrounding bedroom. Natural smartphone perspective, approximately 26–28mm equivalent focal length, with authentic proportions and no facial or clothing distortion.
+
+A warm bedside lamp provides soft side lighting, gently illuminating her face, tousled hair, and satin sleepwear while preserving the peaceful nighttime atmosphere. Photorealistic candid selfie, realistic skin texture, fine hair strands, subtle smartphone grain, realistic low-light exposure, natural satin sheen, soft background separation, no studio lighting, no beauty filter, no plastic skin, no excessive retouching.
 ```
 
 [← 返回 README](../README_zh-CN.md)

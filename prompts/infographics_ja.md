@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](../README_ja.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ja/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/ja/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 📊 インフォグラフィック · Awesome GPT Image 2.5 プロンプト集
 
-[← README に戻る](../README_ja.md) · このページには 16 件掲載しています。プロンプトは翻訳せず原文のままです。
+[← README に戻る](../README_ja.md) · このページには 19 件掲載しています。プロンプトは翻訳せず原文のままです。
 
 > ラベルとレイアウトまで書き込んだ図解、教材、レシピ、スライドです。
 
@@ -37,9 +37,12 @@
 - [45度アイソメトリックの分解図インフォグラフィック](#infographics-15)
 - [色鉛筆とクレヨンの一筆書きで描く都市パノラマ](#infographics-16)
 - [料理写真と手描き食材スケッチを組み合わせた雑誌風ポスター](#infographics-17)
+- [地図通知スマホと広がるペーパークラフト旅マップ広告](#infographics-18)
+- [鉄壁のバンカーを破って突入するエヴァーサー・アサシン](#infographics-19)
+- [伝説のアスリート・棋士を称える英雄トリビュートポスター](#infographics-20)
 
 <a id="infographics-01"></a>
-### 197. コーヒーマシンの工程インフォグラフィック
+### 279. コーヒーマシンの工程インフォグラフィック
 
 作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-01#infographics-01)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually)
 
@@ -54,7 +57,7 @@ I'd like to understand technically and visually the flow.
 ```
 
 <a id="infographics-02"></a>
-### 198. 細胞呼吸の教材用図解
+### 280. 細胞呼吸の教材用図解
 
 作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-02#infographics-02)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals)
 
@@ -73,7 +76,7 @@ Avoid tiny text, extra decoration, or anything that makes the diagram hard to un
 ```
 
 <a id="infographics-03"></a>
-### 199. 市場機会を示すピッチ資料のスライド
+### 281. 市場機会を示すピッチ資料のスライド
 
 作成者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-03#infographics-03)** · [元の投稿](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts)
 
@@ -102,7 +105,7 @@ Avoid clip art, stock photography, gradients, shadows, decorative elements, or a
 ```
 
 <a id="infographics-04"></a>
-### 200. 高密度描写：エスプレッソマシンの断面図マニュアル
+### 282. 高密度描写：エスプレッソマシンの断面図マニュアル
 
 作成者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-04#infographics-04)** · [元の投稿](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -115,7 +118,7 @@ a domestic espresso machine drawn in section, 1960s service manual style, fine b
 ```
 
 <a id="infographics-05"></a>
-### 201. 高密度描写：6コマの日曜版コミック
+### 283. 高密度描写：6コマの日曜版コミック
 
 作成者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-05#infographics-05)** · [元の投稿](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -128,7 +131,7 @@ a 1960s Sunday newspaper comic strip on yellowed newsprint, six panels in two ro
 ```
 
 <a id="infographics-06"></a>
-### 202. 高密度描写：ウェールズの郵便局の掲示板
+### 284. 高密度描写：ウェールズの郵便局の掲示板
 
 作成者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-06#infographics-06)** · [元の投稿](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -141,7 +144,7 @@ a cork notice board outside a Welsh village post office, overcast light, seven p
 ```
 
 <a id="infographics-07"></a>
-### 203. 科学テーマのスライド資料スクリーンショット
+### 285. 科学テーマのスライド資料スクリーンショット
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-07#infographics-07)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md)
 
@@ -156,7 +159,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-08"></a>
-### 204. 光る青い線で描くアホウドリの解剖図
+### 286. 光る青い線で描くアホウドリの解剖図
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-08#infographics-08)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md)
 
@@ -169,7 +172,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-09"></a>
-### 205. 天気を表示する上海のミニチュア
+### 287. 天気を表示する上海のミニチュア
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-09#infographics-09)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md)
 
@@ -182,7 +185,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-10"></a>
-### 206. JSON ファイル風の名刺
+### 288. JSON ファイル風の名刺
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md) · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-10#infographics-10)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md)
 
@@ -195,7 +198,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-11"></a>
-### 207. 手描きの 9:16 ディープワーク情報カード
+### 289. 手描きの 9:16 ディープワーク情報カード
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-11#infographics-11)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md)
 
@@ -208,7 +211,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-12"></a>
-### 208. モノクロの英字エディトリアルレイアウト
+### 290. モノクロの英字エディトリアルレイアウト
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-12#infographics-12)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md)
 
@@ -235,7 +238,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-13"></a>
-### 209. 4コマのバナナスムージーのレシピ
+### 291. 4コマのバナナスムージーのレシピ
 
 作成者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-13#infographics-13)** · [元の投稿](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md)
 
@@ -258,7 +261,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-15"></a>
-### 210. 45度アイソメトリックの分解図インフォグラフィック
+### 292. 45度アイソメトリックの分解図インフォグラフィック
 
 作成者 [@TechieBySA](https://x.com/TechieBySA/status/2097692061554118999) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-15#infographics-15)** · [元の投稿](https://x.com/TechieBySA/status/2097692061554118999)
 
@@ -284,7 +287,7 @@ Output: 1080×1080, ultra-crisp, social-feed optimized.”
 ```
 
 <a id="infographics-16"></a>
-### 211. 色鉛筆とクレヨンの一筆書きで描く都市パノラマ
+### 293. 色鉛筆とクレヨンの一筆書きで描く都市パノラマ
 
 作成者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-16#infographics-16)** · [元の投稿](https://x.com/Naiknelofar788/status/2108048878234673467)
 
@@ -297,7 +300,7 @@ Create a visually stunning minimalist colored-pencil and wax-crayon artwork of [
 ```
 
 <a id="infographics-17"></a>
-### 212. 料理写真と手描き食材スケッチを組み合わせた雑誌風ポスター
+### 294. 料理写真と手描き食材スケッチを組み合わせた雑誌風ポスター
 
 作成者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-17#infographics-17)** · [元の投稿](https://x.com/Goodmanprotocol/status/2108555814604812483)
 
@@ -346,6 +349,95 @@ Multiple dishes, duplicate plates, mixed meals, inaccurate ingredients, excessiv
 
 FORMAT:
 3:4 vertical portrait, approximately 48% photographic food scene above and 52% illustrated ingredient-observation sheet below, crisp horizontal separation, generous negative space, premium publication quality, ultra-high definition.
+```
+
+<a id="infographics-18"></a>
+### 295. 地図通知スマホと広がるペーパークラフト旅マップ広告
+
+作成者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-18#infographics-18)** · [元の投稿](https://x.com/Goodmanprotocol/status/2097890291860865291)
+
+4:5 の縦長画面で、上部のリアルなスマホ地図通知の下に手切り紙と粘土ミニチュアの旅先世界が広がる Instagram 向け広告デザインです。
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-18#infographics-18"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-18.webp" width="320" alt="地図通知スマホと広がるペーパークラフト旅マップ広告 – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+[LOCATION] =
+
+Create a premium, scroll-stopping Instagram travel campaign for [LOCATION] in a 4:5 vertical portrait format.
+
+A large modern smartphone stands vertically near the upper center, acting as the main visual anchor. A single elegant map-navigation notification card overlaps the upper-middle of the phone, integrated naturally with realistic depth, soft shadows, and subtle reflections.
+
+The notification should feature a warm-white, lightly frosted rounded rectangle with a refined mobile UI aesthetic and perfectly legible typography:
+
+[map icon] MAPS — now
+You keep searching.
+Come visit [LOCATION] instead.
+
+Keep the notification within the upper 25–40% of the composition. It should feel physically connected to the phone and must not cover the miniature destination scene.
+
+Below the smartphone, a folded papercraft map labeled “[LOCATION]” unfolds into a handcrafted miniature world. Include only 4–6 highly recognizable elements that naturally represent the destination—such as iconic architecture, landscapes, nature, food, culture, or atmosphere.
+
+Visual Materials
+
+- Phone & distant background: realistic photography
+- Buildings & landmarks: handcrafted painted 3D clay
+- Map, terrain, roads & water: layered hand-cut paper
+- Vegetation & small details: miniature clay and paper
+
+Make the physical materials clearly visible through paper fibers, cut edges, layered surfaces, subtle clay texture, tiny imperfections, and soft dimensional shadows.
+
+Add one large location pin and a tiny backpacked traveler standing on the map, looking toward the miniature world. Keep the traveler small and secondary, like a hidden discovery detail.
+
+Use only 2–3 subtle travel doodles, such as a paper airplane with a dotted path, a tiny heart, and a simple hand-drawn route arrow. Keep them thin, imperfect, and journal-like.
+
+Visual Hierarchy
+
+1. Notification
+2. Miniature [LOCATION] world
+3. Location pin
+4. Tiny traveler
+5. Folded map
+
+Maintain generous negative space and avoid clutter, excessive landmarks, unnecessary text, icons, props, or competing focal points.
+
+Use a refined 3–5 color palette inspired by [LOCATION], warm cinematic or golden-hour lighting, shallow depth of field, realistic miniature photography, tactile materials, and sophisticated editorial advertising composition.
+
+The final image should feel like a world-class handcrafted travel campaign-instantly recognizable, destination-specific, clean, emotionally inviting, and rich with subtle details worth discovering.
+```
+
+<a id="infographics-19"></a>
+### 296. 鉄壁のバンカーを破って突入するエヴァーサー・アサシン
+
+作成者 [@HairnetNation](https://x.com/HairnetNation) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-19#infographics-19)** · [元の投稿](https://x.com/HairnetNation/status/2130444912575590770)
+
+分厚い要塞扉を吹き飛ばし、護衛の銃弾より速く将軍へ迫る髑髏仮面の暗殺者を描いた高精細ダーク SF アクションシーンです。
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-19#infographics-19"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-19.webp" width="480" alt="鉄壁のバンカーを破って突入するエヴァーサー・アサシン – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+The Eversor Unleashed
+The general thought his bunker was the safest place on the planet. Ferrocrete walls ten feet thick, a hand-picked guard and a war map showing a rebellion he was winning. Then the doors blew in, and something came through them faster than anyone could aim. The Officio Assassinorum doesn't send an Eversor to be subtle. It thaws one out of stasis, floods its veins with Frenzon and Fury, and points it at a target. The guards fire and hit only the wall behind him. The general raises his pistol with a shaking hand. Behind the skull mask, the Eversor has already decided how this ends.
+"Fear me, for I am your apocalypse."
+Made with GPT Image 2.5 Sunburst Extra High Detail
+```
+
+<a id="infographics-20"></a>
+### 297. 伝説のアスリート・棋士を称える英雄トリビュートポスター
+
+作成者 [@Gdgtify](https://x.com/Gdgtify) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-20#infographics-20)** · [元の投稿](https://x.com/Gdgtify/status/2098095155576246642)
+
+巨大な肖像・名場面の連続ポーズ・トロフィー・本拠地の風景・手書き名言を 9:16 の一枚や 2×2 グリッドに凝縮する構成式ポスターです。
+
+<a href="https://apiko.app/ja/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-20#infographics-20"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-20.webp" width="320" alt="伝説のアスリート・棋士を称える英雄トリビュートポスター – GPT Image 2.5"></a>
+
+**プロンプト:**
+
+```text
+2x2 grid, 9:16, 4 goat chess players who passed away [SUBJECT] :: single standalone vertical tribute poster, not a grid    Create a heroic illustrated legacy poster for [SUBJECT], showing them as a larger-than-life cultural icon. The poster should combine a giant emotional portrait, multiple smaller action poses, milestone trophies/medals, symbolic locations, fan signs, handwritten quotes, and inspirational typography into one dense but readable composition.    CORE FORMULA ::  GIANT_PORTRAIT([SUBJECT])  + ACTION_ECHOES([career moments])  + ACHIEVEMENT_OBJECTS([trophies / medals / records])  + HOME_SYMBOLS([city / country / team / arena])  + FAN_MEMORY([signs / banners / handwritten notes])  + LEGACY_TEXT([values / slogans / future impact])  = premium inspirational athlete collage poster    AI-INFERENCE RULES ::  - infer the sport, uniform, colors, trophies, signature pose, and visual symbols of [SUBJECT]  - infer 4–8 smaller action poses showing iconic movements or career moments  - infer the most meaningful achievement object: trophy, medal, championship, record, title, crown, ball, apparatus, etc.  - infer background landmarks: home city, national flag colors, stadium, court, arena, skyline, mountains, track, field, or stage  - infer 5–10 short text fragments: slogan, values, stats, fan signs, handwritten quote, legacy phrase  - make the subject feel inspirational, mythic, beloved, and larger than the sport  - keep the poster as ONE finished image, not a 2x2 sheet    STYLE ::  luxury sports tribute poster ::5  maximal illustrated collage ::5  watercolor + gouache + pencil texture ::4  premium magazine cover energy ::4  heroic portrait realism mixed with painterly poster art ::5  large elegant typography ::4  scrapbook/fan-art emotional layering ::4  soft atmospheric glow and paper grain ::4  national/team color palette inferred from subject ::3  dense but readable hierarchy ::5    COMPOSITION ::  top = bold inspirational headline or name  upper center = huge close-up portrait looking upward / determined / visionary  middle = smaller action poses wrapping around the portrait  lower center = trophy, medal, ball, apparatus, or iconic achievement object  bottom = crowd, stadium, city, flag, court, field, or homeland scene  edges = flowers, paint splashes, smoke, stars, signatures, banners, handwritten notes    TEXT LOGIC ::  Use large readable title text:  [SUBJECT NAME]  [LEGACY PHRASE]    Add short inferred phrases like:  “MORE THAN A CHAMPION”  “REDEFINING WHAT’S POSSIBLE”  “THE BEAUTIFUL GAME LIVES ON”  “FLY HIGHER”  “COURAGE LOOKS GOOD ON YOU”  “DREAMS HAVE NO BORDERS”    NEGATIVE ::  no 2x2 grid, no plain portrait, no empty background, no corporate infographic, no photorealistic Photoshop collage, no flat vector, no random unrelated objects, no illegible text, no generic athlete, no watermark
 ```
 
 [← README に戻る](../README_ja.md)

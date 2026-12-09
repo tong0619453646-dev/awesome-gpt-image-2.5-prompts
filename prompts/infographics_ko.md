@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 📊 인포그래픽 · Awesome GPT Image 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 16개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 19개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 라벨과 레이아웃을 구체적으로 적은 도식, 교육 자료, 레시피, 슬라이드입니다.
 
@@ -37,9 +37,12 @@
 - [45도 아이소메트릭 분해 인포그래픽](#infographics-15)
 - [색연필과 크레용 한 줄 그리기로 완성한 도시 파노라마](#infographics-16)
 - [음식 실사와 재료 관찰 스케치를 함께 담은 에디토리얼 포스터](#infographics-17)
+- [지도 알림 스마트폰과 접이식 페이퍼크래프트 여행 맵](#infographics-18)
+- [철갑 벙커 문을 부수고 돌진하는 에버서 어쌔신](#infographics-19)
+- [스포츠·체스 전설을 기리는 영웅 헌정 콜라주 포스터](#infographics-20)
 
 <a id="infographics-01"></a>
-### 197. 커피머신 작동 흐름 인포그래픽
+### 279. 커피머신 작동 흐름 인포그래픽
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-01#infographics-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually)
 
@@ -54,7 +57,7 @@ I'd like to understand technically and visually the flow.
 ```
 
 <a id="infographics-02"></a>
-### 198. 세포 호흡 교육용 도식
+### 280. 세포 호흡 교육용 도식
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-02#infographics-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals)
 
@@ -73,7 +76,7 @@ Avoid tiny text, extra decoration, or anything that makes the diagram hard to un
 ```
 
 <a id="infographics-03"></a>
-### 199. 시장 기회 투자 피치덱 슬라이드
+### 281. 시장 기회 투자 피치덱 슬라이드
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-03#infographics-03)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts)
 
@@ -102,7 +105,7 @@ Avoid clip art, stock photography, gradients, shadows, decorative elements, or a
 ```
 
 <a id="infographics-04"></a>
-### 200. 고밀도 프레임: 에스프레소 머신 단면도
+### 282. 고밀도 프레임: 에스프레소 머신 단면도
 
 작성자 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-04#infographics-04)** · [원본 게시물](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -115,7 +118,7 @@ a domestic espresso machine drawn in section, 1960s service manual style, fine b
 ```
 
 <a id="infographics-05"></a>
-### 201. 고밀도 프레임: 6칸 일요일 신문 만화
+### 283. 고밀도 프레임: 6칸 일요일 신문 만화
 
 작성자 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-05#infographics-05)** · [원본 게시물](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -128,7 +131,7 @@ a 1960s Sunday newspaper comic strip on yellowed newsprint, six panels in two ro
 ```
 
 <a id="infographics-06"></a>
-### 202. 고밀도 프레임: 웨일스 우체국 게시판
+### 284. 고밀도 프레임: 웨일스 우체국 게시판
 
 작성자 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-06#infographics-06)** · [원본 게시물](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -141,7 +144,7 @@ a cork notice board outside a Welsh village post office, overcast light, seven p
 ```
 
 <a id="infographics-07"></a>
-### 203. 과학 주제 슬라이드 화면 캡처
+### 285. 과학 주제 슬라이드 화면 캡처
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-07#infographics-07)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md)
 
@@ -156,7 +159,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-08"></a>
-### 204. 푸른 빛 선으로 그린 알바트로스 해부도
+### 286. 푸른 빛 선으로 그린 알바트로스 해부도
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-08#infographics-08)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md)
 
@@ -169,7 +172,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-09"></a>
-### 205. 날씨를 보여 주는 상하이 미니어처
+### 287. 날씨를 보여 주는 상하이 미니어처
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-09#infographics-09)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md)
 
@@ -182,7 +185,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-10"></a>
-### 206. JSON 코드처럼 만든 명함
+### 288. JSON 코드처럼 만든 명함
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-10#infographics-10)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md)
 
@@ -195,7 +198,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-11"></a>
-### 207. 손그림 9:16 몰입 업무 인포 카드
+### 289. 손그림 9:16 몰입 업무 인포 카드
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-11#infographics-11)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md)
 
@@ -208,7 +211,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-12"></a>
-### 208. 흑백 영어 에디토리얼 지면 레이아웃
+### 290. 흑백 영어 에디토리얼 지면 레이아웃
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-12#infographics-12)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md)
 
@@ -235,7 +238,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-13"></a>
-### 209. 4컷 바나나 스무디 레시피
+### 291. 4컷 바나나 스무디 레시피
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-13#infographics-13)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md)
 
@@ -258,7 +261,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-15"></a>
-### 210. 45도 아이소메트릭 분해 인포그래픽
+### 292. 45도 아이소메트릭 분해 인포그래픽
 
 작성자 [@TechieBySA](https://x.com/TechieBySA/status/2097692061554118999) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-15#infographics-15)** · [원본 게시물](https://x.com/TechieBySA/status/2097692061554118999)
 
@@ -284,7 +287,7 @@ Output: 1080×1080, ultra-crisp, social-feed optimized.”
 ```
 
 <a id="infographics-16"></a>
-### 211. 색연필과 크레용 한 줄 그리기로 완성한 도시 파노라마
+### 293. 색연필과 크레용 한 줄 그리기로 완성한 도시 파노라마
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-16#infographics-16)** · [원본 게시물](https://x.com/Naiknelofar788/status/2108048878234673467)
 
@@ -297,7 +300,7 @@ Create a visually stunning minimalist colored-pencil and wax-crayon artwork of [
 ```
 
 <a id="infographics-17"></a>
-### 212. 음식 실사와 재료 관찰 스케치를 함께 담은 에디토리얼 포스터
+### 294. 음식 실사와 재료 관찰 스케치를 함께 담은 에디토리얼 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-17#infographics-17)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2108555814604812483)
 
@@ -346,6 +349,95 @@ Multiple dishes, duplicate plates, mixed meals, inaccurate ingredients, excessiv
 
 FORMAT:
 3:4 vertical portrait, approximately 48% photographic food scene above and 52% illustrated ingredient-observation sheet below, crisp horizontal separation, generous negative space, premium publication quality, ultra-high definition.
+```
+
+<a id="infographics-18"></a>
+### 295. 지도 알림 스마트폰과 접이식 페이퍼크래프트 여행 맵
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-18#infographics-18)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2097890291860865291)
+
+4:5 세로 화면 상단의 실사 스마트폰 지도 알림 카드 아래로 손으로 오린 종이와 점토 미니어처 여행지가 펼쳐지는 인스타그램 광고입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-18#infographics-18"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-18.webp" width="320" alt="지도 알림 스마트폰과 접이식 페이퍼크래프트 여행 맵 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+[LOCATION] =
+
+Create a premium, scroll-stopping Instagram travel campaign for [LOCATION] in a 4:5 vertical portrait format.
+
+A large modern smartphone stands vertically near the upper center, acting as the main visual anchor. A single elegant map-navigation notification card overlaps the upper-middle of the phone, integrated naturally with realistic depth, soft shadows, and subtle reflections.
+
+The notification should feature a warm-white, lightly frosted rounded rectangle with a refined mobile UI aesthetic and perfectly legible typography:
+
+[map icon] MAPS — now
+You keep searching.
+Come visit [LOCATION] instead.
+
+Keep the notification within the upper 25–40% of the composition. It should feel physically connected to the phone and must not cover the miniature destination scene.
+
+Below the smartphone, a folded papercraft map labeled “[LOCATION]” unfolds into a handcrafted miniature world. Include only 4–6 highly recognizable elements that naturally represent the destination—such as iconic architecture, landscapes, nature, food, culture, or atmosphere.
+
+Visual Materials
+
+- Phone & distant background: realistic photography
+- Buildings & landmarks: handcrafted painted 3D clay
+- Map, terrain, roads & water: layered hand-cut paper
+- Vegetation & small details: miniature clay and paper
+
+Make the physical materials clearly visible through paper fibers, cut edges, layered surfaces, subtle clay texture, tiny imperfections, and soft dimensional shadows.
+
+Add one large location pin and a tiny backpacked traveler standing on the map, looking toward the miniature world. Keep the traveler small and secondary, like a hidden discovery detail.
+
+Use only 2–3 subtle travel doodles, such as a paper airplane with a dotted path, a tiny heart, and a simple hand-drawn route arrow. Keep them thin, imperfect, and journal-like.
+
+Visual Hierarchy
+
+1. Notification
+2. Miniature [LOCATION] world
+3. Location pin
+4. Tiny traveler
+5. Folded map
+
+Maintain generous negative space and avoid clutter, excessive landmarks, unnecessary text, icons, props, or competing focal points.
+
+Use a refined 3–5 color palette inspired by [LOCATION], warm cinematic or golden-hour lighting, shallow depth of field, realistic miniature photography, tactile materials, and sophisticated editorial advertising composition.
+
+The final image should feel like a world-class handcrafted travel campaign-instantly recognizable, destination-specific, clean, emotionally inviting, and rich with subtle details worth discovering.
+```
+
+<a id="infographics-19"></a>
+### 296. 철갑 벙커 문을 부수고 돌진하는 에버서 어쌔신
+
+작성자 [@HairnetNation](https://x.com/HairnetNation) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-19#infographics-19)** · [원본 게시물](https://x.com/HairnetNation/status/2130444912575590770)
+
+두꺼운 벙커 문을 폭파하고 총알보다 빠르게 돌입해 흔들리는 장군과 마주 선 해골 가면 에버서 어쌔신의 고밀도 다크 SF 액션 장면입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-19#infographics-19"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-19.webp" width="480" alt="철갑 벙커 문을 부수고 돌진하는 에버서 어쌔신 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+The Eversor Unleashed
+The general thought his bunker was the safest place on the planet. Ferrocrete walls ten feet thick, a hand-picked guard and a war map showing a rebellion he was winning. Then the doors blew in, and something came through them faster than anyone could aim. The Officio Assassinorum doesn't send an Eversor to be subtle. It thaws one out of stasis, floods its veins with Frenzon and Fury, and points it at a target. The guards fire and hit only the wall behind him. The general raises his pistol with a shaking hand. Behind the skull mask, the Eversor has already decided how this ends.
+"Fear me, for I am your apocalypse."
+Made with GPT Image 2.5 Sunburst Extra High Detail
+```
+
+<a id="infographics-20"></a>
+### 297. 스포츠·체스 전설을 기리는 영웅 헌정 콜라주 포스터
+
+작성자 [@Gdgtify](https://x.com/Gdgtify) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-20#infographics-20)** · [원본 게시물](https://x.com/Gdgtify/status/2098095155576246642)
+
+대형 인물 초상·커리어 명장면·트로피·홈 경기장·팬 응원 문구와 명언을 9:16 세로 포스터 또는 2x2 그리드로 엮는 구조화 헌정 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-20#infographics-20"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-20.webp" width="320" alt="스포츠·체스 전설을 기리는 영웅 헌정 콜라주 포스터 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+2x2 grid, 9:16, 4 goat chess players who passed away [SUBJECT] :: single standalone vertical tribute poster, not a grid    Create a heroic illustrated legacy poster for [SUBJECT], showing them as a larger-than-life cultural icon. The poster should combine a giant emotional portrait, multiple smaller action poses, milestone trophies/medals, symbolic locations, fan signs, handwritten quotes, and inspirational typography into one dense but readable composition.    CORE FORMULA ::  GIANT_PORTRAIT([SUBJECT])  + ACTION_ECHOES([career moments])  + ACHIEVEMENT_OBJECTS([trophies / medals / records])  + HOME_SYMBOLS([city / country / team / arena])  + FAN_MEMORY([signs / banners / handwritten notes])  + LEGACY_TEXT([values / slogans / future impact])  = premium inspirational athlete collage poster    AI-INFERENCE RULES ::  - infer the sport, uniform, colors, trophies, signature pose, and visual symbols of [SUBJECT]  - infer 4–8 smaller action poses showing iconic movements or career moments  - infer the most meaningful achievement object: trophy, medal, championship, record, title, crown, ball, apparatus, etc.  - infer background landmarks: home city, national flag colors, stadium, court, arena, skyline, mountains, track, field, or stage  - infer 5–10 short text fragments: slogan, values, stats, fan signs, handwritten quote, legacy phrase  - make the subject feel inspirational, mythic, beloved, and larger than the sport  - keep the poster as ONE finished image, not a 2x2 sheet    STYLE ::  luxury sports tribute poster ::5  maximal illustrated collage ::5  watercolor + gouache + pencil texture ::4  premium magazine cover energy ::4  heroic portrait realism mixed with painterly poster art ::5  large elegant typography ::4  scrapbook/fan-art emotional layering ::4  soft atmospheric glow and paper grain ::4  national/team color palette inferred from subject ::3  dense but readable hierarchy ::5    COMPOSITION ::  top = bold inspirational headline or name  upper center = huge close-up portrait looking upward / determined / visionary  middle = smaller action poses wrapping around the portrait  lower center = trophy, medal, ball, apparatus, or iconic achievement object  bottom = crowd, stadium, city, flag, court, field, or homeland scene  edges = flowers, paint splashes, smoke, stars, signatures, banners, handwritten notes    TEXT LOGIC ::  Use large readable title text:  [SUBJECT NAME]  [LEGACY PHRASE]    Add short inferred phrases like:  “MORE THAN A CHAMPION”  “REDEFINING WHAT’S POSSIBLE”  “THE BEAUTIFUL GAME LIVES ON”  “FLY HIGHER”  “COURAGE LOOKS GOOD ON YOU”  “DREAMS HAVE NO BORDERS”    NEGATIVE ::  no 2x2 grid, no plain portrait, no empty background, no corporate infographic, no photorealistic Photoshop collage, no flat vector, no random unrelated objects, no illegible text, no generic athlete, no watermark
 ```
 
 [← README로 돌아가기](../README_ko.md)

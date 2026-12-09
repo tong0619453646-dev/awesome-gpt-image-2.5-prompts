@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-234_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 📷 인물 사진 · Awesome GPT Image 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 37개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 59개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 사진가의 촬영 지시서처럼 렌즈, 조명, 피부 질감, 분위기를 적습니다.
 
@@ -58,6 +58,28 @@
 - [일본 밤거리에서 스마트폰으로 자연스럽게 담은 시네마틱 인물](#portrait-photography-35)
 - [아이보리 스케치북 위의 흑백 만년필 인물 드로잉](#portrait-photography-36)
 - [가을 시골 목초지 나무 울타리 옆 참조 인물 야외 사진](#portrait-photography-37)
+- [클레이 스톱모션: 파이리 부화 및 불꽃 36프레임](#portrait-photography-38)
+- [두 이미지 기반 매체·색감 스타일 트랜스퍼](#portrait-photography-39)
+- [1985년 날짜 스탬프가 찍힌 레트로 필름 스냅](#portrait-photography-40)
+- [테라코타 리넨 룩 4면 스튜디오 인물 시트](#portrait-photography-41)
+- [블랙 미스트 필터를 쓴 로우앵글 치파오 CCD 인물](#portrait-photography-42)
+- [파스텔 3D 여행 기념품 미니어처 디오라마](#portrait-photography-43)
+- [커스텀 카페레이서 바이크 위 85mm 남성 인물 사진](#portrait-photography-44)
+- [9:16 고양이 상 동아시아 뷰티 클로즈업 인물](#portrait-photography-45)
+- [256px 4가지 액션 정렬 픽셀 스프라이트 시트](#portrait-photography-46)
+- [설산 정상에 오른 스노보더의 여유로운 순간](#portrait-photography-47)
+- [주차장 테슬라 모델 Y 0.5배 초광각 아이폰 실사](#portrait-photography-48)
+- [1960년대 기계 제도풍 에스프레소 머신 단면도](#portrait-photography-49)
+- [스케치의 선을 베끼지 않고 재창조하는 아트워크](#portrait-photography-50)
+- [연잎 위 2cm 한푸 소인들과 수은 같은 물방울 매크로](#portrait-photography-51)
+- [포르투갈어 128px 4x4 투명 픽셀 전투 스프라이트](#portrait-photography-52)
+- [해 뜨기 전 옥상 라디오 곁 세월이 담긴 인물 사진](#portrait-photography-53)
+- [데이팅 앱 TilingiTinder 프로모션 광고 콘셉트](#portrait-photography-54)
+- [작은 동물들이 편지를 분류하는 치유 동화풍 '구름 우체국'](#portrait-photography-55)
+- [극사실 사진 화질로 구현하는 가장 초현실적인 상상](#portrait-photography-56)
+- [4:5 만화 컷: 수다 떠는 소녀와 못 들은 척하는 소년](#portrait-photography-57)
+- [90년대 수채 배경 셀 애니풍 벚꽃 속 검객 대치 장면](#portrait-photography-58)
+- [4:5 개그 만화: 소년의 말풍선을 물어뜯는 사나운 소녀](#portrait-photography-59)
 
 <a id="portrait-photography-01"></a>
 ### 1. 어선에서 그물을 손보는 늙은 선원
@@ -637,6 +659,386 @@ Behind her is a wide autumn meadow with several black cows grazing naturally in 
 Aim for the look of an authentic professional outdoor photograph rather than an AI-generated image. Show realistic skin pores, fine facial details, individual strands of hair, natural imperfections, detailed fabric fibers, aged wood grain, grass texture, and believable environmental details. Use physically accurate lighting, shadows, reflections, perspective, and depth of field with natural optical characteristics.
 
 Muted seasonal colors, subtle contrast, realistic exposure, authentic photographic depth, and a slightly editorial countryside aesthetic. Absolutely no artificial skin smoothing, waxy or plastic appearance, excessive sharpening, CGI look, 3D rendering, painterly effects, or blurry/mushy details.
+```
+
+<a id="portrait-photography-38"></a>
+### 38. 클레이 스톱모션: 파이리 부화 및 불꽃 36프레임
+
+작성자 [@cheerselflin](https://x.com/cheerselflin) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-38#portrait-photography-38)** · [원본 게시물](https://x.com/cheerselflin/status/2097903279506125119)
+
+클레이 스톱모션 질감으로 파이리가 알을 깨고 부화해 불을 뿜기까지의 36장 연속 프레임을 3초 GIF용으로 구성합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-38#portrait-photography-38"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-38.webp" width="480" alt="클레이 스톱모션: 파이리 부화 및 불꽃 36프레임 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+我要做stop motion animation
+粘土风格
+小火龙从蛋里面孵化成功，破壳而出，然后喷火。 规划好，输出36张图，然后合并在一起输出3s gif。
+```
+
+<a id="portrait-photography-39"></a>
+### 39. 두 이미지 기반 매체·색감 스타일 트랜스퍼
+
+작성자 [@thefinnmckenty](https://x.com/thefinnmckenty) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-39#portrait-photography-39)** · [원본 게시물](https://x.com/thefinnmckenty/status/2097681378657911195)
+
+첫 번째 이미지의 구도와 내용을 유지한 채 두 번째 참조 이미지의 매체, 색감, 질감, 렌더링 기법을 그대로 이식합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-39#portrait-photography-39"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-39.webp" width="320" alt="두 이미지 기반 매체·색감 스타일 트랜스퍼 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create an image of the content as shown in [image 1] but with the same medium, color palette, mood, rendering technique, saturation level, textures, and overall style of [image 2]. Objective: Style transfer from [image 1] to [image 2]
+```
+
+<a id="portrait-photography-40"></a>
+### 40. 1985년 날짜 스탬프가 찍힌 레트로 필름 스냅
+
+작성자 [@miratechtool](https://x.com/miratechtool) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-40#portrait-photography-40)** · [원본 게시물](https://x.com/miratechtool/status/2097712223044907454)
+
+업로드한 인물의 얼굴은 유지한 채 1985년 스타일의 헤어와 의상, 직광 플래시와 바랜 색감, 주황빛 날짜 스탬프까지 재현합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-40#portrait-photography-40"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-40.webp" width="320" alt="1985년 날짜 스탬프가 찍힌 레트로 필름 스냅 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Using my uploaded photo, show me what I would have looked like around 1985. Preserve my identity, facial features, skin tone, age, and recognizable appearance.  Reimagine my hair, clothing, accessories, and surroundings with bold, unmistakably mid-1980s styling—expressive silhouettes, statement accessories, layered details, distinctive colors, and textures. Make it feel like a genuine 1985 photograph with analog grain, faded color, direct flash, and subtle softness. Add a period-accurate 1980s red-orange date stamp in the lower corner. No modern objects or text.
+```
+
+<a id="portrait-photography-41"></a>
+### 41. 테라코타 리넨 룩 4면 스튜디오 인물 시트
+
+작성자 [@abxxai](https://x.com/abxxai) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-41#portrait-photography-41)** · [원본 게시물](https://x.com/abxxai/status/2097698712978087966)
+
+테라코타 색 리넨 랩 셋업을 입은 모델의 정면·반측면·측면·후면을 균일한 스튜디오 조명과 자연스러운 피부 질감으로 4컷에 담았습니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-41#portrait-photography-41"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-41.webp" width="320" alt="테라코타 리넨 룩 4면 스튜디오 인물 시트 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Multi-panel studio photographs of the same real woman across four panels: front-facing, three-quarter turn, full profile, and a rear view, all on a seamless neutral studio backdrop with soft even lighting. She has long straight golden-brown hair with warm honey-blonde balayage, loosely swept back with soft face-framing pieces, an oval face, warm brown eyes, softly tanned olive-warm skin, full lips, small stud earrings. She wears a rust-terracotta linen strapless wrap top tied at the back, matching wide-leg rust-terracotta linen trousers, and a woven raffia belt cinched at the waist. Same lighting, same skin texture, same wardrobe in every panel. Natural film-still photograph quality, visible skin pores and texture, no retouching, no beauty filter.
+```
+
+<a id="portrait-photography-42"></a>
+### 42. 블랙 미스트 필터를 쓴 로우앵글 치파오 CCD 인물
+
+작성자 [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-42#portrait-photography-42)** · [원본 게시물](https://x.com/BubbleBrain/status/2097643392016777244)
+
+9:16 로우앵글 구도에 블랙 미스트 필터 특유의 은은한 하이라이트 번짐을 더해 실크 치파오와 붉은 구두를 든 인물을 CCD 감성으로 담았습니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-42#portrait-photography-42"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-42.webp" width="320" alt="블랙 미스트 필터를 쓴 로우앵글 치파오 CCD 인물 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+https://youvibe.run/s/xneas4DKrlPa 
+
+You can also get it ⤵️  
+
+Black mist filter, overlay mask, soft-light CCD portrait photography, subtle highlight bloom on the face, Taiwanese woman, medium-short hair, soft Wu-dialect speaking manner, precise photorealistic recreation, faint freckles on the face, wearing a distinctive silk qipao, delicate peach-pink lips, light blush, holding a pair of red Chinese-style leather high heels with both hands, barefoot with one leg crossed over the other, 9:16, low-angle shot from below to emphasize long legs.
+```
+
+<a id="portrait-photography-43"></a>
+### 43. 파스텔 3D 여행 기념품 미니어처 디오라마
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-43#portrait-photography-43)** · [원본 게시물](https://x.com/Naiknelofar788/status/2097580884098764800)
+
+파스텔 톤과 아기자기한 수공예 디테일로 유명 랜드마크를 3D 미니어처 디오라마로 빚고 짧은 여행 설명 문구를 더한 디자인입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-43#portrait-photography-43"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-43.webp" width="320" alt="파스텔 3D 여행 기념품 미니어처 디오라마 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a premium cute miniature 3D diorama of [STRUCTURE NAME], [CITY, COUNTRY]. Keep the landmark recognizable, elegant, and charming, with clean composition, soft pastel tones, subtle handcrafted details, gentle natural lighting, and a refined travel-souvenir aesthetic.
+
+Include minimal, tasteful text:
+[STRUCTURE NAME]
+[CITY, COUNTRY]
+Famous for: [SHORT DESCRIPTION]
+```
+
+<a id="portrait-photography-44"></a>
+### 44. 커스텀 카페레이서 바이크 위 85mm 남성 인물 사진
+
+작성자 [@Xaroon_x](https://x.com/Xaroon_x) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-44#portrait-photography-44)** · [원본 게시물](https://x.com/Xaroon_x/status/2098052790421713400)
+
+선글라스와 흰 티셔츠를 입은 남성이 커스텀 바이크에 앉아 측면을 바라보는 모습을 85mm f/1.8 얕은 심도와 자연스러운 피부 질감으로 포착했습니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-44#portrait-photography-44"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-44.webp" width="320" alt="커스텀 카페레이서 바이크 위 85mm 남성 인물 사진 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+A hyper-realistic cinematic portrait of a stylish young bearded man wearing dark sunglasses, a fitted white T-shirt, ripped dark jeans, rugged boots, and subtle accessories, sitting confidently on a dark custom café-racer motorcycle. He leans slightly forward with his hands naturally positioned together, looking thoughtfully to the side. Outdoor urban setting with soft blurred greenery and concrete structures in the background, warm natural daylight, realistic shadows and reflections, shallow depth of field, DSLR photography, 85mm lens, f/1.8, ultra-detailed realistic skin texture, natural pores and facial hair, authentic clothing folds, cinematic color grading, sharp focus on the subject, realistic motorcycle details, premium lifestyle photography, photorealistic, no AI artifacts.
+```
+
+<a id="portrait-photography-45"></a>
+### 45. 9:16 고양이 상 동아시아 뷰티 클로즈업 인물
+
+작성자 [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-45#portrait-photography-45)** · [원본 게시물](https://x.com/BubbleBrain/status/2097880651714441590)
+
+부드러운 자연광 아래 살짝 올라간 아이라인과 연핑크 블러셔, 투명한 피부 결을 섬세하게 담아낸 9:16 클로즈업 뷰티 포트레이트입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-45#portrait-photography-45"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-45.webp" width="320" alt="9:16 고양이 상 동아시아 뷰티 클로즈업 인물 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+9:16 vertical, photorealistic beauty portrait, close-up composition, soft natural lighting, high-detail skin texture, subtle glow, shallow depth of field, clean softly blurred background, intimate and delicate mood.
+
+A clearly adult young East Asian woman with a distinctive cat-like face: a small soft-oval face, slightly rounded cheekbones, a tapered but not overly sharp jawline, elongated cat-shaped eyes with subtly lifted outer corners, narrow natural double eyelids, a faint hint of lower sclera, deep dark-brown irises, slightly arched delicate brows, a slim straight nose with a softly rounded tip, a defined cupid’s bow, a fuller lower lip, and naturally upturned mouth corners. Subtle facial asymmetry, a tiny beauty mark beneath one eye, distinctive rather than conventionally perfect.
+
+Her expression feels soft, innocent, and slightly shy, while still retaining a faint teasing quality. She looks directly at the camera with relaxed half-lidded eyes, creating a contrast between an innocent mood and a naturally feline gaze.
+
+Makeup: innocent cat-eye makeup, soft pastel pink blush placed high on the cheeks and lightly under the eyes, very subtle rosy-beige eyeshadow, a thin elongated eyeliner with a gentle lifted outer wing, soft lower lash definition, a delicate aegyo-sal effect, bright inner-corner highlight, fine separated lashes, naturally soft brows, clear luminous skin, and soft pink glossy lips with a fresh youthful finish. The makeup should feel sweet, airy, clean, and slightly doll-like, while preserving the natural cat-like eye shape.
+
+Long dark hair with a soft natural texture, slightly tousled and gently framing the face. The overall aesthetic is soft, innocent, pretty, and feminine, with a subtle contrast between sweetness and feline sharpness.
+```
+
+<a id="portrait-photography-46"></a>
+### 46. 256px 4가지 액션 정렬 픽셀 스프라이트 시트
+
+작성자 [@npaka123](https://x.com/npaka123) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-46#portrait-photography-46)** · [원본 게시물](https://x.com/npaka123/status/2097574111518375970)
+
+달리기·점프·회전 공격·쓰러지기 4가지 동작을 각 4프레임씩 256x256 격자에 맞춘 깔끔한 무안티앨리어싱 픽셀 아트 시트입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-46#portrait-photography-46"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-46.webp" width="480" alt="256px 4가지 액션 정렬 픽셀 스프라이트 시트 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+添付キャラクターの顔・髪型・衣装・配色・体格を統一し、ゲームで映える4種類のドット絵モーションを、各最大4フレームで1枚のスプライトシート画像に生成して。1フレームのサイズは256x256px。
+・走る：体を前傾させ、手足を大きく交互に動かす。
+・ジャンプ：しゃがむ → 跳び上がる → 空中で手足を広げる → 着地。
+・回転攻撃：正面 → 横向き → 後ろ向き → 反対の横向きと、全身を一回転。
+・倒れる：よろめく → 横に傾く → 寝転ぶ → 目を閉じて動かなくなる。
+1行に1動作を横一列で配置し、全セルの大きさ、足元、中心、縮尺を揃える。背景は完全な単色とし、影、文字、枠、番号、UI、ぼかし、半透明、グラデーション、アンチエイリアスは使用しない。ループ動作は最初と最後が自然につながるようにする。
+```
+
+<a id="portrait-photography-47"></a>
+### 47. 설산 정상에 오른 스노보더의 여유로운 순간
+
+작성자 [@letsgen_daily](https://x.com/letsgen_daily) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-47#portrait-photography-47)** · [원본 게시물](https://x.com/letsgen_daily/status/2128535334409675247)
+
+가파른 설산 정상까지 올라 내려다보는 장쾌한 설경과 스노보더의 역동적인 순간을 담아냈습니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-47#portrait-photography-47"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-47.webp" width="320" alt="설산 정상에 오른 스노보더의 여유로운 순간 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+The easy part was getting up here 🏂
+
+Made with GPT Image 2.5.
+
+🎨 by SpaceAce (spaceace) on LetsGen
+🔗 
+
+👉
+```
+
+<a id="portrait-photography-48"></a>
+### 48. 주차장 테슬라 모델 Y 0.5배 초광각 아이폰 실사
+
+작성자 [@blueemi99](https://x.com/blueemi99) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-48#portrait-photography-48)** · [원본 게시물](https://x.com/blueemi99/status/2097628444926357859)
+
+주차장에 세워진 테슬라 모델 Y를 아이폰 0.5x 초광각 카메라로 무심하게 찍은 듯한 극사실 일상 스냅 사진입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-48#portrait-photography-48"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-48.webp" width="480" alt="주차장 테슬라 모델 Y 0.5배 초광각 아이폰 실사 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+realistic iphone photo of a tesla model y from parking lot, done with 0.5x camera
+```
+
+<a id="portrait-photography-49"></a>
+### 49. 1960년대 기계 제도풍 에스프레소 머신 단면도
+
+작성자 [@3three_AI](https://x.com/3three_AI) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-49#portrait-photography-49)** · [원본 게시물](https://x.com/3three_AI/status/2097575614341628370)
+
+크림색 종이 위에 정교한 흑백 기계 제도선으로 14개의 번호가 붙은 단면 지시선과 우측 부품 목록, cm 축척 바를 배치한 빈티지 기술 도면입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-49#portrait-photography-49"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-49.webp" width="480" alt="1960년대 기계 제도풍 에스프레소 머신 단면도 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+一款国产的浓缩咖啡机，采用 1960 年代的机械制图风格设计，线条精细，黑色线条描绘清晰，背景为奶油色纸张。有 14 条编号的剖面线，右侧列出了所有 14 个部件的名称，还有一个以厘米为单位的比例尺条，标题块上写着“图 3：C2 模型剖面图
+```
+
+<a id="portrait-photography-50"></a>
+### 50. 스케치의 선을 베끼지 않고 재창조하는 아트워크
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-50#portrait-photography-50)** · [원본 게시물](https://x.com/DeepBlueX0/status/2097507374634520577)
+
+첨부한 스케치의 주제와 감정, 제스처만 살린 채 원래 선을 따라 그리지 않고 형태·질감·조명을 과감히 재해석하는 창작 프롬프트입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-50#portrait-photography-50"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-50.webp" width="320" alt="스케치의 선을 베끼지 않고 재창조하는 아트워크 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create an original artwork inspired by the attached sketch. Preserve its subject, emotion, and gesture—not its exact strokes or shapes. Boldly reimagine its forms, proportions, colors, materials, and details. Never trace or retain the original lines; integrate their ideas naturally through texture, lighting, and color. For simple sketches, invent a richer interpretation. Ask me about preferred artistic style with a few options.
+```
+
+<a id="portrait-photography-51"></a>
+### 51. 연잎 위 2cm 한푸 소인들과 수은 같은 물방울 매크로
+
+작성자 [@JohnnyWang8802](https://x.com/JohnnyWang8802) · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-51#portrait-photography-51)** · [원본 게시물](https://x.com/JohnnyWang8802/status/2097778188038643835)
+
+수면 높이에서 2.39:1 아나모픽 매크로 렌즈로 담은 장면으로, 40cm 연잎 섬 위 세 명의 작은 한푸 인물과 빛을 모으는 거대한 물방울을 포착했습니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-51#portrait-photography-51"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-51.webp" width="480" alt="연잎 위 2cm 한푸 소인들과 수은 같은 물방울 매크로 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Water-level macro cinematography among lotus leaves in a small pond, with the camera almost touching the water. A lotus leaf approximately forty centimeters wide becomes an island.
+
+Three figures, each about two centimeters tall and dressed in plain Hanfu, inhabit the leaf: one crouches at the edge washing a piece of cloth in the pond; one holds a fallen flower petal as an umbrella; and one sits cross-legged beside a small bundle.
+
+Droplets on the waxy surface form perfect mercury-like hemispheres, several larger than the figures’ heads. Each behaves like a lens, casting a bright, focused point of light onto the leaf. The wet edge curls upward and becomes slightly translucent where it is thin.
+
+The only illumination is soft, directionless skylight filtered through a continuous layer of thin cloud. No hard shadows—only subtle contact shadows beneath objects. The backlit side of the leaf falls into deep cyan-green shadow with no fill light. More lotus leaves fade into soft green light in the background, with a defocused pink lotus flower.
+
+Anamorphic 2.39:1, anamorphic lens with macro adapter, f/4. The distant lotus produces vertically oval bokeh with subtle horizontal anamorphic stretch. Deep focus and focus stacking across the foreground leaf; only the background is soft.
+
+Kodak Vision3 250D daylight film stock, with warm, clean highlights and cyan-green shadows. Black Pro-Mist 1/4, producing delicate diffusion around droplet highlights. Overall exposure reduced by two-thirds of a stop, with fine film grain.
+
+No digital sharpening, no HDR, no orange-and-teal grading, no lens-flare effects, no artificial glow, and no CGI plastic texture.
+```
+
+<a id="portrait-photography-52"></a>
+### 52. 포르투갈어 128px 4x4 투명 픽셀 전투 스프라이트
+
+작성자 [@biancab11f](https://x.com/biancab11f) · 5:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-52#portrait-photography-52)** · [원본 게시물](https://x.com/biancab11f/status/2097715366965231685)
+
+투명 배경 위 4x4 16프레임(자세·펀치·발차기·피격 각 4컷)으로 구성된 128px 간소화 픽셀 아트 전투 시트를 요청하는 포르투갈어 프롬프트입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-52#portrait-photography-52"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-52.webp" width="480" alt="포르투갈어 128px 4x4 투명 픽셀 전투 스프라이트 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Crie um sprite sheet de animação de combate para este personagem. Pixel art simplificado de 128px, 4x4=16 frames, fundo transparente. Postura 4／Soco 4／Chute 4／Dano 4
+```
+
+<a id="portrait-photography-53"></a>
+### 53. 해 뜨기 전 옥상 라디오 곁 세월이 담긴 인물 사진
+
+작성자 [@morphedai](https://x.com/morphedai) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-53#portrait-photography-53)** · [원본 게시물](https://x.com/morphedai/status/2097867664861384778)
+
+피부 보정이나 스튜디오 배경 없이, 동트기 전 옥상에서 라디오를 마주한 인물의 깊은 주름과 세월의 흔적을 담백하게 포착했습니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-53#portrait-photography-53"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-53.webp" width="480" alt="해 뜨기 전 옥상 라디오 곁 세월이 담긴 인물 사진 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+A face with a lifetime in it. No polished skin, no studio backdrop. Just a rooftop radio before sunrise.
+
+1. GPT Image 2
+2. GPT Image 2.5 Flare
+3. GPT Image 2.5 Sunburst
+```
+
+<a id="portrait-photography-54"></a>
+### 54. 데이팅 앱 TilingiTinder 프로모션 광고 콘셉트
+
+작성자 [@Egline_Samoei](https://x.com/Egline_Samoei) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-54#portrait-photography-54)** · [원본 게시물](https://x.com/Egline_Samoei/status/2097720789009109025)
+
+연인을 이어주는 매칭 앱 TilingiTinder의 브랜드 정체성과 슬로건을 시각적으로 풀어내는 모바일 앱 광고 프롬프트입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-54#portrait-photography-54"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-54.webp" width="480" alt="데이팅 앱 TilingiTinder 프로모션 광고 콘셉트 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create an advertisement for TilingiTinder an app, that connects people with lovers. Tagline is
+```
+
+<a id="portrait-photography-55"></a>
+### 55. 작은 동물들이 편지를 분류하는 치유 동화풍 '구름 우체국'
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-55#portrait-photography-55)** · [원본 게시물](https://x.com/DeepBlueX0/status/2098058051140067606)
+
+파스텔 하늘빛 구름 우체국에서 미니 제복을 입은 작은 동물들이 '잘 자', '행운', '포옹' 편지를 정성스레 분류하는 따뜻한 그림책 일러스트입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-55#portrait-photography-55"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-55.webp" width="320" alt="작은 동물들이 편지를 분류하는 치유 동화풍 '구름 우체국' – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+【云朵邮局】
+    巨大的柔软云朵变成邮局，小动物穿着迷你制服认真分拣“晚安”“好运”“抱抱”信件。粉蓝、奶油白、淡黄色，柔软云雾，阳光穿透云层。整体像一本治愈系绘本。
+```
+
+<a id="portrait-photography-56"></a>
+### 56. 극사실 사진 화질로 구현하는 가장 초현실적인 상상
+
+작성자 [@icreatelife](https://x.com/icreatelife) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-56#portrait-photography-56)** · [원본 게시물](https://x.com/icreatelife/status/2097860435366048106)
+
+상상할 수 있는 가장 기이하고 초현실적인 장면을 완벽한 실사 사진처럼 묘사하도록 모델의 표현력을 시험하는 한 줄 챌린지 프롬프트입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-56#portrait-photography-56"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-56.webp" width="320" alt="극사실 사진 화질로 구현하는 가장 초현실적인 상상 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+create the most realistic possible image of the most surreal thing you can imagine
+```
+
+<a id="portrait-photography-57"></a>
+### 57. 4:5 만화 컷: 수다 떠는 소녀와 못 들은 척하는 소년
+
+작성자 [@kabumira862571](https://x.com/kabumira862571) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-57#portrait-photography-57)** · [원본 게시물](https://x.com/kabumira862571/status/2098251497385721990)
+
+'저기 저기, 내 말 좀 들어봐!'라고 외치는 소녀의 말풍선 위로 소년이 '안 들리는 척하자'라는 네모난 속마음 말풍선을 겹쳐 띄운 4:5 만화입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-57#portrait-photography-57"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-57.webp" width="320" alt="4:5 만화 컷: 수다 떠는 소녀와 못 들은 척하는 소년 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+ねぇねぇ、聞いてよ！”という女の子と、その吹き出しに男の子は心の中で“聞こえないフリしとこう”という四角い吹き出しをかぶせる。
+アスペクト比は縦長（4:5）で描画
+```
+
+<a id="portrait-photography-58"></a>
+### 58. 90년대 수채 배경 셀 애니풍 벚꽃 속 검객 대치 장면
+
+작성자 [@3three_AI](https://x.com/3three_AI) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-58#portrait-photography-58)** · [원본 게시물](https://x.com/3three_AI/status/2097575618166788158)
+
+1990년대 후반 수작업 일본 극장판 애니메이션 감성으로, 수채화 배경 위 카타나를 든 여성과 검을 든 남성이 흩날리는 벚꽃 속에서 맞섭니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-58#portrait-photography-58"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-58.webp" width="480" alt="90년대 수채 배경 셀 애니풍 벚꽃 속 검객 대치 장면 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+来自一部手绘日本动画电影的片段，拍摄于 1990 年代末，采用实色风格绘制，背景为水彩颜料绘制。画面中，一名女子手持绘制的武士刀，与一名持剑的男子对峙；樱花从右向左飘落
+```
+
+<a id="portrait-photography-59"></a>
+### 59. 4:5 개그 만화: 소년의 말풍선을 물어뜯는 사나운 소녀
+
+작성자 [@kabumira862571](https://x.com/kabumira862571) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-59#portrait-photography-59)** · [원본 게시물](https://x.com/kabumira862571/status/2098248262713286905)
+
+'싸우지는 않을 거지?'라고 묻는 소년의 말풍선을 험악한 표정의 소녀가 그대로 와작 물어뜯는 유쾌한 4:5 세로 만화 컷입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-59#portrait-photography-59"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-59.webp" width="320" alt="4:5 개그 만화: 소년의 말풍선을 물어뜯는 사나운 소녀 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+ケンカなんかしないよ？”という男の子と、その吹き出しに噛みつく凶暴そうな女の子。
+アスペクト比は縦長（4:5）で描画
 ```
 
 [← README로 돌아가기](../README_ko.md)
