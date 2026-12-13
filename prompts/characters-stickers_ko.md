@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-391_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](characters-stickers_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](characters-stickers_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](characters-stickers_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](characters-stickers_ja.md)
 
 </div>
 
 # 🧩 캐릭터와 스티커 · Awesome GPT Image 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 43개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 45개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 캐릭터 시트, SD 피규어, 이모티콘, 픽셀 스프라이트를 고정 그리드로 배치합니다.
 
@@ -64,9 +63,11 @@
 - [책을 보며 이마를 짚는 유쾌한 캐릭터 리액션](#characters-stickers-41)
 - [128px 투명 배경 4x4 격투 픽셀 스프라이트 시트](#characters-stickers-42)
 - [동작 커스텀 가능한 참조 캐릭터 128px 4x4 전투 스프라이트](#characters-stickers-43)
+- [연휴 인파 3D 이모지 얼굴 스냅](#characters-stickers-45)
+- [여백미 색연필 동화 일러스트](#characters-stickers-46)
 
 <a id="characters-stickers-01"></a>
-### 60. 동화책 주인공 캐릭터 시트
+### 77. 동화책 주인공 캐릭터 시트
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#establish-the-character) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-01#characters-stickers-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#establish-the-character)
 
@@ -99,7 +100,7 @@ Constraints:
 ```
 
 <a id="characters-stickers-02"></a>
-### 61. 동화책 주인공이 다람쥐를 구하는 속편
+### 78. 동화책 주인공이 다람쥐를 구하는 속편
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#continue-the-story) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-02#characters-stickers-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#continue-the-story)
 
@@ -132,7 +133,7 @@ Constraints:
 ```
 
 <a id="characters-stickers-03"></a>
-### 62. 투명 배경 3D 이모티콘 9종
+### 79. 투명 배경 3D 이모티콘 9종
 
 작성자 [@BAXSCTO](https://x.com/BAXSCTO/status/2097554076494102704) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-03#characters-stickers-03)** · [원본 게시물](https://x.com/BAXSCTO/status/2097554076494102704)
 
@@ -149,7 +150,7 @@ Constraints:
 ```
 
 <a id="characters-stickers-04"></a>
-### 63. 고블린 궁수 16프레임 스프라이트
+### 80. 고블린 궁수 16프레임 스프라이트
 
 작성자 [@Fomsky_Wei](https://x.com/Fomsky_Wei/status/2097559943075533257) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-04#characters-stickers-04)** · [원본 게시물](https://x.com/Fomsky_Wei/status/2097559943075533257)
 
@@ -162,7 +163,7 @@ Constraints:
 ```
 
 <a id="characters-stickers-05"></a>
-### 64. 전투 동작 픽셀 스프라이트 시트
+### 81. 전투 동작 픽셀 스프라이트 시트
 
 작성자 [@8co28](https://x.com/8co28/status/2097423580229521849) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-05#characters-stickers-05)** · [원본 게시물](https://x.com/8co28/status/2097423580229521849)
 
@@ -175,7 +176,7 @@ Create a combat-motion sprite sheet of this character as simplified 128 px pixel
 ```
 
 <a id="characters-stickers-06"></a>
-### 65. 애니메이션 캐릭터 시트: GUEST
+### 82. 애니메이션 캐릭터 시트: GUEST
 
 작성자 [@EHuanglu](https://x.com/EHuanglu/status/2097519538632024103) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-06#characters-stickers-06)** · [원본 게시물](https://x.com/EHuanglu/status/2097519538632024103)
 
@@ -188,7 +189,7 @@ Character-design reference sheet on a clean light cream background, laid out lik
 ```
 
 <a id="characters-stickers-07"></a>
-### 66. 애니메이션 캐릭터 시트: CHEF
+### 83. 애니메이션 캐릭터 시트: CHEF
 
 작성자 [@EHuanglu](https://x.com/EHuanglu/status/2097519538632024103) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-07#characters-stickers-07)** · [원본 게시물](https://x.com/EHuanglu/status/2097519538632024103)
 
@@ -201,7 +202,7 @@ Character-design reference sheet on a clean light cream background, laid out lik
 ```
 
 <a id="characters-stickers-08"></a>
-### 67. 캐릭터 참조로 픽셀 대기 애니메이션
+### 84. 캐릭터 참조로 픽셀 대기 애니메이션
 
 작성자 [@Mayz1169](https://x.com/Mayz1169/status/2097533706022056339) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-08#characters-stickers-08)** · [원본 게시물](https://x.com/Mayz1169/status/2097533706022056339)
 
@@ -255,7 +256,7 @@ Before exporting, inspect all 16 frames. Remove stray pixels and any fragments f
 ```
 
 <a id="characters-stickers-09"></a>
-### 68. 크기를 고정한 픽셀 동작 9종
+### 85. 크기를 고정한 픽셀 동작 9종
 
 작성자 [@elle_elle_e](https://x.com/elle_elle_e/status/2097439673308389840) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-09#characters-stickers-09)** · [원본 게시물](https://x.com/elle_elle_e/status/2097439673308389840)
 
@@ -268,7 +269,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-10"></a>
-### 69. 2008년 전략 게임 여주인공 초실사 3D
+### 86. 2008년 전략 게임 여주인공 초실사 3D
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/040-imported-3d.md) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-10#characters-stickers-10)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/040-imported-3d.md)
 
@@ -281,7 +282,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-11"></a>
-### 70. 미니멀 8비트 픽셀 햄버거 아이콘
+### 87. 미니멀 8비트 픽셀 햄버거 아이콘
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/049-imported-8.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-11#characters-stickers-11)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/049-imported-8.md)
 
@@ -294,7 +295,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-12"></a>
-### 71. 종이 공예 불꽃 이모지 아이콘
+### 88. 종이 공예 불꽃 이모지 아이콘
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/054-imported-emoji.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-12#characters-stickers-12)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/054-imported-emoji.md)
 
@@ -307,7 +308,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-13"></a>
-### 72. 폴라로이드 카메라 복셀 3D 아이콘
+### 89. 폴라로이드 카메라 복셀 3D 아이콘
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/058-imported-3d.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-13#characters-stickers-13)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/058-imported-3d.md)
 
@@ -320,7 +321,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-14"></a>
-### 73. 항공우주 모티프의 3D SD 대학 마스코트
+### 90. 항공우주 모티프의 3D SD 대학 마스코트
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/061-imported-3d-q.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-14#characters-stickers-14)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/061-imported-3d-q.md)
 
@@ -333,7 +334,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-15"></a>
-### 74. RPG 스타일 캐릭터 수집 카드
+### 91. RPG 스타일 캐릭터 수집 카드
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/062-imported-rpg.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-15#characters-stickers-15)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/062-imported-rpg.md)
 
@@ -346,7 +347,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-16"></a>
-### 75. 오리지널 닌자 애니 스티커 6종
+### 92. 오리지널 닌자 애니 스티커 6종
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/071-imported-.md) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-16#characters-stickers-16)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/071-imported-.md)
 
@@ -359,7 +360,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-17"></a>
-### 76. 애니 피규어와 주인이 한 프레임에
+### 93. 애니 피규어와 주인이 한 프레임에
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/076-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-17#characters-stickers-17)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/076-imported-.md)
 
@@ -372,7 +373,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-18"></a>
-### 77. 꽃잎 아치 아래 SD 3D 프러포즈
+### 94. 꽃잎 아치 아래 SD 3D 프러포즈
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/085-imported-q.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-18#characters-stickers-18)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/085-imported-q.md)
 
@@ -385,7 +386,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-19"></a>
-### 78. 심야 개발자 서재 SD 3D
+### 95. 심야 개발자 서재 SD 3D
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/087-imported-3d-q.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-19#characters-stickers-19)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/087-imported-3d-q.md)
 
@@ -398,7 +399,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-20"></a>
-### 79. 픽사풍 은퇴한 마술사 할아버지
+### 96. 픽사풍 은퇴한 마술사 할아버지
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/088-imported-3d.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-20#characters-stickers-20)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/088-imported-3d.md)
 
@@ -411,7 +412,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-21"></a>
-### 80. 3x3 SD 이모티콘 세트
+### 97. 3x3 SD 이모티콘 세트
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/089-imported-q.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-21#characters-stickers-21)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/089-imported-q.md)
 
@@ -424,7 +425,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-22"></a>
-### 81. 탐정 펀코 팝 스타일 패키지
+### 98. 탐정 펀코 팝 스타일 패키지
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/090-imported-funko-pop.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-22#characters-stickers-22)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/090-imported-funko-pop.md)
 
@@ -437,7 +438,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-23"></a>
-### 82. 명화 인물 SD 마트료시카
+### 99. 명화 인물 SD 마트료시카
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/092-imported-q.md) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-23#characters-stickers-23)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/092-imported-q.md)
 
@@ -450,7 +451,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-24"></a>
-### 83. 마법 사서 에나멜 핀
+### 100. 마법 사서 에나멜 핀
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/093-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-24#characters-stickers-24)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/093-imported-.md)
 
@@ -463,7 +464,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-25"></a>
-### 84. 낚시꾼 할아버지 보블헤드 제품 사진
+### 101. 낚시꾼 할아버지 보블헤드 제품 사진
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/097-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-25#characters-stickers-25)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/097-imported-.md)
 
@@ -476,7 +477,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-26"></a>
-### 85. 휴대폰으로 찍은 오리지널 애니 피규어
+### 102. 휴대폰으로 찍은 오리지널 애니 피규어
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/098-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-26#characters-stickers-26)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/098-imported-.md)
 
@@ -489,7 +490,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-27"></a>
-### 86. 네온 전장의 개귀 여검사
+### 103. 네온 전장의 개귀 여검사
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/118-imported-.md) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-27#characters-stickers-27)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/118-imported-.md)
 
@@ -502,7 +503,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-28"></a>
-### 87. 레진 피규어 360도 분할 화면
+### 104. 레진 피규어 360도 분할 화면
 
 작성자 [@higgsfield](https://x.com/higgsfield/status/2097486959296057609) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-28#characters-stickers-28)** · [원본 게시물](https://x.com/higgsfield/status/2097486959296057609)
 
@@ -515,7 +516,7 @@ Create a continuous 6-second split-screen animation from the supplied image. Pre
 ```
 
 <a id="characters-stickers-29"></a>
-### 88. 픽셀 여주인공 연속 동작 키프레임
+### 105. 픽셀 여주인공 연속 동작 키프레임
 
 작성자 [@higgsfield_ai](https://x.com/higgsfield_ai/status/2097486391613792518) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-29#characters-stickers-29)** · [원본 게시물](https://x.com/higgsfield_ai/status/2097486391613792518)
 
@@ -528,7 +529,7 @@ Animate the supplied pixel-art heroine in one continuous 8-second side-view shot
 ```
 
 <a id="characters-stickers-30"></a>
-### 89. 마법서 사고 16프레임 루프 시트
+### 106. 마법서 사고 16프레임 루프 시트
 
 작성자 [@higgsfield](https://x.com/higgsfield/status/2097501257581965739) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-30#characters-stickers-30)** · [원본 게시물](https://x.com/higgsfield/status/2097501257581965739)
 
@@ -544,7 +545,7 @@ Same character, same proportions, same colors in all 16 frames, consistent sprit
 ```
 
 <a id="characters-stickers-31"></a>
-### 90. 128px 공격 후 복귀 스프라이트
+### 107. 128px 공격 후 복귀 스프라이트
 
 작성자 [@HitPawofficial](https://x.com/HitPawofficial/status/2097570316679884838) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-31#characters-stickers-31)** · [원본 게시물](https://x.com/HitPawofficial/status/2097570316679884838)
 
@@ -557,7 +558,7 @@ Same character, same proportions, same colors in all 16 frames, consistent sprit
 ```
 
 <a id="characters-stickers-32"></a>
-### 91. 재사용 가능한 16프레임 스프라이트 템플릿
+### 108. 재사용 가능한 16프레임 스프라이트 템플릿
 
 작성자 [@underwoodxie96](https://x.com/underwoodxie96/status/2097554154554314891) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-32#characters-stickers-32)** · [원본 게시물](https://x.com/underwoodxie96/status/2097554154554314891)
 
@@ -572,7 +573,7 @@ Create a pixel-art animation sprite sheet of the character in the reference imag
 ```
 
 <a id="characters-stickers-33"></a>
-### 92. 참조 사진을 SD 픽셀 대기 루프로
+### 109. 참조 사진을 SD 픽셀 대기 루프로
 
 작성자 [@hahazwei](https://x.com/hahazwei/status/2097591465329488095) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-33#characters-stickers-33)** · [원본 게시물](https://x.com/hahazwei/status/2097591465329488095)
 
@@ -617,7 +618,7 @@ Create a pixel-art animation sprite sheet of the character in the reference imag
 ```
 
 <a id="characters-stickers-34"></a>
-### 93. 마법소녀 30프레임 변신 시트
+### 110. 마법소녀 30프레임 변신 시트
 
 작성자 [@Chengzilhy](https://x.com/Chengzilhy/status/2097663816230478149) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-34#characters-stickers-34)** · [원본 게시물](https://x.com/Chengzilhy/status/2097663816230478149)
 
@@ -780,7 +781,7 @@ Frame 14： 新服装第一次明显出现。 Frame 15： 新服装完成约 80�
 ```
 
 <a id="characters-stickers-35"></a>
-### 94. LINE풍 16프레임 스티커 애니메이션
+### 111. LINE풍 16프레임 스티커 애니메이션
 
 작성자 [@Gorden_Sun](https://x.com/Gorden_Sun/status/2097508341992083824) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-35#characters-stickers-35)** · [원본 게시물](https://x.com/Gorden_Sun/status/2097508341992083824)
 
@@ -797,7 +798,7 @@ Frame 14： 新服装第一次明显出现。 Frame 15： 新服装完成约 80�
 ```
 
 <a id="characters-stickers-36"></a>
-### 95. 참조 과슈 화풍의 하이패션 오라클 캐릭터 시트
+### 112. 참조 과슈 화풍의 하이패션 오라클 캐릭터 시트
 
 작성자 [@itsPixieVerse](https://x.com/itsPixieVerse) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-36#characters-stickers-36)** · [원본 게시물](https://x.com/itsPixieVerse/status/2099712708908319052)
 
@@ -826,7 +827,7 @@ Layout Composition:
 ```
 
 <a id="characters-stickers-37"></a>
-### 96. 좌충우돌 팬케이크 아침 식사 동화책 일러스트
+### 113. 좌충우돌 팬케이크 아침 식사 동화책 일러스트
 
 작성자 [@hey_am_cherry](https://x.com/hey_am_cherry) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-37#characters-stickers-37)** · [원본 게시물](https://x.com/hey_am_cherry/status/2128356878086512755)
 
@@ -843,7 +844,7 @@ Layout Composition:
 ```
 
 <a id="characters-stickers-38"></a>
-### 97. 골든아워 호숫가 35mm 필름 4컷 캐릭터 시트
+### 114. 골든아워 호숫가 35mm 필름 4컷 캐릭터 시트
 
 작성자 [@abxxai](https://x.com/abxxai) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-38#characters-stickers-38)** · [원본 게시물](https://x.com/abxxai/status/2098061897702805800)
 
@@ -862,7 +863,7 @@ Shot on 35mm film, fine warm grain visible in both light and shadow, visible ski
 ```
 
 <a id="characters-stickers-39"></a>
-### 98. 포근한 꿈의 침실 속 유아 애니메이션 장면
+### 115. 포근한 꿈의 침실 속 유아 애니메이션 장면
 
 작성자 [@KrishnaBio1](https://x.com/KrishnaBio1) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-39#characters-stickers-39)** · [원본 게시물](https://x.com/KrishnaBio1/status/2097980339490574356)
 
@@ -894,7 +895,7 @@ Create 16 consecutive frames of a seamless gentle loop. The little girl slowly m
 ```
 
 <a id="characters-stickers-40"></a>
-### 99. 1~16번 번호가 매겨진 4x4 SD 캐릭터 포즈 시트
+### 116. 1~16번 번호가 매겨진 4x4 SD 캐릭터 포즈 시트
 
 작성자 [@zibxx](https://x.com/zibxx) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-40#characters-stickers-40)** · [원본 게시물](https://x.com/zibxx/status/2098026042946400703)
 
@@ -911,7 +912,7 @@ GPT Image 2.5 genera UNA SOLA imagen con 16 poses del MISMO personaje. Consisten
 ```
 
 <a id="characters-stickers-41"></a>
-### 100. 책을 보며 이마를 짚는 유쾌한 캐릭터 리액션
+### 117. 책을 보며 이마를 짚는 유쾌한 캐릭터 리액션
 
 작성자 [@letsgen_daily](https://x.com/letsgen_daily) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-41#characters-stickers-41)** · [원본 게시물](https://x.com/letsgen_daily/status/2128535394153328917)
 
@@ -933,7 +934,7 @@ Made with GPT Image 2.5.
 ```
 
 <a id="characters-stickers-42"></a>
-### 101. 128px 투명 배경 4x4 격투 픽셀 스프라이트 시트
+### 118. 128px 투명 배경 4x4 격투 픽셀 스프라이트 시트
 
 작성자 [@Studio_Tora_lab](https://x.com/Studio_Tora_lab) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-42#characters-stickers-42)** · [원본 게시물](https://x.com/Studio_Tora_lab/status/2097825288868499882)
 
@@ -948,7 +949,7 @@ Create a sprite sheet of this character's battle motion. 128px simplified pixel 
 ```
 
 <a id="characters-stickers-43"></a>
-### 102. 동작 커스텀 가능한 참조 캐릭터 128px 4x4 전투 스프라이트
+### 119. 동작 커스텀 가능한 참조 캐릭터 128px 4x4 전투 스프라이트
 
 작성자 [@Re7_AI](https://x.com/Re7_AI) · 5:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-43#characters-stickers-43)** · [원본 게시물](https://x.com/Re7_AI/status/2097595063153090824)
 
@@ -963,6 +964,41 @@ Create a sprite sheet of this character's battle motion. 128px simplified pixel 
 ```text
 为这个角色制作一个128px的简化像素艺术战斗动作的精灵图集。请做到透明。以4x4的格式排列
 (战斗动作可按需替换，比如：挥剑、蓄力、闪避)
+```
+
+<a id="characters-stickers-45"></a>
+### 120. 연휴 인파 3D 이모지 얼굴 스냅
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-45#characters-stickers-45)** · [원본 게시물](https://x.com/DeepBlueX0/status/2105169318598365366)
+
+명절 인파로 가득한 9:16 아이폰 스냅 사진 속 사람들의 얼굴만 다양한 3D 이모지 표정으로 자연스럽게 치환합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-45#characters-stickers-45"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/characters-stickers-45.webp" width="320" alt="연휴 인파 3D 이모지 얼굴 스냅 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+国庆黄金周 × 【地点】 × 😆😂😱😵‍💫🥵😩😎🤩😴🤪🥳😤🤔😭😮‍💨 × 超高密度立体 Emoji 式人脸人海 × iPhone抓拍
+
+说明：
+国庆黄金周真实现场，超高密度人潮，前中远景均被人群填满。人群身体、四肢、手部、服装、发型与动作保持真实人类形态，只有脸部呈立体 Emoji 式表情，与真人头部自然融合；表情随机重复、密集分布，人物自然遮挡、出框，近大远小。禁止 Emoji 贴纸、平面贴图、悬浮 Emoji、独立黄色圆脸、普通真人脸大量混入，9:16竖版。
+```
+
+<a id="characters-stickers-46"></a>
+### 121. 여백미 색연필 동화 일러스트
+
+작성자 [@MahiraEhan](https://x.com/MahiraEhan) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-46#characters-stickers-46)** · [원본 게시물](https://x.com/MahiraEhan/status/2102263940549845033)
+
+따뜻한 미색 배경과 넉넉한 여백 위에 색연필과 크레용의 손맛 나는 선으로 다정하고 순수한 동화 속 장면을 그립니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-46#characters-stickers-46"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/characters-stickers-46.webp" width="320" alt="여백미 색연필 동화 일러스트 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a delicate minimalist illustration in the style of contemporary children’s book art. Hand-drawn with colored pencils and wax crayons on a slightly warm white background. Simple, lively, imperfect lines with a subtle handmade quality, soft muted natural colors, and a touch of watercolor texture. The characters should be cute, kind, and expressive, with simple facial features and slightly naive, childlike proportions.
+
+The composition should be very clean, airy, and spacious, with plenty of white space around the characters. No realism, no 3D, no glossy effects, and no complex background. The atmosphere should feel warm, intimate, tender, cozy, and family-oriented, evoking childhood and love. Contemporary independent children’s book aesthetic, handmade illustration, sketchbook feel, visible pencil texture.
 ```
 
 [← README로 돌아가기](../README_ko.md)

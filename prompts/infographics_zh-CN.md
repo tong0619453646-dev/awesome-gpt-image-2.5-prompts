@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-391_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](infographics_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](infographics_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](infographics_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](infographics_ja.md)
 
 </div>
 
 # 📊 信息图 · Awesome GPT Image 2.5 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 19 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 22 条。提示词保持原文，未翻译。
 
 > 图解、教学图、食谱和幻灯片，标签与版式都写明。
 
@@ -40,9 +39,12 @@
 - [手机地图弹窗与折叠纸雕微缩旅行海报](#infographics-18)
 - [颅骨刺客破门突袭地下掩体的暗黑科幻瞬间](#infographics-19)
 - [传奇人物与传奇棋手英雄纪念拼贴海报模板](#infographics-20)
+- [经典超跑复古原厂工程图纸海报](#infographics-21)
+- [世界美食手稿与食材溯源地图](#infographics-22)
+- [黑白双拼Nike羽绒服蓝图广告海报](#infographics-23)
 
 <a id="infographics-01"></a>
-### 279. 咖啡机工作流程信息图
+### 336. 咖啡机工作流程信息图
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-01#infographics-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually)
 
@@ -57,7 +59,7 @@ I'd like to understand technically and visually the flow.
 ```
 
 <a id="infographics-02"></a>
-### 280. 细胞呼吸教学图解
+### 337. 细胞呼吸教学图解
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-02#infographics-02)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals)
 
@@ -76,7 +78,7 @@ Avoid tiny text, extra decoration, or anything that makes the diagram hard to un
 ```
 
 <a id="infographics-03"></a>
-### 281. 市场机会融资路演页
+### 338. 市场机会融资路演页
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-03#infographics-03)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts)
 
@@ -105,7 +107,7 @@ Avoid clip art, stock photography, gradients, shadows, decorative elements, or a
 ```
 
 <a id="infographics-04"></a>
-### 282. 高密度画面：咖啡机剖面维修手册
+### 339. 高密度画面：咖啡机剖面维修手册
 
 作者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-04#infographics-04)** · [原帖](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -118,7 +120,7 @@ a domestic espresso machine drawn in section, 1960s service manual style, fine b
 ```
 
 <a id="infographics-05"></a>
-### 283. 高密度画面：六格周日报纸漫画
+### 340. 高密度画面：六格周日报纸漫画
 
 作者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-05#infographics-05)** · [原帖](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -131,7 +133,7 @@ a 1960s Sunday newspaper comic strip on yellowed newsprint, six panels in two ro
 ```
 
 <a id="infographics-06"></a>
-### 284. 高密度画面：威尔士邮局布告栏
+### 341. 高密度画面：威尔士邮局布告栏
 
 作者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-06#infographics-06)** · [原帖](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -144,7 +146,7 @@ a cork notice board outside a Welsh village post office, overcast light, seven p
 ```
 
 <a id="infographics-07"></a>
-### 285. 科学主题幻灯片软件截图
+### 342. 科学主题幻灯片软件截图
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-07#infographics-07)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md)
 
@@ -159,7 +161,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-08"></a>
-### 286. 发光蓝线勾勒的信天翁解剖
+### 343. 发光蓝线勾勒的信天翁解剖
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-08#infographics-08)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md)
 
@@ -172,7 +174,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-09"></a>
-### 287. 会显示天气的上海微缩模型
+### 344. 会显示天气的上海微缩模型
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-09#infographics-09)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md)
 
@@ -185,7 +187,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-10"></a>
-### 288. 做成 JSON 代码样式的名片
+### 345. 做成 JSON 代码样式的名片
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-10#infographics-10)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md)
 
@@ -198,7 +200,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-11"></a>
-### 289. 手绘风 9:16 深度工作信息卡
+### 346. 手绘风 9:16 深度工作信息卡
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-11#infographics-11)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md)
 
@@ -211,7 +213,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-12"></a>
-### 290. 黑白英文社论版式排版
+### 347. 黑白英文社论版式排版
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-12#infographics-12)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md)
 
@@ -238,7 +240,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-13"></a>
-### 291. 四格香蕉奶昔制作食谱
+### 348. 四格香蕉奶昔制作食谱
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-13#infographics-13)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md)
 
@@ -261,7 +263,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-15"></a>
-### 292. 45° 等距拆解信息图
+### 349. 45° 等距拆解信息图
 
 作者 [@TechieBySA](https://x.com/TechieBySA/status/2097692061554118999) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-15#infographics-15)** · [原帖](https://x.com/TechieBySA/status/2097692061554118999)
 
@@ -287,7 +289,7 @@ Output: 1080×1080, ultra-crisp, social-feed optimized.”
 ```
 
 <a id="infographics-16"></a>
-### 293. 彩铅蜡笔一笔画全景城市插画海报
+### 350. 彩铅蜡笔一笔画全景城市插画海报
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-16#infographics-16)** · [原帖](https://x.com/Naiknelofar788/status/2108048878234673467)
 
@@ -300,7 +302,7 @@ Create a visually stunning minimalist colored-pencil and wax-crayon artwork of [
 ```
 
 <a id="infographics-17"></a>
-### 294. 实拍美食与手绘食材图鉴杂志海报
+### 351. 实拍美食与手绘食材图鉴杂志海报
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-17#infographics-17)** · [原帖](https://x.com/Goodmanprotocol/status/2108555814604812483)
 
@@ -352,7 +354,7 @@ FORMAT:
 ```
 
 <a id="infographics-18"></a>
-### 295. 手机地图弹窗与折叠纸雕微缩旅行海报
+### 352. 手机地图弹窗与折叠纸雕微缩旅行海报
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-18#infographics-18)** · [原帖](https://x.com/Goodmanprotocol/status/2097890291860865291)
 
@@ -408,7 +410,7 @@ The final image should feel like a world-class handcrafted travel campaign-insta
 ```
 
 <a id="infographics-19"></a>
-### 296. 颅骨刺客破门突袭地下掩体的暗黑科幻瞬间
+### 353. 颅骨刺客破门突袭地下掩体的暗黑科幻瞬间
 
 作者 [@HairnetNation](https://x.com/HairnetNation) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-19#infographics-19)** · [原帖](https://x.com/HairnetNation/status/2130444912575590770)
 
@@ -426,7 +428,7 @@ Made with GPT Image 2.5 Sunburst Extra High Detail
 ```
 
 <a id="infographics-20"></a>
-### 297. 传奇人物与传奇棋手英雄纪念拼贴海报模板
+### 354. 传奇人物与传奇棋手英雄纪念拼贴海报模板
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-20#infographics-20)** · [原帖](https://x.com/Gdgtify/status/2098095155576246642)
 
@@ -438,6 +440,124 @@ Made with GPT Image 2.5 Sunburst Extra High Detail
 
 ```text
 2x2 grid, 9:16, 4 goat chess players who passed away [SUBJECT] :: single standalone vertical tribute poster, not a grid    Create a heroic illustrated legacy poster for [SUBJECT], showing them as a larger-than-life cultural icon. The poster should combine a giant emotional portrait, multiple smaller action poses, milestone trophies/medals, symbolic locations, fan signs, handwritten quotes, and inspirational typography into one dense but readable composition.    CORE FORMULA ::  GIANT_PORTRAIT([SUBJECT])  + ACTION_ECHOES([career moments])  + ACHIEVEMENT_OBJECTS([trophies / medals / records])  + HOME_SYMBOLS([city / country / team / arena])  + FAN_MEMORY([signs / banners / handwritten notes])  + LEGACY_TEXT([values / slogans / future impact])  = premium inspirational athlete collage poster    AI-INFERENCE RULES ::  - infer the sport, uniform, colors, trophies, signature pose, and visual symbols of [SUBJECT]  - infer 4–8 smaller action poses showing iconic movements or career moments  - infer the most meaningful achievement object: trophy, medal, championship, record, title, crown, ball, apparatus, etc.  - infer background landmarks: home city, national flag colors, stadium, court, arena, skyline, mountains, track, field, or stage  - infer 5–10 short text fragments: slogan, values, stats, fan signs, handwritten quote, legacy phrase  - make the subject feel inspirational, mythic, beloved, and larger than the sport  - keep the poster as ONE finished image, not a 2x2 sheet    STYLE ::  luxury sports tribute poster ::5  maximal illustrated collage ::5  watercolor + gouache + pencil texture ::4  premium magazine cover energy ::4  heroic portrait realism mixed with painterly poster art ::5  large elegant typography ::4  scrapbook/fan-art emotional layering ::4  soft atmospheric glow and paper grain ::4  national/team color palette inferred from subject ::3  dense but readable hierarchy ::5    COMPOSITION ::  top = bold inspirational headline or name  upper center = huge close-up portrait looking upward / determined / visionary  middle = smaller action poses wrapping around the portrait  lower center = trophy, medal, ball, apparatus, or iconic achievement object  bottom = crowd, stadium, city, flag, court, field, or homeland scene  edges = flowers, paint splashes, smoke, stars, signatures, banners, handwritten notes    TEXT LOGIC ::  Use large readable title text:  [SUBJECT NAME]  [LEGACY PHRASE]    Add short inferred phrases like:  “MORE THAN A CHAMPION”  “REDEFINING WHAT’S POSSIBLE”  “THE BEAUTIFUL GAME LIVES ON”  “FLY HIGHER”  “COURAGE LOOKS GOOD ON YOU”  “DREAMS HAVE NO BORDERS”    NEGATIVE ::  no 2x2 grid, no plain portrait, no empty background, no corporate infographic, no photorealistic Photoshop collage, no flat vector, no random unrelated objects, no illegible text, no generic athlete, no watermark
+```
+
+<a id="infographics-21"></a>
+### 355. 经典超跑复古原厂工程图纸海报
+
+作者 [@iamrealsnow](https://x.com/iamrealsnow) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-21#infographics-21)** · [原帖](https://x.com/iamrealsnow/status/2100892897638019274)
+
+以16:9泛黄档案纸风呈现法拉利F40、兰博基尼Countach、保时捷959与迈凯伦F1的三视图及机械结构图解。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-21#infographics-21"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-21.webp" width="480" alt="经典超跑复古原厂工程图纸海报 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+👇 👇 
+
+Create a collectible vintage automotive engineering poster featuring four legendary classic supercars: Ferrari F40 (1989), Lamborghini Countach 5000 QV (1985), Porsche 959 (1986), and McLaren F1 (1994).
+
+Use an aged cream paper background with subtle fibers, faded ink, pencil-and-ink technical illustrations and authentic 1980s–90s factory-document aesthetics. Give each car a prominent realistic 3/4 hero view, surrounded by front, side, rear and top technical drawings with dimensions.
+
+Include concise specification panels explaining each car’s engine, horsepower, torque, drivetrain, suspension, brakes, aerodynamics, weight, acceleration and top speed. Add detailed mechanical illustrations of the engines, chassis and drivetrain, plus small studies of headlights, wheels, brakes, intakes, spoilers and interiors.
+
+Use numbered callouts, arrows, measurement lines, engineering annotations and period-style typography. Make the information feel like an authentic factory engineering sheet rather than a modern infographic.
+
+Highly detailed, realistic automotive rendering blended with hand-drawn technical artwork, sophisticated archival print texture, 16:9 landscape, ultra-high resolution.
+```
+
+<a id="infographics-22"></a>
+### 356. 世界美食手稿与食材溯源地图
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-22#infographics-22)** · [原帖](https://x.com/Gdgtify/status/2101941248022249841)
+
+16:9手稿地图中央悬浮热气腾腾的写实佳肴，周围按食材色系与用量粗细放射状连线，追溯从农田帆船至餐盘的旅程。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-22#infographics-22"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-22.webp" width="480" alt="世界美食手稿与食材溯源地图 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+A new food prompt I am testing with GPT Image 2.5. I am going to work on it a bit more 
+
+16:9, $ DISH: [A, B, C, D, each a lesser known under rated dishes from various countries around the world] $ VIEW: "ingredient provenance network converging on final plating" $ MEDIUM: "gastronomic manuscript with supply-chain cartography" Gastronomic manuscript of [$DISH], presented as a convergence diagram where every ingredient's journey is traced from origin to plate. At the center floats the finished dish in exquisite photorealistic detail — steam rising, textures glistening, plated on period-appropriate serveware — rendered as a luminous focal point.   Radiating outward from the dish like spokes of a wheel, each ingredient traces a provenance line back to its source. A tomato's line flows through a market stall, a distribution warehouse, a farm field, to the specific cultivar's genetic origin in the Andes. A spice's line crosses ocean trade routes on a miniature age-of-sail map. Each line is rendered in the ingredient's characteristic color — saffron gold, basil green, chili red — and varies in thickness according to the ingredient's proportional importance in the recipe.
+```
+
+<a id="infographics-23"></a>
+### 357. 黑白双拼Nike羽绒服蓝图广告海报
+
+作者 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-23#infographics-23)** · [原帖](https://x.com/harboriis/status/2102012943433167168)
+
+4:3纯黑白灰高反差商业海报，沿羽绒服拉链中线对半切分黑白双色，直接叠印精准服装制版线条与充绒规格标注。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-23#infographics-23"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-23.webp" width="320" alt="黑白双拼Nike羽绒服蓝图广告海报 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Create a premium high-concept Nike product advertisement poster, square 4:3 ratio, entirely monochrome black and white. “THE BLUEPRINT” — A designer’s technical deconstruction of the Nike down puffer jacket. The jacket is split perfectly in half vertically, revealing two colorways simultaneously. Technical garment construction blueprints are overlaid directly on the jacket fabric. Everything is desaturated — pure black, white, and gray.
+
+Young male model, approximately early 20s. Short cropped hair, very clean face. Chiseled sharp jaw, high cheekbones. EXPRESSION: intense, direct, unwavering stare straight into camera lens. Zero emotion — stoic, powerful, commanding presence. Lips slightly pressed together, jaw set. Upper body shot — head, shoulders, torso visible down to approximately mid-waist. Face positioned upper-center of frame. Skin tones rendered in rich grayscale — deep contrast, cinematic black and white photography.
+
+Nike oversized down puffer jacket, full zip center, hood attached and up, hood framing the head with interior visible as lighter cream tone. The jacket is divided exactly down the center vertical zip/seam into two perfectly mirrored halves.
+
+Left half: jet black matte panel with white Nike swoosh logo, visible puffer quilting lines, fabric absorbing light.
+
+Right half: off-white or cream panel with black Nike swoosh logo, visible quilting lines, fabric bright and slightly luminous.
+
+The split is razor sharp and precise at the center zip, both halves identical in silhouette and construction.
+
+Technical blueprint overlay printed directly on fabric. On black left half: fine white line drawings including grid overlay, garment pattern cutlines, seam lines, measurement boxes, hood arcs, pocket geometry, zipper sketch lines, quilting layout grid. On white right half: fine black line drawings including sleeve seam lines, panel joins, annotation boxes, measurement brackets, fill distribution zones, cuff detail insets. Thin annotation lines extend outward into the background architectural drawings.
+
+Horizontal lines with small annotation text beside them such as:
+“FILL WEIGHT — 550 DOWN CLUSTER”
+“SHELL MATERIAL — RIPSTOP NYLON”
+“SEAM TYPE — FLAT-LOCK STITCH”
+“HOOD DRAFT — STRUCTURED BAFFLED”
+
+Right-side dark text:
+“INSULATION — DUCK DOWN 90/10”
+“WEIGHT — 680G TOTAL GARMENT”
+“TEMP RATING — -15°C CERTIFIED”
+“POCKET SPEC — INTERNAL DROP-IN”
+
+Vertical lines include top annotation:
+“COLLAR HEIGHT — 8CM”
+and bottom annotation:
+“LENGTH — CROPPED HIP”
+
+All annotation text in small, clean monospace technical font with precise hairline rules.
+
+Around the jacket, faint handwritten notes scattered in gray tones, illegible cursive with arrows and circles, organic and spontaneous, fading toward the edges.
+
+Background is clean neutral mid-gray, slightly darker at corners with subtle vignette. Pure studio environment with no visible distractions.
+
+Top center: small spaced caps white “NIKE DESIGN LAB”
+Above the title, thin serif italic “The Blueprint”
+
+Bottom left: bold condensed sans-serif stacked “BUILT FROM SCRATCH.”
+
+Bottom right: technical monospace block:
+“STYLE NO. NK-DWN-026
+COLORWAY A: ONYX BLACK
+COLORWAY B: SAIL WHITE
+CONSTRUCTION: BAFFLED DOWN
+NIKE SPORTSWEAR — FW2026”
+
+Bottom center: small spaced caps:
+“EVERY GREAT PRODUCT STARTS WITH A LINE ON PAPER”
+
+Infographic callouts include thin outlined rectangles labeled:
+“TECH SPEC 01 — BODY CONSTRUCTION”
+“TECH SPEC 02 — ZIPPER SHELL WIND RESISTANT”
+“TECH SPEC 03 — FLAT-LOCK SEWN NO COLD SPOTS”
+and
+“COLORWAY A/B — ONYX / SAIL”
+
+Color palette strictly monochrome grayscale: jet black, off-white, mid gray.
+
+Style: Nike premium design editorial campaign, technical blueprint aesthetic with high-fashion black and white photography, photorealistic model, cinematic contrast, luxury sportswear campaign, 8K quality, museum-level poster.
 ```
 
 [← 返回 README](../README_zh-CN.md)

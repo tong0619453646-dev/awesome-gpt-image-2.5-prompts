@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-391_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](ui-web_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](ui-web_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](ui-web_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](ui-web_ja.md)
 
 </div>
 
 # 🖥️ UI와 웹 디자인 · Awesome GPT Image 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 29개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 34개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 앱 화면, 랜딩 페이지 섹션, 데스크톱 화면을 구성 요소별로 설명합니다.
 
@@ -50,9 +49,14 @@
 - [코발트·옐로·코랄 기하학 크리에이티브 에이전시 웹 시안](#ui-web-29)
 - [4K 다크 모드 SaaS 'Image Ops Control Center' 대시보드](#ui-web-30)
 - [공중 분해 조립도와 1:12 발명가 피규어가 있는 특허 청사진](#ui-web-31)
+- [AI 트윈 주방 셀피 JSON](#ui-web-33)
+- [실사·드로잉 분할 메모리 카드](#ui-web-34)
+- [맞춤형 macOS 데스크톱 화면](#ui-web-35)
+- [찢어진 한지 창 한국어 에디토리얼](#ui-web-36)
+- [iOS 리퀴드 글래스 기념일 앨범](#ui-web-37)
 
 <a id="ui-web-01"></a>
-### 250. 파머스 마켓 모바일 앱 화면
+### 302. 파머스 마켓 모바일 앱 화면
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-an-interface-preview) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-01#ui-web-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#create-an-interface-preview)
 
@@ -69,7 +73,7 @@ Place the UI mockup in an iPhone frame.
 ```
 
 <a id="ui-web-02"></a>
-### 251. 참조 인물이 나오는 틱톡 라이브 화면
+### 303. 참조 인물이 나오는 틱톡 라이브 화면
 
 작성자 [@sakisuta_](https://x.com/sakisuta_/status/2097558697174294896) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-02#ui-web-02)** · [원본 게시물](https://x.com/sakisuta_/status/2097558697174294896)
 
@@ -82,7 +86,7 @@ Create a TikTok Live screen showing the woman in the image livestreaming with th
 ```
 
 <a id="ui-web-03"></a>
-### 252. Canvas Forge 데스크톱 앱 화면
+### 304. Canvas Forge 데스크톱 앱 화면
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/17-canvas-forge-ui.md) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-03#ui-web-03)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/17-canvas-forge-ui.md)
 
@@ -102,7 +106,7 @@ The screenshot should feel like a mature production creative tool with believabl
 ```
 
 <a id="ui-web-04"></a>
-### 253. 고양이를 출력하는 레트로 CRT 부팅 화면
+### 305. 고양이를 출력하는 레트로 CRT 부팅 화면
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/078-imported-crt.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-04#ui-web-04)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/078-imported-crt.md)
 
@@ -115,7 +119,7 @@ The screenshot should feel like a mature production creative tool with believabl
 ```
 
 <a id="ui-web-07"></a>
-### 254. 웹 디자인: Azure Metrics SaaS 대시보드
+### 306. 웹 디자인: Azure Metrics SaaS 대시보드
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#1-azure-metrics-saas) · 1:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-07#ui-web-07)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#1-azure-metrics-saas)
 
@@ -173,7 +177,7 @@ Render as a clean, pixel-crisp UI design at roughly 1280:3840. Flat vector rende
 ```
 
 <a id="ui-web-08"></a>
-### 255. 모바일 UI: Soft Cloud Horizon
+### 307. 모바일 UI: Soft Cloud Horizon
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#589-soft-cloud-horizon) · 1:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-08#ui-web-08)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#589-soft-cloud-horizon)
 
@@ -230,7 +234,7 @@ Render as a clean, pixel-crisp UI design at roughly 2000:3840. Flat vector rende
 ```
 
 <a id="ui-web-09"></a>
-### 256. 히어로 섹션: Quantum Ledger
+### 308. 히어로 섹션: Quantum Ledger
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-sections-1.md#852-quantum-ledger) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-09#ui-web-09)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-sections-1.md#852-quantum-ledger)
 
@@ -284,7 +288,7 @@ Render as a clean, pixel-crisp UI design at roughly 1440:896. Flat vector render
 ```
 
 <a id="ui-web-10"></a>
-### 257. 푸터와 CTA: Biometric Astral
+### 309. 푸터와 CTA: Biometric Astral
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/footer-cta-1.md#1319-biometric-astral) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-10#ui-web-10)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/footer-cta-1.md#1319-biometric-astral)
 
@@ -340,7 +344,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-11"></a>
-### 258. 기능 섹션: Engineered Signal
+### 310. 기능 섹션: Engineered Signal
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/feature-sections-1.md#1781-engineered-signal) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-11#ui-web-11)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/feature-sections-1.md#1781-engineered-signal)
 
@@ -396,7 +400,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-12"></a>
-### 259. 히어로 배경: Astral Portal
+### 311. 히어로 배경: Astral Portal
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-backgrounds-1.md#1922-astral-portal) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-12#ui-web-12)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-backgrounds-1.md#1922-astral-portal)
 
@@ -451,7 +455,7 @@ Render as a clean, pixel-crisp UI design at roughly 3424:2416. Flat vector rende
 ```
 
 <a id="ui-web-13"></a>
-### 260. 요금 비교 섹션: Subcritical Light
+### 312. 요금 비교 섹션: Subcritical Light
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/pricing-comparison-1.md#2122-subcritical-light) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-13#ui-web-13)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/pricing-comparison-1.md#2122-subcritical-light)
 
@@ -508,7 +512,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-14"></a>
-### 261. 후기와 FAQ: Cyan Pulse Bar
+### 313. 후기와 FAQ: Cyan Pulse Bar
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/social-faq-bars-1.md#2222-cyan-pulse-bar) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-14#ui-web-14)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/social-faq-bars-1.md#2222-cyan-pulse-bar)
 
@@ -564,7 +568,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-15"></a>
-### 262. 카드 레이아웃: Cognitive Pipeline
+### 314. 카드 레이아웃: Cognitive Pipeline
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/bento-grids-1.md#2304-cognitive-pipeline) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-15#ui-web-15)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/bento-grids-1.md#2304-cognitive-pipeline)
 
@@ -622,7 +626,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-16"></a>
-### 263. 웹 디자인: Terracotta Perks
+### 315. 웹 디자인: Terracotta Perks
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#2-terracotta-perks) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-16#ui-web-16)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#2-terracotta-perks)
 
@@ -677,7 +681,7 @@ Render as a clean, pixel-crisp UI design at roughly 3520:2336. Flat vector rende
 ```
 
 <a id="ui-web-17"></a>
-### 264. 모바일 UI: Coral Studio Mobile
+### 316. 모바일 UI: Coral Studio Mobile
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#590-coral-studio-mobile) · 1:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-17#ui-web-17)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#590-coral-studio-mobile)
 
@@ -735,7 +739,7 @@ Render as a clean, pixel-crisp UI design at roughly 1280:3840. Flat vector rende
 ```
 
 <a id="ui-web-18"></a>
-### 265. 히어로 섹션: Quantum Synthesis
+### 317. 히어로 섹션: Quantum Synthesis
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-sections-1.md#853-quantum-synthesis) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-18#ui-web-18)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-sections-1.md#853-quantum-synthesis)
 
@@ -791,7 +795,7 @@ Render as a clean, pixel-crisp UI design at roughly 1440:896. Flat vector render
 ```
 
 <a id="ui-web-19"></a>
-### 266. 푸터와 CTA: Petrol Oceanic
+### 318. 푸터와 CTA: Petrol Oceanic
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/footer-cta-1.md#1320-petrol-oceanic-enterprise) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-19#ui-web-19)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/footer-cta-1.md#1320-petrol-oceanic-enterprise)
 
@@ -847,7 +851,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-20"></a>
-### 267. 기능 섹션: Research Ops Grid
+### 319. 기능 섹션: Research Ops Grid
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/feature-sections-1.md#1782-research-ops-grid) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-20#ui-web-20)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/feature-sections-1.md#1782-research-ops-grid)
 
@@ -905,7 +909,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-21"></a>
-### 268. 히어로 배경: Orbital Luminescence
+### 320. 히어로 배경: Orbital Luminescence
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-backgrounds-1.md#1923-orbital-luminescence) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-21#ui-web-21)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-backgrounds-1.md#1923-orbital-luminescence)
 
@@ -961,7 +965,7 @@ Render as a clean, pixel-crisp UI design at roughly 3408:2416. Flat vector rende
 ```
 
 <a id="ui-web-22"></a>
-### 269. 요금 비교 섹션: Synaptic Matrix
+### 321. 요금 비교 섹션: Synaptic Matrix
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/pricing-comparison-1.md#2123-synaptic-clinical-matrix) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-22#ui-web-22)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/pricing-comparison-1.md#2123-synaptic-clinical-matrix)
 
@@ -1018,7 +1022,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-23"></a>
-### 270. 후기와 FAQ: Midnight Autonomous
+### 322. 후기와 FAQ: Midnight Autonomous
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/social-faq-bars-1.md#2223-midnight-autonomous) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-23#ui-web-23)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/social-faq-bars-1.md#2223-midnight-autonomous)
 
@@ -1075,7 +1079,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-24"></a>
-### 271. 모듈형 카드 레이아웃: Alpha Docket
+### 323. 모듈형 카드 레이아웃: Alpha Docket
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/bento-grids-1.md#2305-alpha-docket) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-24#ui-web-24)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/bento-grids-1.md#2305-alpha-docket)
 
@@ -1132,7 +1136,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-25"></a>
-### 272. 웹 디자인: Rust Analytic
+### 324. 웹 디자인: Rust Analytic
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#3-rust-analytic) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-25#ui-web-25)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#3-rust-analytic)
 
@@ -1188,7 +1192,7 @@ Render as a clean, pixel-crisp UI design at roughly 3520:2336. Flat vector rende
 ```
 
 <a id="ui-web-26"></a>
-### 273. 모바일 UI: Artisanal Pantry
+### 325. 모바일 UI: Artisanal Pantry
 
 작성자 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#591-artisanal-pantry) · 1:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-26#ui-web-26)** · [원본 게시물](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#591-artisanal-pantry)
 
@@ -1243,7 +1247,7 @@ Render as a clean, pixel-crisp UI design at roughly 1280:3840. Flat vector rende
 ```
 
 <a id="ui-web-27"></a>
-### 274. 대형 배경 타이포를 넣은 애플 스타일 스마트폰 광고
+### 326. 대형 배경 타이포를 넣은 애플 스타일 스마트폰 광고
 
 작성자 [@Diplomeme](https://x.com/Diplomeme) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-27#ui-web-27)** · [원본 게시물](https://x.com/Diplomeme/status/2097978468642480487)
 
@@ -1526,7 +1530,7 @@ Behance-level visual design
 ```
 
 <a id="ui-web-28"></a>
-### 275. 1인칭 AAA 3D 로맨스 RPG 해변 게임 스크린샷
+### 327. 1인칭 AAA 3D 로맨스 RPG 해변 게임 스크린샷
 
 작성자 [@underwoodxie96](https://x.com/underwoodxie96) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-28#ui-web-28)** · [원본 게시물](https://x.com/underwoodxie96/status/2097587863139537262)
 
@@ -1541,7 +1545,7 @@ Please capture a realistic screenshot from a fictional next-generation 3D open-w
 ```
 
 <a id="ui-web-29"></a>
-### 276. 코발트·옐로·코랄 기하학 크리에이티브 에이전시 웹 시안
+### 328. 코발트·옐로·코랄 기하학 크리에이티브 에이전시 웹 시안
 
 작성자 [@listudio](https://x.com/listudio) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-29#ui-web-29)** · [원본 게시물](https://x.com/listudio/status/2097652659788619894)
 
@@ -1575,7 +1579,7 @@ More Prompt  ➡️
 ```
 
 <a id="ui-web-30"></a>
-### 277. 4K 다크 모드 SaaS 'Image Ops Control Center' 대시보드
+### 329. 4K 다크 모드 SaaS 'Image Ops Control Center' 대시보드
 
 작성자 [@PoyoAPI](https://x.com/PoyoAPI) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-30#ui-web-30)** · [원본 게시물](https://x.com/PoyoAPI/status/2097666167238259048)
 
@@ -1592,7 +1596,7 @@ Generated for the flex. GPT Image 2.5 energy.
 ```
 
 <a id="ui-web-31"></a>
-### 278. 공중 분해 조립도와 1:12 발명가 피규어가 있는 특허 청사진
+### 330. 공중 분해 조립도와 1:12 발명가 피규어가 있는 특허 청사진
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-31#ui-web-31)** · [원본 게시물](https://x.com/Gdgtify/status/2097953723968344551)
 
@@ -1604,6 +1608,260 @@ Generated for the flex. GPT Image 2.5 energy.
 
 ```text
 implied) Aged blue or sepia blueprint paper with white/cream lines Complete orthographic projections: top, side, front views Dimension lines, measurements, tolerances marked Title block with: [INVENTION NAME], [INVENTOR], Patent No., Date Scale notation and drawing standards Coffee cup rings and rolled edges showing use ACCURATE_EXPLODED COMPONENTS (hovering in space):  15-30 individual parts suspended by invisible wire Organized vertically by assembly order (bottom to top) Each component precisely positioned along central axis Spacing proportional to assembly sequence Parts numbered with leader lines to blueprint key COMPONENT DETAILS: Machined metal parts showing tool marks Fasteners: bolts, nuts, washers, rivets at correct positions Gaskets and seals in appropriate materials Springs, bearings, bushings with realistic finish Largest components at bottom, smallest at top Material finishes: polished steel, cast iron, brass, aluminum INVENTOR FIGURINE PLACEMENT: 1:12 scale figure standing beside blueprint at drafting table Holding dividers or technical pen Looking up at floating assembly Period-appropriate engineer's attire (vest, rolled sleeves, visor) Additional tools on table: T-square, compass, protractor ANNOTATION SYSTEM: Numbered callouts (001-030+) matching blueprint key Dotted leader lines connecting parts to blueprint Transparent acrylic tags floating near components Material specifications etched on tags Assembly direction arrows showing insertion paths SUPPORT ELEMENTS: Miniature machinist tools: calipers, micrometers, gauges Material samples: metal stock, fastener boxes Manufacturing process cards Quality control inspection stamps Engineering change orders showing revisions CROSS-SECTION DETAIL INSETS: Small magnified views showing critical interfaces Thread details on fasteners Bearing race tolerances Surface finish requirements Welded or brazed joint details HISTORICAL CONTEXT: Patent certificate in ornate frame (background) Workshop photograph showing actual manufacturing Company letterhead and correspondence Technical journal article featuring invention Awards or recognition certificates LIGHTING STRATEGY: Bright even illumination on blueprint (lightbox effect) Directional spotlights on each floating component Subtle shadows cast onto blueprint surface Rim lighting on metal edges creating separation No harsh shadows - technical illustration quality MATERIAL REPRESENTATION: Visible grain in cast components Polished surfaces reflecting light Oxidized or weathered finishes where appropriate Material texture variation: rough castings vs. machined surfaces Authentic period manufacturing techniques evident SPATIAL ORGANIZATION: Perfect axial alignment of all components Consistent spacing between adjacent parts Rotational orientation showing key features Subassemblies grouped with slight clustering Total assembly height 24-30
+```
+
+<a id="ui-web-33"></a>
+### 331. AI 트윈 주방 셀피 JSON
+
+작성자 [@demonugc](https://x.com/demonugc) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-33#ui-web-33)** · [원본 게시물](https://x.com/demonugc/status/2102527540879376433)
+
+주근깨와 오번 헤어, 크림색 터틀넥 특징을 JSON으로 고정해 반복 활용 가능한 자연스러운 주방 셀피를 생성합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-33#ui-web-33"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/ui-web-33.webp" width="320" alt="AI 트윈 주방 셀피 JSON – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+{
+  "prompt_type": "photorealistic_character_generation",
+  "objective": "Generate a clean vertical smartphone selfie of an original, fully invented character. Fully covered casual outfit, high neckline, long sleeves. Cozy kitchen background, warm indoor light, relaxed natural expression. Remove all text, UI, logos, watermarks.",
+  "character_consistency": {
+    "target": "usable as a repeatable AI twin across future generations",
+    "priority_order": [
+      "facial proportions and warm hazel eyes",
+      "light freckling across nose bridge",
+      "wavy auburn hair, loose low ponytail",
+      "oversized cream turtleneck sweater, full coverage",
+      "warm golden indoor light from camera-right",
+      "cozy kitchen background",
+      "raw phone selfie texture"
+    ]
+  },
+  "canvas": {
+    "orientation": "portrait",
+    "aspect_ratio": "9:16",
+    "framing": "close head-and-shoulders smartphone selfie",
+    "crop": "top of hair to mid chest",
+    "subject_alignment": "centered, slight forward lean",
+    "perspective": "arm-length front camera, mild wide"
+  },
+  "scene": {
+    "location": "small apartment kitchen",
+    "time_of_day": "late afternoon",
+    "mood": "relaxed, candid, unposed",
+    "environment": {
+      "left": "open shelf with a few mugs and a plant",
+      "behind": "kitchen counter, soft blur",
+      "walls": "warm off-white"
+    }
+  },
+  "subject": {
+    "description": "invented young adult woman, mid 20s, original character not based on any real person",
+    "expression": "soft, relaxed half-smile",
+    "gaze": "directly into camera",
+    "skin": {
+      "tone": "light olive",
+      "detail": "light freckling across nose and upper cheeks",
+      "finish": "matte-natural, visible pores, no beauty filter"
+    },
+    "eyes": {
+      "color": "hazel",
+      "look": "warm, relaxed"
+    },
+    "hair": {
+      "color": "auburn",
+      "style": "loose wavy low ponytail",
+      "detail": "a few soft flyaways framing the face"
+    },
+    "clothing": {
+      "top": "oversized cream turtleneck sweater, fully covers neckline, shoulders, and chest",
+      "coverage": "full coverage, no visible skin below the jaw except hands",
+      "extra": "sleeves extended toward camera, fabric bunched at wrist"
+    },
+    "pose": {
+      "arm": "right arm extended toward camera (selfie)",
+      "shoulder": "casual, relaxed"
+    }
+  },
+  "lighting": {
+    "type": "soft warm indoor light",
+    "direction": "from camera-right",
+    "face": "gentle highlight right, soft shadow left",
+    "quality": "warm, low contrast, golden hour indoors"
+  },
+  "camera": {
+    "device": "modern smartphone front camera",
+    "look": "raw UGC: mild noise, slight compression, shallow background blur",
+    "focus": "sharp on face and hair strands"
+  },
+  "negative_prompt": [
+    "low neckline",
+    "cleavage",
+    "exposed shoulders",
+    "exposed skin below collarbone",
+    "beauty filter glaze",
+    "plastic skin",
+    "studio lighting",
+    "text",
+    "UI",
+    "logos",
+    "watermarks",
+    "extra people",
+    "anime",
+    "CGI",
+    "based on a real identifiable person"
+  ],
+  "final_generation_instruction": "One highly photorealistic vertical phone selfie of a fully original character, not based on any real person. Auburn wavy ponytail, light freckles, oversized cream turtleneck with full coverage, cozy kitchen, warm right-side light, relaxed half-smile. Authentic phone-selfie texture. No text or interface."
+}
+```
+
+<a id="ui-web-34"></a>
+### 332. 실사·드로잉 분할 메모리 카드
+
+작성자 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-34#ui-web-34)** · [원본 게시물](https://x.com/harboriis/status/2104455859447501166)
+
+위쪽에는 업로드한 사진을 그대로 두고 아래쪽 낡은 종이 위에는 크레용·실크스크린 질감의 순박한 일러스트를 담습니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-34#ui-web-34"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/ui-web-34.webp" width="320" alt="실사·드로잉 분할 메모리 카드 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Use the uploaded photo as the only content source. Create a vertical 3:4 “real photo + minimal illustration” memory card based entirely on that image. Preserve the main subjects, subject count, pose, viewpoint, spatial relationships, and overall scene logic. Do not redesign the source or add unrelated content.
+Layout
+Split the card into two horizontal sections, about 50% top and 50% bottom. The top half keeps the uploaded photo with photographic texture. Crop naturally to fit, but do not stretch, mirror, rearrange, or alter the main subjects. Keep natural lighting, real materials, and the original color mood, with subtle editorial grading. The lower half uses a warm ivory handmade-paper background and shows a centered horizontal illustration of the same scene. The illustration occupies about 63-67% of the lower width, with generous blank space around it.
+Scene Translation
+In the lower illustration, preserve the most recognizable subjects, major structures, important objects, viewpoint, depth, relative scale, and key positions from the source. Remove tiny clutter, fine photographic texture, reflections, and complex shadows. Simplify the scene into slightly awkward geometric color blocks and thin hand-drawn lines. People and animals, when present, remain identifiable through silhouette, pose, hair or fur shape, clothing color, and placement, but facial detail may be reduced. Outlines may wobble, break, shift, or misalign slightly while the scene stays recognizable.
+Illustration Style
+Use restrained naive editorial drawing with soft geometric simplification and handmade quality. Combine thin sketchy linework with flat shapes. The lower scene should feel calm, clean, slightly imperfect, and visually reduced rather than technically precise. Avoid realistic rendering.
+Color
+Extract 4-6 representative colors from the uploaded photo and reinterpret them as a soft low-saturation palette. Use muted tones derived from the source, with flat fills and enough contrast to separate major subjects and scene layers. No complex gradients, glossy highlights, or heavy 3D modeling.
+Texture
+Blend crayon, pastel, screen-print, and old-book illustration qualities. Keep paper show-through, fine grain, slight pigment unevenness, worn edges, and subtle off-register shifts. The result should feel like an independent editorial illustration printed on aged paper: warm, quiet, nostalgic, and collectible.
+Typography
+Below the illustration, you may include exactly two short English lines related to the scene, mood, place, or moment. Use a small vintage serif font, left-aligned. If clean readable text cannot be rendered, leave the area blank. No other readable text.
+Cleanup
+Remove phone UI, subtitles, screenshot traces, and interface elements when present. Do not invent missing scenery or decorative props.
+Negative
+No major layout change, no added or missing primary subjects, no photoreal painting, no polished watercolor, no anime, no manga, no vector clip-art, no oil paint, no impasto, no 3D, no logo, no watermark, no black border, no UI, no unrelated decoration.
+Vertical 3:4 split card · photo top / naive illustration bottom · aged paper texture
+```
+
+<a id="ui-web-35"></a>
+### 333. 맞춤형 macOS 데스크톱 화면
+
+작성자 [@Mayz1169](https://x.com/Mayz1169) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-35#ui-web-35)** · [원본 게시물](https://x.com/Mayz1169/status/2100856797246500988)
+
+참조 캐릭터에 어울리는 그라데이션 배경화면을 제작하고 일본어 메뉴 막대와 폴더, Dock을 갖춘 16:9 맥 화면을 만듭니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-35#ui-web-35"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/ui-web-35.webp" width="480" alt="맞춤형 macOS 데스크톱 화면 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Using the uploaded image as the subject reference, create a polished 16:9 macOS desktop composition.
+
+Subject:
+Identify the main subject or characters in the reference and preserve their recognizable appearance, facial features, hairstyle, clothing, accessories, proportions, and original visual style. Keep interacting characters together. If the reference is a character design sheet with multiple views of the same character, use only one main view. Remove the original background, reference-sheet panels, captions, and decorative borders.
+
+Composition:
+Place the subject on the RIGHT side, occupying approximately 35–45% of the canvas. Leave generous uncluttered space across the left and center. Keep faces and important gestures fully visible. Preserve the full body when the reference provides it; otherwise, use a natural crop without inventing unseen anatomy. Keep the subject clear of the menu bar and Dock.
+
+Adaptive wallpaper:
+Design a custom background that matches the subject’s colors, personality, clothing, and mood. Combine the broad flowing curves and smooth gradients of classic macOS wallpapers with a palette drawn from the reference.
+
+For soft or gentle subjects, use delicate pastel gradients. For energetic subjects, use restrained vibrant accents. For elegant or mysterious subjects, use rich darker tones with subtle highlights. Make these choices based on the actual reference rather than applying the same palette to every image.
+
+Keep the background simpler and less visually dominant than the subject. Use tonal separation so dark clothing remains visible against dark backgrounds and light hair remains visible against pale backgrounds. Add only a few subtle thematic details when appropriate.
+
+Desktop interface:
+Include a thin translucent macOS menu bar across the top, with the Apple symbol, Finder, and Japanese menu labels:
+ファイル  編集  表示  移動  ウインドウ  ヘルプ
+Place small system status icons and a clock at the upper right.
+
+On the upper left, arrange exactly three modestly sized desktop items in one vertical column:
+• A blue folder labeled “仕事”
+• A blue folder labeled “写真”
+• A screenshot thumbnail labeled “スクリーンショット”
+
+Use consistent spacing and small, readable white labels with subtle shadows.
+
+Add a realistically sized translucent macOS Dock near the bottom center, shifting slightly left if necessary to avoid overlapping the subject. Include Finder, Safari, LINE, Mail, Calendar, Notes, Music, System Settings, followed by a separator, Downloads, and Trash.
+
+Final appearance:
+The result should look like a cohesive personalized Mac desktop screenshot, with a character-inspired wallpaper and clean, believable interface elements. Preserve the reference’s art style rather than converting every subject to anime or photorealism.
+
+No physical laptop, monitor frame, open application windows, extra characters, duplicated subjects, large titles, or additional desktop icons. Render the desktop directly edge to edge in a wide 16:9 image.
+```
+
+<a id="ui-web-36"></a>
+### 334. 찢어진 한지 창 한국어 에디토리얼
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-36#ui-web-36)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2101958048827027839)
+
+두툼한 수제 닥종이 중앙을 손으로 찢은 듯한 창 너머로 여행지 풍경을 비추고 말린 식물과 한국어 타이포를 더합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-36#ui-web-36"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/ui-web-36.webp" width="320" alt="찢어진 한지 창 한국어 에디토리얼 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a premium 3:4 vertical handmade-paper editorial artwork for [COUNTRY / LOCATION / SUBJECT].
+
+VISUAL GENERATION
+Build the entire composition creatively from the words [COUNTRY / LOCATION / SUBJECT]. Automatically imagine the most iconic visual identity, environment, architecture, landscape, people, atmosphere, and cultural details associated with the subject.
+
+PAPER
+Fill the entire frame with one thick, warm ivory sheet of authentic handmade paper. Show visible mulberry fibers, tiny fibers, subtle wrinkles, natural speckles, faint stains, uneven handmade texture, and soft physical imperfections.
+
+CENTRAL TORN WINDOW
+Create one tall, organic vertical tear through the center of the paper. The opening should occupy roughly 30–40% of the frame width and 60–70% of the frame height, with an elongated natural shape.
+
+Make the edges irregular and naturally hand-torn, with exposed white fibers, small variations in width, slightly lifted paper edges, and delicate realistic shadows. Never make the tear perfectly straight, geometric, symmetrical, or machine-cut.
+
+SCENE INSIDE THE OPENING
+Reveal a beautifully composed realistic representation of [COUNTRY / LOCATION / SUBJECT] through the torn opening. Automatically select the most recognizable landmark, architecture, landscape, street, cultural element, or environmental feature.
+
+The revealed scene should feel subtly integrated with the handmade paper, with softened colors, gentle atmospheric fading, and visible interaction between the scene and surrounding paper fibers.
+
+BOTANICAL DETAILS
+Place only a few dried natural elements around the tear: several dark green leaves and a small cluster of delicate white dried flowers. Keep them sparse and elegant, with visible veins, dried edges, and subtle physical shadows. Never form a wreath or decorative border.
+
+Add one or two extremely thin, loose pencil-like marks across the empty paper. They should feel like quiet unfinished artistic gestures, not recognizable drawings.
+
+TYPOGRAPHY
+Place a short poetic Korean phrase in the upper-left blank area, elegantly arranged within three lines or fewer. Add one very small atmospheric Korean sentence in the lower-right blank area.
+
+Use refined thin Korean editorial typography in deep charcoal. Keep all lettering inside the empty paper areas. No numbers, dates, years, logos, brands, signatures, watermarks, or decorative typography.
+
+FINAL AESTHETIC
+Quiet contemporary Korean editorial design × tactile handmade paper × organic paper tear × refined travel artwork × minimal dried botanicals × sophisticated negative space.
+
+The result should feel like a real handcrafted art print photographed directly from above, with authentic physical materials, natural shadows, muted colors, delicate imperfections, and premium editorial composition.
+
+AVOID
+Split layouts, multiple tears, geometric openings, smooth machine-cut edges, excessive flowers, wreaths, clutter, glossy surfaces, plastic texture, excessive saturation, artificial gradients, cartoon styling, 3D rendering, random landmarks, excessive text, numbers, logos, signatures, watermarks, or interface elements.
+
+FORMAT: 3:4 vertical, single unified composition.
+```
+
+<a id="ui-web-37"></a>
+### 335. iOS 리퀴드 글래스 기념일 앨범
+
+작성자 [@Mrpinecone888](https://x.com/Mrpinecone888) · 1:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-37#ui-web-37)** · [원본 게시물](https://x.com/Mrpinecone888/status/2102743607258087610)
+
+반투명 iOS 리퀴드 글래스 UI 아래 4열 썸네일로 연인의 자연스러운 기념일 스냅과 라이브 포토를 담은 모바일 화면입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-37#ui-web-37"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/ui-web-37.webp" width="320" alt="iOS 리퀴드 글래스 기념일 앨범 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+生成一张以「恋爱纪念日碎片」为主题的 iPhone 18 Pro Max 原生照片 App 截图，使用最新版 iOS Liquid Glass 风格，温暖环境色透过半透明顶部与底部控件，界面克制而真实；全屏展示相机胶卷，每行严格排列 4 张缩略图，混合普通照片、短视频和实况照片。内容包括两位成年人的餐厅合照、贴近镜头的面部自拍、牵手与肩颈局部、试衣镜合影、甜点、夜景散步、酒店窗边剪影，以及闭眼瞬间、被裁掉的脸、焦点落在背景、闪光灯反射和重复连拍，保留自然肤质、手机镜头畸变与不对外公开的亲密相册感。画面比例 1:2.17。
 ```
 
 [← README로 돌아가기](../README_ko.md)

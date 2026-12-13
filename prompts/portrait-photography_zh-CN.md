@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-391_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](portrait-photography_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](portrait-photography_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](portrait-photography_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](portrait-photography_ja.md)
 
 </div>
 
 # 📷 人像摄影 · Awesome GPT Image 2.5 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 59 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 76 条。提示词保持原文，未翻译。
 
 > 按摄影师的拍摄需求写：镜头、光线、皮肤质感和情绪。
 
@@ -80,6 +79,23 @@
 - [竖版漫画：女生喋喋不休与男生假装没听见内心框](#portrait-photography-57)
 - [90 年代水彩背景手绘日漫樱花持刀对峙帧](#portrait-photography-58)
 - [竖版搞笑漫画：凶悍少女一口咬住男生对话框](#portrait-photography-59)
+- [美学顾问人像分析与前后对比改造](#portrait-photography-60)
+- [历代女性贴身服饰结构展开复原图](#portrait-photography-61)
+- [宋式美学娇嗔神态iPhone抓拍](#portrait-photography-62)
+- [丰子恺水墨漫画题诗落款与蓝印](#portrait-photography-63)
+- [日本超市货架前徕卡胶片抓拍人像](#portrait-photography-64)
+- [石榴植物标本馆档案与百科导览卡](#portrait-photography-65)
+- [日常物品特征提取与高定服饰重构](#portrait-photography-66)
+- [米白麻花毛衣暖光餐厅对镜自拍](#portrait-photography-67)
+- [夜色木亭红金汉服美人团扇人像](#portrait-photography-69)
+- [落日灰泥墙亚麻穿搭时尚型录](#portrait-photography-70)
+- [瑞士国际主义极简雪豹百科图鉴](#portrait-photography-71)
+- [盛唐夜色花亭珊瑚粉襦裙国风CG](#portrait-photography-72)
+- [浪客行风黑白武士挥刀漫画分镜](#portrait-photography-76)
+- [迪拜夕阳奔驰车内四宫格自拍](#portrait-photography-77)
+- [经典老物件转译未来地标建筑四联图](#portrait-photography-78)
+- [二手车平台4K专业修图与车牌打码](#portrait-photography-80)
+- [夏日乡间公路海军领短发写实人像](#portrait-photography-81)
 
 <a id="portrait-photography-01"></a>
 ### 1. 渔船上补网的饱经风霜的老水手
@@ -1039,6 +1055,329 @@ create the most realistic possible image of the most surreal thing you can imagi
 ```text
 ケンカなんかしないよ？”という男の子と、その吹き出しに噛みつく凶暴そうな女の子。
 アスペクト比は縦長（4:5）で描画
+```
+
+<a id="portrait-photography-60"></a>
+### 60. 美学顾问人像分析与前后对比改造
+
+作者 [@gengdaJ](https://x.com/gengdaJ) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-60#portrait-photography-60)** · [原帖](https://x.com/gengdaJ/status/2104414578239267314)
+
+基于上传照片分析五官比例并提出自然妆发调整建议，生成带有专业标注的写实前后对比图。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-60#portrait-photography-60"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-60.webp" width="320" alt="美学顾问人像分析与前后对比改造 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+请像一位美学/美容顾问一样，从我附带的照片中分析我的外貌。
+
+识别出能让我看起来更精致和谐的最高影响力的变化，包括发型/发式/发色、眉毛、眼妆、皮肤/妆容位置、嘴唇，以及整体面部平衡。
+
+请针对我的实际特征给出具体建议，而不是泛泛而谈。  然后，生成这张确切照片的现实“之后”版本，展示你推荐的焕然一新效果。保持我可辨识为同一个人，并保留我的面部解剖结构，除非你特别推荐细微的结构调整。
+
+尽可能保持相同的姿势、相机角度、表情、光线、服装和背景。  让这些变化精致且现实，而不是夸张的美颜滤镜。优先考虑高影响力、低风险的造型调整。
+
+不要自动让我脸变瘦、鼻子变小、嘴唇变大、眼睛变大，或皮肤不切实际地完美。  对于头发，选择最能衬托我个人比例的发型、发色、分线、蓬松度和面部框架。
+
+对于妆容，优化眉形、眼线/睫毛、腮红/轮廓位置、唇部定义和肤色，同时保持自然。  
+
+生成一张前后对比照片，带有照片标注，解释每项变化，类似于专业美容咨询。
+```
+
+<a id="portrait-photography-61"></a>
+### 61. 历代女性贴身服饰结构展开复原图
+
+作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-61#portrait-photography-61)** · [原帖](https://x.com/DeepBlueX0/status/2106765651952140743)
+
+以9:16竖版呈现指定朝代女性贴身衣物的穿着层次、裁片结构展开与织物材质复原细节。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-61#portrait-photography-61"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-61.webp" width="320" alt="历代女性贴身服饰结构展开复原图 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+【朝代】女性贴身衣物 × 穿着层次 × 结构展开 × 材质与裁片 × 服饰复原 × 竖版9:16
+```
+
+<a id="portrait-photography-62"></a>
+### 62. 宋式美学娇嗔神态iPhone抓拍
+
+作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-62#portrait-photography-62)** · [原帖](https://x.com/DeepBlueX0/status/2104555242872545356)
+
+结合微蹙眉、轻抿唇的生动娇嗔神情与清雅宋式美学氛围，用自然iPhone抓拍质感定格日常瞬间。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-62#portrait-photography-62"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-62.webp" width="320" alt="宋式美学娇嗔神态iPhone抓拍 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+娇嗔（微蹙眉、轻抿唇、带一点恼意的撒娇神态） × 【事件】 × 宋式美学 × iPhone抓拍
+```
+
+<a id="portrait-photography-63"></a>
+### 63. 丰子恺水墨漫画题诗落款与蓝印
+
+作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-63#portrait-photography-63)** · [原帖](https://x.com/DeepBlueX0/status/2104746353473847659)
+
+以丰子恺质朴灵动的水墨漫画笔触绘出指定主题，搭配宣纸肌理、题诗落款与左下深蓝篆刻印章。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-63#portrait-photography-63"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-63.webp" width="320" alt="丰子恺水墨漫画题诗落款与蓝印 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+豐子愷水墨漫畫 × 【主題】 × 題詩落款 × 宣紙肌理 × 左下深藍色篆刻方印：「深藍」上、「DeepBlue」下
+```
+
+<a id="portrait-photography-64"></a>
+### 64. 日本超市货架前徕卡胶片抓拍人像
+
+作者 [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-64#portrait-photography-64)** · [原帖](https://x.com/BubbleBrain/status/2100522993277657438)
+
+以9:16狗仔抓拍视角与前景轻微遮挡构图，呈现身穿黑色大T恤的女性在日式超市货架前的徕卡胶片风画面。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-64#portrait-photography-64"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-64.webp" width="320" alt="日本超市货架前徕卡胶片抓拍人像 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+A Korean Instagram female influencer, fair-skinned beauty with a refined oval face, wearing a black oversized short-sleeve T-shirt on top and shorts on the bottom, standing in front of Japanese supermarket shelves and looking with interest at a vibrator. Slight foreground occlusion, paparazzi angle, 9:16, Leica film look with a slightly realistic texture.
+```
+
+<a id="portrait-photography-65"></a>
+### 65. 石榴植物标本馆档案与百科导览卡
+
+作者 [@Mrpinecone888](https://x.com/Mrpinecone888) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-65#portrait-photography-65)** · [原帖](https://x.com/Mrpinecone888/status/2101854051805851807)
+
+融合标本摄影、剖面图与九大模块网格系统，系统展示石榴的营养构成、产区分布、挑选与储存知识。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-65#portrait-photography-65"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-65.webp" width="320" alt="石榴植物标本馆档案与百科导览卡 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+一张 3:4 竖版石榴百科全书式信息卡，呈现植物标本馆档案与现代食品博物馆导览牌的融合设计。顶部使用“一颗完整石榴＋一颗切开的石榴＋少量独立果粒”的标本式摄影，浅灰白背景、柔和侧光和微弱自然投影，真实表现深红果皮、半透明果粒、薄膜与籽粒结构；旁边排列“石榴”、斜体拉丁学名“Punica granatum”、胶囊标签“水果／石榴科”、原产区域地图与地区化成熟季曲线。
+
+中部以非对称黄金分割和细线坐标系统组织九组内容：每100g主要营养构成；糖类、膳食纤维、维生素与矿物质；果实结构剖面图；成熟季与主要产区；鲜食、榨汁、沙拉、甜品等食用方式；不同水果风味与酸甜度对比；挑选成熟石榴的方法；室温、冷藏与剥粒后的储存方式；历史传播、栽培品种及农业可持续性。
+
+重点数据使用石榴红、叶片绿与琥珀色编码，注意事项使用小面积砖红。纸张具有轻微棉纸纤维，标题为超细无衬线体，正文为现代几何字体，数值为等宽体。底部设置馆藏编号式资料来源区，但不出现虚假机构名称；营养与健康描述采用谨慎表述，不虚构医疗功效。
+```
+
+<a id="portrait-photography-66"></a>
+### 66. 日常物品特征提取与高定服饰重构
+
+作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-66#portrait-photography-66)** · [原帖](https://x.com/DeepBlueX0/status/2103335668391031035)
+
+提取月饼盒、胶带或包装袋等物体的材质与色彩特征，转译为真实可穿的高级时装并呈现实拍大片质感。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-66#portrait-photography-66"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-66.webp" width="320" alt="日常物品特征提取与高定服饰重构 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+主体：XX × 核心特征提取 × 时装设计重构
+
+提取主体最具辨识度的材质、纹理、色彩、形态与结构特征，将其重新转化为完整的时装设计语言。通过合理的面料组织、服装结构与细节设计完成自然转译，使最终服装能够清晰体现主体特征，同时保持真实、合理、可穿着的服装形态。整体采用真实时装摄影质感，材质自然，纹理清晰，结构明确，光影真实，避免直接复制主体形态、简单拼贴、复杂堆叠、过度装饰与人为制造的视觉效果。
+
+以下4图主体分别是：
+月饼礼盒、DeepBlue牌黄色胶带、尿素化肥袋、烟盒
+```
+
+<a id="portrait-photography-67"></a>
+### 67. 米白麻花毛衣暖光餐厅对镜自拍
+
+作者 [@Aqsahere_](https://x.com/Aqsahere_) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-67#portrait-photography-67)** · [原帖](https://x.com/Aqsahere_/status/2100150776488460476)
+
+生成3:4真实生活感室内自拍，展现戴淡蓝棒球帽、穿米白粗针织开衫、手持奶牛纹手机壳的东亚女生。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-67#portrait-photography-67"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-67.webp" width="320" alt="米白麻花毛衣暖光餐厅对镜自拍 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+ULTRA-REALISTIC NATURAL SMARTPHONE SELFIE, vertical 3:4, a candid indoor mirror-style selfie of a young East Asian woman in a cozy upscale restaurant or hotel lounge.
+She has long, naturally wavy dark-brown hair falling over her shoulders and chest, soft wispy strands around her face, delicate youthful features, clear natural skin, subtle makeup, and a gentle closed-mouth smile while looking at her phone screen.
+She is wearing a light powder-blue ribbed fitted button-front top underneath a chunky cream-white cable-knit cardigan with large buttons and slightly oversized sleeves. A soft light-blue vintage-style baseball cap sits naturally on her head, with her hair flowing out from underneath it.
+She is holding a modern smartphone in front of her face at a natural selfie angle. The phone has a cute pink-and-brown cow-print protective case, clearly visible in the foreground. Her hand and fingers naturally grip the phone, with realistic skin texture and proportions.
+The background is a dimly lit elegant interior with dark walls, warm ambient lights, polished stone or wood surfaces, subtle decorative elements, and softly blurred people or furniture in the distance. Warm indoor lighting illuminates her face and cream cardigan while the background remains darker and atmospheric.
+Authentic personal smartphone selfie, slightly imperfect framing, natural lens distortion, realistic exposure, subtle softness, genuine skin pores, individual hair strands, realistic knit texture, natural hands and fingers, no excessive retouching, no beauty filter, no plastic skin, no CGI appearance, cozy lifestyle photography, warm realistic lighting, shallow natural depth of field, vertical 3:4 composition.
+```
+
+<a id="portrait-photography-69"></a>
+### 68. 夜色木亭红金汉服美人团扇人像
+
+作者 [@Mrpinecone888](https://x.com/Mrpinecone888) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-69#portrait-photography-69)** · [原帖](https://x.com/Mrpinecone888/status/2099845483594404165)
+
+身穿胭脂红鎏金汉服与凤冠的古典美人斜倚夜色木亭，手持团扇，在暖金宫灯与冷蓝月光交织中凝望镜头。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-69#portrait-photography-69"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-69.webp" width="320" alt="夜色木亭红金汉服美人团扇人像 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+一位明确成年的明艳古风女子斜倚在夜色木亭的软榻边，身穿胭脂红与鎏金配色的华丽汉服，外搭米白薄纱长袖，头戴金凤凰红宝石珍珠凤冠。她的身体朝向右前方，头部轻轻偏向左侧，目光直视镜头，眉眼温柔坚定，嘴角微扬；一只手握着圆形团扇置于胸前，另一只手轻搭软榻边缘。晚风推动披帛、长发和凤冠流苏，几片樱花从暖色宫灯前掠过。背景保留木柱、雕花栏杆和虚化月色，宫灯暖金光照亮脸部与红色织锦，冷蓝月光勾勒肩线和发丝。85mm 人像镜头，f/1.8 浅景深，克制冷暖对比，东方电影美学、高级华丽而不艳俗、8K。
+```
+
+<a id="portrait-photography-70"></a>
+### 69. 落日灰泥墙亚麻穿搭时尚型录
+
+作者 [@weiinberg](https://x.com/weiinberg) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-70#portrait-photography-70)** · [原帖](https://x.com/weiinberg/status/2102623939323400467)
+
+严格保持参考图五官身份，身穿深棕亚麻衬衫配浅米百褶裤与玳瑁墨镜倚靠灰泥墙，呈现85mm金色斜阳街拍感。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-70#portrait-photography-70"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-70.webp" width="320" alt="落日灰泥墙亚麻穿搭时尚型录 – GPT Image 2.5"></a>
+
+> 📎 这条需要你自己上传参考图。
+
+**提示词:**
+
+```text
+Maintain the exact facial features and identity of the person in the uploaded reference photo. A three-quarter fashion lookbook portrait of the subject leaning casually against a light beige stucco wall. Styled in an buttoned rich chocolate brown linen shirt, pleated beige linen trousers, small gold hoop earrings, a thin gold necklace, and retro tortoise-shell sunglasses. Messy textured hair blowing gently. High-contrast golden-hour sunbeams cutting across the background, crisp details, natural linen fabric weave, 85mm f/1.8
+```
+
+<a id="portrait-photography-71"></a>
+### 70. 瑞士国际主义极简雪豹百科图鉴
+
+作者 [@Mrpinecone888](https://x.com/Mrpinecone888) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-71#portrait-photography-71)** · [原帖](https://x.com/Mrpinecone888/status/2102220678976204987)
+
+以12列8pt网格打造2:3展品级雪豹图鉴，顶部设去背景全身侧影与学名，中部清晰排列九大生态与保护模块。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-71#portrait-photography-71"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-71.webp" width="320" alt="瑞士国际主义极简雪豹百科图鉴 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+一张 2:3 竖版的极简艺术风雪豹百科信息卡，博物馆展品级视觉品质，采用瑞士国际主义与高级自然历史图鉴语言。顶部约 30%：纯白背景上的成年雪豹去背景工作室式全身侧面特写，真实保留灰白毛发、黑色环状斑纹、粗长尾巴、宽大脚掌与面部细节，不拟人化；配超大细线标题“雪豹”、小号斜体“Panthera uncia”、胶囊标签“哺乳纲／猫科／豹属”、亚洲分布小地图与海拔活动范围轴。
+
+中部约 60%：基于 12 列与 8pt 网格，清晰排列九大模块——体长、体重、尾长与寿命基础参数；身体结构与高海拔适应特征；食物组成与典型猎物；昼夜活动规律；繁殖周期与幼崽成长；栖息地类型与海拔分布；雪豹与其他大型猫科动物对比；种群威胁因素；保护等级、保护行动与生态价值。图表采用轮廓比例图、足迹尺寸图、海拔分布图、猎物网络图和简洁时间轴。
+
+底部约 10% 标注保护等级、数据年份、资料来源与更新时间。主色取冰川灰、雪白、岩石褐与石墨黑，少量冷蓝强调；思源黑体 Light、DIN 与 Roboto Mono，2pt 线性图标，0.5pt 淡分割线，大面积留白。所有生物数据必须准确可核验，不虚构种群数字，不使用夸张描述，中文清晰可读，无乱码。
+```
+
+<a id="portrait-photography-72"></a>
+### 71. 盛唐夜色花亭珊瑚粉襦裙国风CG
+
+作者 [@Mrpinecone888](https://x.com/Mrpinecone888) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-72#portrait-photography-72)** · [原帖](https://x.com/Mrpinecone888/status/2100928200243363943)
+
+9:16竖版呈现花亭夜雾中仰望海棠落瓣的珊瑚粉鎏金唐风美人，结合85mm f/1.6柔焦辉光营造宿命感东方写意。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-72#portrait-photography-72"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-72.webp" width="320" alt="盛唐夜色花亭珊瑚粉襦裙国风CG – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+9:16 竖版国风超写实 CG 肖像，盛唐审美融合东方写意。一位明确成年的东亚古典美人站在夜色花亭中，采用胸上至腰际的近景构图；身体正面略偏右，头部抬向画面左上方，眼神凝望落下的花瓣，不看镜头。她拥有冷白透亮的皮肤、自然精致的凤眼和清秀鼻梁，眼底有淡淡水光，胭脂唇微微张开，神情像欲言又止。服装为珊瑚粉与鎏金相间的唐风广袖襦裙，柔软领口自然衬托锁骨，肩头披着轻薄金纱；头戴珍珠与粉色宝石组成的金凤冠，长流苏随转身轻摆。她一只手伸向空中的海棠花瓣，另一只手压住被风吹起的披帛。背景仅保留虚化花枝、亭柱和冷青夜雾，暖金灯光从左前方照亮眼睛与指尖，冷蓝月光形成侧后轮廓。85mm，f/1.6，浅景深，低饱和珊瑚粉、金色与蓝灰色，柔焦辉光和细颗粒增强宿命般的情绪。
+```
+
+<a id="portrait-photography-76"></a>
+### 72. 浪客行风黑白武士挥刀漫画分镜
+
+作者 [@Oxebube](https://x.com/Oxebube) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-76#portrait-photography-76)** · [原帖](https://x.com/Oxebube/status/2103350277298430135)
+
+采用井上雄彦式高反差墨线与网点纸质感，低角度刻画武士双手握刀突刺的爆裂瞬间与精准汇聚的速度线。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-76#portrait-photography-76"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-76.webp" width="320" alt="浪客行风黑白武士挥刀漫画分镜 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Create a black and white Shonen Jump-style manga panel of ONE samurai, full body head-to-toe in a dynamic lunging mid-strike pose at the exact millisecond of katana impact, low-angle cinematic perspective with extreme foreground-to-background depth, single perfectly straight katana fully drawn with both hands gripping the tsuka with 10 anatomically correct distinct fingers, dramatic speed lines converging precisely to the kissaki tip, heavy cross-hatching for shadows and authentic screentone dot textures on ground, clothing and background, hair and kimono fabric reacting naturally to forward momentum, intense contorted kiai battle shout expression, detailed armor plates with visible hamon line and realistic fabric folds, ultra high-contrast inkwork with clean variable line weight in Takehiko Inoue Vagabond style, keep anatomy, sword geometry, perspective, motion and lighting fully consistent with no extra limbs, duplicated fingers, bent blade, distorted face or random artifacts.
+
+I gave the same prompt to Grok's Imagine 2.0
+
+Which do you think did a better job?
+```
+
+<a id="portrait-photography-77"></a>
+### 73. 迪拜夕阳奔驰车内四宫格自拍
+
+作者 [@Ziha_ai](https://x.com/Ziha_ai) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-77#portrait-photography-77)** · [原帖](https://x.com/Ziha_ai/status/2102283043696165107)
+
+严格锁定同一韩国女性妆造与米色奔驰内饰，在窗外哈利法塔暮色背景下演绎眨眼、扶方向盘等四种自然车内神态。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-77#portrait-photography-77"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-77.webp" width="480" alt="迪拜夕阳奔驰车内四宫格自拍 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Create a 2x2 four-panel cinematic photo collage featuring the EXACT SAME Korean-looking young woman in all four panels. Strong identity consistency: same face, same hairstyle, same black oversized sweatshirt, same sunglasses, same earrings, same makeup, same Mercedes car, same beige leather interior, same lighting, same time of day, and the same Dubai skyline with the Burj Khalifa visible through the windows.
+
+She is sitting comfortably inside the car taking stylish photos/selfies. Each panel must show a DIFFERENT natural pose while everything else remains identical.
+
+Panel 1: She rests her cheek on her hand and gives a playful wink toward the camera.
+Panel 2: She turns slightly toward the camera with a soft confident expression, one hand near the steering wheel.
+Panel 3: She holds her smartphone in front of her face while taking a selfie.
+Panel 4: She looks toward the window with her hand gently touching her cheek.
+
+Photorealistic luxury lifestyle photography, elegant Korean fashion aesthetic, realistic skin texture, natural facial expressions, cinematic sunset lighting, Dubai city lights beginning to glow, Burj Khalifa clearly visible in the background, premium social-media aesthetic, highly detailed, realistic camera photography, seamless 2x2 collage, perfect visual consistency across all four panels, no face changes, no outfit changes, no car changes, no background changes.
+```
+
+<a id="portrait-photography-78"></a>
+### 74. 经典老物件转译未来地标建筑四联图
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-78#portrait-photography-78)** · [原帖](https://x.com/Gdgtify/status/2103316308414869908)
+
+拆解四个不同年代数码老物件的体块、表面与机械特征，按规则分别转化为黄金时段写实地标博物馆、摩天楼或植物园。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-78#portrait-photography-78"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-78.webp" width="320" alt="经典老物件转译未来地标建筑四联图 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+4 images, 4:5, pick 4 popular gadgets of different decades. Concept: Turn objects into a landmark building that could exist. 
+ 
+1. ANALYZE INPUT (Massing & Structure): 
+ 
+Mass: (Monolithic/Fragmented/Stacked/Spindly) 
+ 
+Surface: (Reflective/Porous/Layered/Patterned) 
+ 
+Mechanism: (Static/Kinetic/Modular) 
+ 
+2. AUTO-SELECT BUILDING TYPE: 
+ 
+IF Monolithic + Stone-like → Museum 
+ 
+IF Reflective + Aerodynamic → Skyscraper 
+ 
+IF Modular + Stacked → Housing complex 
+ 
+IF Porous + Organic → Botanical conservatory 
+ 
+IF Kinetic + Mechanical → Transit hub 
+ 
+3. EXECUTE: 
+Golden-hour exterior render, people for scale, plausible materials, cinematic wide lens.
+```
+
+<a id="portrait-photography-80"></a>
+### 75. 二手车平台4K专业修图与车牌打码
+
+作者 [@Rodrigo_Bubble](https://x.com/Rodrigo_Bubble) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-80#portrait-photography-80)** · [原帖](https://x.com/Rodrigo_Bubble/status/2100183263843393634)
+
+基于上传车辆原图精修为超写实4K专业汽车卖场展示大片，并贴心自动模糊处理车辆牌照以保护隐私。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-80#portrait-photography-80"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-80.webp" width="480" alt="二手车平台4K专业修图与车牌打码 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+create images based on this, to publish on online marketplaces to sell the car. hiperrealismo. camara 4k. fotografo profesional de coches. vlur plate
+```
+
+<a id="portrait-photography-81"></a>
+### 76. 夏日乡间公路海军领短发写实人像
+
+作者 [@alanblogsooooo](https://x.com/alanblogsooooo) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-81#portrait-photography-81)** · [原帖](https://x.com/alanblogsooooo/status/2101953434736087476)
+
+9:16高信噪比自然日光街拍，身穿白色菱形针织海军领短上衣与深灰牛仔短裤的少女伫立乡间路沿，洋溢清透夏日诗意。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-81#portrait-photography-81"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-81.webp" width="320" alt="夏日乡间公路海军领短发写实人像 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+9:16竖画幅。户外自然日光真实感街头人像写实摄影，超高清纯净画质与高信噪比，整体呈现澄澈天空蓝、纯净白与青翠原野交织的明朗日系色调，伴随大光圈柔和景深与真实日光漫反射。正视略带微仰的胸腰半身中近景构图，主体端立于画面正中央偏左，公路路沿石斜向延伸拉开空间纵深，右侧展现辽阔的草坪与田野。一位气质清甜纯净与微冷高级感的22岁短发女性伫立于乡间路侧；身姿端庄挺拔，双肩舒展平直，头部轻微侧倾凝视镜头，展现出随性自然的青春动势张力。她双臂自然垂于身侧，右手腕佩戴精致的金色细手链，手指轻搭在低腰裤腰边缘；腰腹平坦紧致，露出光洁白皙的腹部线条与优美锁骨；双足平稳立于平整的沥青路面边缘。她身穿一件修身纯白色无袖针织短款背心，衣身覆有立体精致的菱形暗纹编织肌理，领口拼接大翻领水手领并饰以立体蝴蝶结与黑色波浪蕾丝滚边，下着一条低腰深灰色牛仔短裤；颈间佩戴纤细的银色蝴蝶吊坠项链；一头乌黑顺直的日系齐耳短发（波波头）内扣修饰着巴掌脸，轻薄齐刘海温顺垂落额前，一双清澈透亮的灰绿色彩瞳灵动深邃，唇上涂抹着明艳水润的水红色唇釉。灰绿色的宝石双眸清亮深情直视镜头，眼波澄澈含光，双颊泛着阳光烘烤出的自然粉晕（表征层），嘴角想要保持平直冷峻却在边缘隐隐漾开一丝若有若无的清甜浅笑🌸✨。晴朗炽烈的斜向日光倾泻而下，在冷白透亮的凝脂肌肤上形成通透温润的粉橘次表面漫反射，肩颈、锁骨与平坦腹部泛着细腻的奶油水光高光，针织菱形织纹与牛仔布料呈现出真实立体的阴影反差；空灵、流萤与微醺幻觉交织出极致纯净明朗的夏日诗意，背景由干净平整的乡间沥青道路、白色道沿石、远处青翠草地与无垠纯净的湛蓝天幕极简铺展，光影雕琢至像素级生动瑰丽。
 ```
 
 [← 返回 README](../README_zh-CN.md)

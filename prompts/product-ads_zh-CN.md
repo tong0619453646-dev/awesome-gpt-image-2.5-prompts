@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-391_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](product-ads_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](product-ads_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](product-ads_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](product-ads_ja.md)
 
 </div>
 
 # 📣 产品与广告 · Awesome GPT Image 2.5 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 29 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 34 条。提示词保持原文，未翻译。
 
 > 产品图、包装、广告牌和广告创意，包括把 emoji 变成实物。
 
@@ -50,9 +49,14 @@
 - [参考人像定制 8 枚镀金硬珐琅徽章套装](#product-ads-27)
 - [现代厨房清晨手冲咖啡暖阳居家写实照](#product-ads-28)
 - [夜色卧室淡粉缎面睡衣 4:3 横屏自然自拍](#product-ads-29)
+- [掰开奢华巧克力露出的微缩国家景观](#product-ads-30)
+- [跨格奔赴十连拍情侣胶片故事](#product-ads-31)
+- [3A游戏硬表面道具三视图设定表](#product-ads-32)
+- [高光泽潮玩悬浮头像与墨镜渲染](#product-ads-33)
+- [负空间缺失主题粘土风3D数据图](#product-ads-34)
 
 <a id="product-ads-01"></a>
-### 221. 高速公路旁的洗发水广告牌
+### 268. 高速公路旁的洗发水广告牌
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-01#product-ads-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image)
 
@@ -70,7 +74,7 @@ No watermarks, no logos.
 ```
 
 <a id="product-ads-02"></a>
-### 222. 复古玩具飞机收藏包装
+### 269. 复古玩具飞机收藏包装
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-02#product-ads-02)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise)
 
@@ -102,7 +106,7 @@ Include ONLY this packaging text (verbatim):
 ```
 
 <a id="product-ads-03"></a>
-### 223. 参考 JSON 风格生成手持产品的人物
+### 270. 参考 JSON 风格生成手持产品的人物
 
 作者 [@Mho_23](https://x.com/Mho_23/status/2097483045221917131) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-03#product-ads-03)** · [原帖](https://x.com/Mho_23/status/2097483045221917131)
 
@@ -115,7 +119,7 @@ Using this JSON as reference, generate a person holding my product.
 ```
 
 <a id="product-ads-04"></a>
-### 224. UGC 首帧：手机展示应用画面
+### 271. UGC 首帧：手机展示应用画面
 
 作者 [@eptwts](https://x.com/eptwts/status/2097477534057128376) · 2:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-04#product-ads-04)** · [原帖](https://x.com/eptwts/status/2097477534057128376)
 
@@ -128,7 +132,7 @@ create a HQ hyper-realistic photo of a gen Z girl holding a phone up with this s
 ```
 
 <a id="product-ads-05"></a>
-### 225. 高密度画面：1994 年电视购物截图
+### 272. 高密度画面：1994 年电视购物截图
 
 作者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-05#product-ads-05)** · [原帖](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -141,7 +145,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-06"></a>
-### 226. 真实复古相机配手绘涂鸦广告
+### 273. 真实复古相机配手绘涂鸦广告
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/019-imported-.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-06#product-ads-06)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/019-imported-.md)
 
@@ -154,7 +158,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-07"></a>
-### 227. 展示卡上的镀铬星星徽章
+### 274. 展示卡上的镀铬星星徽章
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/024-imported-emoji.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-07#product-ads-07)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/024-imported-emoji.md)
 
@@ -167,7 +171,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-08"></a>
-### 228. 熊猫硅胶护腕托产品图
+### 275. 熊猫硅胶护腕托产品图
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/029-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-08#product-ads-08)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/029-imported-.md)
 
@@ -180,7 +184,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-09"></a>
-### 229. 无穷符号造型的书架
+### 276. 无穷符号造型的书架
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/036-imported-logo.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-09#product-ads-09)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/036-imported-logo.md)
 
@@ -193,7 +197,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-10"></a>
-### 230. 冰棒里封存的奇幻水下世界
+### 277. 冰棒里封存的奇幻水下世界
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/042-imported-.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-10#product-ads-10)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/042-imported-.md)
 
@@ -206,7 +210,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-11"></a>
-### 231. 草莓 emoji 奶油雪糕
+### 278. 草莓 emoji 奶油雪糕
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/044-imported-emoji.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-11#product-ads-11)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/044-imported-emoji.md)
 
@@ -219,7 +223,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-12"></a>
-### 232. 恐龙 emoji 簇绒地毯
+### 279. 恐龙 emoji 簇绒地毯
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/046-imported-emoji.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-12#product-ads-12)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/046-imported-emoji.md)
 
@@ -232,7 +236,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-13"></a>
-### 233. 柴犬造型陶瓷多肉花盆
+### 280. 柴犬造型陶瓷多肉花盆
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/051-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-13#product-ads-13)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/051-imported-.md)
 
@@ -245,7 +249,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-14"></a>
-### 234. 充气泪眼 emoji 靠垫
+### 281. 充气泪眼 emoji 靠垫
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/053-imported-emoji.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-14#product-ads-14)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/053-imported-emoji.md)
 
@@ -258,7 +262,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-15"></a>
-### 235. ESC 键帽里的迷你工作空间
+### 282. ESC 键帽里的迷你工作空间
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/059-imported-esc.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-15#product-ads-15)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/059-imported-esc.md)
 
@@ -271,7 +275,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-16"></a>
-### 236. 咖啡色“快乐胶囊”概念广告
+### 283. 咖啡色“快乐胶囊”概念广告
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/060-imported-.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-16#product-ads-16)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/060-imported-.md)
 
@@ -284,7 +288,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-17"></a>
-### 237. 柔和黏土质感的 3D 耳机广告
+### 284. 柔和黏土质感的 3D 耳机广告
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/066-imported-3d.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-17#product-ads-17)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/066-imported-3d.md)
 
@@ -297,7 +301,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-18"></a>
-### 238. 南瓜 emoji 变成毛茸茸物体
+### 285. 南瓜 emoji 变成毛茸茸物体
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/068-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-18#product-ads-18)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/068-imported-.md)
 
@@ -310,7 +314,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-19"></a>
-### 239. 纸盒里的 3D 打印中国微缩模型
+### 286. 纸盒里的 3D 打印中国微缩模型
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/077-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-19#product-ads-19)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/077-imported-.md)
 
@@ -323,7 +327,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-20"></a>
-### 240. 名画人物出演的麦片广告
+### 287. 名画人物出演的麦片广告
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/091-imported-.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-20#product-ads-20)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/091-imported-.md)
 
@@ -336,7 +340,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-21"></a>
-### 241. SaaS 广告的电影分镜总览板
+### 288. SaaS 广告的电影分镜总览板
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/139-adrevival-storyboard.md) · 21:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-21#product-ads-21)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/139-adrevival-storyboard.md)
 
@@ -491,7 +495,7 @@ Extremely polished, coherent art direction, readable typography, consistent logo
 ```
 
 <a id="product-ads-22"></a>
-### 242. 橱窗倒影与蚀刻字的广告照
+### 289. 橱窗倒影与蚀刻字的广告照
 
 作者 [@opener_ai](https://x.com/opener_ai/status/2097692821272862944) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-22#product-ads-22)** · [原帖](https://x.com/opener_ai/status/2097692821272862944)
 
@@ -506,7 +510,7 @@ An advertising photo of a flagship store's glass display window at dusk, showing
 ```
 
 <a id="product-ads-23"></a>
-### 243. 木质国际象棋骑士转台展示
+### 290. 木质国际象棋骑士转台展示
 
 作者 [@higgsfield](https://x.com/higgsfield/status/2097519422407872858) · 2:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-23#product-ads-23)** · [原帖](https://x.com/higgsfield/status/2097519422407872858)
 
@@ -531,7 +535,7 @@ No camera movement, zoom, cuts, wobbling, floating, deformation, changing propor
 ```
 
 <a id="product-ads-24"></a>
-### 244. 房间闪光灯对镜自拍与二次元风角色
+### 291. 房间闪光灯对镜自拍与二次元风角色
 
 作者 [@underwoodxie96](https://x.com/underwoodxie96) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-24#product-ads-24)** · [原帖](https://x.com/underwoodxie96/status/2097536477500452937)
 
@@ -546,7 +550,7 @@ Holding a phone with the flash on, taking a mirror selfie in a slightly messy, c
 ```
 
 <a id="product-ads-25"></a>
-### 245. 夜间客厅地毯上的居家针织睡衣抓拍
+### 292. 夜间客厅地毯上的居家针织睡衣抓拍
 
 作者 [@Aimi_kute](https://x.com/Aimi_kute) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-25#product-ads-25)** · [原帖](https://x.com/Aimi_kute/status/2097832705711018120)
 
@@ -579,7 +583,7 @@ Photorealistic, natural skin texture, fine individual hair strands, realistic kn
 ```
 
 <a id="product-ads-26"></a>
-### 246. 繁密粉花簇拥中的蓝衣露肩少女摄影
+### 293. 繁密粉花簇拥中的蓝衣露肩少女摄影
 
 作者 [@dreamydigiarts](https://x.com/dreamydigiarts) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-26#product-ads-26)** · [原帖](https://x.com/dreamydigiarts/status/2097520379791135019)
 
@@ -605,7 +609,7 @@ The photorealism is high
 ```
 
 <a id="product-ads-27"></a>
-### 247. 参考人像定制 8 枚镀金硬珐琅徽章套装
+### 294. 参考人像定制 8 枚镀金硬珐琅徽章套装
 
 作者 [@miratechtool](https://x.com/miratechtool) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-27#product-ads-27)** · [原帖](https://x.com/miratechtool/status/2097710852413497646)
 
@@ -622,7 +626,7 @@ Create a hyper-realistic enamel pin collection in a vertical 4:5 composition on 
 ```
 
 <a id="product-ads-28"></a>
-### 248. 现代厨房清晨手冲咖啡暖阳居家写实照
+### 295. 现代厨房清晨手冲咖啡暖阳居家写实照
 
 作者 [@Ankit_patel211](https://x.com/Ankit_patel211) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-28#product-ads-28)** · [原帖](https://x.com/Ankit_patel211/status/2097479641053463004)
 
@@ -641,7 +645,7 @@ Environment: large luxury-modern kitchen with warm wood cabinetry, marble counte
 ```
 
 <a id="product-ads-29"></a>
-### 249. 夜色卧室淡粉缎面睡衣 4:3 横屏自然自拍
+### 296. 夜色卧室淡粉缎面睡衣 4:3 横屏自然自拍
 
 作者 [@listudio](https://x.com/listudio) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-29#product-ads-29)** · [原帖](https://x.com/listudio/status/2098007812228120782)
 
@@ -663,6 +667,239 @@ She is lying naturally and elegantly across the bed in a relaxed horizontal pose
 The composition is spacious and balanced in a 4:3 horizontal frame, showing her upper body, sleepwear, rumpled bedsheets, pillows, and part of the surrounding bedroom. Natural smartphone perspective, approximately 26–28mm equivalent focal length, with authentic proportions and no facial or clothing distortion.
 
 A warm bedside lamp provides soft side lighting, gently illuminating her face, tousled hair, and satin sleepwear while preserving the peaceful nighttime atmosphere. Photorealistic candid selfie, realistic skin texture, fine hair strands, subtle smartphone grain, realistic low-light exposure, natural satin sheen, soft background separation, no studio lighting, no beauty filter, no plastic skin, no excessive retouching.
+```
+
+<a id="product-ads-30"></a>
+### 297. 掰开奢华巧克力露出的微缩国家景观
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-30#product-ads-30)** · [原帖](https://x.com/Naiknelofar788/status/2100164588721651910)
+
+将指定国家的包装、地标与美食化作深色石桌上的巨型巧克力块，掰开断面涌现精致写实的3D微缩世界。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-30#product-ads-30"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-30.webp" width="320" alt="掰开奢华巧克力露出的微缩国家景观 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Create a breathtaking, photorealistic luxury food-art image of [COUNTRY] transformed into a giant premium chocolate bar.
+
+The chocolate bar lies diagonally on an elegant dark stone surface, photographed from a slightly elevated cinematic angle. Its wrapper is inspired by the visual identity, colors, patterns, and cultural aesthetic of [COUNTRY], while remaining sophisticated and premium.
+
+The chocolate bar is dramatically broken open in the center.
+
+From inside the broken chocolate, an incredibly detailed miniature 3D version of [COUNTRY] emerges as if the entire country is sculpted inside the chocolate.
+
+Include:
+
+[FAMOUS LANDMARK] as the central focal point
+
+[FAMOUS NATURAL LANDSCAPE] surrounding it
+
+tiny recognizable local architecture
+
+miniature streets and transportation
+
+[FAMOUS LOCAL FOOD] as tiny decorative elements
+
+native flowers, trees, mountains or coastline
+
+subtle cultural details unique to the country
+
+Make the chocolate itself extremely realistic: glossy cocoa surface, crisp snapped edges, creamy layered interior, tiny chocolate crumbs, delicate melting chocolate, realistic highlights and shadows.
+
+Create a magical transition where chocolate pieces gradually become mountains, buildings and landscape, making it look as though the entire country has been hidden inside the chocolate bar.
+
+Premium commercial food photography, cinematic lighting, ultra-detailed miniature world, realistic materials, macro photography, shallow depth of field, atmospheric perspective, sophisticated composition, rich textures, 8K photorealism, visually irresistible, surreal but believable.
+
+Composition: vertical 4:5, centered hero object, dramatic perspective, clean luxurious background, strong visual contrast, no people, no subtitles, no watermark, no unnecessary text.
+```
+
+<a id="product-ads-31"></a>
+### 298. 跨格奔赴十连拍情侣胶片故事
+
+作者 [@frametheory058](https://x.com/frametheory058) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-31#product-ads-31)** · [原帖](https://x.com/frametheory058/status/2100583390806442370)
+
+2列5行胶片接触印相，讲述男生从第一行各自独处到最终跨过黑框完全走进女生画面的浪漫递进故事。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-31#product-ads-31"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-31.webp" width="320" alt="跨格奔赴十连拍情侣胶片故事 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Create an ultra-photorealistic vertical romantic photo-booth contact-sheet collage, 2 columns × 5 rows, showing ONE continuous visual story involving the exact same young adult couple throughout.
+
+CORE VISUAL IDEA:
+The two columns are not ten unrelated photos. They represent two separate adjacent photo-booth spaces. The young woman begins entirely inside the LEFT column and the young man begins entirely inside the RIGHT column. As the rows move downward, the man gradually leaves his own frame and physically moves into the woman’s frame. His original RIGHT frame therefore becomes progressively emptier. This visual migration is the central concept and MUST remain logically consistent.
+
+CHARACTERS:
+A very cute young adult East Asian couple, approximately 20–23 years old, both clearly adults.
+
+GIRL:
+Naturally adorable Korean-looking young woman, soft youthful facial features, expressive dark-brown eyes, realistic fair skin with visible pores and subtle natural texture, slightly rosy cheeks, dark-brown hair in a loose messy bun with wispy strands around her face. Oversized black knitted sweater. Minimal natural makeup. Sweet, shy, playful personality.
+
+BOY:
+Cute Korean-looking young man, youthful but clearly adult, soft masculine facial features, warm dark eyes, naturally messy fluffy dark hair, realistic skin texture. Light-grey oversized hoodie over a simple white T-shirt. Gentle, slightly shy personality.
+
+STRICT IDENTITY LOCK:
+The SAME woman and SAME man must appear in every row. Identical faces, hairstyle, clothing, skin tone and proportions throughout. No face drift, no hairstyle changes, no outfit changes.
+
+STORYBOARD:
+
+ROW 1 — TWO STRANGERS
+LEFT: girl alone, chest-up portrait, casually looking toward the right edge as though she has noticed someone.
+RIGHT: boy completely visible and centered in his own frame, facing camera naturally.
+They are physically separated by the vertical black divider.
+Small handwritten text:
+LEFT: “just a girl… ♡”
+RIGHT: “just a guy…”
+
+ROW 2 — THEY NOTICE EACH OTHER
+LEFT: girl turns her eyes and face toward him with a tiny restrained smile.
+RIGHT: boy turns toward the girl, leaning slightly toward the LEFT boundary for the first time.
+He is still mostly inside his own frame.
+Text:
+LEFT: “who noticed something”
+RIGHT: “…and looked twice ♡”
+
+ROW 3 — CROSSING THE LINE
+This is the important transition.
+The boy has moved substantially LEFT and is now entering the girl’s frame across the central divider. The couple are close together, looking directly at each other and smiling naturally.
+His RIGHT frame must now contain noticeably more empty background because he has physically moved away from it.
+Do NOT duplicate him.
+Text:
+LEFT: “then we smiled ♡”
+RIGHT empty area: “and suddenly it made sense”
+
+ROW 4 — HE HAS LEFT HIS FRAME
+The boy is now almost COMPLETELY inside the LEFT frame with the girl.
+They share one soft, natural kiss, photographed candidly rather than dramatically.
+Only a tiny portion of his shoulder/body may intersect the central border.
+The RIGHT frame is approximately 85–90% EMPTY — just clean studio background.
+This empty frame is intentional and visually important.
+Text:
+LEFT: “same weird thoughts ♡”
+RIGHT empty frame: “different chaos ♡”
+
+ROW 5 — FINAL PAYOFF
+The boy has now COMPLETELY abandoned his original right-hand frame.
+Both characters are entirely together inside the LEFT frame.
+Instead of another kiss, create an irresistibly cute candid moment: he hugs her tightly from behind while giving her a small forehead/temple kiss; she scrunches her cheeks slightly, closes her eyes and smiles naturally.
+Their body language should feel spontaneous, warm and genuinely affectionate.
+RIGHT frame must be COMPLETELY EMPTY except for:
+“more stories ♡”
+
+Text in left:
+“same people…”
+
+IMPORTANT:
+Never place a second copy of either character in the right frame after the man moves left.
+Never repeat the kissing image across both columns.
+The empty space tells the story.
+
+DESIGN:
+Minimal premium analog contact-sheet aesthetic inspired by an old 35mm film proof sheet, but make the composition completely original.
+
+Warm off-white / soft beige seamless studio background.
+Deep black film borders.
+Thin slightly imperfect frame separators.
+Tiny amber film-number markings and subtle sprocket details along outer edges.
+Very subtle authentic analog grain, dust and microscopic scratches.
+Small pieces of aged masking tape.
+A few torn-paper notes.
+Tiny hand-drawn hearts.
+Small dried flowers near one bottom corner.
+Only a handful of decorations — never clutter the photographs.
+
+Margin notes:
+“Good people, good times ♡”
+“You + Me Always ♡”
+“Collect moments, not things ♡”
+
+BOTTOM HERO MESSAGE:
+Place a torn warm-ivory paper strip across the lower border with handwritten text:
+
+“you + me = a better kind of chaos ♡”
+
+PHOTOGRAPHY:
+100% believable real-human photography.
+Premium editorial photo-booth portraits shot on a full-frame camera with approximately 50–85mm portrait-lens character.
+Soft warm studio key light, subtle fill, realistic shadow falloff.
+Natural skin pores, peach fuzz, individual hair strands, realistic knitted fabric and hoodie texture.
+Slightly imperfect candid expressions.
+Warm cinematic color grade with creamy highlights, rich blacks and subtle analog grain.
+Faces remain sharp while retaining natural photographic softness.
+
+The first row should feel slightly awkward and separated.
+Every subsequent row becomes visually warmer and physically closer.
+The final row should provide the strongest emotional payoff.
+
+NO CGI.
+NO illustration.
+NO anime.
+NO plastic skin.
+NO excessive beauty retouching.
+NO duplicated people.
+NO extra fingers or limbs.
+NO random additional characters.
+NO identity changes.
+NO duplicated poses.
+NO repeated kiss.
+NO decorative overload.
+NO characters appearing inside intentionally empty right-side frames.
+
+FINAL FEEL:
+A photograph someone would instantly stop scrolling to understand — first they notice two separate people, then realize the man is literally disappearing from his own frames because he is moving into hers. Cute, clever, romantic, nostalgic, highly polished and visually understandable even before reading the handwritten text.
+```
+
+<a id="product-ads-32"></a>
+### 299. 3A游戏硬表面道具三视图设定表
+
+作者 [@meAsifAi](https://x.com/meAsifAi) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-32#product-ads-32)** · [原帖](https://x.com/meAsifAi/status/2101762733679296944)
+
+16:9白底展示基于参考设计重构的硬表面3D道具，左侧排布三视图，右侧聚焦两处做旧磨损机械构造特写。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-32#product-ads-32"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-32.webp" width="480" alt="3A游戏硬表面道具三视图设定表 – GPT Image 2.5"></a>
+
+> 📎 这条需要你自己上传参考图。
+
+**提示词:**
+
+```text
+Using the uploaded reference as the design source, create ONE original [OBJECT, e.g. ceremonial revolver / antique brass diving helmet] as an ultra-high-end AAA cinematic 3D game prop sheet on a clean neutral off-white studio background. Keep the reference object's exact shape language, proportions and defining details, rebuilt as a production-ready hard-surface asset. Materials: [dark gunmetal, aged bronze, worn oxblood leather, composite]. Palette of 60% [MAIN], 30% [SECONDARY], 10% [ACCENT]. Surfaces carry honest wear — machining grooves, edge polish, scratches, carbon residue, oil staining, fingerprint patina.
+
+COMPOSITION — one single wide 16:9 image. Left 60%: front view, 90-degree side view, and back or three-quarter view of the exact same object, identical in every detail. Right 40%: two large close-up detail studies — upper right the primary mechanism or face of the object, lower right a secondary detail such as grip, hinge, engraving or interior. Clean professional spacing with empty background between studies.
+```
+
+<a id="product-ads-33"></a>
+### 300. 高光泽潮玩悬浮头像与墨镜渲染
+
+作者 [@meAsifAi](https://x.com/meAsifAi) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-33#product-ads-33)** · [原帖](https://x.com/meAsifAi/status/2100057090332995927)
+
+将参考人物转化为造型圆润光滑的3D搪胶潮玩悬浮头像，配亮眼复古运动墨镜与蓝天白云强高光棚拍背景。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-33#product-ads-33"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-33.webp" width="320" alt="高光泽潮玩悬浮头像与墨镜渲染 – GPT Image 2.5"></a>
+
+> 📎 这条需要你自己上传参考图。
+
+**提示词:**
+
+```text
+@Create image Create a premium glossy 3D "designer toy" render of the subject(s) using the uploaded image as the only reference. Render one floating head per person (no duplication), cropped cleanly below the jaw with a visible neck and full head comfortably framed. Style: high-quality vinyl figure with ultra-smooth, simplified forms, rounded volumes, and strong glossy reflections across key facial areas. Hair should be sculpted, glossy, and stylized, with embedded playful accessories. Include oversized retro wraparound sunglasses with vibrant, matching frame/lens colors. Use strong studio lighting with pronounced highlights. Background: blue sky with soft clouds.
+```
+
+<a id="product-ads-34"></a>
+### 301. 负空间缺失主题粘土风3D数据图
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-34#product-ads-34)** · [原帖](https://x.com/Gdgtify/status/2100848044518592693)
+
+16:9四宫格等轴测博物馆级灰调3D渲染，以空椅、虚影与挖空体块具象化“失去与缺席”，配醒目大数字标注。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-34#product-ads-34"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-34.webp" width="480" alt="负空间缺失主题粘土风3D数据图 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+2x2 grid, 16:9, AI infers viral topics: Create a haunting, minimalist 3D visualization that represents what is missing, lost, avoided, delayed, or erased because of [TOPIC]. The AI should choose a statistic involving loss: missing sleep, lost time, extinct species, unbuilt homes, unpaid wages, wasted food, lost attention, preventable deaths, disappearing land, delayed care, or unrealized potential.  Instead of showing the object directly, represent it as negative space: empty chairs, ghost outlines, hollow cubes, missing city blocks, erased silhouettes, transparent containers, absent books, unfilled beds, or a carved-out void in a solid mass. The missing quantity should feel physically present through absence.  Style: museum-grade isometric 3D render, matte clay and translucent materials, soft directional lighting, quiet shadows, neutral grey backdrop. Use one oversized numeral as a solemn anchor. Caption: what is missing, time period, metric, and source year. Add a tiny human silhouette for emotional scale.  The spirit: make absence feel heavier than presence.
 ```
 
 [← 返回 README](../README_zh-CN.md)

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-324_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-391_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](poster-branding_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](poster-branding_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](poster-branding_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](poster-branding_ja.md)
 
 </div>
 
 # 🪧 포스터와 브랜딩 · Awesome GPT Image 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 69개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 93개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 문구가 정확해야 하는 포스터, 커버, 로고, 카드입니다.
 
@@ -90,9 +89,33 @@
 - [크리미한 거품이 넘쳐흐르는 'AURIC FOAM' 수제 맥주 포스터](#poster-branding-67)
 - [전통 뚝배기 찌개 브랜드 '설가장(SEOLGA JANG)' 플래그십 포스터](#poster-branding-68)
 - [파이썬 클래스 구조로 설계한 4대 패션 사조 2x2 포스터](#poster-branding-69)
+- [숨겨진 옆모습 16컷 포즈 시트](#poster-branding-70)
+- [해변 카페 야외 셀피 JSON](#poster-branding-71)
+- [사진·수제종이 분할 포스터](#poster-branding-72)
+- [실사·페이퍼컷 분할 포스터](#poster-branding-73)
+- [와시 테이프 콜라주 아트 포스터](#poster-branding-74)
+- [실크 슬립 모바일 상세페이지](#poster-branding-75)
+- [사진·현대 수묵화 분할 포스터](#poster-branding-76)
+- [실사와 동화 일러스트 융합 포스터](#poster-branding-77)
+- [빈티지 실크스크린 여행 포스터](#poster-branding-78)
+- [Y2K 일본 뷰티 매거진 부감](#poster-branding-79)
+- [레트로 버블 서체 독립 진 포스터](#poster-branding-80)
+- [스위스풍 레드 랠리카 포스터](#poster-branding-81)
+- [구도 유지 임파스토 유화 변환](#poster-branding-82)
+- [여행 사진·고무 도장 분할 포스터](#poster-branding-83)
+- [미니멀 펄러 비즈 공예 포스터](#poster-branding-85)
+- [올드머니 베이지 가을 과슈 아트](#poster-branding-86)
+- [애니 낙서 벽 앞 스트리트 화보](#poster-branding-87)
+- [풍경 타이포 3단 여행 포스터](#poster-branding-88)
+- [국가 랜드마크 DNA 조각상](#poster-branding-89)
+- [비니·선글라스 화이트 패딩 스냅](#poster-branding-90)
+- [황동 인형뽑기 제품 상업 화보](#poster-branding-91)
+- [요루바 아그바다 스튜디오 화보](#poster-branding-92)
+- [폰카·85mm 보케 분할 포스터](#poster-branding-93)
+- [설원 위 붉은 티타늄 양자 관측탑](#poster-branding-95)
 
 <a id="poster-branding-01"></a>
-### 152. 정확한 브랜드 문구가 들어간 스트리트웨어 광고
+### 175. 정확한 브랜드 문구가 들어간 스트리트웨어 광고
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#render-exact-text) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-01#poster-branding-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#render-exact-text)
 
@@ -110,7 +133,7 @@ No extra text, no watermarks, no unrelated logos.
 ```
 
 <a id="poster-branding-02"></a>
-### 153. 투명 배경의 베이커리 로고
+### 176. 투명 배경의 베이커리 로고
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#design-a-reusable-logo) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-02#poster-branding-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#design-a-reusable-logo)
 
@@ -126,7 +149,7 @@ Fully transparent background. Deliver a single centered logo with generous paddi
 ```
 
 <a id="poster-branding-03"></a>
-### 154. 테디베어 크리스마스 카드 일러스트
+### 177. 테디베어 크리스마스 카드 일러스트
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#design-a-holiday-card) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-03#poster-branding-03)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#design-a-holiday-card)
 
@@ -159,7 +182,7 @@ Include ONLY this card text (verbatim):
 ```
 
 <a id="poster-branding-04"></a>
-### 155. 레트로 실크스크린 캐릭터 포스터
+### 178. 레트로 실크스크린 캐릭터 포스터
 
 작성자 [@VoxcatAI](https://x.com/VoxcatAI/status/2097410766118977836) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-04#poster-branding-04)** · [원본 게시물](https://x.com/VoxcatAI/status/2097410766118977836)
 
@@ -182,7 +205,7 @@ Include ONLY this card text (verbatim):
 ```
 
 <a id="poster-branding-05"></a>
-### 156. 쇼와 시대풍 일본 여행 포스터
+### 179. 쇼와 시대풍 일본 여행 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2097542746273726753) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-05#poster-branding-05)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2097542746273726753)
 
@@ -241,7 +264,7 @@ IMPORTANT: Make [LOCATION] immediately recognizable. Prioritize iconic local lan
 ```
 
 <a id="poster-branding-06"></a>
-### 157. 고밀도 프레임: 모델 여섯 명의 패션 캠페인
+### 180. 고밀도 프레임: 모델 여섯 명의 패션 캠페인
 
 작성자 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-06#poster-branding-06)** · [원본 게시물](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -254,7 +277,7 @@ a fashion campaign for an invented label, shot from a camera on the ground with 
 ```
 
 <a id="poster-branding-07"></a>
-### 158. 미니멀한 런칭 워드마크 그래픽
+### 181. 미니멀한 런칭 워드마크 그래픽
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/01-images2point5_16-9.md) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-07#poster-branding-07)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/01-images2point5_16-9.md)
 
@@ -273,7 +296,7 @@ No extra decorative elements, no additional text.
 ```
 
 <a id="poster-branding-08"></a>
-### 159. 미드센추리 3x3 포스터 그리드
+### 182. 미드센추리 3x3 포스터 그리드
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/06-mid-century-modern-posters.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-08#poster-branding-08)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/06-mid-century-modern-posters.md)
 
@@ -288,7 +311,7 @@ Flat printed poster aesthetic, equal gutters, no mockup frames.
 ```
 
 <a id="poster-branding-09"></a>
-### 160. 국립공원 우표 8종 시트
+### 183. 국립공원 우표 8종 시트
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/07-vintage-national-park-stamps.md) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-09#poster-branding-09)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/07-vintage-national-park-stamps.md)
 
@@ -303,7 +326,7 @@ WPA travel-poster illustration, perforated cream edges, readable type, one serie
 ```
 
 <a id="poster-branding-10"></a>
-### 161. 유럽풍 클래식 청첩장 플랫레이
+### 184. 유럽풍 클래식 청첩장 플랫레이
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/08-wedding-invitation.md) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-10#poster-branding-10)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/08-wedding-invitation.md)
 
@@ -318,7 +341,7 @@ Roses, ribbons, wax seal, velvet ring box. No modern minimalist paper.
 ```
 
 <a id="poster-branding-11"></a>
-### 162. 빈티지 일본풍 스티커 광고 포스터
+### 185. 빈티지 일본풍 스티커 광고 포스터
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/10-stickers.md) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-11#poster-branding-11)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/10-stickers.md)
 
@@ -339,7 +362,7 @@ Quirky 1970s-1980s Japanese stationery advertisement, playful retro product pack
 ```
 
 <a id="poster-branding-12"></a>
-### 163. 2x2 브랜드 기계식 키캡
+### 186. 2x2 브랜드 기계식 키캡
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/023-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-12#poster-branding-12)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/023-imported-.md)
 
@@ -352,7 +375,7 @@ Quirky 1970s-1980s Japanese stationery advertisement, playful retro product pack
 ```
 
 <a id="poster-branding-13"></a>
-### 164. 글자에 단어의 뜻이 자라는 타이포
+### 187. 글자에 단어의 뜻이 자라는 타이포
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/026-imported-.md) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-13#poster-branding-13)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/026-imported-.md)
 
@@ -365,7 +388,7 @@ Quirky 1970s-1980s Japanese stationery advertisement, playful retro product pack
 ```
 
 <a id="poster-branding-14"></a>
-### 165. 90년대 애니풍 레트로 영화 포스터
+### 188. 90년대 애니풍 레트로 영화 포스터
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/035-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-14#poster-branding-14)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/035-imported-.md)
 
@@ -378,7 +401,7 @@ Quirky 1970s-1980s Japanese stationery advertisement, playful retro product pack
 ```
 
 <a id="poster-branding-15"></a>
-### 166. 네온 미래풍 로고 트레이딩 카드
+### 189. 네온 미래풍 로고 트레이딩 카드
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/039-imported-logo.md) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-15#poster-branding-15)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/039-imported-logo.md)
 
@@ -391,7 +414,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-16"></a>
-### 167. 런던 명소 플랫 벡터 포스터
+### 190. 런던 명소 플랫 벡터 포스터
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/047-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-16#poster-branding-16)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/047-imported-.md)
 
@@ -404,7 +427,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-17"></a>
-### 168. 카드 프레임을 부수고 나오는 모험가
+### 191. 카드 프레임을 부수고 나오는 모험가
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/056-imported-.md) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-17#poster-branding-17)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/056-imported-.md)
 
@@ -417,7 +440,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-18"></a>
-### 169. 핑크 치파오 패션 잡지 표지
+### 192. 핑크 치파오 패션 잡지 표지
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/057-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-18#poster-branding-18)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/057-imported-.md)
 
@@ -430,7 +453,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-19"></a>
-### 170. 글자 크기를 나눈 샤오홍슈 커버
+### 193. 글자 크기를 나눈 샤오홍슈 커버
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/075-imported-.md) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-19#poster-branding-19)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/075-imported-.md)
 
@@ -445,7 +468,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-20"></a>
-### 171. 외발자전거 타는 디자이너 풍자 포스터
+### 194. 외발자전거 타는 디자이너 풍자 포스터
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/079-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-20#poster-branding-20)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/079-imported-.md)
 
@@ -460,7 +483,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-21"></a>
-### 172. 고블린 시장 배경의 PS2 게임 표지
+### 195. 고블린 시장 배경의 PS2 게임 표지
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/080-imported-ps2.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-21#poster-branding-21)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/080-imported-ps2.md)
 
@@ -473,7 +496,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-22"></a>
-### 173. 미니멀 퓨처리즘 전시 포스터 3:4 4K
+### 196. 미니멀 퓨처리즘 전시 포스터 3:4 4K
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/082-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-22#poster-branding-22)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/082-imported-.md)
 
@@ -486,7 +509,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-23"></a>
-### 174. 빨강 노랑 방사형 레트로 선전 포스터
+### 197. 빨강 노랑 방사형 레트로 선전 포스터
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/084-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-23#poster-branding-23)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/084-imported-.md)
 
@@ -499,7 +522,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-24"></a>
-### 175. 행사 정보가 들어간 현대 미술전 포스터
+### 198. 행사 정보가 들어간 현대 미술전 포스터
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/111-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-24#poster-branding-24)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/111-imported-.md)
 
@@ -528,7 +551,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-25"></a>
-### 176. 4:5 도쿄 명소 여행 포스터
+### 199. 4:5 도쿄 명소 여행 포스터
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/113-imported-.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-25#poster-branding-25)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/113-imported-.md)
 
@@ -541,7 +564,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-26"></a>
-### 177. 빈티지 식물도감 물망초 도판
+### 200. 빈티지 식물도감 물망초 도판
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/115-imported-.md) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-26#poster-branding-26)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/115-imported-.md)
 
@@ -554,7 +577,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-27"></a>
-### 178. 사막 '불의 고리' 앨범 커버
+### 201. 사막 '불의 고리' 앨범 커버
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/117-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-27#poster-branding-27)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/117-imported-.md)
 
@@ -567,7 +590,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-28"></a>
-### 179. 해적 펑크 플레이리스트 커버
+### 202. 해적 펑크 플레이리스트 커버
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/120-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-28#poster-branding-28)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/120-imported-.md)
 
@@ -580,7 +603,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-29"></a>
-### 180. 상단 실경과 하단 미니어처 디오라마를 결합한 여행 포스터
+### 203. 상단 실경과 하단 미니어처 디오라마를 결합한 여행 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-29#poster-branding-29)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2107675234858131544)
 
@@ -635,7 +658,7 @@ FORMAT
 ```
 
 <a id="poster-branding-30"></a>
-### 181. 흐르는 음파와 주파수 선으로 빚어낸 도시 랜드마크 포스터
+### 204. 흐르는 음파와 주파수 선으로 빚어낸 도시 랜드마크 포스터
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-30#poster-branding-30)** · [원본 게시물](https://x.com/Naiknelofar788/status/2107690033688056029)
 
@@ -652,7 +675,7 @@ Clean pale background, intense electric colors mixed with subtle metallic textur
 ```
 
 <a id="poster-branding-31"></a>
-### 182. 사하라 사막 실루엣과 여행자의 이중 노출 여행 포스터
+### 205. 사하라 사막 실루엣과 여행자의 이중 노출 여행 포스터
 
 작성자 [@AiwithLariab](https://x.com/AiwithLariab) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-31#poster-branding-31)** · [원본 게시물](https://x.com/AiwithLariab/status/2106607115733553225)
 
@@ -669,7 +692,7 @@ Composition: vertical 4:5, full-body woman on the right, desert silhouette domin
 ```
 
 <a id="poster-branding-32"></a>
-### 183. 크림색 질감 종이 위에 그린 손그림 수채화 여행 포스터
+### 206. 크림색 질감 종이 위에 그린 손그림 수채화 여행 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-32#poster-branding-32)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2108199004546933097)
 
@@ -733,7 +756,7 @@ FORMAT:
 ```
 
 <a id="poster-branding-33"></a>
-### 184. 의류 패턴 선과 색면 블록이 돋보이는 미니멀 패션 브랜드 포스터
+### 207. 의류 패턴 선과 색면 블록이 돋보이는 미니멀 패션 브랜드 포스터
 
 작성자 [@miratechtool](https://x.com/miratechtool) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-33#poster-branding-33)** · [원본 게시물](https://x.com/miratechtool/status/2106410612024639516)
 
@@ -746,7 +769,7 @@ Vertical clothing-brand poster of a girl in her early twenties wearing an ivory 
 ```
 
 <a id="poster-branding-34"></a>
-### 185. 원본 외형을 고정한 16:9 캐릭터 설정 시트
+### 208. 원본 외형을 고정한 16:9 캐릭터 설정 시트
 
 작성자 [@meAsifAi](https://x.com/meAsifAi) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-34#poster-branding-34)** · [원본 게시물](https://x.com/meAsifAi/status/2097949170594193427)
 
@@ -974,7 +997,7 @@ No character redesign, no identity drift, no inconsistent proportions, no changi
 ```
 
 <a id="poster-branding-35"></a>
-### 186. 송나라 규방 복식 착장 과정 9컷 그리드 화보
+### 209. 송나라 규방 복식 착장 과정 9컷 그리드 화보
 
 작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-35#poster-branding-35)** · [원본 게시물](https://x.com/DeepBlueX0/status/2097630845435572490)
 
@@ -1005,7 +1028,7 @@ No character redesign, no identity drift, no inconsistent proportions, no changi
 ```
 
 <a id="poster-branding-36"></a>
-### 187. 사진과 손그림 일러스트 상하 분할 에디토리얼 포스터
+### 210. 사진과 손그림 일러스트 상하 분할 에디토리얼 포스터
 
 작성자 [@harboriis](https://x.com/harboriis) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-36#poster-branding-36)** · [원본 게시물](https://x.com/harboriis/status/2121992083602833709)
 
@@ -1038,7 +1061,7 @@ High-quality details, balanced layout, elegant negative space, professional art 
 ```
 
 <a id="poster-branding-37"></a>
-### 188. 원본 사진과 수채화 스케치를 짝지은 3:4 아트 포스터
+### 211. 원본 사진과 수채화 스케치를 짝지은 3:4 아트 포스터
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-37#poster-branding-37)** · [원본 게시물](https://x.com/Naiknelofar788/status/2098053997588557855)
 
@@ -1085,7 +1108,7 @@ Examples:
 ```
 
 <a id="poster-branding-38"></a>
-### 189. 목탄 스케치와 주홍빛 포인트의 거리 여행 포스터
+### 212. 목탄 스케치와 주홍빛 포인트의 거리 여행 포스터
 
 작성자 [@Sheldon056](https://x.com/Sheldon056) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-38#poster-branding-38)** · [원본 게시물](https://x.com/Sheldon056/status/2128331411862254014)
 
@@ -1122,7 +1145,7 @@ Other lettering, logos, borders, signatures, watermarks, yellowed paper, landmar
 ```
 
 <a id="poster-branding-39"></a>
-### 190. 손글씨 일본어 시구가 담긴 갤러리풍 여행 아트 포스터
+### 213. 손글씨 일본어 시구가 담긴 갤러리풍 여행 아트 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-39#poster-branding-39)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2097608627196744151)
 
@@ -1155,7 +1178,7 @@ Important: Do not use a reference image. Create the entire visual concept from [
 ```
 
 <a id="poster-branding-40"></a>
-### 191. 사선 햇빛과 콘크리트 벽의 흑백 스트리트 화보
+### 214. 사선 햇빛과 콘크리트 벽의 흑백 스트리트 화보
 
 작성자 [@harboriis](https://x.com/harboriis) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-40#poster-branding-40)** · [원본 게시물](https://x.com/harboriis/status/2098051393538134448)
 
@@ -1173,7 +1196,7 @@ Vertical 4:5 composition, medium-full body framing, 50mm lens, sharp facial deta
 ```
 
 <a id="poster-branding-41"></a>
-### 192. 산토리니 가족 여행 다이어리 분할 포스터
+### 215. 산토리니 가족 여행 다이어리 분할 포스터
 
 작성자 [@frametheory058](https://x.com/frametheory058) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-41#poster-branding-41)** · [원본 게시물](https://x.com/frametheory058/status/2098253373237875074)
 
@@ -1217,7 +1240,7 @@ No Chinese text. No copied layouts. No generic AI collage aesthetic. No excessiv
 ```
 
 <a id="poster-branding-42"></a>
-### 193. 아치형 창문 구도의 미드센추리 실크스크린 여행 포스터
+### 216. 아치형 창문 구도의 미드센추리 실크스크린 여행 포스터
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-42#poster-branding-42)** · [원본 게시물](https://x.com/Naiknelofar788/status/2097920025617399875)
 
@@ -1251,7 +1274,7 @@ Minimal, artistic, cohesive, collectible travel-poster aesthetic, not photoreali
 ```
 
 <a id="poster-branding-43"></a>
-### 194. 일본 디자인 ZINE 스타일 전면 종이 콜라주 포스터
+### 217. 일본 디자인 ZINE 스타일 전면 종이 콜라주 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-43#poster-branding-43)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2098025936721707252)
 
@@ -1300,7 +1323,7 @@ No reference image required. Generate the entire visual concept from [LOCATION] 
 ```
 
 <a id="poster-branding-44"></a>
-### 195. 1920년대 엠보싱 종이 부조 빈티지 여행 포스터
+### 218. 1920년대 엠보싱 종이 부조 빈티지 여행 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-44#poster-branding-44)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2097674044476887399)
 
@@ -1325,7 +1348,7 @@ Maintain generous negative space, balanced symmetry, sophisticated proportions, 
 ```
 
 <a id="poster-branding-45"></a>
-### 196. 블러시 핑크 꽃잎과 스니커즈 스튜디오 포스터
+### 219. 블러시 핑크 꽃잎과 스니커즈 스튜디오 포스터
 
 작성자 [@Strength04_X](https://x.com/Strength04_X) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-45#poster-branding-45)** · [원본 게시물](https://x.com/Strength04_X/status/2098027327850787203)
 
@@ -1340,7 +1363,7 @@ written in soft rose font on the sneaker side. Warm white and blush pink gradien
 ```
 
 <a id="poster-branding-46"></a>
-### 197. 동양 미니멀리즘 역사 서적 북커버 디자인
+### 220. 동양 미니멀리즘 역사 서적 북커버 디자인
 
 작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-46#poster-branding-46)** · [원본 게시물](https://x.com/DeepBlueX0/status/2097724965437210694)
 
@@ -1366,7 +1389,7 @@ Ask clarifying questions to establish title and author, subject and genre, audie
 ```
 
 <a id="poster-branding-47"></a>
-### 198. 명품 패션 하우스 원단으로 재구성한 맹수 2x2 그리드
+### 221. 명품 패션 하우스 원단으로 재구성한 맹수 2x2 그리드
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-47#poster-branding-47)** · [원본 게시물](https://x.com/Gdgtify/status/2097981153760116975)
 
@@ -1383,7 +1406,7 @@ A short prompt to test GPT Image 2.5. Animals rebuilt with fabrics of luxury fas
 ```
 
 <a id="poster-branding-48"></a>
-### 199. 열대 해변 럭셔리 아이웨어 여름 패션 에디토리얼
+### 222. 열대 해변 럭셔리 아이웨어 여름 패션 에디토리얼
 
 작성자 [@livybabie](https://x.com/livybabie) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-48#poster-branding-48)** · [원본 게시물](https://x.com/livybabie/status/2097773821830869048)
 
@@ -1418,7 +1441,7 @@ Avoid: anime face, CGI, doll/plastic skin, opaque lenses, glare, warped hands/fr
 ```
 
 <a id="poster-branding-49"></a>
-### 200. 24mm 로우앵글 6인 컬러블록 하늘 패션 캠페인
+### 223. 24mm 로우앵글 6인 컬러블록 하늘 패션 캠페인
 
 작성자 [@3three_AI](https://x.com/3three_AI) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-49#poster-branding-49)** · [원본 게시물](https://x.com/3three_AI/status/2097575621870399517)
 
@@ -1433,7 +1456,7 @@ Avoid: anime face, CGI, doll/plastic skin, opaque lenses, glare, warped hands/fr
 ```
 
 <a id="poster-branding-50"></a>
-### 201. 파스텔 한·일 감성 가을 데일리 룩북 포스터
+### 224. 파스텔 한·일 감성 가을 데일리 룩북 포스터
 
 작성자 [@LiEvanna85716](https://x.com/LiEvanna85716) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-50#poster-branding-50)** · [원본 게시물](https://x.com/LiEvanna85716/status/2097663816339427547)
 
@@ -1461,7 +1484,7 @@ Vertical 3:4 composition, high-resolution commercial fashion photography.
 ```
 
 <a id="poster-branding-51"></a>
-### 202. 장노출 잔상이 흐르는 미니멀 복도 남성 패션 화보
+### 225. 장노출 잔상이 흐르는 미니멀 복도 남성 패션 화보
 
 작성자 [@abs_crea8or](https://x.com/abs_crea8or) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-51#poster-branding-51)** · [원본 게시물](https://x.com/abs_crea8or/status/2097852562611564905)
 
@@ -1490,7 +1513,7 @@ Avoid: distorted hands, duplicated limbs, inconsistent faces, incorrect clothing
 ```
 
 <a id="poster-branding-52"></a>
-### 203. 민트빛 실내 수영장 옆 인형 같은 스페인 여성 화보
+### 226. 민트빛 실내 수영장 옆 인형 같은 스페인 여성 화보
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-52#poster-branding-52)** · [원본 게시물](https://x.com/johnAGI168/status/2097548765389258913)
 
@@ -1529,7 +1552,7 @@ High-fidelity photographic beauty portrait. Smooth luminous skin with extremely 
 ```
 
 <a id="poster-branding-53"></a>
-### 204. 포춘 500대 기업 상징 오브제 단면 디오라마 2x2 그리드
+### 227. 포춘 500대 기업 상징 오브제 단면 디오라마 2x2 그리드
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-53#poster-branding-53)** · [원본 게시물](https://x.com/Gdgtify/status/2097767747744628814)
 
@@ -1546,7 +1569,7 @@ A fun way to visualize 4  x Fortune 500 companies. I have done a bunch of these 
 ```
 
 <a id="poster-branding-54"></a>
-### 205. 원색 모듈형 메카니컬 타워 애시드 퓨처리즘 촬영
+### 228. 원색 모듈형 메카니컬 타워 애시드 퓨처리즘 촬영
 
 작성자 [@listudio](https://x.com/listudio) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-54#poster-branding-54)** · [원본 게시물](https://x.com/listudio/status/2098316254679625917)
 
@@ -1564,7 +1587,7 @@ Made by ➡️
 ```
 
 <a id="poster-branding-55"></a>
-### 206. 마그리트 <인간의 아들> 사과 포스트잇 홀더 디자인 보드
+### 229. 마그리트 <인간의 아들> 사과 포스트잇 홀더 디자인 보드
 
 작성자 [@cellinlab](https://x.com/cellinlab) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-55#poster-branding-55)** · [원본 게시물](https://x.com/cellinlab/status/2097901637889393064)
 
@@ -1587,7 +1610,7 @@ Flatrouter 的 GPT Image 2.5 报价 ¥0.05/张，1K、2K、4K 同价！
 ```
 
 <a id="poster-branding-56"></a>
-### 207. 초대형 망원 렌즈 위 모델과 'FOCUS' 패션 캠페인
+### 230. 초대형 망원 렌즈 위 모델과 'FOCUS' 패션 캠페인
 
 작성자 [@Ottermind_ai](https://x.com/Ottermind_ai) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-56#poster-branding-56)** · [원본 게시물](https://x.com/Ottermind_ai/status/2129245775121060158)
 
@@ -1602,7 +1625,7 @@ A Luxury tech fashion campaign, oversized professional telephoto camera lens pla
 ```
 
 <a id="poster-branding-57"></a>
-### 208. 그린란드 빙하 절벽과 북극제비갈매기 중형 카메라 풍경
+### 231. 그린란드 빙하 절벽과 북극제비갈매기 중형 카메라 풍경
 
 작성자 [@Andy4aicreate](https://x.com/Andy4aicreate) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-57#poster-branding-57)** · [원본 게시물](https://x.com/Andy4aicreate/status/2130414674298437648)
 
@@ -1625,7 +1648,7 @@ aimikoda
 ```
 
 <a id="poster-branding-58"></a>
-### 209. 1970년대 에어브러시 SF 문고판 표지 'THE GLASS ORBIT'
+### 232. 1970년대 에어브러시 SF 문고판 표지 'THE GLASS ORBIT'
 
 작성자 [@superpromptspro](https://x.com/superpromptspro) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-58#poster-branding-58)** · [원본 게시물](https://x.com/superpromptspro/status/2130241321797357752)
 
@@ -1642,7 +1665,7 @@ aimikoda
 ```
 
 <a id="poster-branding-59"></a>
-### 210. 몬드리안 <빨강, 파랑, 노랑의 구성> 데스크 정리함 디자인
+### 233. 몬드리안 <빨강, 파랑, 노랑의 구성> 데스크 정리함 디자인
 
 작성자 [@cellinlab](https://x.com/cellinlab) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-59#poster-branding-59)** · [원본 게시물](https://x.com/cellinlab/status/2097875217100296362)
 
@@ -1663,7 +1686,7 @@ aimikoda
 ```
 
 <a id="poster-branding-60"></a>
-### 211. 블랙 대리석 위 티타늄 크로노그래프 시계 매거진 광고
+### 234. 블랙 대리석 위 티타늄 크로노그래프 시계 매거진 광고
 
 작성자 [@PoyoAPI](https://x.com/PoyoAPI) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-60#poster-branding-60)** · [원본 게시물](https://x.com/PoyoAPI/status/2097665956986097930)
 
@@ -1680,7 +1703,7 @@ Generated for the flex. GPT Image 2.5 energy.
 ```
 
 <a id="poster-branding-61"></a>
-### 212. 원목 위 무광 블랙 'SUMMIT ROAST' 커피 원두 패키지
+### 235. 원목 위 무광 블랙 'SUMMIT ROAST' 커피 원두 패키지
 
 작성자 [@PoyoAPI](https://x.com/PoyoAPI) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-61#poster-branding-61)** · [원본 게시물](https://x.com/PoyoAPI/status/2097665142901149737)
 
@@ -1697,7 +1720,7 @@ Generated for the flex. GPT Image 2.5 energy.
 ```
 
 <a id="poster-branding-62"></a>
-### 213. 일본 전통 목조 복도를 걷는 세일러 룩 전신 화보
+### 236. 일본 전통 목조 복도를 걷는 세일러 룩 전신 화보
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-62#poster-branding-62)** · [원본 게시물](https://x.com/johnAGI168/status/2098031845619237206)
 
@@ -1732,7 +1755,7 @@ Hyperrealistic photography. Real human skin texture with fine pores, subtle subs
 ```
 
 <a id="poster-branding-63"></a>
-### 214. 에펠탑 앞 패닝 모션 블러 파리 히잡 스트리트 화보
+### 237. 에펠탑 앞 패닝 모션 블러 파리 히잡 스트리트 화보
 
 작성자 [@AIwithSarah_](https://x.com/AIwithSarah_) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-63#poster-branding-63)** · [원본 게시물](https://x.com/AIwithSarah_/status/2097988919602389025)
 
@@ -1772,7 +1795,7 @@ NO vintage print texture, NO paper texture, NO scratches, NO dust overlays, NO h
 ```
 
 <a id="poster-branding-64"></a>
-### 215. 네이비 더블 브레스트 수트 럭셔리 남성복 5컷 콜라주
+### 238. 네이비 더블 브레스트 수트 럭셔리 남성복 5컷 콜라주
 
 작성자 [@abs_crea8or](https://x.com/abs_crea8or) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-64#poster-branding-64)** · [원본 게시물](https://x.com/abs_crea8or/status/2097631732874830108)
 
@@ -1816,7 +1839,7 @@ Composition: vertical portrait format, approximately 2:3 aspect ratio, symmetric
 ```
 
 <a id="poster-branding-65"></a>
-### 216. 고급 오마카세 'AKATSUKI SUSHI HOUSE' 세로형 광고 포스터
+### 239. 고급 오마카세 'AKATSUKI SUSHI HOUSE' 세로형 광고 포스터
 
 작성자 [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-65#poster-branding-65)** · [원본 게시물](https://x.com/ou_zhen599/status/2097701086702268762)
 
@@ -1867,7 +1890,7 @@ copied original brand name, copied original slogan, generic sushi flyer, ugly ty
 ```
 
 <a id="poster-branding-66"></a>
-### 217. 코발트블루 배경 'WILDBLOOM CLUSTERS' 스낵 키 비주얼
+### 240. 코발트블루 배경 'WILDBLOOM CLUSTERS' 스낵 키 비주얼
 
 작성자 [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-66#poster-branding-66)** · [원본 게시물](https://x.com/ou_zhen599/status/2097657520555008058)
 
@@ -1918,7 +1941,7 @@ copied original brand name, copied original slogan, generic health-food ad, ugly
 ```
 
 <a id="poster-branding-67"></a>
-### 218. 크리미한 거품이 넘쳐흐르는 'AURIC FOAM' 수제 맥주 포스터
+### 241. 크리미한 거품이 넘쳐흐르는 'AURIC FOAM' 수제 맥주 포스터
 
 작성자 [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-67#poster-branding-67)** · [원본 게시물](https://x.com/ou_zhen599/status/2097658492459135054)
 
@@ -1969,7 +1992,7 @@ copied original text, generic beer ad, cheap poster layout, ugly font, heavy bla
 ```
 
 <a id="poster-branding-68"></a>
-### 219. 전통 뚝배기 찌개 브랜드 '설가장(SEOLGA JANG)' 플래그십 포스터
+### 242. 전통 뚝배기 찌개 브랜드 '설가장(SEOLGA JANG)' 플래그십 포스터
 
 작성자 [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-68#poster-branding-68)** · [원본 게시물](https://x.com/ou_zhen599/status/2097658335675994423)
 
@@ -2023,7 +2046,7 @@ copied original Korean text, copied headline, generic restaurant flyer, ugly typ
 ```
 
 <a id="poster-branding-69"></a>
-### 220. 파이썬 클래스 구조로 설계한 4대 패션 사조 2x2 포스터
+### 243. 파이썬 클래스 구조로 설계한 4대 패션 사조 2x2 포스터
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-69#poster-branding-69)** · [원본 게시물](https://x.com/Gdgtify/status/2098228786156196084)
 
@@ -2035,6 +2058,1121 @@ copied original Korean text, copied headline, generic restaurant flyer, ugly typ
 
 ```text
 2x2 grird, do this for 4 fashion movement of various decades, 16:9 class EditorialPoster:     def __init__(self, topic):         self.topic = topic         self.resolution = self.resolve_auto_fields(topic)              def resolve_auto_fields(self, topic):         # Module 2: Copy & Facts         self.title = generate_title(topic, max_words=5)         self.tagline = generate_tagline(topic, min_words=3, max_words=8)         self.labels = extract_key_points(topic, count=6-12, relationship="components") # principles/stages/types                  # Module 3: The Surreal Character Engine         self.mechanism = infer_verb(topic) # e.g., "filtering", "branching", "accumulating"         self.base_form = select_organism(self.mechanism) # human, animal, or object         # CRITICAL: Transformation must be structural, not just accessories         self.transformation = invent_structural_alteration(self.base_form, self.mechanism)         self.pose = select_pose(topic, attitude="intriguing_uncanny")                  # Module 5: Geometry & Palette         self.geometry = select_geometric_family(topic) # rays, arcs, ribbons, grids         self.palette = derive_accent_colors(topic, count=2-6, mood="flat_matte_weathered")      def verify_character_logic(self):         # The "Thumbnail & Concept" Check         assert is_structural(self.transformation), "Module 3: Must be anatomy/proportion, not accessories."         assert fits_sentence(self.transformation, self.mechanism), "Module 3: Logic check failed."         assert visible_at_thumbnail(self.transformation), "Module 3: Must read at small scale."         assert not is_generic_cute_scary(self.pose), "Module 3: Avoid default emotional tropes."      def render(self):         self.verify_character_logic()                  # Module 1 & 6: Style Kernel         canvas = Canvas(aspect="1:1", bg="warm_ivory", texture="subtle_analog_grain")                  # Hero: Grayscale, sculptural shading, stippling/halftone         hero = render_grayscale_sculptural(self.base_form, self.transformation, self.pose,                                             shading="fine_stippling", texture="tactile_print")                  # Module 4: Adaptive Layout         layout = adaptive_composition(             hero=hero,              title=self.title, # Oversized, black, condensed, uppercase             labels=self.labels, # Compact, high contrast             geometry=self.geometry, # Connects hero to info             palette=self.palette # Flat, matte accents         )                  return canvas.compose(layout, typography="extreme_contrast_hierarchy")  EditorialPoster($ TOPIC).render()
+```
+
+<a id="poster-branding-70"></a>
+### 244. 숨겨진 옆모습 16컷 포즈 시트
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-70#poster-branding-70)** · [원본 게시물](https://x.com/DeepBlueX0/status/2105563464903356751)
+
+동일 인물의 16가지 입체 포즈를 4x4 세로 그리드에 담고 배경 그라데이션에 45도 옆모습 실루엣을 숨깁니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-70#poster-branding-70"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-70.webp" width="320" alt="숨겨진 옆모습 16컷 포즈 시트 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+16宫格姿势图×Editorial人像摄影×主体：【XXX】
+
+生成1张完整的9:16竖版4×4人物姿势图，共16个独立画面。
+
+最高优先级：16格身体结构严格对应01至16，不能仅通过镜头角度、人物朝向、表情或裁切制造差异；差异必须来自身体结构，每格使用不同的身体支撑、腿部或躯干结构。
+
+一、主体一致性
+16格保持同一主体的身份、外貌、体型、发型、发色、服装、配饰与核心视觉特征一致；头发、衣摆、褶皱可随动作自然变化。主体始终为第一视觉主体。主体身份、服装与视觉特征不得因姿势变化而漂移。
+
+二、16种姿势
+01后方跪坐式
+双膝着地，臀部向后靠近脚跟，身体背向镜头，上身保持直立，形成明确的后方人物轮廓。
+
+02侧展腿跪坐式
+双膝着地，一条腿向身体侧方展开，另一条腿保持弯曲，上身直立，形成明显的侧向腿部线条。
+
+03四足斜向跪姿式
+双手与双膝着地，形成明确四点支撑，身体呈明显斜向结构，一侧腿向侧前方展开。
+
+04俯卧单腿抬起式
+身体完整俯卧，上身由前臂支撑，一条腿向后上方弯曲抬起，另一条腿保持伸展。
+
+05纯侧卧伸腿式
+身体完整侧卧，一侧手臂支撑上身，双腿沿身体方向伸展，形成清晰的纯侧面轮廓。
+
+06侧坐后撑伸腿式
+坐姿，一条腿向前伸展，另一条腿弯曲收拢，身体向后倾，一只手在身后撑地承担重量。
+
+07正面展开跪坐式
+双膝着地，身体正对镜头，双腿向左右两侧大幅展开，双手自然放置。
+
+08单臂抬手坐姿式
+坐姿，一条腿弯曲收拢，另一条腿自然展开，一只手向上延伸，另一只手支撑或保持身体平衡。
+
+09俯卧前伸式
+身体完整俯卧，双腿向后伸展，双臂向身体前方充分伸直，形成明显的纵深方向。
+
+10后方侧跪伸腿式
+身体背向或侧背向镜头，双膝着地，一条腿向身体侧后方充分伸展，上身保持直立。
+
+11仰卧屈膝式
+身体完整仰卧，背部贴地，双膝向上弯曲，双脚靠近地面，头部与肩部保持贴地。
+
+12极低位后方四足式
+双手与双脚着地，臀部明显抬高，身体形成紧凑的倒V形结构，呈高臀低身的四足结构，从后方低机位观察。
+
+13坐姿环抱腿式
+坐姿，双腿向身体前方收拢并交叠，双臂环抱双腿，上身略微向前收缩。
+
+14侧卧托头屈腿式
+身体完整侧卧，一只手托住头部，双腿同时弯曲并向身体方向收拢。
+
+15仰卧抬腿式
+身体完整仰卧，双腿明显抬离地面并向上弯曲，形成突出的纵向腿部结构。
+
+16后撑侧坐收腿式
+坐姿，双腿完全收拢并向身体一侧折叠，身体明显后倾，一只手在身后撑地，另一只手自然放置，形成紧凑的侧向轮廓。
+
+16个姿势必须有明确身体结构差异，严格按01至16执行，不交换、不重复、不遗漏。
+
+三、宫格构成
+严格排列：
+01 02 03 04
+05 06 07 08
+09 10 11 12
+13 14 15 16
+
+每格仅呈现一个完整主体和对应姿势。统一Editorial人像摄影语言、人物尺度、服装系统与背景逻辑。人物完整入镜，身体结构、手脚膝肘及支撑关系清晰。格间边界清晰，不重叠、不串格、不交换姿势、不遗漏、不重复。
+
+四、背景系统
+根据主体服装、发色、代表色与视觉身份提取主色及邻近色，最多两种核心色相，生成低饱和、低对比度极简渐变背景。
+仅使用大面积纯净色彩与缓慢渐变，不添加环境、道具、纹理、复杂光影或装饰元素。
+16格共享同一渐变逻辑，保持统一、干净、连续，并保留大面积负空间。背景不得形成具体场景。
+
+五、16宫格隐藏视觉
+将16个背景视为连续的大型渐变平面。
+固定隐藏视觉：主体本身的低对比度45度侧脸轮廓。
+根据主体脸部特征、发型与核心视觉特征生成轮廓，以极弱明暗变化融入背景，并连续拆分为16个片段，按4×4自然衔接。
+隐藏轮廓仅使用当前主体特征，不引入其他人物；保持低对比、低饱和、弱可见，仅存在于背景负空间。
+仅表现抽象连续的明暗形态，不呈现眼睛、鼻子、嘴巴等具体五官。
+单格只能看到局部明暗形态，完整观看4×4时才能辨认完整侧脸。
+不得覆盖主体、干扰姿势、添加额外人物、形成第二主体或产生水印效果；隐藏轮廓不得成为独立人脸。
+
+六、视觉层级
+第一层：主体与16种姿势。
+第二层：极简低饱和渐变背景。
+第三层：16格连续隐藏视觉。
+主体清晰度优先于背景连续性，背景连续性优先于隐藏视觉。
+
+七、最终输出
+只生成1张9:16竖版完整图片，内部为4×4共16个独立人物画面。
+严格执行01至16，不遗漏、不重复。
+不添加标题、说明文字、Logo、杂志排版文字或其他版式文字。
+单格为完整、清晰的Editorial人像姿势画面；整体形成统一的16宫格，并在背景中隐藏由16格共同组成的主体45度侧脸轮廓。
+```
+
+<a id="poster-branding-71"></a>
+### 245. 해변 카페 야외 셀피 JSON
+
+작성자 [@georgesttock](https://x.com/georgesttock) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-71#poster-branding-71)** · [원본 게시물](https://x.com/georgesttock/status/2101974959807406501)
+
+구조화된 JSON 프롬프트로 한낮 햇살 아래 선글라스와 타투가 돋보이는 사실적인 9:16 야외 셀피를 생성합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-71#poster-branding-71"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-71.webp" width="320" alt="해변 카페 야외 셀피 JSON – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+{
+  "shot_type": "Vertical smartphone selfie-style portrait, casual beach lifestyle aesthetic",
+  "canvas": {
+    "orientation": "portrait",
+    "aspect_ratio": "9:16",
+    "framing": "Close medium portrait crop from top of head to mid-chest",
+    "subject_alignment": "Centered, angled three-quarter profile",
+    "perspective": "Natural wide-angle smartphone front-camera perspective, taken from a slightly low angle looking up"
+  },
+  "scene": {
+    "location": "Outdoor beachside café or boardwalk seating area",
+    "time_of_day": "Midday, bright direct sunlight",
+    "mood": "Casual, relaxed, sun-drenched beach atmosphere",
+    "environment": {
+      "canopy": "Large purple canvas umbrella with dark metal ribs directly overhead, partially cropping the top of frame",
+      "background_left": "A second striped umbrella and a wooden café table where another person sits, blurred and out of focus",
+      "background_right": "Palm trees, a wooden trash receptacle, distant beach chairs, and a paved stone walkway leading toward the shoreline",
+      "sky": "Bright hazy blue sky visible in small gaps between the umbrella and buildings",
+      "ocean": "A thin strip of turquoise ocean and pale sand visible far in the background on the left side"
+    }
+  },
+  "subject": {
+    "description": "Young man in his late 20s, angled in profile with his face turned to the right, looking off toward the middle distance",
+    "position": "Positioned lower-center in frame, shoulders and upper chest filling the lower half",
+    "pose": {
+      "head": "Turned in three-quarter profile, chin slightly lifted",
+      "shoulders": "One shoulder raised slightly closer to the camera due to the selfie angle",
+      "posture": "Relaxed, seated"
+    },
+    "expression": {
+      "overall": "Calm, composed, slightly focused",
+      "mouth": "Lips slightly parted as if mid-breath or mid-sentence",
+      "gaze": "Directed off to the side, not toward the camera",
+      "emotion": "Relaxed confidence"
+    },
+    "skin": {
+      "tone": "Deeply tanned olive-bronze skin",
+      "finish": "Natural matte-to-slight sheen typical of sun exposure and light perspiration",
+      "texture": "Realistic visible pores, natural fine lines, light natural sheen across the forehead and nose bridge",
+      "highlights": "Bright sunlit highlight along the cheekbone, nose, and shoulder"
+    },
+    "face": {
+      "shape": "Angular with a strong defined jawline",
+      "cheekbones": "High and prominent",
+      "jaw": "Sharp, squared",
+      "brow": "Slightly furrowed, faint natural forehead lines visible from the angle",
+      "facial_hair": "Short, dense, well-groomed dark stubble covering the jaw, chin, and upper lip, slightly thicker along the mustache and chin",
+      "nose": "Straight, moderately defined bridge",
+      "lips": "Medium fullness, natural warm pink-brown tone, slightly parted",
+      "ear": "Visible in profile, small silver hoop-style hardware not present, ear otherwise bare aside from the earbud"
+    }
+  },
+  "hair": {
+    "color": "Bleached platinum-blonde with a slightly warm ashy undertone",
+    "length": "Very short buzzed crop",
+    "texture": "Densely textured, slightly spiky natural texture typical of short bleached hair",
+    "part": "No visible part, uniform short length across the scalp",
+    "roots": "Faint natural darker regrowth shadow near the scalp",
+    "styling": "Natural, unstyled, slightly tousled from wind and heat"
+  },
+  "eyewear": {
+    "type": "Wraparound sport sunglasses",
+    "frame_color": "White frame with black temple arms",
+    "lens_color": "Dark mirrored silver-grey lenses",
+    "fit": "Wrapped closely around the temples, resting on the bridge of the nose",
+    "reflection": "Faint reflection of the surrounding beach environment visible in the lens surface",
+    "branding": "No visible brand text or logo"
+  },
+  "accessories": {
+    "earbuds": "Single white wireless earbud with a visible stem, worn in the ear closest to the camera",
+    "necklace": "Thin silver chain necklace resting against the collarbone, mostly obscured by the tattoo",
+    "drink": "A white drinking straw visible at the very bottom edge of frame, held near chest height"
+  },
+  "tattoos": {
+    "chest_and_shoulder": "Large detailed black ink tattoo covering the chest and shoulder, featuring botanical vine and leaf linework, a stylized flower design lower on the chest, and additional abstract linework extending toward the shoulder",
+    "neck": "A short vertical script-style tattoo visible on the side of the neck near the collarbone",
+    "style": "Fine linework, moderate density, natural fading suggesting the tattoo has some age"
+  },
+  "body": {
+    "build": "Lean and muscular",
+    "visible_area": "Bare shoulders, chest, and upper torso",
+    "skin_detail": "Fine natural sheen from heat and light perspiration, visible muscle definition across the shoulder and chest"
+  },
+  "lighting": {
+    "type": "Bright natural harsh midday sunlight",
+    "primary_source": "Direct overhead sun, partially filtered by the umbrella canopy",
+    "direction": "From above and slightly behind, casting a defined shadow line across part of the face and neck",
+    "quality": "High contrast between sunlit and shaded areas",
+    "highlights": "Strong specular highlight on the cheekbone, nose bridge, and shoulder",
+    "shadow_style": "Hard-edged natural shadow along the jaw and neck from the umbrella's edge",
+    "color_temperature": "Warm daylight with slightly cool ambient fill from the surrounding sky and umbrella shade"
+  },
+  "style": "Ultra-realistic, photorealistic, authentic candid smartphone selfie aesthetic, natural skin texture with visible pores and sheen, no digital smoothing, no plastic-looking skin",
+  "aspect_ratio": "9:16",
+  "quality": "high detail, realistic skin, hair, and tattoo texture, natural color grading, no exaggerated anatomy"
+}
+```
+
+<a id="poster-branding-72"></a>
+### 246. 사진·수제종이 분할 포스터
+
+작성자 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-72#poster-branding-72)** · [원본 게시물](https://x.com/saniaspeaks_/status/2102972265541304823)
+
+상단에는 원본 사진을 유지하고 하단에는 사진에서 추출한 4가지 색감의 소박한 수제 종이 일러스트를 배치합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-72#poster-branding-72"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-72.webp" width="320" alt="사진·수제종이 분할 포스터 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+A little editorial magic with GPT Image 2.5
+
+Prompt
+
+Create a high-end editorial poster using the uploaded photo as the exact reference, in a strict 3:4 vertical format divided horizontally into two equal 50/50 sections. Preserve the original photo faithfully in the top half, including subjects, identity, pose, clothing, objects, lighting, colors, and realistic texture, with only subtle premium editorial color grading. In the bottom half, reinterpret the most recognizable elements as a small, centered, minimalist handmade paper illustration using delicate imperfect lines, bold flat acrylic-like color shapes, subtle paper grain, organic edges, and no more than 4 colors extracted from the original photo. Keep the illustration only 10–20% of the bottom section with lots of warm off-white negative space and optional minimal editorial typography. The overall result should feel quiet, poetic, refined, artistic, premium, and like an independent art-book cover, avoiding cartoon, watercolor, colored-pencil, 3D, glossy, busy, or commercial aesthetics.
+```
+
+<a id="poster-branding-73"></a>
+### 247. 실사·페이퍼컷 분할 포스터
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-73#poster-branding-73)** · [원본 게시물](https://x.com/Naiknelofar788/status/2102005089431122308)
+
+상단의 인물 사진을 하단의 질감 있는 다층 페이퍼컷 일러스트로 자연스럽게 이어 도시와 직업의 이야기를 담아냅니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-73#poster-branding-73"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-73.webp" width="320" alt="실사·페이퍼컷 분할 포스터 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a premium 4:5 editorial poster using the provided photograph of [PERSON]. The top half is a realistic cinematic photograph, preserving the person’s exact identity, face, pose, clothing, hairstyle, and environment.
+
+The bottom half transforms the same scene into a beautiful handcrafted layered paper-cut illustration, recreating the person and their world using textured paper, torn edges, embossed layers, subtle shadows, delicate linework, and miniature environmental details representing [THEIR CITY / PROFESSION / HOBBY / JOURNEY].
+
+Use warm ivory paper, muted sophisticated colors, tactile paper grain, elegant serif typography, minimalist supporting text, generous negative space, and a refined luxury travel-editorial aesthetic.
+
+Photograph above → paper-crafted story below.
+Make the transition seamless, artistic, emotional, and highly recognizable.
+```
+
+<a id="poster-branding-74"></a>
+### 248. 와시 테이프 콜라주 아트 포스터
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-74#poster-branding-74)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2100452165416374277)
+
+국가나 주제를 10~18조각의 반투명 일본 마스킹 테이프 겹침으로 재구성해 따뜻한 미색 종이 위에 담아냅니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-74#poster-branding-74"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-74.webp" width="320" alt="와시 테이프 콜라주 아트 포스터 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create one premium 3:4 vertical washi-tape collage artwork for [COUNTRY / LOCATION / SUBJECT].
+
+TEXT-TO-IMAGE GENERATION ONLY. Generate the complete artwork from “[COUNTRY / LOCATION / SUBJECT]” alone. No reference image or additional visual input is required.
+
+MAIN CONCEPT
+
+Automatically interpret [COUNTRY / LOCATION / SUBJECT] and identify its most recognizable subject, silhouette, structure, pose, colors, shapes, and defining visual characteristics.
+
+Reconstruct that subject entirely from approximately 10–18 pieces of Japanese washi tape, using different widths, lengths, directions, cuts, and overlaps to form one instantly recognizable flat collage.
+
+The tape arrangement should feel intentionally handmade while accurately expressing the identity of [COUNTRY / LOCATION / SUBJECT].
+
+WASHI TAPE MATERIAL
+
+Use authentic Japanese washi tape characteristics:
+
+Slight translucency and natural overlapping
+
+Fine paper-fiber texture
+
+Soft paper thickness
+
+Irregular hand-torn edges
+
+Subtle contact shadows
+
+Simple solid colors or understated basic patterns
+
+Natural layering and slight imperfections
+
+Avoid complex patterns and excessive decoration.
+
+COLOR
+
+Automatically select a refined palette based on the visual identity of [COUNTRY / LOCATION / SUBJECT].
+
+Use a limited number of clear, harmonious colors that make the subject recognizable. Allow overlapping translucent tape to naturally create subtle color variations.
+
+COMPOSITION
+
+Place the completed washi-tape subject prominently on a clean warm-white journal-paper background.
+
+Maintain generous negative space around the artwork.
+
+Keep the composition elegant, balanced, minimal, and carefully designed—like a premium Japanese stationery brand, independent design magazine, or gallery-quality handmade collage.
+
+Do not fill the entire canvas.
+
+BACKGROUND
+
+Use warm white, ivory, or natural off-white paper with extremely subtle paper fibers and gentle material variation.
+
+Keep the background clean, smooth, and low-contrast.
+
+No stains, yellowed-paper effect, heavy aging, repetitive textures, or distracting details.
+
+TYPOGRAPHY
+
+Automatically create one short English title of 1–3 words inspired by [COUNTRY / LOCATION / SUBJECT].
+
+Keep it small and secondary to the collage.
+
+Use refined, minimal typography and position it where it naturally balances the composition. Remove the title entirely if it would weaken the design.
+
+FINAL AESTHETIC
+
+Create a sophisticated combination of:
+
+Japanese washi tape × handmade paper craft × minimalist editorial design × tactile collage × premium stationery aesthetic.
+
+The artwork should feel clean, delicate, contemporary, handmade, and highly intentional, while the subject remains immediately recognizable.
+
+AVOID
+
+No stickers, cards, stamps, tickets, envelopes, tape rolls, scissors, hands, desks, craft tools, scrapbook clutter, heavy shadows, 3D plastic, oil painting, cartoon rendering, dirty backgrounds, excessive decoration, or photorealistic objects.
+
+STRICT 3:4 VERTICAL | TEXT-ONLY GENERATION | 10–18 WASHI TAPE PIECES | CLEAN WARM-WHITE BACKGROUND | GENEROUS NEGATIVE SPACE | PREMIUM JAPANESE EDITORIAL DESIGN.
+
+Generate everything autonomously from [COUNTRY / LOCATION / SUBJECT] alone. Do not request or require an image.
+```
+
+<a id="poster-branding-75"></a>
+### 249. 실크 슬립 모바일 상세페이지
+
+작성자 [@Mrpinecone888](https://x.com/Mrpinecone888) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-75#poster-branding-75)** · [원본 게시물](https://x.com/Mrpinecone888/status/2102924564787544273)
+
+침실 화보 컷부터 원단 접사, 드레이프 테스트, 사이즈 표와 패키지까지 갖춘 9:16 럭셔리 이커머스 상세페이지를 제작합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-75#poster-branding-75"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-75.webp" width="320" alt="실크 슬립 모바일 상세페이지 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+生成一张9:16竖版蜜桃粉真丝睡裙电商详情页，整体像高级生活方式品牌的移动端页面。产品为短款轻薄吊带睡裙与同色配套内裤，主体采用柔粉真丝、细窄蕾丝领缘和可调节肩带，使用成年模特穿着端庄展示，胸部与敏感区域完整覆盖。首屏设在安静的私人酒店卧室，模特侧身坐在床沿，姿态放松自然，背景为米白寝具、浅木床头和柔和窗光；标题“蜜桃晨光真丝睡裙”，卖点“亲肤顺滑·自然垂坠·轻盈无束缚”。中段转为纯色商品区，展示正背面平铺、领口蕾丝、肩带滑扣、侧缝、下摆弧线和真丝光泽微距。加入布料悬垂测试、透气示意、色卡、长度数据、尺码表与不同身高穿着参考。底部展示折叠收纳、丝质洗护袋和礼盒包装。画面温柔清晰，避免过度磨皮、诱惑姿势、透视走光和杂乱文案。
+```
+
+<a id="poster-branding-76"></a>
+### 250. 사진·현대 수묵화 분할 포스터
+
+작성자 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-76#poster-branding-76)** · [원본 게시물](https://x.com/harboriis/status/2104799948072161492)
+
+상단의 전시 사진에서 핵심 윤곽과 여운만 추출해 하단을 여백의 미가 살아있는 미니멀 수묵 풍경으로 재구성합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-76#poster-branding-76"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-76.webp" width="320" alt="사진·현대 수묵화 분할 포스터 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Split-Frame Ink Wash Reconstruction
+3:4 vertical composition · photo / ink wash split · contemporary Eastern aesthetic
+The image is in a 3:4 vertical composition, divided into two regions, with a strict 1:1 ratio, each taking up 50% of the image.
+Upper Region — Original Photo Shoot Area
+Preserves the subject's identity, structure, perspective, and true material, natural light, and original color atmosphere, with only slight high-end color grading and image purification, presenting it with the texture of art magazines or exhibition photography. It allows for a moderate expansion of the background to fit the screen size, but does not stretch, distort, or reshape the subject, without changing the subject's structure, posture, and core composition.
+Lower Region — Minimalist Ink Wash Reconstruction Area
+First, refine the subject with the most memorable details, such as the outline, structure, trend, perspective, rhythm, and atmosphere, and then reconstruct the same scene into a minimalist ink wash material landscape. Do not copy the photo details, do not make a realistic copy, only preserve the most recognizable structure and charm, allowing people to recognize the corresponding relationship between the upper region and the original photo at first glance.
+The overall base of the lower half is milky white, warm white or paper white, with delicate paper fiber and natural texture. The main body is reconstructed in ink wash blending, dry-wet interplay, flying white, seepage, ink accumulation, and white space, forming a quiet, restrained, and poetic Eastern visual. Removing secondary details, only retaining the most distinctive contours, structural turns, spatial layers, and breath, not pursuing realistic completeness, but rather summarizing, refining, and leaving a lingering impression. The use of ink in black, gray, and light ink tones, layered and progressing, with varying intensities and rhythms.
+The most vibrant colors can be extracted from the original image to create a few spots of dyeing or coloring, without mechanically replicating the color values. The colors can be transformed locally into clear blue-gray, distant blue, soft gold, warm yellow, vermilion red, light cyan, etc., to emphasize the main focus and emotional rhythm, but the overall composition is still dominated by ink tones and negative space. Avoiding dull, heavy, old brown, excessive decoration, and vulgar color combinations.
+The main core areas should be more refined and concentrated, with edges gradually loosening, breaking away, disappearing, and scattering, forming a sense of breathing with the large negative space. The lower half of the composition should account for about 30%–45%, with the rest reserved for large negative spaces. The composition can be biased, framed, suspended, or slightly cut, but must maintain an asymmetrical balance and a high-end editorial feel. Negative space is not blank, but an important component of the visual structure. It is better to reduce information than to fill the entire image, so that the main focus looks like an ink seal or an oriental material work displayed on a page.
+Text Treatment
+Text is only allowed a very small amount of editing intervention, without preset titles and numbers. A small number of words or short sentences can be extracted from the subject, location, time, action, emotion, or metaphor, and quietly placed in the blank area or the edge of the subject. The text should be restrained, sparse, and have a sense of breathing, not noisy or dominant.
+Overall Presentation
+Contemporary Eastern aesthetics, minimalist ink wash reconstruction, large-scale art blank, small-scale seal impression, quiet editing layout and exhibition poster style. Avoid complex backgrounds, piled-up real details, overly decorative, excessive text, template layout and filled composition.
+```
+
+<a id="poster-branding-77"></a>
+### 251. 실사와 동화 일러스트 융합 포스터
+
+작성자 [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-77#poster-branding-77)** · [원본 게시물](https://x.com/Ziha_ai/status/2104421880363118667)
+
+사진 속 액체나 질감을 경계 없이 아래쪽 빈티지 수채·펜화 동화 세계로 자연스럽게 이어 하나의 초현실적 이야기를 만듭니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-77#poster-branding-77"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-77.webp" width="320" alt="실사와 동화 일러스트 융합 포스터 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Use the uploaded image as the primary reference and transform it into a vertical 3:4 surreal editorial artwork that seamlessly combines photorealistic food/object photography with a whimsical hand-drawn storybook illustration.
+
+Preserve the main subject, composition, colors, textures, and recognizable details of the original photograph. Keep the upper portion highly photorealistic and naturally lit, with realistic materials, shadows, reflections, depth of field, and authentic photographic detail.
+
+Create a seamless visual transition from the photographed subject into an imaginative illustrated world below. Identify the most visually meaningful element in the photograph—such as a liquid, food ingredient, object, pattern, trail, shadow, or texture—and organically extend it downward into the illustration, transforming it into a river, pathway, landscape, trail, or other creative scene.
+
+The illustrated section should appear on a warm off-white textured paper background, using delicate black ink/pencil linework, subtle watercolor and gouache textures, imperfect handmade details, soft muted colors, and a charming vintage storybook aesthetic. Add small environmental details appropriate to the subject, such as tiny people, plants, rocks, objects, or landscape elements.
+
+Include a short handwritten phrase that naturally relates to the concept and the transformation, positioned subtly within the illustrated area. The typography should look genuinely handwritten, imperfect, minimal, and artistic.
+
+The photograph and illustration must feel like one continuous visual story, not two separate images. Avoid a hard horizontal split, borders, frames, arrows, labels, or obvious digital compositing. The photographed element should physically appear to flow, fall, extend, or transform into the illustrated world.
+
+Aesthetic: poetic, whimsical, clever, minimalist, premium editorial magazine art, surreal but believable, tactile paper texture, natural imperfections, sophisticated visual storytelling.
+
+Composition: vertical 3:4, balanced negative space, strong focal point, seamless transition, high detail, realistic photography + delicate hand-drawn illustration, no unnecessary elements.
+```
+
+<a id="poster-branding-78"></a>
+### 252. 빈티지 실크스크린 여행 포스터
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-78#poster-branding-78)** · [원본 게시물](https://x.com/Naiknelofar788/status/2101917074323112015)
+
+실사 인물의 실루엣과 배경을 차분한 잉크 선과 하프톤 수채 질감으로 단순화해 수집용 여행 인쇄물처럼 연출합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-78#poster-branding-78"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-78.webp" width="480" alt="빈티지 실크스크린 여행 포스터 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+A sophisticated minimalist lifestyle art poster featuring [PERSON / SUBJECT / MOMENT] as the central focus, transformed from a real-life photograph into a refined hand-drawn editorial illustration. Preserve the subject’s recognizable pose, silhouette, clothing, hairstyle, and key visual details while simplifying the scene into an elegant artistic composition.
+
+Use a limited vintage color palette inspired by the original environment, with warm muted tones printed on an ivory/off-white paper background. Combine delicate ink outlines, loose sketchwork, fine hatching, subtle halftone texture, faded print imperfections, and soft watercolor-like washes.
+
+Reduce the surrounding environment into a few recognizable contextual elements—[CAFÉ / BAR / STREET / LANDMARK / OBJECTS]—using simplified linework and layered shapes rather than detailed realism. Add subtle abstract circles, geometric forms, atmospheric marks, tiny decorative elements, or silhouettes to create visual depth.
+
+Include small minimalist typography on one side: [CITY / LOCATION], [SUBJECT / MOMENT], and optional coordinates, date, or short descriptor, designed like a premium collectible travel/lifestyle print.
+
+Generous negative space, elegant editorial composition, vintage screen-print aesthetic, hand-crafted illustration, sophisticated travel-magazine design, muted heritage colors, subtle paper grain, artistic but recognizable, no photorealistic background, no excessive details, 4:5 vertical composition.
+```
+
+<a id="poster-branding-79"></a>
+### 253. Y2K 일본 뷰티 매거진 부감
+
+작성자 [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-79#poster-branding-79)** · [원본 게시물](https://x.com/BubbleBrain/status/2102322774090133548)
+
+라벤더 섀도와 글로시 립, 양갈래 번 헤어를 한 여성이 새하얀 스튜디오 바닥에 누운 모습을 정면 부감으로 촬영합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-79#poster-branding-79"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-79.webp" width="320" alt="Y2K 일본 뷰티 매거진 부감 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+9:16 vertical, ultra-realistic fashion beauty portrait, early 2000s Japanese fashion magazine editorial, Y2K Asian beauty photobook aesthetic, clearly adult East Asian woman in her mid-20s, delicate small oval face, warm ivory skin, realistic pores and natural skin texture, dewy glossy skin with subtle wet highlights on the forehead, nose bridge, cheeks, shoulders and collarbones, slender cat-like eyes with soft gray-green contact lenses.
+
+Makeup inspired by early-2000s Japanese beauty editorials: translucent luminous base, soft lavender and icy lilac shimmer eyeshadow, subtle pearlescent highlight at the inner corners of the eyes, elongated thin black winged eyeliner, softly defined lower lash line, delicate separated lashes, cool pink blush concentrated lightly across the upper cheeks, subtle highlight on the nose bridge and cheekbones, glossy translucent rose-pink lips with a glassy finish. Overall makeup feels fresh, cool-toned, slightly dreamy, and unmistakably Y2K without looking theatrical.
+
+Glossy black hair styled into symmetrical loose double side buns / Y2K space buns with small outward pigtail ends, thick wispy blunt bangs, long thin face-framing strands resting naturally beside the cheeks. Add several tiny translucent lavender and pale blue hair clips, plus one silver hollow star-shaped metal hair clip. A few loose strands spread softly across the white surface beneath her head.
+
+Wearing a fitted icy powder-blue off-shoulder top in soft stretch fabric, slightly cool-toned and subtly glossy, with straps resting naturally on the upper arms, exposing the shoulders and collarbones. Layered delicate silver necklaces with tiny crystal and translucent acrylic pendants, subtle Y2K jewelry styling, clean and feminine.
+
+The woman is lying relaxed on a clean white studio floor or softly wrinkled white fabric, photographed from directly above. Her body is angled slightly diagonally across the frame, one arm bent loosely near the side of her head, the other resting naturally across her waist or beside her torso. Shoulders relaxed, head tilted only slightly, eyes looking directly up toward the camera. Her space buns and loose hair spread naturally around her head, creating a soft graphic silhouette.
+
+Top-down overhead composition, chest-up to half-body framing, 50mm to 85mm portrait lens, clean editorial composition with generous negative space. Pure white seamless background, high-key studio lighting, large softbox from above and slightly to one side, soft reflector fill, extremely gentle shadows, subtle highlight bloom, bright airy exposure, slight early-2000s magazine softness while keeping the eyes sharply focused.
+
+Realistic fabric folds, individual hair strands, glossy skin highlights, delicate pearlescent makeup reflections, soft nostalgic Y2K Japanese magazine mood, intimate but polished photobook aesthetic, icy blue and lavender color palette, realistic editorial photography, no text, no watermark.
+```
+
+<a id="poster-branding-80"></a>
+### 254. 레트로 버블 서체 독립 진 포스터
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-80#poster-branding-80)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2100508937514897577)
+
+저채도 색감과 22~30% 여백, 복고풍 버블 서체와 은은한 필름 그레인으로 세련된 3:4 독립 예술 진 포스터를 제작합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-80#poster-branding-80"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-80.webp" width="320" alt="레트로 버블 서체 독립 진 포스터 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create one premium 3:4 vertical editorial art poster for [COUNTRY / LOCATION / SUBJECT].
+
+TEXT-TO-IMAGE GENERATION ONLY. Generate the complete artwork from [COUNTRY / LOCATION / SUBJECT] alone. No reference image or additional visual input is required.
+
+Automatically interpret the subject and create a visually compelling composition that reflects its character, atmosphere, appearance, setting, colors, and distinctive visual identity.
+
+LOWER SECTION
+
+Use a refined background palette inspired by [COUNTRY / LOCATION / SUBJECT], using limited low-saturation tones such as misty gray, warm beige, light khaki, cream white, dusty rose, or soft gray-pink, selecting only the colors that naturally suit the subject.
+
+Keep approximately 22–30% continuous negative space. Avoid complicated scenery, excessive objects, sticker-like elements, or meaningless decoration.
+
+TYPOGRAPHY
+
+Create a sophisticated editorial typography system based on the subject.
+
+Automatically generate a short main title inspired by the subject's appearance, mood, action, or personality.
+
+Add one natural 8–16 word English sentence written like a subtle editorial note or magazine caption.
+
+Use a carefully designed hand-drawn or retro bubble-style font for the main title. Use smaller refined typography for supporting text, such as an elegant serif, subtle typewriter style, or delicate book-inspired font.
+
+Create clear hierarchy, breathing room, and intentional spacing. Typography should feel integrated into the artwork rather than simply placed on top.
+
+VISUAL STYLE
+
+Keep the overall palette restrained and cohesive, with subtle film grain, tactile paper texture, and a gentle printed-editorial quality.
+
+Allow slight asymmetry and imperfect positioning to create a sophisticated independent-magazine aesthetic without making the composition messy.
+
+IMPORTANT
+
+Keep the main subject recognizable and naturally proportioned. Do not cartoonize the person or subject.
+
+Avoid:
+multiple mascots, existing animated characters, brand logos, QR codes, watermarks, signatures, gibberish text, incorrect hands, extra limbs, excessive decoration, cheap templates, overly cute styling, or cluttered compositions.
+
+FINAL LOOK
+
+The finished artwork should feel like a premium independent fashion magazine, contemporary art publication, or sophisticated editorial ZINE—minimal, tactile, slightly imperfect, modern, and visually intelligent.
+
+STRICT 3:4 VERTICAL | TEXT-ONLY GENERATION | RESTRAINED COLORS | 22–30% NEGATIVE SPACE | PREMIUM EDITORIAL TYPOGRAPHY | SUBTLE FILM GRAIN & PAPER PRINT TEXTURE.
+
+Generate everything autonomously from [COUNTRY / LOCATION / SUBJECT] alone.
+```
+
+<a id="poster-branding-81"></a>
+### 255. 스위스풍 레드 랠리카 포스터
+
+작성자 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-81#poster-branding-81)** · [원본 게시물](https://x.com/harboriis/status/2104879575096537148)
+
+강렬한 진홍색 배경 위 거대한 'RENAULT' 타이포그래피 앞에 클래식 레드 랠리카의 깔끔한 측면 실루엣을 배치합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-81#poster-branding-81"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-81.webp" width="320" alt="스위스풍 레드 랠리카 포스터 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a premium minimalist automotive editorial poster in a vertical 3:4 composition.
+
+A classic boxy red rally racing sedan is shown in a clean full side profile, centered horizontally across the lower-middle portion of the frame. The car has a low, wide racing stance, box-shaped vintage body, glossy deep red paint, black wide fender extensions, black multi-spoke racing wheels, low-profile tires, front racing bumper, auxiliary round headlights, side exhaust details, roll cage visible through the windows, racing bucket seats, and a large black rear racing spoiler.
+
+The car should look like a professionally prepared vintage touring or rally race car, with realistic mechanical details, sharp body lines, subtle reflections, realistic rubber and metal textures, and high-end studio lighting.
+
+The car features a white and black geometric racing livery across the doors and lower body. Include a bold black racing number/logo style graphic on the door, with small technical racing text and decals. Keep the graphics clean, symmetrical, and authentic to motorsport design.
+
+Background: a completely flat, intense crimson-red studio backdrop with a subtle tonal gradient and very soft floor transition. Behind the car, place enormous bold condensed uppercase white typography reading “RENAULT”, positioned vertically centered in the upper and middle background. The typography should be partially hidden by the car, creating a strong layered poster composition. Use a heavy condensed sans-serif racing/editorial font.
+
+Composition:
+• Vertical 3:4 poster
+• Large empty red negative space above the car
+• Huge “RENAULT” text occupying most of the background width
+• Car centered around the lower-middle section
+• Full vehicle visible from front bumper to rear spoiler
+• Perfect clean side profile
+• Minimal visual clutter
+• Strong horizontal balance
+• Premium automotive advertising aesthetic
+
+Lighting: soft controlled studio lighting from above and slightly from the front, producing realistic highlights along the red bodywork and subtle shadows underneath the vehicle. Add a soft contact shadow beneath the tires without making the scene dramatic.
+
+Style: high-end automotive campaign photography, minimalist Swiss-inspired editorial poster design, vintage motorsport aesthetic, modern luxury advertising, photorealistic vehicle rendering, extremely clean composition, sharp details, realistic materials, subtle film grain.
+
+Color palette: intense crimson red background, bright white typography and livery, deep black wheels and aerodynamic parts, small neutral gray mechanical details.
+
+No people, no road, no city, no scenery, no extra vehicles, no unnecessary objects, no excessive reflections, no distorted wheels, no perspective distortion, no cropped car, no messy typography.
+
+Ultra-realistic, crisp, professional automotive photography, high detail, 8K quality.
+```
+
+<a id="poster-branding-82"></a>
+### 256. 구도 유지 임파스토 유화 변환
+
+작성자 [@harboriis](https://x.com/harboriis) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-82#poster-branding-82)** · [원본 게시물](https://x.com/harboriis/status/2103015777360392379)
+
+원본 사진의 얼굴과 포즈, 배경 구도를 그대로 유지한 채 두꺼운 나이프 질감의 현대 유화·과슈 회화로 재해석합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-82#poster-branding-82"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-82.webp" width="320" alt="구도 유지 임파스토 유화 변환 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Use the uploaded real photograph as the absolute source image. Transform the entire photograph into a sophisticated, highly detailed full fine-art painting while preserving the exact identity and visual structure of the original image.
+
+The result must clearly remain the same person, same face, same facial features, same facial proportions, same hairstyle, same pose, same body proportions, same clothing, same hand position, same expression, same camera angle, same framing, same background composition, and same overall scene. Do not redesign or reinterpret the subject's identity, anatomy, pose, or composition.
+
+IMPORTANT: This is a transformation of the uploaded real photograph into a painting, NOT a new image generation. Every visible element from the original photograph should be retained and converted into painted form.
+
+Transform the entire image into a bold contemporary expressive oil-and-gouache fine-art painting with an authentic handcrafted appearance. Replace the photographic surface completely with rich physical paint. Use thick visible brushstrokes, expressive impasto, palette-knife marks, layered pigments, dry-brush textures, painterly edges, subtle paint buildup, and visible canvas texture.
+
+Preserve the person's face with high accuracy. Facial identity must remain recognizable and consistent with the source photograph. Carefully retain the exact eyes, eye spacing, eyebrows, nose shape, lips, jawline, cheek structure, skin tone, facial proportions, hairstyle and expression. Render the face with refined painterly detail while allowing visible brushwork and natural paint texture.
+
+Transform the hair completely into expressive painted strokes while maintaining the original hairstyle, volume, direction, length, and shape. Use a mixture of fine individual brush marks and larger energetic strokes to create realistic yet artistic hair texture.
+
+Transform the clothing completely into painted fabric while preserving its exact design, colors, folds, seams, logos or symbols, proportions, and position from the original photograph. Use thick layered paint and expressive strokes to describe the fabric and folds without changing the clothing itself.
+
+Transform the hands and fingers into anatomically accurate painted forms while preserving their exact position, gesture, proportions, skin tone, and relationship to the face.
+
+Transform the entire background into the same scene rendered as physical artwork. Preserve the original objects, colors, shapes, perspective, lighting direction, and composition, but reinterpret their surfaces through expressive paint. Do not replace the background with a different environment.
+
+Use a rich contemporary palette with deep cobalt blue, vivid golden yellow, warm orange, red, turquoise, cream, earthy brown, and natural skin tones, matching the colors already present in the source image. Allow colors to overlap naturally through visible brushwork.
+
+The painting should feel like a hand-painted gallery artwork created with oil paint, gouache, and palette knives on textured canvas, combining realistic figurative painting with energetic modern expressionism.
+
+Surface and brushwork: thick impasto, tactile paint, visible bristle marks, palette-knife strokes, dry-brush details, layered translucent washes, broken color, rough painted edges, natural pigment variation, canvas grain, subtle imperfections, handcrafted physical artwork.
+
+Lighting: preserve the original photograph's lighting and shadows, translating them into painted highlights, midtones, and shadows rather than changing the lighting setup.
+
+Composition: preserve the exact original composition, framing, camera perspective, subject placement, proportions, and aspect ratio. Do not crop, zoom, rotate, extend, or rearrange the image.
+```
+
+<a id="poster-branding-83"></a>
+### 257. 여행 사진·고무 도장 분할 포스터
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-83#poster-branding-83)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2100578136010428777)
+
+4:3 가로 화면 왼쪽에는 바랜 필름 여행 사진을, 오른쪽에는 2색 손조각 고무 스탬프와 타자기 아카이브 문구를 배치합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-83#poster-branding-83"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-83.webp" width="480" alt="여행 사진·고무 도장 분할 포스터 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create one premium 4:3 landscape rubber-stamp travel journal poster for [COUNTRY / LOCATION / SUBJECT].
+
+TEXT-TO-IMAGE GENERATION ONLY. Generate the entire artwork from [COUNTRY / LOCATION / SUBJECT] alone. No reference image or additional visual input is required.
+
+COMPOSITION
+
+Divide the canvas vertically into exactly two equal 50% sections with no visible divider, border, gutter, overlap, or before/after labels.
+
+LEFT 50% — PHOTOGRAPHIC SCENE
+
+Create a realistic, cinematic photograph representing [COUNTRY / LOCATION / SUBJECT].
+
+Automatically determine its most recognizable subject, architecture, landscape, objects, people, animals, composition, lighting, colors, and atmosphere.
+
+Give the scene a subtle aged archival-photography treatment: slightly faded colors, reduced saturation and contrast, warm vintage tones, fine film grain, faint paper texture, and a matte printed finish.
+
+Keep the scene clearly photographic and natural.
+
+RIGHT 50% — RUBBER-STAMP MEMORY
+
+Transform the key visual identity of the scene into one compact hand-carved two-color rubber-stamp print.
+
+Preserve the essential silhouette, structure, pose, orientation, horizon, and major foreground/background relationships so the subject remains immediately recognizable.
+
+Simplify the scene aggressively—remove unnecessary crowds, tiny details, repetitive architecture, complex shading, and photographic textures.
+
+Build the artwork entirely from solid ink areas, not outlines. Use one dark structural ink plus one or two muted colors inspired by [COUNTRY / LOCATION / SUBJECT].
+
+Give the print authentic handmade imperfections: ragged carved edges, broken ink coverage, dry-ink gaps, uneven pressure, subtle pigment grain, slight paper bleed, and 1–2 mm color misregistration.
+
+It must look physically stamped onto paper—not like a vector illustration, cartoon, watercolor, pencil drawing, or digital filter.
+
+PAPER & COLOR
+
+Use warm off-white handmade paper with subtle natural fibers, tiny flecks, gentle beige variation, and a matte tactile surface.
+
+Keep the palette restrained and slightly muted. Use approximately 2–4 colors derived from the visual identity of [COUNTRY / LOCATION / SUBJECT].
+
+TEXT
+
+Automatically generate:
+
+A concise 1–3 word English title identifying or describing the subject
+A two-digit number from 01–99
+Exactly three short uppercase English keywords related to the scene
+A four-digit Gregorian year
+
+Place these as a small centered archival text block beneath the stamp.
+
+Use understated dark-charcoal typewriter-style typography with slightly imperfect printed ink.
+
+Keep all text correctly spelled and fully legible. Do not add slogans, logos, signatures, coordinates, QR codes, social handles, watermarks, or random text.
+
+FINAL AESTHETIC
+
+The finished poster should feel like a quiet collectible field-journal page:
+
+realistic travel photograph × handmade rubber stamp × aged paper × archival typography.
+
+The left side documents the place or subject; the right side preserves its visual memory as a small handmade stamp.
+
+Elegant, restrained, tactile, nostalgic, and professionally art-directed.
+
+STRICT 4:3 LANDSCAPE | EXACT 50/50 SPLIT | TEXT-ONLY GENERATION | PREMIUM PRINT QUALITY | NO REFERENCE IMAGE REQUIRED.
+```
+
+<a id="poster-branding-85"></a>
+### 258. 미니멀 펄러 비즈 공예 포스터
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-85#poster-branding-85)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2102318473997426892)
+
+주제나 랜드마크를 흰 테두리가 둘러진 작은 열융착 펄러 비즈 픽셀 아트로 만들어 여백 있는 4:5 인쇄물 위에 배치합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-85#poster-branding-85"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-85.webp" width="320" alt="미니멀 펄러 비즈 공예 포스터 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a premium 4:5 vertical Perler Bead editorial artwork for [COUNTRY / LOCATION / SUBJECT].
+
+VISUAL GENERATION
+Build the entire composition creatively from [COUNTRY / LOCATION / SUBJECT]. Automatically identify the most recognizable subject, landmark, character, animal, architecture, landscape, or cultural element associated with it.
+
+PERLER BEAD ART
+Transform the main subject into a miniature Perler Bead artwork made from precisely arranged rounded plastic beads. Every bead should have a clearly visible central hole, authentic matte plastic texture, subtle dimensionality, and realistic heat-fused construction.
+
+Preserve the subject's most recognizable silhouette, proportions, pose, and signature colors while simplifying unnecessary details. Build highlights, shadows, and depth entirely through neighboring solid-color beads. No gradients, watercolor effects, soft brushwork, or painterly transitions.
+
+Add a clean white Perler Bead outline around the entire artwork, following the subject with a naturally stepped pixel-like edge.
+
+COMPOSITION
+Place the finished Perler Bead artwork small and refined in the upper-center of the frame, surrounded by generous negative space. Divide the composition into two balanced horizontal zones, creating a clean 50/50 editorial structure.
+
+Use a soft, low-saturation background palette inspired by [COUNTRY / LOCATION / SUBJECT], with subtle paper grain and tactile printed texture. Add only a very soft natural shadow beneath the bead artwork so it feels physically placed on the surface.
+
+TYPOGRAPHY
+Keep typography minimal and restrained. If text is used, include only a short elegant English title related to [COUNTRY / LOCATION / SUBJECT]. No excessive labels, captions, logos, or decorative text.
+
+FINAL AESTHETIC
+Perler Bead craftsmanship × minimalist travel editorial × lifestyle photography book × tactile paper texture × refined negative space. The result should feel like a premium physical art piece photographed from above, combining playful bead craftsmanship with sophisticated editorial design.
+
+Avoid photorealistic subjects, CGI plastic, smooth gradients, watercolor, painterly effects, oversized bead art, clutter, excessive text, logos, watermarks, or distorted bead patterns.
+
+FORMAT: 4:5 vertical, 50/50 balanced composition, small centered Perler Bead artwork, generous negative space.
+```
+
+<a id="poster-branding-86"></a>
+### 259. 올드머니 베이지 가을 과슈 아트
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-86#poster-branding-86)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2105170431577870682)
+
+아이보리·카멜·캐시미어 베이지 톤과 부드러운 과슈·드라이브러시 기법으로 고요하고 우아한 가을의 한 장면을 그립니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-86#poster-branding-86"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-86.webp" width="320" alt="올드머니 베이지 가을 과슈 아트 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create a premium 4:5 vertical noble-beige autumn editorial artwork for [COUNTRY / LOCATION / SUBJECT].
+
+TEXT-TO-IMAGE ONLY — generate the entire artwork creatively from [COUNTRY / LOCATION / SUBJECT] alone. No reference image required.
+
+CORE CONCEPT
+Create a small, intimate autumn moment surrounded by generous warm ivory negative space, as if a precious fragment of an autumn memory has been painted onto a luxury art-book page. Automatically determine the most fitting human figure, setting, foliage, atmosphere, and seasonal details associated with [COUNTRY / LOCATION / SUBJECT].
+
+SUBJECT & WARDROBE
+Place one elegant human figure within the scene, wearing understated Italian quiet-luxury autumn clothing: soft cashmere, fine wool, brushed suede, or refined natural fabrics with relaxed tailoring.
+
+Use a sophisticated tonal wardrobe of ivory, cream, oatmeal, sand, camel, cappuccino, taupe, and soft greige. Keep the styling effortless, timeless, minimal, and free of visible branding or logos.
+
+ARTISTIC STYLE
+Render the scene as delicate soft gouache and sophisticated dry-brush painting with subtle handmade texture, translucent tonal transitions, softly unfinished edges, and gentle color fading into the surrounding ivory paper.
+
+Keep the human figure more refined and visually defined than the surrounding painterly environment, while maintaining a natural, understated appearance.
+
+COLOR PALETTE
+Build the entire artwork around noble beige and warm neutral tones: warm ivory, ecru, parchment, cashmere beige, oatmeal, sand, biscuit, light camel, mushroom, greige, and warm taupe.
+
+Use only restrained accents of muted chocolate, dusty olive, or softly browned foliage. Avoid strong orange, red, yellow, or rustic autumn colors.
+
+AUTUMN DETAILS
+Add only a few delicate autumn leaves and understated foliage. Let several pale beige or muted ochre leaves subtly extend beyond the painted scene into the surrounding negative space.
+
+LIGHTING
+Use soft diffused creamy light with a slightly luminous quality, gentle contrast, and no harsh shadows. Emphasize tactile natural fabrics, quiet atmosphere, and sophisticated tonal harmony.
+
+FINAL AESTHETIC
+Luxury art-book page × noble beige autumn painting × soft gouache × Italian quiet luxury × cashmere-like tonal harmony × minimalist editorial composition.
+
+The result should feel serene, intimate, expensive, tactile, collectible, and timeless.
+
+Avoid photorealism, saturated autumn colors, rustic styling, excessive foliage, harsh contrast, heavy shadows, excessive accessories, busy backgrounds, collage layouts, hard frames, logos, text, watermarks, or artificial 3D rendering.
+
+FORMAT: 4:5 vertical, generous warm-ivory negative space, refined minimalist composition.
+```
+
+<a id="poster-branding-87"></a>
+### 260. 애니 낙서 벽 앞 스트리트 화보
+
+작성자 [@harboriis](https://x.com/harboriis) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-87#poster-branding-87)** · [원본 게시물](https://x.com/harboriis/status/2100457864431022513)
+
+핑크 단발머리에 체크 셔츠를 입은 여성이 손그림 낙서가 가득한 콘크리트 벽 앞에 서 있고 발치에는 스카프 맨 고양이가 앉아 있습니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-87#poster-branding-87"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-87.webp" width="320" alt="애니 낙서 벽 앞 스트리트 화보 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create an ultra-realistic vertical 9:16 cinematic street-fashion photograph of a young woman standing casually beside a warm beige concrete wall covered with charming hand-drawn black pencil-style doodles.
+
+The woman has a short pastel pink bob haircut with soft layered ends and natural texture. She wears a loose red and black plaid flannel shirt over a simple white top, relaxed light-wash wide-leg jeans, and clean white sneakers. Her hands are casually tucked into her jeans pockets, her body slightly angled, with a soft confident smile and relaxed natural expression.
+
+Behind her, the wall features a large hand-drawn anime-style girl illustration with a short bob haircut, winking face and both hands making peace signs, surrounded by small hearts, stars, flowers and playful doodles. The illustrated character should feel like a charming handmade wall sketch.
+
+A cute chubby gray-and-white cat sits beside the woman's feet in the foreground, wearing a small red-and-white gingham scarf around its neck, looking directly toward the camera.
+
+Late-afternoon golden sunlight creates long dramatic shadows across the wall and pavement, including the woman's realistic shadow blending naturally with the wall illustration. Warm beige and muted earthy tones, soft golden-hour glow, subtle film grain, realistic skin texture, natural fabric details, authentic street photography, cinematic lighting, shallow depth of field, realistic proportions, highly detailed, photorealistic, editorial fashion photography, candid yet carefully composed.
+
+Full-body composition, woman and cat completely visible, vertical framing, camera at approximately eye level, natural perspective, premium photography quality, 8K detail, no text, no watermark.
+```
+
+<a id="poster-branding-88"></a>
+### 261. 풍경 타이포 3단 여행 포스터
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-88#poster-branding-88)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2100089588559802619)
+
+상·하단 파노라마 풍경 사이에 여행지 풍경으로 속을 채운 초대형 볼드 영문 지명 타이포그래피를 배치한 4:5 빈티지 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-88#poster-branding-88"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-88.webp" width="320" alt="풍경 타이포 3단 여행 포스터 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a premium ultra-high-resolution illustrated travel poster for **[LOCATION]**, designed as a sophisticated vintage adventure-travel editorial poster in a strict **4:5 vertical format**.
+
+Build the composition around the destination’s most iconic landscapes, landmarks, wildlife, architecture, cultural symbols, and natural features. Create a strong **three-level visual composition**:
+
+1. **TOP SECTION:** A dramatic panoramic hero scene representing [LOCATION], featuring its most recognizable landscape or landmark under beautiful atmospheric skies. Add a few authentic destination-specific elements such as wildlife, vegetation, architecture, or local details.
+
+2. **CENTER SECTION:** Make **“[LOCATION NAME]”** extremely large and dominant across the poster using bold condensed geometric sans-serif typography. Fill the interior of the letters with a detailed scenic image of the destination, seamlessly combining mountains, coastline, forests, architecture, glaciers, desert, cityscape, or other relevant scenery. Keep the typography perfectly readable while allowing the imagery to extend naturally through the letters.
+
+3. **BOTTOM SECTION:** Create a second expansive scenic panorama showing another iconic aspect of [LOCATION], with foreground details such as native wildlife, vegetation, water, rocks, streets, buildings, or cultural elements. Make it visually connected to the central typography and upper landscape.
+
+Surround the composition with subtle **editorial travel-poster typography**, including short destination-relevant phrases, geographic references, and atmospheric descriptive words. Keep all secondary text minimal, correctly spelled, evenly spaced, and visually subordinate to the main location name.
+
+**ART STYLE:** Premium vintage travel illustration × mid-century editorial poster × modern screen print aesthetic. Handcrafted painterly texture, bold shapes, sophisticated composition, slightly weathered print character, cinematic landscapes, rich environmental detail, and authentic destination identity.
+
+**COLOR:** Automatically derive a refined palette from [LOCATION] and its natural environment. Use harmonious earthy and atmospheric tones with strong contrast, avoiding excessive colors.
+
+**COMPOSITION:** Strong visual hierarchy, balanced negative space, layered scenery, oversized typography, seamless image-filled lettering, panoramic landscape bands, elegant editorial spacing, and premium collectible travel-poster design.
+
+**TEXT RULES:** The primary headline must be exactly **“[LOCATION NAME]”**. All visible text must be in English, correctly spelled, clean, intentional, and legible. Do not add random words, fake logos, watermarks, or meaningless text.
+
+**QUALITY:** Ultra-high resolution, razor-sharp details, crisp typography, sophisticated illustration, realistic environmental depth, polished print texture, professional travel-poster finish.
+
+**FORMAT:** STRICT **4:5 VERTICAL**.
+```
+
+<a id="poster-branding-89"></a>
+### 262. 국가 랜드마크 DNA 조각상
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-89#poster-branding-89)** · [원본 게시물](https://x.com/Naiknelofar788/status/2100487806481305998)
+
+한 나라의 상징적인 건축물과 자연, 문화를 거대한 미래형 DNA 이중나선 조형물로 엮어내고 금속 입체 레터링을 새겨 넣습니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-89#poster-branding-89"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-89.webp" width="480" alt="국가 랜드마크 DNA 조각상 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a breathtaking surreal architectural masterpiece where [COUNTRY] is transformed into a giant DNA double helix, with the word “[COUNTRY]” prominently integrated into the structure itself.
+
+The DNA helix rises vertically as a monumental futuristic sculpture. The two twisting strands are built from the architecture, culture, landscapes, landmarks, patterns, and visual identity of [COUNTRY]. Intricate miniature buildings, famous landmarks, traditional architecture, roads, bridges, transportation, mountains, rivers, plants, and cultural details naturally grow along the twisting DNA strands.
+
+The country name “[COUNTRY]” should be beautifully incorporated into the architecture, formed from elegant metallic architectural lettering near the center or lower section of the helix. The letters should feel physically built into the structure, with realistic depth, shadows, reflections, and architectural detailing — not like flat digital text.
+
+Make the DNA base pairs connect different cultural elements of the country, creating the feeling that the entire identity of [COUNTRY] is encoded into its DNA.
+
+Use sophisticated materials inspired by the country: stone, bronze, copper, glass, ceramic, and subtle illumination. Add tiny architectural details and floating particles around parts of the helix for a magical transformation effect.
+
+Minimal warm ivory background, soft cinematic studio lighting, elegant shadows, premium museum-installation aesthetic, photorealistic materials, ultra-detailed, surreal yet believable, visually striking and highly shareable.
+
+Composition: centered monumental hero sculpture, vertical 4:5, dramatic perspective, clean negative space, no people, no extra text, no logos, no watermark.
+```
+
+<a id="poster-branding-90"></a>
+### 263. 비니·선글라스 화이트 패딩 스냅
+
+작성자 [@weiinberg](https://x.com/weiinberg) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-90#poster-branding-90)** · [원본 게시물](https://x.com/weiinberg/status/2101884475106021421)
+
+검은 니트 비니와 미러 선글라스, 목 끝까지 잠근 화이트 패딩과 유선 이어폰으로 도회적이고 시크한 인코그니토 무드를 연출합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-90#poster-branding-90"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-90.webp" width="320" alt="비니·선글라스 화이트 패딩 스냅 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+A straight-on close-up shot features the woemn in reference, almost entirely obscured by practical outerwear accessories: a black ribbed knit beanie, large reflective black sunglasses, and white wired apple earphones, paired with a high-collared, white puffer jacket zipped to the top. The jacket bears the Nike logo in black embroidery on the left shoulder. The scene is set in a brightly-lit, industrial indoor environment, with part of a high, cream-colored ceiling visible and some glossy metallic or photographic posters in the background. The lighting is bright with soft, diffuse overhead fill, creating no harsh shadows and only faint highlights on the glossy surfaces. Dominant colors are black, and neutral, with a few muted synthetic colors from the surroundings. The shot is captured with a smartphone camera in normal lens perspective, and there is moderate digital sharpening but no significant noise. The mood is urban, pragmatic. and intentionally obscured, with a modestly futuristic, incognito vibe.
+```
+
+<a id="poster-branding-91"></a>
+### 264. 황동 인형뽑기 제품 상업 화보
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-91#poster-branding-91)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2102257393216463021)
+
+정교한 황동 기계 집게가 아래 가득 쌓인 동일 제품 더미 속에서 단 하나의 히어로 제품을 집어 올리는 4:5 광고 스튜디오 컷입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-91#poster-branding-91"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-91.webp" width="320" alt="황동 인형뽑기 제품 상업 화보 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a hyper-realistic premium editorial product photograph for [PRODUCT], inspired by a luxury claw/crane arcade machine, in a vertical 4:5 composition.
+
+A polished gold/brass metallic claw descends from the top of the frame, gripping and lifting one [PRODUCT] in the upper-center. Accurately visualize the product’s real-world shape, materials, packaging, colors, branding, and distinctive design.
+
+Below the claw, create a massive overflowing pile of identical [PRODUCT] items, naturally scattered and stacked across the lower two-thirds of the frame. Make every object physically believable with realistic scale, perspective, contact shadows, reflections, and depth.
+
+The claw mechanism features detailed articulated joints, gears, bolts, mechanical components, and a visible coiled cable extending upward, constructed from polished gold/brass metal with realistic reflections.
+
+Use a seamless warm studio background with a muted tone that naturally complements the product’s colors. Apply soft cinematic studio lighting, subtle warm highlights, realistic shadows, controlled reflections, and premium commercial photography aesthetics.
+
+The composition should instantly communicate a playful claw-machine concept while maintaining a sophisticated luxury advertising look. Sharp details, photorealistic materials, vibrant yet cohesive colors, realistic depth, clean framing, high-end editorial quality.
+
+Preserve the recognizable identity of [PRODUCT]. Do not invent unrelated packaging, alter its core design, add unnecessary text, or introduce extra branding.
+
+No text overlays, no watermark, no distorted objects, no malformed products.
+
+Aspect Ratio: 4:5
+Style: Hyper-realistic premium commercial product photography generate for buldak
+```
+
+<a id="poster-branding-92"></a>
+### 265. 요루바 아그바다 스튜디오 화보
+
+작성자 [@abs_crea8or](https://x.com/abs_crea8or) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-92#poster-branding-92)** · [원본 게시물](https://x.com/abs_crea8or/status/2102201212049203309)
+
+참조 얼굴의 인물이 자수 장식 요루바 전통 아그바다와 필라 모자를 입고 은은한 벽감 조명의 스튜디오에 선 3:4 전신 포트레이트입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-92#poster-branding-92"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-92.webp" width="320" alt="요루바 아그바다 스튜디오 화보 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Use the uploaded photo as the facial identity reference
+
+Add a small premium gold crown-and-shield monogram emblem in the lower-right corner featuring elegant initials such as “ABS”, designed like a luxury personal-brand crest.
+
+Prompt:
+
+Create a premium full-body studio portrait of an elegant adult African man wearing luxurious traditional Yoruba-inspired attire, closely matching the reference image.
+
+Dress him in a richly tailored agbada-style outfit made from vertically striped deep green, navy blue, and muted beige fabric. Add intricate cream-and-gold floral embroidery across the chest and lower front, with refined decorative stitching around the neckline. Underneath, include a matching traditional inner top.
+
+Complete the look with a matching striped Yoruba fila cap, neatly structured and slightly folded to one side. Add layered black traditional bead necklaces, black beaded bracelets, a sophisticated silver wristwatch, and a subtle ring.
+
+Pose him standing confidently and facing the camera with a composed, dignified expression. One hand should rest naturally around his midsection while the other holds a slim black traditional walking cane vertically beside him.
+
+Style the lower outfit with tailored light-brown/tan trousers and polished black leather lace-up shoes.
+
+Background & Environment
+
+Create a sophisticated minimalist indoor studio with:
+
+Warm beige/tan walls
+
+A polished wooden floor
+
+A large rectangular architectural wall feature behind him
+
+Four evenly spaced vertical recessed niches
+
+Soft golden lighting glowing from inside each niche
+
+Clean, symmetrical composition
+
+No distracting furniture or props
+
+Lighting
+
+Use warm luxury studio lighting with soft highlights on the face and clothing, realistic skin texture, subtle shadows beneath the agbada, and gentle separation from the background.
+
+Photography Style
+
+High-end African fashion editorial photography, ultra-realistic textile detail, natural skin tones, sharp facial features, accurate fabric folds, premium cultural portraiture, sophisticated color grading, shallow but controlled depth of field, 85mm portrait-lens aesthetic, crisp professional finish.
+
+Composition: full-body portrait, centered subject, straight-on camera angle, symmetrical framing, vertical 3:4 aspect ratio, photorealistic, premium magazine-quality finish.
+```
+
+<a id="poster-branding-93"></a>
+### 266. 폰카·85mm 보케 분할 포스터
+
+작성자 [@lovimg_com](https://x.com/lovimg_com) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-93#poster-branding-93)** · [원본 게시물](https://x.com/lovimg_com/status/2100498666763030990)
+
+인물·포즈·구도를 고정한 채 상단에는 스마트폰 스냅을, 하단에는 85mm f/1.2 단렌즈의 입체적인 광학 보케를 시뮬레이션해 비교합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-93#poster-branding-93"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-93.webp" width="320" alt="폰카·85mm 보케 분할 포스터 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+请基于我上传的照片，制作一张独立的3:4竖版“焦外抽离双生”视觉海报。
+
+画面严格分为上下两个区域，高度1:1，各占50%。
+
+上下必须保持：
+
+同一个主体、同一张脸、同一个动作、同一个姿态、同一个视线方向、同一个主体位置、同一个场景、同一个拍摄角度、同一套构图关系。
+
+不要重新设计人物。
+
+不要更换背景。
+
+不要改变照片内容。
+
+上半部分｜REAL
+
+完整保留上传的原始照片。
+
+保持原始手机摄影、数码相机或生活抓拍质感。
+
+人物、背景、环境信息全部保留。
+
+可以进行轻度曝光和色彩整理，但不要改变景深关系。
+
+让观众能够明确看到照片原本的真实状态。
+
+下半部分｜85MM F/1.2
+
+严格基于上半部分相同画面重新模拟一次专业全画幅大光圈人像摄影。
+
+模拟：
+
+85mm全画幅定焦镜头，f/1.2光圈。
+
+主体眼睛、面部、主要轮廓保持高清锐利。
+
+根据真实空间距离重新计算景深。
+
+主体所在焦平面清晰。
+
+主体前后的环境按照距离逐级进入失焦状态。
+
+近距离背景保持少量结构。
+
+中距离背景开始柔化。
+
+远距离背景完全转化为自然奶油焦外。
+
+背景中的：
+
+路灯、车灯、橱窗、树叶反光、金属反射、阳光高光
+
+自然转化为不同大小、不同虚化程度的真实光学bokeh。
+
+焦外必须具有真实镜头特征：
+
+柔和圆形光斑、边缘轻微猫眼形变、高光渐变、前后景深层次、真实空间压缩感。
+
+人物头发、肩膀、衣服边缘不能出现人工抠图感。
+
+发丝与焦外之间需要自然过渡。
+
+保留轻微镜头呼吸、色散、颗粒、曝光误差和真实摄影缺陷。
+
+最终效果必须像：
+
+同一个摄影师没有移动位置，只把普通手机换成了一支85mm F1.2专业镜头重新拍了一次。
+
+禁止：
+
+整块背景高斯模糊。
+
+禁止背景变成没有空间层级的一团颜色。
+
+禁止把人物抠出来贴在模糊背景上。
+
+禁止换脸。
+
+禁止改变人物动作。
+
+禁止增加不存在的建筑或景物。
+
+禁止插画感。
+
+禁止过度磨皮。
+
+禁止塑料皮肤。
+
+禁止AI棚拍感。
+```
+
+<a id="poster-branding-95"></a>
+### 267. 설원 위 붉은 티타늄 양자 관측탑
+
+작성자 [@listudio](https://x.com/listudio) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-95#poster-branding-95)** · [원본 게시물](https://x.com/listudio/status/2100928131880321096)
+
+광활한 빙설 지대 위에 치솟은 세 조각의 진홍빛 티타늄 관측탑과 장노출 붉은 광궤, 작은 인물 실루엣을 2:3 비율로 대비시킵니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-95#poster-branding-95"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-95.webp" width="320" alt="설원 위 붉은 티타늄 양자 관측탑 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+单一超高垂直体量对抗广阔雪原；建筑略偏左，天空和右侧山坡形成负空间；红色实体与黑色缝隙产生强烈图底关系；人物极小用于尺度参照；雾遮山脊；红光沿地面延展；长曝光强化雾与光轨。
+最终提示语：竖幅 2:3 的极简未来建筑艺术摄影，冷白冻原上耸立一座极高、极窄的量子观测塔，位置略偏左。塔体不是双刃形，而是由三片错位折叠的深绯红钛金属鳍片构成，中央留出一道深黑垂直负空间，顶部形成不对称切角。塔基只占很小面积，一条细锐红色能量光带沿雪地横向延伸后渐隐。右下远处放置一个极小的黑色人影作为尺度，右侧灰白山坡被低云吞没。天空占据大量留白，画面克制，没有城市与装饰。金属表面微粗糙、边缘精确、红色不饱和偏冷，环境以冰灰、铅白、雾蓝为主。长曝光让山雾如薄纱横移，地面红光拉成平滑光轨，建筑本体保持建筑摄影般清晰。冷峻、神秘、纪念碑尺度、高端科技广告质感。无文字、无 logo、无水印、无飞船、无繁复灯带。
+----
+Made by ➡️
 ```
 
 [← README로 돌아가기](../README_ko.md)
