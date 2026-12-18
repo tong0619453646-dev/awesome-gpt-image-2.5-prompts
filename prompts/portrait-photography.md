@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-391_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 📷 Portrait photography · Awesome GPT Image 2.5 Prompts
 
-[← Back to the README](../README.md) · 76 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 82 cases on this page. The prompts are not translated.
 
 > People and candid scenes written like a photographer's brief: lens, light, skin texture and mood.
 
@@ -96,6 +96,12 @@
 - [Retro Gadgets Reimagined as Landmark Architecture](#portrait-photography-78)
 - [4K Marketplace Car Listing Edit with Blurred Plate](#portrait-photography-80)
 - [Sunlit Japanese Countryside Roadside Summer Portrait](#portrait-photography-81)
+- [Aligned Sketchbook & Landmark Photo](#portrait-photography-82)
+- [4-Decade Isometric Cutaway Grid](#portrait-photography-83)
+- [Frozen Breath Ice-Tunnel Creature](#portrait-photography-84)
+- [2x2 Everyday Gadgets as Architecture](#portrait-photography-85)
+- [Colossal Bicycle Wheel Bridge Terrain](#portrait-photography-87)
+- [Living Colossal Top Hat Creature 3D](#portrait-photography-88)
 
 <a id="portrait-photography-01"></a>
 ### 1. Weathered sailor mending a net on a fishing boat
@@ -1378,6 +1384,159 @@ Captures a 9:16 crisp daylight portrait of a short-haired woman in a white sailo
 
 ```text
 9:16竖画幅。户外自然日光真实感街头人像写实摄影，超高清纯净画质与高信噪比，整体呈现澄澈天空蓝、纯净白与青翠原野交织的明朗日系色调，伴随大光圈柔和景深与真实日光漫反射。正视略带微仰的胸腰半身中近景构图，主体端立于画面正中央偏左，公路路沿石斜向延伸拉开空间纵深，右侧展现辽阔的草坪与田野。一位气质清甜纯净与微冷高级感的22岁短发女性伫立于乡间路侧；身姿端庄挺拔，双肩舒展平直，头部轻微侧倾凝视镜头，展现出随性自然的青春动势张力。她双臂自然垂于身侧，右手腕佩戴精致的金色细手链，手指轻搭在低腰裤腰边缘；腰腹平坦紧致，露出光洁白皙的腹部线条与优美锁骨；双足平稳立于平整的沥青路面边缘。她身穿一件修身纯白色无袖针织短款背心，衣身覆有立体精致的菱形暗纹编织肌理，领口拼接大翻领水手领并饰以立体蝴蝶结与黑色波浪蕾丝滚边，下着一条低腰深灰色牛仔短裤；颈间佩戴纤细的银色蝴蝶吊坠项链；一头乌黑顺直的日系齐耳短发（波波头）内扣修饰着巴掌脸，轻薄齐刘海温顺垂落额前，一双清澈透亮的灰绿色彩瞳灵动深邃，唇上涂抹着明艳水润的水红色唇釉。灰绿色的宝石双眸清亮深情直视镜头，眼波澄澈含光，双颊泛着阳光烘烤出的自然粉晕（表征层），嘴角想要保持平直冷峻却在边缘隐隐漾开一丝若有若无的清甜浅笑🌸✨。晴朗炽烈的斜向日光倾泻而下，在冷白透亮的凝脂肌肤上形成通透温润的粉橘次表面漫反射，肩颈、锁骨与平坦腹部泛着细腻的奶油水光高光，针织菱形织纹与牛仔布料呈现出真实立体的阴影反差；空灵、流萤与微醺幻觉交织出极致纯净明朗的夏日诗意，背景由干净平整的乡间沥青道路、白色道沿石、远处青翠草地与无垠纯净的湛蓝天幕极简铺展，光影雕琢至像素级生动瑰丽。
+```
+
+<a id="portrait-photography-82"></a>
+### 77. Aligned Sketchbook & Landmark Photo
+
+by [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-82#portrait-photography-82)** · [Original post](https://x.com/Naiknelofar788/status/2109867363743215809)
+
+A 4:5 travel photo of a hand holding an open black-ink architectural sketchbook aligned directly with the real landmark behind it.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-82#portrait-photography-82"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-82.webp" width="320" alt="Aligned Sketchbook &amp; Landmark Photo – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a stunning, photorealistic travel photograph of a person standing at the exact real-world location of [LANDMARK], holding an open pocket-sized sketchbook in the foreground. The sketchbook contains a beautiful, hand-drawn black-ink architectural sketch of that exact landmark, with fine pen strokes, intricate details, natural imperfections, and handwritten travel-journal notes.
+
+The magic is in the composition: The real landmark stands directly behind the sketchbook, perfectly aligned with its hand-drawn version, creating a beautiful visual connection between the real world and the artist’s drawing. The sketch should look like someone visited the place, sat nearby, and carefully drew the architecture by hand.
+
+Capture the person’s hand naturally holding the sketchbook, with the landmark clearly visible in the background. Use shallow depth of field, soft natural daylight, realistic shadows, subtle film grain, and an authentic travel-photography aesthetic.
+
+The sketchbook should have slightly textured cream-colored pages, a simple binding, and a delicate ribbon bookmark. The drawing must remain monochrome, using only black ink and fine pencil lines.
+
+Important details:
+
+Keep the actual landmark architecturally accurate and instantly recognizable.
+Match the sketch to the real building’s exact structure, proportions, windows, towers, and distinctive features.
+Make the background location feel authentic, including its surrounding streets and buildings.
+Keep the hand and sketchbook sharp, with the real landmark slightly softened but still recognizable.
+Natural human hand anatomy, realistic perspective, professional travel photography.
+No cartoon effects, no 3D render, no artificial-looking architecture, no excessive filters.
+
+Overall mood: Artistic, nostalgic, authentic, and travel-journal inspired — like a beautiful moment captured during a real trip.
+
+Aspect ratio: 4:5, vertical composition.
+```
+
+<a id="portrait-photography-83"></a>
+### 78. 4-Decade Isometric Cutaway Grid
+
+by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-83#portrait-photography-83)** · [Original post](https://x.com/Gdgtify/status/2113546971243778189)
+
+A 2x2 16:9 architectural visualization comparing isometric multi-story section cuts populated with tiny figures across four eras.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-83#portrait-photography-83"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-83.webp" width="480" alt="4-Decade Isometric Cutaway Grid – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+2x2 grid, 16:9, do this for 4 decades: 1880, 1920, 1990, 2025 A₁  ISOMETRIC SECTION CUT (master)   true isometric/dimetric camera angle; the building's roof and at least one facade 
+      wall are sliced away (section cut) to expose all interior floors and rooms simultaneously.   ¬A₁ = perspective camera / solid exterior / no cutaway / single floor.
+A₂  PROGRAMMATIC ZONING   the building is divided into distinct functional zones/rooms across multiple levels, each 
+      serving a specific, logical purpose related to the topic.   ¬A₂ = single use / illogical layout / empty floors.
+A₃  NARRATIVE FURNISHING   every exposed room is densely populated with topic-specific furniture, equipment, and props 
+      that clearly communicate its function and tell a story.   ¬A₃ = empty rooms / generic furniture / props unrelated to topic.
+A₄  SCALE FIGURES & ACTION   architectural-scale tiny people (1:50 or 1:100) are placed throughout the spaces, actively 
+      using the furniture and props, providing scale and life.   ¬A₄ = no people / static mannequins / wrong scale / giant people.
+A₅  CONTEXTUAL BASE & MATERIALITY   the building sits on a detailed ground plane (landscaping, hardscape, street) and is 
+      rendered in a cohesive, high-fidelity material palette (concrete, wood, glass) with clean, bright lighting.   ¬A₅ = floating building / no ground / low-poly / dark/moody lighting.
+η   HONEST ARCH-VIZ   clean lines, realistic material textures (wood grain, concrete pores), soft ambient occlusion, crisp shadows.
+FORBIDDEN = perspective camera · solid exterior · empty rooms · generic props · no people · wrong scale · floating building · low-poly · dark lighting
+```
+
+<a id="portrait-photography-84"></a>
+### 79. Frozen Breath Ice-Tunnel Creature
+
+by [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-84#portrait-photography-84)** · [Original post](https://x.com/RealLeeForest/status/2117074215895740451)
+
+A sculpted 3D render of a creature exhaling a frozen breath solidified into a branching ice tunnel under cold side lighting.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-84#portrait-photography-84"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-84.webp" width="320" alt="Frozen Breath Ice-Tunnel Creature – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+3D render of a creature whose open mouth releases a single frozen breath that has already hardened into a branching tunnel of ice, the tunnel walls still showing the interior shape of its throat under cold side light, strong material and lighting control.
+```
+
+<a id="portrait-photography-85"></a>
+### 80. 2x2 Everyday Gadgets as Architecture
+
+by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-85#portrait-photography-85)** · [Original post](https://x.com/Gdgtify/status/2111008745874452615)
+
+A 2x2 architectural photography grid transforming four everyday gadgets into inhabitable buildings while preserving their silhouette.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-85#portrait-photography-85"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-85.webp" width="480" alt="2x2 Everyday Gadgets as Architecture – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+2x2 grid, 16:9, do this for common gadgets SELECT architectural_render
+FROM latent_speculative_architecture
+
+WHERE source_topic = [TOPIC]
+
+AND primary_form =
+    infer_signature_silhouette([TOPIC])
+
+AND morphology_preservation >= 0.90
+
+AND transformation_rule =
+    'source object itself becomes inhabitable architecture'
+
+AND facade_system =
+    translate_surface_materials_to_architecture([TOPIC])
+
+AND spatial_program =
+    infer_semantically_relevant_building_use([TOPIC])
+
+AND environment =
+    infer_context_that_strengthens_topic_identity([TOPIC])
+
+AND human_scale_cues >= 5
+
+AND realism = 'high-end architectural photography'
+
+ORDER BY
+    source_recognition DESC,
+    architectural_plausibility DESC,
+    inhabitability DESC,
+    environment_integration DESC,
+    cinematic_realism DESC
+
+LIMIT 1;
+```
+
+<a id="portrait-photography-87"></a>
+### 81. Colossal Bicycle Wheel Bridge Terrain
+
+by [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-87#portrait-photography-87)** · [Original post](https://x.com/RealLeeForest/status/2115836063038005551)
+
+A photorealistic surreal vista of a massive bicycle wheel serving as circular terrain with spoke bridges and a lone cyclist.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-87#portrait-photography-87"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-87.webp" width="320" alt="Colossal Bicycle Wheel Bridge Terrain – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Photorealistic cinematic view of an enormous bicycle wheel standing as circular terrain, spokes hardened into bridges that span the rim, a rider silhouette frozen mid-pedal on the upper arc under clear side light.
+```
+
+<a id="portrait-photography-88"></a>
+### 82. Living Colossal Top Hat Creature 3D
+
+by [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-88#portrait-photography-88)** · [Original post](https://x.com/RealLeeForest/status/2116983616790294873)
+
+A 3D render of a giant top hat transformed into an armored living creature tilted across a confetti plain under low side light.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-88#portrait-photography-88"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-88.webp" width="320" alt="Living Colossal Top Hat Creature 3D – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+3D render of a colossal top hat grown into a living creature, felt body as armored hide and ribbon as a trailing spine, frozen mid-tilt across a plain of scattered confetti under low side light, strong material and lighting control.
 ```
 
 [← Back to the README](../README.md)

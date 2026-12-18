@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-391_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README_zh-TW.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # ✏️ 圖片編輯 · Awesome GPT Image 2.5 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 34 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 38 則。提示詞保持原文，未翻譯。
 
 > 只改上傳照片中的一處，其餘維持原樣的提示詞。
 
@@ -54,9 +54,13 @@
 - [八九十年代底片草地紅玫瑰時尚照](#image-editing-32)
 - [海底遺跡白紗丁達爾光夢幻水下照](#image-editing-33)
 - [貼地仰拍純白棚拍時尚英雄感大片](#image-editing-36)
+- [復古紅裙室內時尚雜誌人像](#image-editing-37)
+- [高訂秀場粗墨線時尚插畫](#image-editing-38)
+- [暖光室內門廊電影感生活人像](#image-editing-39)
+- [山海經異獸實體展廳書法海報](#image-editing-40)
 
 <a id="image-editing-01"></a>
-### 358. 資訊圖譯成西班牙文並保留版式
+### 416. 資訊圖譯成西班牙文並保留版式
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#translate-while-preserving-layout) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-01#image-editing-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#translate-while-preserving-layout)
 
@@ -71,7 +75,7 @@ Translate the text in the infographic to Spanish. Do not change any other aspect
 ```
 
 <a id="image-editing-02"></a>
-### 359. 把參考圖風格套用在騎機車的人物上
+### 417. 把參考圖風格套用在騎機車的人物上
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#transfer-a-visual-style) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-02#image-editing-02)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#transfer-a-visual-style)
 
@@ -86,7 +90,7 @@ Use the same style from the input image and generate a man riding a motorcycle o
 ```
 
 <a id="image-editing-03"></a>
-### 360. 換裝但保持人物面貌不變
+### 418. 換裝但保持人物面貌不變
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#preserve-identity-and-change-clothing) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-03#image-editing-03)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#preserve-identity-and-change-clothing)
 
@@ -101,7 +105,7 @@ Edit the image to dress the woman using the provided clothing images. Do not cha
 ```
 
 <a id="image-editing-04"></a>
-### 361. 把一張圖裡的狗合成進另一張街景
+### 419. 把一張圖裡的狗合成進另一張街景
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#combine-references) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-04#image-editing-04)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#combine-references)
 
@@ -116,7 +120,7 @@ Place the dog from the second image into the setting of image 1, right next to t
 ```
 
 <a id="image-editing-05"></a>
-### 362. 產品去背並輸出透明背景
+### 420. 產品去背並輸出透明背景
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-a-transparent-product-cutout) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-05#image-editing-05)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#create-a-transparent-product-cutout)
 
@@ -135,7 +139,7 @@ Do not restyle the product; remove the background and preserve clean alpha trans
 ```
 
 <a id="image-editing-06"></a>
-### 363. 把手繪草稿變成寫實照片
+### 421. 把手繪草稿變成寫實照片
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-drawing-into-a-realistic-image) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-06#image-editing-06)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-drawing-into-a-realistic-image)
 
@@ -153,7 +157,7 @@ Do not add new elements or text.
 ```
 
 <a id="image-editing-07"></a>
-### 364. 去掉人物手中的花
+### 422. 去掉人物手中的花
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#remove-an-object) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-07#image-editing-07)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#remove-an-object)
 
@@ -168,7 +172,7 @@ Remove the flower from man's hand. Do not change anything else.
 ```
 
 <a id="image-editing-08"></a>
-### 365. 把看板場景改成雪夜
+### 423. 把看板場景改成雪夜
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#change-one-condition) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-08#image-editing-08)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#change-one-condition)
 
@@ -183,7 +187,7 @@ Make it look like a winter evening with snowfall.
 ```
 
 <a id="image-editing-09"></a>
-### 366. 只把白色椅子換成木椅
+### 424. 只把白色椅子換成木椅
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#change-furniture-in-a-room) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-09#image-editing-09)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#change-furniture-in-a-room)
 
@@ -201,7 +205,7 @@ Photorealistic contact shadows and fabric texture.
 ```
 
 <a id="image-editing-10"></a>
-### 367. 修復低解析度圖片且風格不變
+### 425. 修復低解析度圖片且風格不變
 
 作者 [@k_matsumaru](https://x.com/k_matsumaru/status/2097506834659893340) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-10#image-editing-10)** · [原帖](https://x.com/k_matsumaru/status/2097506834659893340)
 
@@ -216,7 +220,7 @@ Upscale this low-resolution image. Do not introduce any new artifacts. Preserve 
 ```
 
 <a id="image-editing-11"></a>
-### 368. 移動檯燈並同步調整光線
+### 426. 移動檯燈並同步調整光線
 
 作者 [@higgsfield_ai](https://x.com/higgsfield_ai/status/2097515081802379736) · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-11#image-editing-11)** · [原帖](https://x.com/higgsfield_ai/status/2097515081802379736)
 
@@ -231,7 +235,7 @@ Move the lamp to the right
 ```
 
 <a id="image-editing-12"></a>
-### 369. 清除圖片裡明顯的 AI 痕跡
+### 427. 清除圖片裡明顯的 AI 痕跡
 
 作者 [@higgsfield_ai](https://x.com/higgsfield_ai/status/2097556101155955113) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-12#image-editing-12)** · [原帖](https://x.com/higgsfield_ai/status/2097556101155955113)
 
@@ -246,7 +250,7 @@ remove slop
 ```
 
 <a id="image-editing-13"></a>
-### 370. 換個角度重拍海報並保留版式
+### 428. 換個角度重拍海報並保留版式
 
 作者 [@ponzponz15](https://x.com/ponzponz15/status/2097513870969688188) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-13#image-editing-13)** · [原帖](https://x.com/ponzponz15/status/2097513870969688188)
 
@@ -261,7 +265,7 @@ Keep the composition and world of the original design on the right, but remake i
 ```
 
 <a id="image-editing-14"></a>
-### 371. 依草圖重新調整構圖
+### 429. 依草圖重新調整構圖
 
 作者 [@Synthetic_Copy](https://x.com/Synthetic_Copy/status/2097461076866560320) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-14#image-editing-14)** · [原帖](https://x.com/Synthetic_Copy/status/2097461076866560320)
 
@@ -276,7 +280,7 @@ change the composition to this
 ```
 
 <a id="image-editing-15"></a>
-### 372. 把草圖變成未來建築
+### 430. 把草圖變成未來建築
 
 作者 [@peter6759](https://x.com/peter6759/status/2097503664789430530) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-15#image-editing-15)** · [原帖](https://x.com/peter6759/status/2097503664789430530)
 
@@ -291,7 +295,7 @@ turn it into a future building
 ```
 
 <a id="image-editing-16"></a>
-### 373. 把照片裡的床鋪整理整齊
+### 431. 把照片裡的床鋪整理整齊
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/03-making-bed-after.md) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-16#image-editing-16)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/03-making-bed-after.md)
 
@@ -316,7 +320,7 @@ Keep the result photorealistic and consistent with the original smartphone photo
 ```
 
 <a id="image-editing-17"></a>
-### 374. 只把孩子的衣服換成象牙白禮服
+### 432. 只把孩子的衣服換成象牙白禮服
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/05-baby-portrait-after.md) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-17#image-editing-17)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/05-baby-portrait-after.md)
 
@@ -335,7 +339,7 @@ Make the new clothing look naturally photographed in the original studio portrai
 ```
 
 <a id="image-editing-18"></a>
-### 375. 黑膠唱機變成半透明玻璃材質
+### 433. 黑膠唱機變成半透明玻璃材質
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/094-imported-.md) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-18#image-editing-18)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/094-imported-.md)
 
@@ -350,7 +354,7 @@ Make the new clothing look naturally photographed in the original studio portrai
 ```
 
 <a id="image-editing-19"></a>
-### 376. 富士山照片變水墨水彩對比圖
+### 434. 富士山照片變水墨水彩對比圖
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/109-imported-.md) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-19#image-editing-19)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/109-imported-.md)
 
@@ -365,7 +369,7 @@ Make the new clothing look naturally photographed in the original studio portrai
 ```
 
 <a id="image-editing-20"></a>
-### 377. 上半實景照片下半手繪插畫的對分海報
+### 435. 上半實景照片下半手繪插畫的對分海報
 
 作者 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-20#image-editing-20)** · [原帖](https://x.com/harboriis/status/2107346549542203400)
 
@@ -405,7 +409,7 @@ Maintain the exact 50/50 split. The top must remain a faithful photograph, while
 ```
 
 <a id="image-editing-21"></a>
-### 378. 基於參考圖的扁平幾何風格雜誌人物海報
+### 436. 基於參考圖的扁平幾何風格雜誌人物海報
 
 作者 [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-21#image-editing-21)** · [原帖](https://x.com/Ziha_ai/status/2108532094796533952)
 
@@ -446,7 +450,7 @@ No extra text, logos, outlined cartoon style, glossy 3D, realistic skin, photore
 ```
 
 <a id="image-editing-22"></a>
-### 379. 實景與秋日水彩手帳對分旅行插畫
+### 437. 實景與秋日水彩手帳對分旅行插畫
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-22#image-editing-22)** · [原帖](https://x.com/Goodmanprotocol/status/2108403968372306010)
 
@@ -512,7 +516,7 @@ OUTPUT:
 ```
 
 <a id="image-editing-23"></a>
-### 380. 1980 年代 35mm 直閃復古大片人像
+### 438. 1980 年代 35mm 直閃復古大片人像
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-23#image-editing-23)** · [原帖](https://x.com/Goodmanprotocol/status/2097954772586557873)
 
@@ -533,7 +537,7 @@ Keep the lighting cinematic yet believable, with soft shadows, realistic highlig
 ```
 
 <a id="image-editing-24"></a>
-### 381. 千禧年直閃數位相機地中海拱門抓拍
+### 439. 千禧年直閃數位相機地中海拱門抓拍
 
 作者 [@abxxai](https://x.com/abxxai) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-24#image-editing-24)** · [原帖](https://x.com/abxxai/status/2097698730564796683)
 
@@ -548,7 +552,7 @@ Two women framed by a sun-bleached stone archway — one in the near foreground 
 ```
 
 <a id="image-editing-25"></a>
-### 382. 巨型橙花中的日系超現實厚塗油畫少女
+### 440. 巨型橙花中的日系超現實厚塗油畫少女
 
 作者 [@Just_Anika_Here](https://x.com/Just_Anika_Here) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-25#image-editing-25)** · [原帖](https://x.com/Just_Anika_Here/status/2125779071837585465)
 
@@ -566,7 +570,7 @@ Two women framed by a sun-bleached stone archway — one in the near foreground 
 ```
 
 <a id="image-editing-26"></a>
-### 383. 古羅馬神廟落日極簡留白 16:9 桌布
+### 441. 古羅馬神廟落日極簡留白 16:9 桌布
 
 作者 [@shushant_l](https://x.com/shushant_l) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-26#image-editing-26)** · [原帖](https://x.com/shushant_l/status/2097988208357474530)
 
@@ -585,7 +589,7 @@ prompt used: Ultra-minimal wallpaper of the Ancient Roman Empire, featuring a so
 ```
 
 <a id="image-editing-27"></a>
-### 384. 地中海風融合復古未來主義的外星百年殖民地
+### 442. 地中海風融合復古未來主義的外星百年殖民地
 
 作者 [@wonder_villas](https://x.com/wonder_villas) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-27#image-editing-27)** · [原帖](https://x.com/wonder_villas/status/2097869977890017784)
 
@@ -602,7 +606,7 @@ Generated with Image 2.5
 ```
 
 <a id="image-editing-28"></a>
-### 385. 暗調窗影皮夾克青年85mm特寫人像
+### 443. 暗調窗影皮夾克青年85mm特寫人像
 
 作者 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-28#image-editing-28)** · [原帖](https://x.com/iamsofiaijaz/status/2102590414570348924)
 
@@ -617,7 +621,7 @@ Ultra-realistic cinematic close-up portrait of a young man use image for face re
 ```
 
 <a id="image-editing-29"></a>
-### 386. 雅加達夜間閃光燈動態模糊抓拍
+### 444. 雅加達夜間閃光燈動態模糊抓拍
 
 作者 [@sereinworld](https://x.com/sereinworld) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-29#image-editing-29)** · [原帖](https://x.com/sereinworld/status/2101902908178776196)
 
@@ -634,7 +638,7 @@ Ultra-realistic cinematic close-up portrait of a young man use image for face re
 ```
 
 <a id="image-editing-30"></a>
-### 387. 深酒紅皮衣門前百合時尚人像
+### 445. 深酒紅皮衣門前百合時尚人像
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-30#image-editing-30)** · [原帖](https://x.com/mehvishs25/status/2102226465475658179)
 
@@ -653,7 +657,7 @@ High-fashion editorial, full-body shot, dramatic shadow and light, tone-on-tone 
 ```
 
 <a id="image-editing-31"></a>
-### 388. 復古剪貼簿多形態僅換臉不改版
+### 446. 復古剪貼簿多形態僅換臉不改版
 
 作者 [@warraich_Ai2](https://x.com/warraich_Ai2) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-31#image-editing-31)** · [原帖](https://x.com/warraich_Ai2/status/2100532000042140040)
 
@@ -702,7 +706,7 @@ The final result must look like the original TARGET IMAGE, with only the woman's
 ```
 
 <a id="image-editing-32"></a>
-### 389. 八九十年代底片草地紅玫瑰時尚照
+### 447. 八九十年代底片草地紅玫瑰時尚照
 
 作者 [@mehvishs25](https://x.com/mehvishs25) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-32#image-editing-32)** · [原帖](https://x.com/mehvishs25/status/2100474309764640921)
 
@@ -718,7 +722,7 @@ The scene evokes the nostalgic look of 1980s–1990s analog film photography, fe
 ```
 
 <a id="image-editing-33"></a>
-### 390. 海底遺跡白紗丁達爾光夢幻水下照
+### 448. 海底遺跡白紗丁達爾光夢幻水下照
 
 作者 [@Techbyhani](https://x.com/Techbyhani) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-33#image-editing-33)** · [原帖](https://x.com/Techbyhani/status/2102313364026454076)
 
@@ -743,7 +747,7 @@ Style: photorealistic, cinematic fantasy, ethereal underwater photography, dream
 ```
 
 <a id="image-editing-36"></a>
-### 391. 貼地仰拍純白棚拍時尚英雄感大片
+### 449. 貼地仰拍純白棚拍時尚英雄感大片
 
 作者 [@Alyssa4aicreate](https://x.com/Alyssa4aicreate) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-36#image-editing-36)** · [原帖](https://x.com/Alyssa4aicreate/status/2102231985301463502)
 
@@ -759,6 +763,89 @@ A [subject] photographed from an extreme low-angle ground-level view, camera pos
 —
 
 Inspired by Amira Zairi's Ground-Level Fashion Hero recipe
+```
+
+<a id="image-editing-37"></a>
+### 450. 復古紅裙室內時尚雜誌人像
+
+作者 [@MissDelulu9](https://x.com/MissDelulu9) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-37#image-editing-37)** · [原帖](https://x.com/MissDelulu9/status/2118159343975825611)
+
+暖米色牆面前的精緻半身時尚大片，齊瀏海盤髮女子身著修身紅裙，柔和室內光凸顯高級質感。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-37#image-editing-37"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/image-editing-37.webp" width="320" alt="復古紅裙室內時尚雜誌人像 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+A beautiful woman with blunt bangs and a neat updo leans slightly toward the camera indoors against a warm beige wall, captured in a tight half-body framing. She wears a tasteful fitted red spaghetti-strap mini dress with a higher, well-fitted neckline, subtle side ruching, and smooth tailored fabric that sits naturally on the body without revealing cleavage. 
+
+Pair it with sheer black tights and a delicate gold necklace. Her makeup features refined cat-eye eyeliner and a soft natural lip color. Warm, soft indoor lighting with clean shadows, realistic skin texture, elegant fashion photography, classy, sophisticated, high-end editorial style.
+```
+
+<a id="image-editing-38"></a>
+### 451. 高訂秀場粗墨線時尚插畫
+
+作者 [@azed_ai](https://x.com/azed_ai) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-38#image-editing-38)** · [原帖](https://x.com/azed_ai/status/2114310517619921351)
+
+純白背景上的高訂秀場全身時尚插畫，採用粗獷黑墨輪廓、飽滿純色塊與修長時裝比例。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-38#image-editing-38"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/image-editing-38.webp" width="480" alt="高訂秀場粗墨線時尚插畫 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Artistic haute couture fashion illustration of a single elegant model wearing [couture outfit] in [color palette], thick expressive black ink outlines, bold solid color fills, elongated fashion proportions, stylized facial features, dramatic flowing fabric, [runway pose], [headwear], [accessories], sophisticated editorial fashion sketch aesthetic, full-body composition, pure white background
+
+Try it and share yours ✨
+```
+
+<a id="image-editing-39"></a>
+### 452. 暖光室內門廊電影感生活人像
+
+作者 [@thepromptpulse](https://x.com/thepromptpulse) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-39#image-editing-39)** · [原帖](https://x.com/thepromptpulse/status/2109545439452361017)
+
+保持參考圖臉部一致的 9:16 直式生活人像，銅紅捲髮女子身著灰色居家套裝在暖光門廊自然微笑。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-39#image-editing-39"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/image-editing-39.webp" width="320" alt="暖光室內門廊電影感生活人像 – GPT Image 2.5"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+Hyper-realistic IMAX-level Netflix-style cinematic indoor lifestyle portrait, 9:16 vertical. Use the uploaded image as the primary visual reference and preserve the exact facial identity, proportions, and defining features. Create a woman wearing a fitted grey scoop-neck tank top and matching grey drawstring lounge shorts with a white waistband cord. She stands facing the camera with her shoulders relaxed, torso upright and hips subtly shifted; her right hand gently pinches the shorts’ waistband while her left arm hangs naturally beside her thigh. Her blue-green eyes look directly into the camera with relaxed eyelids and softly defined brows, paired with a warm, genuine smile showing her upper teeth and a friendly, approachable expression. Her voluminous copper-red hair has a deep side part, lifted roots and abundant loose, tousled waves cascading over both shoulders, with golden highlights catching the light. Fair luminous porcelain skin with a bright ivory to light beige tone, a neutral-cool undertone, natural freckles across her nose and cheeks, and realistic skin texture. Frame her in a softly lit indoor doorway with pale trim, warm beige walls and a blurred wooden door behind her. Warm natural light illuminates her face and hair, balanced by gentle shadows and subtle golden rim highlights. Apply a clean, warm editorial colour grade with rich copper and auburn hair tones, neutral grey clothing, natural skin colour, moderate contrast and soft background blur for a polished yet realistic photographic finish. 
+Negative prompt: altered identity, unnatural smile, artificial skin smoothing, distorted hands, incorrect fingers, exaggerated proportions, oversaturation, text, watermark.
+```
+
+<a id="image-editing-40"></a>
+### 453. 山海經異獸實體展廳書法海報
+
+作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-40#image-editing-40)** · [原帖](https://x.com/DeepBlueX0/status/2112419997125665147)
+
+9:16 東方美學藝術展現場攝影，將山海經異獸化為實體展廳大型裝置，配繁體書法與讀音註釋。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-40#image-editing-40"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/image-editing-40.webp" width="320" alt="山海經異獸實體展廳書法海報 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+主题：山海经异兽 × 古典绘画空间再生 × 东方美学 × 艺术展览 Editorial
+
+每张从《山海经》中独立选择一种形态鲜明的异兽，保留原典记载的标志性特征，将其转化为真实展厅中的大型实体艺术装置。关键形态清楚可辨，主体轮廓完整，身体结构与支撑关系自然可信。
+
+借鉴中国古典绘画的线条、设色与气韵，融入装置自身的造型与材质。根据异兽形态独立探索制作方式，细节有所取舍，保留自然手工质感。少量山石、云气或植物意象形成空间呼应，展厅疏朗。
+
+真实展览现场摄影，柔和光线，低饱和东方色彩，材质层次清楚，影调自然干净。构图简练，疏密有致，保留大面积艺术留白。
+
+画面中文统一采用准确繁体字，以前卫、克制的书法 Editorial 编排异兽名称与一句通俗简短的形态介绍。
+
+名称采用富有书写感的书法字体，随异兽气质探索篆隶意趣、行书或草书笔意，保留可辨的字形结构。通过结体、笔势、尺度、疏密与横竖布局形成古拙、神秘而富有变化的版式，文字与装置形态自然呼应。
+
+名称中的生僻字或易误读多音字，在对应字旁小巧标注该异兽名称中的正确读音，采用带声调的汉语拼音。简介采用清晰小字，注音与正文层级分明，兼顾手机浏览的可读性。
+
+9:16竖版，n=10。十张独立单图，选择不同异兽，分别变化材质、姿态、主体位置、拍摄视角、书法气质与文字布局，不拼图。
+
+左下签名：深蓝色实心圆点在前，白色自然手写体“DeepBlue”在后。
 ```
 
 [← 回到 README](../README_zh-TW.md)

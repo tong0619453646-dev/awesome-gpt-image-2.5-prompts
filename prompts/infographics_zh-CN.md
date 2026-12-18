@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-391_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 📊 信息图 · Awesome GPT Image 2.5 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 22 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 30 条。提示词保持原文，未翻译。
 
 > 图解、教学图、食谱和幻灯片，标签与版式都写明。
 
@@ -42,9 +42,17 @@
 - [经典超跑复古原厂工程图纸海报](#infographics-21)
 - [世界美食手稿与食材溯源地图](#infographics-22)
 - [黑白双拼Nike羽绒服蓝图广告海报](#infographics-23)
+- [一笔画彩铅蜡笔旅行海报](#infographics-24)
+- [复古地图破纸而出的微缩城市](#infographics-25)
+- [粉彩手工甜甜圈信息图海报](#infographics-26)
+- [2x2 生酮美食 AR 解构信息图](#infographics-27)
+- [2x2 国际香辣美食 AR 雷达图](#infographics-28)
+- [理性医疗级 3D 线框信息海报](#infographics-29)
+- [2x2 数学符号微缩基建概念海报](#infographics-30)
+- [2x2 经典童话跃出古籍桌面微缩](#infographics-31)
 
 <a id="infographics-01"></a>
-### 336. 咖啡机工作流程信息图
+### 386. 咖啡机工作流程信息图
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-01#infographics-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually)
 
@@ -59,7 +67,7 @@ I'd like to understand technically and visually the flow.
 ```
 
 <a id="infographics-02"></a>
-### 337. 细胞呼吸教学图解
+### 387. 细胞呼吸教学图解
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-02#infographics-02)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals)
 
@@ -78,7 +86,7 @@ Avoid tiny text, extra decoration, or anything that makes the diagram hard to un
 ```
 
 <a id="infographics-03"></a>
-### 338. 市场机会融资路演页
+### 388. 市场机会融资路演页
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-03#infographics-03)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts)
 
@@ -107,7 +115,7 @@ Avoid clip art, stock photography, gradients, shadows, decorative elements, or a
 ```
 
 <a id="infographics-04"></a>
-### 339. 高密度画面：咖啡机剖面维修手册
+### 389. 高密度画面：咖啡机剖面维修手册
 
 作者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-04#infographics-04)** · [原帖](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -120,7 +128,7 @@ a domestic espresso machine drawn in section, 1960s service manual style, fine b
 ```
 
 <a id="infographics-05"></a>
-### 340. 高密度画面：六格周日报纸漫画
+### 390. 高密度画面：六格周日报纸漫画
 
 作者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-05#infographics-05)** · [原帖](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -133,7 +141,7 @@ a 1960s Sunday newspaper comic strip on yellowed newsprint, six panels in two ro
 ```
 
 <a id="infographics-06"></a>
-### 341. 高密度画面：威尔士邮局布告栏
+### 391. 高密度画面：威尔士邮局布告栏
 
 作者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-06#infographics-06)** · [原帖](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -146,7 +154,7 @@ a cork notice board outside a Welsh village post office, overcast light, seven p
 ```
 
 <a id="infographics-07"></a>
-### 342. 科学主题幻灯片软件截图
+### 392. 科学主题幻灯片软件截图
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-07#infographics-07)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md)
 
@@ -161,7 +169,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-08"></a>
-### 343. 发光蓝线勾勒的信天翁解剖
+### 393. 发光蓝线勾勒的信天翁解剖
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-08#infographics-08)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md)
 
@@ -174,7 +182,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-09"></a>
-### 344. 会显示天气的上海微缩模型
+### 394. 会显示天气的上海微缩模型
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-09#infographics-09)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md)
 
@@ -187,7 +195,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-10"></a>
-### 345. 做成 JSON 代码样式的名片
+### 395. 做成 JSON 代码样式的名片
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-10#infographics-10)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md)
 
@@ -200,7 +208,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-11"></a>
-### 346. 手绘风 9:16 深度工作信息卡
+### 396. 手绘风 9:16 深度工作信息卡
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-11#infographics-11)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md)
 
@@ -213,7 +221,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-12"></a>
-### 347. 黑白英文社论版式排版
+### 397. 黑白英文社论版式排版
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-12#infographics-12)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md)
 
@@ -240,7 +248,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-13"></a>
-### 348. 四格香蕉奶昔制作食谱
+### 398. 四格香蕉奶昔制作食谱
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-13#infographics-13)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md)
 
@@ -263,7 +271,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-15"></a>
-### 349. 45° 等距拆解信息图
+### 399. 45° 等距拆解信息图
 
 作者 [@TechieBySA](https://x.com/TechieBySA/status/2097692061554118999) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-15#infographics-15)** · [原帖](https://x.com/TechieBySA/status/2097692061554118999)
 
@@ -289,7 +297,7 @@ Output: 1080×1080, ultra-crisp, social-feed optimized.”
 ```
 
 <a id="infographics-16"></a>
-### 350. 彩铅蜡笔一笔画全景城市插画海报
+### 400. 彩铅蜡笔一笔画全景城市插画海报
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-16#infographics-16)** · [原帖](https://x.com/Naiknelofar788/status/2108048878234673467)
 
@@ -302,7 +310,7 @@ Create a visually stunning minimalist colored-pencil and wax-crayon artwork of [
 ```
 
 <a id="infographics-17"></a>
-### 351. 实拍美食与手绘食材图鉴杂志海报
+### 401. 实拍美食与手绘食材图鉴杂志海报
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-17#infographics-17)** · [原帖](https://x.com/Goodmanprotocol/status/2108555814604812483)
 
@@ -354,7 +362,7 @@ FORMAT:
 ```
 
 <a id="infographics-18"></a>
-### 352. 手机地图弹窗与折叠纸雕微缩旅行海报
+### 402. 手机地图弹窗与折叠纸雕微缩旅行海报
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-18#infographics-18)** · [原帖](https://x.com/Goodmanprotocol/status/2097890291860865291)
 
@@ -410,7 +418,7 @@ The final image should feel like a world-class handcrafted travel campaign-insta
 ```
 
 <a id="infographics-19"></a>
-### 353. 颅骨刺客破门突袭地下掩体的暗黑科幻瞬间
+### 403. 颅骨刺客破门突袭地下掩体的暗黑科幻瞬间
 
 作者 [@HairnetNation](https://x.com/HairnetNation) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-19#infographics-19)** · [原帖](https://x.com/HairnetNation/status/2130444912575590770)
 
@@ -428,7 +436,7 @@ Made with GPT Image 2.5 Sunburst Extra High Detail
 ```
 
 <a id="infographics-20"></a>
-### 354. 传奇人物与传奇棋手英雄纪念拼贴海报模板
+### 404. 传奇人物与传奇棋手英雄纪念拼贴海报模板
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-20#infographics-20)** · [原帖](https://x.com/Gdgtify/status/2098095155576246642)
 
@@ -443,7 +451,7 @@ Made with GPT Image 2.5 Sunburst Extra High Detail
 ```
 
 <a id="infographics-21"></a>
-### 355. 经典超跑复古原厂工程图纸海报
+### 405. 经典超跑复古原厂工程图纸海报
 
 作者 [@iamrealsnow](https://x.com/iamrealsnow) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-21#infographics-21)** · [原帖](https://x.com/iamrealsnow/status/2100892897638019274)
 
@@ -468,7 +476,7 @@ Highly detailed, realistic automotive rendering blended with hand-drawn technica
 ```
 
 <a id="infographics-22"></a>
-### 356. 世界美食手稿与食材溯源地图
+### 406. 世界美食手稿与食材溯源地图
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-22#infographics-22)** · [原帖](https://x.com/Gdgtify/status/2101941248022249841)
 
@@ -485,7 +493,7 @@ A new food prompt I am testing with GPT Image 2.5. I am going to work on it a bi
 ```
 
 <a id="infographics-23"></a>
-### 357. 黑白双拼Nike羽绒服蓝图广告海报
+### 407. 黑白双拼Nike羽绒服蓝图广告海报
 
 作者 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-23#infographics-23)** · [原帖](https://x.com/harboriis/status/2102012943433167168)
 
@@ -558,6 +566,469 @@ and
 Color palette strictly monochrome grayscale: jet black, off-white, mid gray.
 
 Style: Nike premium design editorial campaign, technical blueprint aesthetic with high-fashion black and white photography, photorealistic model, cinematic contrast, luxury sportswear campaign, 8K quality, museum-level poster.
+```
+
+<a id="infographics-24"></a>
+### 408. 一笔画彩铅蜡笔旅行海报
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-24#infographics-24)** · [原帖](https://x.com/Naiknelofar788/status/2109504680875446295)
+
+4:5 收藏级旅行海报，以连续手绘彩铅线条勾勒城市地标与街景，搭配温暖纸纹与复古排版。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-24#infographics-24"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-24.webp" width="320" alt="一笔画彩铅蜡笔旅行海报 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Create a stunning collectible art poster featuring [CITY / COUNTRY / LANDMARK], illustrated entirely with expressive colored-pencil strokes and rich wax-crayon textures on warm, textured paper.
+
+THE CENTRAL IDEA: One continuous, imperfect hand-drawn line travels across the composition, gradually forming the recognizable silhouette of [LANDMARK]. The line continues into surrounding architectural details, winding streets, distant mountains, trees, and tiny everyday scenes inspired by the real location.
+
+Keep the landmark architecturally accurate and instantly recognizable. Use bold, imperfect pencil strokes, visible crayon layering, subtle scribbles, crosshatching, and beautiful areas of unfinished sketchwork.
+
+DESIGN: Sophisticated editorial travel-poster composition, oversized central landmark, playful hand-drawn details, generous negative space, asymmetrical balance, and elegant vintage typography displaying the location’s name.
+
+COLOR PALETTE: Limited but striking combination of cobalt blue, burnt orange, butter yellow, forest green, and warm ivory. Colors should feel hand-layered, tactile, and slightly imperfect.
+
+Add tiny hand-drawn stars, directional arrows, abstract map marks, and miniature location-inspired symbols without overcrowding the design.
+
+The final artwork should feel like a rare art-print poster created by an imaginative contemporary illustrator — modern, nostalgic, artistic, visually distinctive, and instantly eye-catching.
+
+Portrait 4:5 composition, print-ready appearance, no photorealism, no 3D rendering, no glossy digital gradients, no generic AI fantasy elements, no watermark.
+```
+
+<a id="infographics-25"></a>
+### 409. 复古地图破纸而出的微缩城市
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-25#infographics-25)** · [原帖](https://x.com/Naiknelofar788/status/2109226850203619656)
+
+真实城市建筑与地标从古旧纸质地图中立体隆起，辅以一缕红线与复古地理坐标排版。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-25#infographics-25"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-25.webp" width="320" alt="复古地图破纸而出的微缩城市 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+A real city appears to be physically breaking free from an old paper map, with its actual streets, buildings, and famous landmark rising out of the printed geography into the real world.
+
+Create a breathtaking, surreal-meets-realistic art composition of [CITY, COUNTRY], emerging from an enormous vintage paper map laid flat on a warm ivory surface.
+
+The city’s REAL architecture and geography rise naturally from the map like a miniature three-dimensional world. Its famous landmark stands tall at the center, surrounded by accurately recognizable buildings, winding streets, bridges, rivers, and local architectural details. The printed roads on the map seamlessly transform into actual city streets, while tiny buildings gradually rise from flat ink illustrations into detailed miniature structures.
+
+A single delicate red thread travels across the map, following the city’s real street layout before spiraling around its most famous landmark. Tiny handwritten location coordinates appear in the margin.
+
+Use a stunning combination of architectural realism, miniature diorama photography, vintage cartography, subtle paper textures, and cinematic lighting. Warm sunlight creates long, beautiful shadows across the map. Keep the background minimal and elegant, with the city as the undeniable focal point.
+
+At the top, display the city’s name in sophisticated vintage typography, with its country name and geographical coordinates beneath it.
+
+The result should feel like a real city has magically escaped its map — imaginative, visually striking, geographically recognizable, and beautifully detailed.
+
+Ultra-high detail, realistic materials, exceptional composition, premium art-poster aesthetic, no distorted buildings, no fictional architecture, no clutter.
+```
+
+<a id="infographics-26"></a>
+### 410. 粉彩手工甜甜圈信息图海报
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-26#infographics-26)** · [原帖](https://x.com/Goodmanprotocol/status/2116856596928303163)
+
+1:1 粉彩商业美食信息图海报，居中展示诱人糖霜甜甜圈，配手写箭头标注原料与烘焙风味。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-26#infographics-26"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-26.webp" width="480" alt="粉彩手工甜甜圈信息图海报 – GPT Image 2.5"></a>
+
+> 📎 这条需要你自己上传参考图。
+
+**提示词:**
+
+```text
+UNIVERSAL PROMPT - PASTEL GOURMET DONUT INFOGRAPHIC POSTER
+
+Create an ultra-realistic, beautifully designed gourmet donut promotional infographic poster featuring [DONUT FLAVOUR / THEME]. Generate everything entirely from text, without requiring a reference image.
+
+1. MAIN SUBJECT
+
+Display one large, freshly baked, appetizing ring donut in the centre, topped with a generous, glossy, flavour-specific icing. Add realistic toppings such as fresh fruits, mint leaves, chocolate chips, sprinkles or other ingredients that complement the selected flavour.
+
+The donut should look incredibly delicious, with detailed golden-brown dough, soft texture, creamy icing, natural highlights and realistic food photography.
+
+2. POSTER DESIGN
+
+Use a clean, playful pastel aesthetic with a warm white background, soft pink, mint green and baby-blue abstract corner shapes. Add delicate botanical illustrations, tiny decorative doodles, stars and subtle hand-drawn elements.
+
+3. TYPOGRAPHY & INFORMATION
+
+At the top, display a large, bold, rounded headline featuring the donut flavour, followed by a short, playful tagline.
+
+Add small handwritten-style annotations around the donut, using elegant curved arrows to identify its ingredients and features. Include details such as:
+
+- Main icing or glaze
+- Fresh toppings
+- Dough texture
+- Special ingredients
+
+Add subtle promotional text such as "Fresh Daily" and a tiny bakery-style branding footer.
+
+4. VISUAL QUALITY
+
+Premium commercial food photography, photorealistic textures, soft natural lighting, vibrant yet balanced pastel colours, beautiful composition, crisp typography, polished editorial infographic design.
+
+FORMAT: 1:1 square poster, high resolution, suitable for Instagram carousel posts.
+
+IMPORTANT: Automatically adapt the ingredients, icing colour, toppings, annotations, headline and tagline to the selected flavour. Ensure all text is correctly spelled, readable and professionally positioned. Each generated poster should have a consistent visual identity while featuring a distinctly different donut flavour.
+```
+
+<a id="infographics-27"></a>
+### 411. 2x2 生酮美食 AR 解构信息图
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-27#infographics-27)** · [原帖](https://x.com/Gdgtify/status/2114406635397591336)
+
+四宫格展示四道经典生酮料理的原料解构，配微缩厨师人偶与磨砂玻璃风味雷达悬浮 UI。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-27#infographics-27"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-27.webp" width="480" alt="2x2 生酮美食 AR 解构信息图 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+2x2 grid, do this for 4 famous keto meals.  scene: "AR Culinary Deconstruction" target_variable: "$DISH_NAME" environment: "Clean white studio, soft overhead softbox" physical_layer:   base: "Textured dark slate + clean white plate"   food: "Semantic inference: Separate primary ingredients of $ DISH_NAME"   actor: "1/12 scale plastic country of origin chef action figure posing with tools"   prop: "Background Menu box displaying completed $ DISH_NAME" digital_layer:   ui_type: "Frosted glass spatial UI cards"   ui_content: "Semantic inference: Flavor radar chart for $ DISH_NAME"   fx: "Floating flat graphic steam and herbs
+```
+
+<a id="infographics-28"></a>
+### 412. 2x2 国际香辣美食 AR 雷达图
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-28#infographics-28)** · [原帖](https://x.com/Gdgtify/status/2115479957828702510)
+
+16:9 四宫格高端美食摄影，以石板摆盘解构四道小众国际辣味料理，搭配微缩厨师与悬浮风味雷达。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-28#infographics-28"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-28.webp" width="480" alt="2x2 国际香辣美食 AR 雷达图 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+2x2 grid, 16:9, do this for highly underrated international spicy meals: void main() {
+    string dish = "[DISH_NAME]";
+    
+    // Optical Materials
+    vec4 ar_panel = refraction(frosted_glass) + opacity(0.7);
+    vec3 food_material = subsurface_scattering(high) + moisture(glossy);
+    vec3 toy_material = plastic_roughness(0.4) + visible_joints(true);
+    
+    // Semantic Generation
+    vec3 ingredients = generateDeconstructed(dish, food_material);
+    vec3 charts = generateFlavorRadar(dish);
+    
+    // Layout
+    plateOn(slate_board, ingredients);
+    placeActor(miniature_chef, toy_material, gripping: tongs);
+    orbitUI(ar_panel, charts, around: plate);
+    setBackground(depth_of_field: extreme, focus: foreground, prop: menu_box(dish));
+}
+Illumination: bright, soft, diffused studio lighting, making colors pop, subtle reflections on the plate, no harsh shadows::1.6
+Render Stack: high-end food photography, top-down or 45-degree angle, extremely shallow DOF, hyper-realistic focus on the food textures::1.2
+Negative: messy presentation, dark and moody lighting, plastic-looking food, cluttered background, cartoonish:: -1.2
+```
+
+<a id="infographics-29"></a>
+### 413. 理性医疗级 3D 线框信息海报
+
+作者 [@LeoZuo_AI](https://x.com/LeoZuo_AI) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-29#infographics-29)** · [原帖](https://x.com/LeoZuo_AI/status/2116736472233427001)
+
+冷静克制的非对称网格信息海报，高调中性浅底结合医疗级 3D 主体、几何线框与规整无衬线数据栏。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-29#infographics-29"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-29.webp" width="320" alt="理性医疗级 3D 线框信息海报 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+poster. A large three-dimensional core form expands outward, a fine geometric wireframe hugs its outline, and small forms create sharp scale contrast with the core, building tension between 3D volume and line. Asymmetric grid: hero visual and title in the upper part, tidy data columns below; main form right of center, a stable vertical text block on the left, columns balanced by hairline rules. Reading path: big title → main form → data cells. Multi-level clean sans-serif typography, even spacing, white space around title and form; flat light background, no scenery. Rendering: 3D medical-grade modeling with soft shadows and real depth of field, vector line drawing for geometry, flat charts for supporting info, crisp type on top. Color: high-key, cool, low-chroma neutral base with one saturated accent color only on the title, key marks and data highlights. Mood: rational, clear, calm. Theme: [your theme]. Exact text: title
+```
+
+<a id="infographics-30"></a>
+### 414. 2x2 数学符号微缩基建概念海报
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-30#infographics-30)** · [原帖](https://x.com/Gdgtify/status/2116454379242877378)
+
+16:9 四宫格将四个改变数学史的符号化作可运作的巨型微缩城市基建，米白留白配高对比信号色。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-30#infographics-30"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-30.webp" width="480" alt="2x2 数学符号微缩基建概念海报 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+2x2 grid, 16:9, do this for 4 days that changed math: <symbol_infrastructure_engine>
+CORE IDEA:
+Transform the subject into one monumental symbol, emblem, silhouette, logo-like form, or iconic object that becomes functioning architecture and infrastructure.
+MEDIUM:
+Editorial architectural poster × isometric micro-diorama × symbolic industrial design × technical infographic.
+PALETTE:
+Dominant cream / ivory background.
+Structural colors: black, charcoal, white.
+Accent: one strong signal color inferred from the subject, usually red or another high-contrast hue.
+SYMBOL_SELECTION:
+Infer the simplest recognizable visual symbol associated with the subject:
+emblem,
+initial,
+object silhouette,
+icon,
+abstract mark,
+or short wordform.
+The symbol must remain immediately readable at thumbnail scale.
+ARCHITECTURE:
+The symbol becomes:
+building,
+factory,
+transport system,
+campus,
+machine,
+warehouse,
+public space,
+or operational ecosystem.
+</symbol_infrastructure_engine>
+<transformation> - Convert the subject’s strongest visual symbol into a monumental physical structure.
+Hollow, cut, stack, bridge, terrace, extrude, or segment the symbol so that people and systems can inhabit it.
+Translate the subject’s real functions into architecture:
+production → factory floors,
+communication → bridges and networks,
+logistics → conveyors and transport loops,
+knowledge → offices and archives,
+commerce → exchange floors,
+energy → pipes, tanks, engines,
+creativity → studios and collaborative spaces.
+Populate the structure with tiny workers, visitors, tools, vehicles, products, machines, furniture, and subject-relevant micro-scenes.
+Use the subject’s operational logic to determine how people move through the structure.
+Convert important processes into visible spatial systems:
+stairs,
+ramps,
+belts,
+rails,
+tunnels,
+elevators,
+assembly lines,
+circulation loops,
+storage grids,
+pipelines.
+Preserve the symbol’s recognizability even after architectural transformation.
+Let the accent color identify active systems, key circulation paths, interfaces, or important zones.
+Keep external scenery minimal; the symbol itself should function as the entire world.
+</transformation>
+<micro_world_rules>
+Every miniature figure should appear to be doing something relevant.
+Avoid decorative crowds with no function.
+Use tiny figures and vehicles to exaggerate scale.
+Mix public zones, backstage infrastructure, and hidden systems.
+Allow cutaways to reveal interior activity.
+</micro_world_rules>
+<composition_rules>
+Large centered or three-quarter symbol.
+Slightly elevated architectural viewpoint.
+Clean cream negative space.
+Optional small title, Roman numeral, category label, or emblem above.
+Keep typography outside the main symbol unless physically integrated into the architecture.
+</composition_rules>
+<finish> - Monumental symbolic infrastructure poster. - Graphic from a distance, intricate up close. - Clean, intelligent, architectural, operational, and highly collectible. - Feels like a corporate identity system turned into an impossible functioning city. </finish>
+<avoid> - Avoid generic buildings placed behind a symbol. - Avoid unreadable silhouettes. - Avoid unrelated machinery. - Avoid full-color clutter. - Avoid random micro-scenes. - Avoid photoreal environmental backgrounds. - Avoid making the symbol merely decorative; it must physically organize the world. </avoid>
+```
+
+<a id="infographics-31"></a>
+### 415. 2x2 经典童话跃出古籍桌面微缩
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-31#infographics-31)** · [原帖](https://x.com/Gdgtify/status/2116431478729159101)
+
+16:9 四宫格学者书桌微缩场景，四则经典公版童话从摊开的古籍与手稿中立体生长成完整微缩世界。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-31#infographics-31"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-31.webp" width="480" alt="2x2 经典童话跃出古籍桌面微缩 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+2x2 grid, 16:9, do this for 4 non-copyrighted public domain tales that parents tell their children internationally: INPUT: $ SUBJECT
+ 
+// 1. INTERPRET SUBJECT AS A WORLD
+
+S = analyze_or_research($ SUBJECT)
+
+WORLD = {
+    central_idea       : infer_core_worldview(S),
+    setting            : infer_primary_environment(S),
+    protagonists       : infer_key_agents(S),
+    objects            : infer_iconic_objects(S, 5..12),
+    architecture       : infer_architecture(S),
+    conflict           : infer_primary_tension(S),
+    mood               : infer_emotional_atmosphere(S),
+    written_sources    : infer_documents_or_textual_traces(S),
+    visual_period      : infer_period_language(S)
+}
+
+// 2. CREATE THE PHYSICAL SOURCE DOCUMENT
+
+SOURCE_OBJECT = choose_semantically(
+    old_open_book,
+    manuscript,
+    notebook,
+    blueprint,
+    newspaper,
+    map,
+    scientific journal,
+    dossier
+)
+
+Place SOURCE_OBJECT on a physical desk.
+
+Its printed/drawn contents do not remain flat.
+
+The subject rises physically OUT OF THE PAGE.
+
+Paper streets become roads.
+Ink lines become architecture.
+Diagrams become machines.
+Margins become cliffs.
+Paragraphs become terrain.
+Illustrations become inhabited three-dimensional scenes.
+
+// 3. EMERGENCE PHYSICS
+
+Define z = height_above_page
+
+importance(concept) ↑
+    => z ↑
+
+narrative centrality ↑
+    => physical scale ↑
+
+background detail
+    => remains printed / engraved
+
+major concept
+    => becomes fully dimensional
+
+This produces a gradient:
+
+PRINTED PAGE
+      ↓
+RELIEF
+      ↓
+PAPER SCULPTURE
+      ↓
+FULL MINIATURE WORLD
+
+// 4. SEMANTIC WORLD BUILDING
+ 
+Construct 3–7 visual zones inside the emerging world.
+
+Each represents a major theme of $ SUBJECT.
+
+zones should communicate through:
+
+    architecture,
+    terrain,
+    people,
+    machinery,
+    props,
+    signage,
+    environmental condition.
+
+Do not label every concept.
+
+Let the miniature scene communicate meaning visually.
+
+// 5. DESK ARCHAEOLOGY
+
+Around the book/source object place
+only subject-relevant research artifacts:
+
+    typewriter,
+    spectacles,
+    drafts,
+    maps,
+    diagrams,
+    photographs,
+    engineering tools,
+    notes,
+    letters,
+    measuring tools,
+    scientific instruments,
+    period objects.
+
+Select them from $ SUBJECT.
+
+Never use the same desk props for every topic.
+
+// 6. DOCUMENT LAYERS
+
+Behind or beneath the miniature world:
+
+include fragments of authentic-looking source material:
+
+    quotations represented as short fragments,
+    sketches,
+    maps,
+    marginalia,
+    diagrams,
+    chapter headings,
+    dates,
+    revisions,
+    stamps.
+
+These should appear physically printed,
+typed, handwritten, pasted, folded, or clipped.
+
+// 7. LIGHTING + MOOD
+ 
+LIGHTING =
+    warm tungsten archival desk light
+    + selective glow generated by the miniature world
+
+The physical desk remains grounded and believable.
+
+World illumination should respond to the subject:
+
+utopian subject
+    => luminous horizon
+
+industrial subject
+    => furnace glow + smoke
+
+scientific discovery
+    => laboratory glow
+
+war/conflict
+    => fires + damaged architecture
+
+philosophical subject
+    => restrained symbolic light
+
+// 8. CAMERA
+
+camera =
+    elevated oblique tabletop view
+
+lens =
+    40–55mm equivalent
+
+focus =
+    miniature world sharp,
+    desk edges gradually softer
+
+scale =
+    unmistakably handcrafted miniature
+
+// 9. OUTPUT
+
+Create a physical literary/research diorama for $ SUBJECT
+where the subject's world grows out of its own documentary source.
+
+It should feel like:
+
+an archival scholar's desk
+× pop-up museum
+× miniature civilization
+× historical research artifact.
+
+Avoid:
+ordinary open-book pop-up art,
+generic fantasy villages,
+unrelated vintage props,
+random typewriter decoration,
+flat collage,
+four disconnected scenes.
 ```
 
 [← 返回 README](../README_zh-CN.md)

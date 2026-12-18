@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="assets/banner.jpg" alt="Awesome GPT Image 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-391_cases-111111)](README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](README.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -19,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 Introduction
 
-**GPT Image 2.5 prompts: 391 copy-ready examples with result images, from portraits and posters to UI mockups, sprite sheets and image edits.**
+**GPT Image 2.5 prompts: 453 copy-ready examples with result images, from portraits and posters to UI mockups, sprite sheets and image edits.**
 
 GPT Image 2.5 prompts that already produced a good image: copy one, or send it to the playground and change the details.
 
@@ -86,14 +86,14 @@ Five structures that recur in the prompts on this page.
 ## 📑 Menu
 
 - [⭐ Featured](#featured) (6)
-- [📷 Portrait photography](prompts/portrait-photography.md) (76) — People and candid scenes written like a photographer's brief: lens, light, skin texture and mood.
-- [🧩 Characters and stickers](prompts/characters-stickers.md) (45) — Character sheets, chibi figures, emoji packs and pixel sprite sheets laid out on a fixed grid.
-- [🏞️ Scenes and illustration](prompts/scenes-illustration.md) (53) — Cityscapes, miniatures, paintings and surreal scenes in a named medium or era.
-- [🪧 Posters and branding](prompts/poster-branding.md) (93) — Posters, covers, logos and cards where the wording has to come out exactly right.
-- [📣 Product and ads](prompts/product-ads.md) (34) — Product shots, packaging, billboards and ad concepts, including emoji turned into objects.
+- [📷 Portrait photography](prompts/portrait-photography.md) (82) — People and candid scenes written like a photographer's brief: lens, light, skin texture and mood.
+- [🧩 Characters and stickers](prompts/characters-stickers.md) (52) — Character sheets, chibi figures, emoji packs and pixel sprite sheets laid out on a fixed grid.
+- [🏞️ Scenes and illustration](prompts/scenes-illustration.md) (63) — Cityscapes, miniatures, paintings and surreal scenes in a named medium or era.
+- [🪧 Posters and branding](prompts/poster-branding.md) (113) — Posters, covers, logos and cards where the wording has to come out exactly right.
+- [📣 Product and ads](prompts/product-ads.md) (41) — Product shots, packaging, billboards and ad concepts, including emoji turned into objects.
 - [🖥️ UI and web design](prompts/ui-web.md) (34) — App screens, landing-page sections and desktop screenshots described component by component.
-- [📊 Infographics](prompts/infographics.md) (22) — Diagrams, teaching charts, recipes and slides with labels and layout spelled out.
-- [✏️ Image editing](prompts/image-editing.md) (34) — Prompts that change one thing in an uploaded photo and leave the rest alone.
+- [📊 Infographics](prompts/infographics.md) (30) — Diagrams, teaching charts, recipes and slides with labels and layout spelled out.
+- [✏️ Image editing](prompts/image-editing.md) (38) — Prompts that change one thing in an uploaded photo and leave the rest alone.
 - [❓ FAQ](#faq)
 - [🔗 Related](#related)
 
@@ -101,7 +101,7 @@ Five structures that recur in the prompts on this page.
 ## ⭐ Featured
 
 <a id="poster-branding-05"></a>
-### 179. Showa-era Japanese travel poster
+### 202. Showa-era Japanese travel poster
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2097542746273726753) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-05#poster-branding-05)** · [Original post](https://x.com/Goodmanprotocol/status/2097542746273726753)
 
@@ -160,7 +160,7 @@ IMPORTANT: Make [LOCATION] immediately recognizable. Prioritize iconic local lan
 ```
 
 <a id="scenes-illustration-13"></a>
-### 134. LEGO brick Shanghai Bund
+### 147. LEGO brick Shanghai Bund
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-13#scenes-illustration-13)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md)
 
@@ -173,7 +173,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="characters-stickers-03"></a>
-### 79. Nine transparent 3D emoji stickers
+### 85. Nine transparent 3D emoji stickers
 
 by [@BAXSCTO](https://x.com/BAXSCTO/status/2097554076494102704) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-03#characters-stickers-03)** · [Original post](https://x.com/BAXSCTO/status/2097554076494102704)
 
@@ -207,7 +207,7 @@ The image should feel honest and unposed, with real skin texture, worn materials
 ```
 
 <a id="poster-branding-08"></a>
-### 182. Mid-century 3 x 3 poster grid
+### 205. Mid-century 3 x 3 poster grid
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/06-mid-century-modern-posters.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-08#poster-branding-08)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/06-mid-century-modern-posters.md)
 
@@ -222,7 +222,7 @@ Flat printed poster aesthetic, equal gutters, no mockup frames.
 ```
 
 <a id="scenes-illustration-04"></a>
-### 125. Impressionist gouache cityscape
+### 138. Impressionist gouache cityscape
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-04#scenes-illustration-04)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md)
 
@@ -238,14 +238,14 @@ Joyful saturated palette, loose confident brushwork, visible thick paint texture
 Mid-century California plein-air painting feeling. 3:4. No text. No photographic rendering.
 ```
 
-- **[📷 All 76 Portrait photography cases](prompts/portrait-photography.md)**
-- **[🧩 All 45 Characters and stickers cases](prompts/characters-stickers.md)**
-- **[🏞️ All 53 Scenes and illustration cases](prompts/scenes-illustration.md)**
-- **[🪧 All 93 Posters and branding cases](prompts/poster-branding.md)**
-- **[📣 All 34 Product and ads cases](prompts/product-ads.md)**
+- **[📷 All 82 Portrait photography cases](prompts/portrait-photography.md)**
+- **[🧩 All 52 Characters and stickers cases](prompts/characters-stickers.md)**
+- **[🏞️ All 63 Scenes and illustration cases](prompts/scenes-illustration.md)**
+- **[🪧 All 113 Posters and branding cases](prompts/poster-branding.md)**
+- **[📣 All 41 Product and ads cases](prompts/product-ads.md)**
 - **[🖥️ All 34 UI and web design cases](prompts/ui-web.md)**
-- **[📊 All 22 Infographics cases](prompts/infographics.md)**
-- **[✏️ All 34 Image editing cases](prompts/image-editing.md)**
+- **[📊 All 30 Infographics cases](prompts/infographics.md)**
+- **[✏️ All 38 Image editing cases](prompts/image-editing.md)**
 
 <a id="faq"></a>
 ## ❓ FAQ
@@ -327,6 +327,7 @@ Quote the words, say where each line sits and what the lettering looks like, and
 
 **More prompt collections**
 
+- [Awesome Kling 4.5 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.5-prompts)
 - [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts)
 - [Awesome Seedance 2.5 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.5-prompts)
 - [Awesome Seedance 2.0 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.0-prompts)

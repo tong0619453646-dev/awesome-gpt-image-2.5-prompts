@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-391_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🪧 Posters and branding · Awesome GPT Image 2.5 Prompts
 
-[← Back to the README](../README.md) · 93 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 113 cases on this page. The prompts are not translated.
 
 > Posters, covers, logos and cards where the wording has to come out exactly right.
 
@@ -113,9 +113,29 @@
 - [Yoruba Agbada Luxury Studio Portrait with Monogram Crest](#poster-branding-92)
 - [85mm f/1.2 Optical Bokeh Separation Twin Poster](#poster-branding-93)
 - [Minimalist Crimson Titanium Tower on Snowy Tundra](#poster-branding-95)
+- [Seaside Candid Smartphone Portrait](#poster-branding-96)
+- [Photo & Geometric Split Art Poster](#poster-branding-97)
+- [Emerald Café Lifestyle Fashion Portrait](#poster-branding-98)
+- [Full Moon Lake Fantasy Landscape](#poster-branding-99)
+- [3D Miniature London Fridge Magnet](#poster-branding-100)
+- [Twilight Vintage Screen-Print Travel Poster](#poster-branding-101)
+- [Storybook Vintage Travel Poster](#poster-branding-102)
+- [Torn-Paper 3D Miniature Travel Poster](#poster-branding-103)
+- [Destination Designer-Toy Vinyl Figurine](#poster-branding-104)
+- [Ribbed Glass Photographic Diptych](#poster-branding-105)
+- [Playful Gouache Bubble-Type Poster](#poster-branding-106)
+- [1970s Analog Film Travel Magazine Cover](#poster-branding-108)
+- [Minimalist Surreal Coffee Brand Poster](#poster-branding-109)
+- [Isometric Nighttime Ramen Shop Diorama](#poster-branding-111)
+- [Pre-Dawn Foggy Tidal Flat Rowboat](#poster-branding-112)
+- [Burnt-Orange Coffee Pouch Still Life](#poster-branding-113)
+- [Interlocking Toy-Brick Character Sculpture](#poster-branding-114)
+- [Inflated-Type Strawberry Juice Ad Poster](#poster-branding-115)
+- [3x3 Burger Brand Campaign Poster Grid](#poster-branding-116)
+- [Mediterranean Whipped Labneh Luxury Ad](#poster-branding-117)
 
 <a id="poster-branding-01"></a>
-### 175. Streetwear ad with exact brand typography
+### 198. Streetwear ad with exact brand typography
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#render-exact-text) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-01#poster-branding-01)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#render-exact-text)
 
@@ -133,7 +153,7 @@ No extra text, no watermarks, no unrelated logos.
 ```
 
 <a id="poster-branding-02"></a>
-### 176. Bakery logo on a transparent background
+### 199. Bakery logo on a transparent background
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#design-a-reusable-logo) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-02#poster-branding-02)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#design-a-reusable-logo)
 
@@ -149,7 +169,7 @@ Fully transparent background. Deliver a single centered logo with generous paddi
 ```
 
 <a id="poster-branding-03"></a>
-### 177. Teddy bear Christmas card illustration
+### 200. Teddy bear Christmas card illustration
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#design-a-holiday-card) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-03#poster-branding-03)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#design-a-holiday-card)
 
@@ -182,7 +202,7 @@ Include ONLY this card text (verbatim):
 ```
 
 <a id="poster-branding-04"></a>
-### 178. Retro silkscreen character poster
+### 201. Retro silkscreen character poster
 
 by [@VoxcatAI](https://x.com/VoxcatAI/status/2097410766118977836) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-04#poster-branding-04)** · [Original post](https://x.com/VoxcatAI/status/2097410766118977836)
 
@@ -205,7 +225,7 @@ by [@VoxcatAI](https://x.com/VoxcatAI/status/2097410766118977836) · 2:3 · **[�
 ```
 
 <a id="poster-branding-05"></a>
-### 179. Showa-era Japanese travel poster
+### 202. Showa-era Japanese travel poster
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2097542746273726753) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-05#poster-branding-05)** · [Original post](https://x.com/Goodmanprotocol/status/2097542746273726753)
 
@@ -264,7 +284,7 @@ IMPORTANT: Make [LOCATION] immediately recognizable. Prioritize iconic local lan
 ```
 
 <a id="poster-branding-06"></a>
-### 180. Dense frame: six-model fashion campaign
+### 203. Dense frame: six-model fashion campaign
 
 by [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-06#poster-branding-06)** · [Original post](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -277,7 +297,7 @@ a fashion campaign for an invented label, shot from a camera on the ground with 
 ```
 
 <a id="poster-branding-07"></a>
-### 181. Minimal launch wordmark graphic
+### 204. Minimal launch wordmark graphic
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/01-images2point5_16-9.md) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-07#poster-branding-07)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/01-images2point5_16-9.md)
 
@@ -296,7 +316,7 @@ No extra decorative elements, no additional text.
 ```
 
 <a id="poster-branding-08"></a>
-### 182. Mid-century 3 x 3 poster grid
+### 205. Mid-century 3 x 3 poster grid
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/06-mid-century-modern-posters.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-08#poster-branding-08)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/06-mid-century-modern-posters.md)
 
@@ -311,7 +331,7 @@ Flat printed poster aesthetic, equal gutters, no mockup frames.
 ```
 
 <a id="poster-branding-09"></a>
-### 183. Sheet of eight national park stamps
+### 206. Sheet of eight national park stamps
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/07-vintage-national-park-stamps.md) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-09#poster-branding-09)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/07-vintage-national-park-stamps.md)
 
@@ -326,7 +346,7 @@ WPA travel-poster illustration, perforated cream edges, readable type, one serie
 ```
 
 <a id="poster-branding-10"></a>
-### 184. Old-world wedding invitation flat-lay
+### 207. Old-world wedding invitation flat-lay
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/08-wedding-invitation.md) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-10#poster-branding-10)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/08-wedding-invitation.md)
 
@@ -341,7 +361,7 @@ Roses, ribbons, wax seal, velvet ring box. No modern minimalist paper.
 ```
 
 <a id="poster-branding-11"></a>
-### 185. Vintage Japanese poster for a sticker set
+### 208. Vintage Japanese poster for a sticker set
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/10-stickers.md) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-11#poster-branding-11)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/10-stickers.md)
 
@@ -362,7 +382,7 @@ Quirky 1970s-1980s Japanese stationery advertisement, playful retro product pack
 ```
 
 <a id="poster-branding-12"></a>
-### 186. Branded mechanical keycaps in a 2x2 grid
+### 209. Branded mechanical keycaps in a 2x2 grid
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/023-imported-.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-12#poster-branding-12)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/023-imported-.md)
 
@@ -375,7 +395,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="poster-branding-13"></a>
-### 187. Letters that grow into the word's meaning
+### 210. Letters that grow into the word's meaning
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/026-imported-.md) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-13#poster-branding-13)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/026-imported-.md)
 
@@ -388,7 +408,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="poster-branding-14"></a>
-### 188. Nostalgic 90s anime-style movie poster
+### 211. Nostalgic 90s anime-style movie poster
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/035-imported-.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-14#poster-branding-14)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/035-imported-.md)
 
@@ -401,7 +421,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="poster-branding-15"></a>
-### 189. Neon futuristic trading card with a logo
+### 212. Neon futuristic trading card with a logo
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/039-imported-logo.md) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-15#poster-branding-15)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/039-imported-logo.md)
 
@@ -414,7 +434,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-16"></a>
-### 190. Flat vector poster of London landmarks
+### 213. Flat vector poster of London landmarks
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/047-imported-.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-16#poster-branding-16)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/047-imported-.md)
 
@@ -427,7 +447,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="poster-branding-17"></a>
-### 191. Adventurer smashing out of a trading card frame
+### 214. Adventurer smashing out of a trading card frame
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/056-imported-.md) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-17#poster-branding-17)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/056-imported-.md)
 
@@ -440,7 +460,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="poster-branding-18"></a>
-### 192. Fashion magazine cover with a pink qipao
+### 215. Fashion magazine cover with a pink qipao
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/057-imported-.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-18#poster-branding-18)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/057-imported-.md)
 
@@ -453,7 +473,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="poster-branding-19"></a>
-### 193. Xiaohongshu cover with ranked text sizes
+### 216. Xiaohongshu cover with ranked text sizes
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/075-imported-.md) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-19#poster-branding-19)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/075-imported-.md)
 
@@ -468,7 +488,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="poster-branding-20"></a>
-### 194. Satirical poster about designers on a unicycle
+### 217. Satirical poster about designers on a unicycle
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/079-imported-.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-20#poster-branding-20)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/079-imported-.md)
 
@@ -483,7 +503,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="poster-branding-21"></a>
-### 195. PS2-style game cover set in a goblin market
+### 218. PS2-style game cover set in a goblin market
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/080-imported-ps2.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-21#poster-branding-21)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/080-imported-ps2.md)
 
@@ -496,7 +516,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="poster-branding-22"></a>
-### 196. Minimal futurist exhibition poster, 3:4 4K
+### 219. Minimal futurist exhibition poster, 3:4 4K
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/082-imported-.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-22#poster-branding-22)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/082-imported-.md)
 
@@ -509,7 +529,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="poster-branding-23"></a>
-### 197. Retro propaganda-style poster with red-yellow rays
+### 220. Retro propaganda-style poster with red-yellow rays
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/084-imported-.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-23#poster-branding-23)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/084-imported-.md)
 
@@ -522,7 +542,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="poster-branding-24"></a>
-### 198. Modern art exhibition poster with event details
+### 221. Modern art exhibition poster with event details
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/111-imported-.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-24#poster-branding-24)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/111-imported-.md)
 
@@ -551,7 +571,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="poster-branding-25"></a>
-### 199. 4:5 Tokyo landmark travel poster
+### 222. 4:5 Tokyo landmark travel poster
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/113-imported-.md) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-25#poster-branding-25)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/113-imported-.md)
 
@@ -564,7 +584,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="poster-branding-26"></a>
-### 200. Vintage botanical forget-me-not plate
+### 223. Vintage botanical forget-me-not plate
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/115-imported-.md) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-26#poster-branding-26)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/115-imported-.md)
 
@@ -577,7 +597,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="poster-branding-27"></a>
-### 201. Desert "Ring of Fire" album cover
+### 224. Desert "Ring of Fire" album cover
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/117-imported-.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-27#poster-branding-27)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/117-imported-.md)
 
@@ -590,7 +610,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="poster-branding-28"></a>
-### 202. Pirate funk playlist cover art
+### 225. Pirate funk playlist cover art
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/120-imported-.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-28#poster-branding-28)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/120-imported-.md)
 
@@ -603,7 +623,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="poster-branding-29"></a>
-### 203. Split travel poster with destination photo and miniature diorama
+### 226. Split travel poster with destination photo and miniature diorama
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-29#poster-branding-29)** · [Original post](https://x.com/Goodmanprotocol/status/2107675234858131544)
 
@@ -658,7 +678,7 @@ FORMAT
 ```
 
 <a id="poster-branding-30"></a>
-### 204. City landmark formed from flowing sound waves and frequencies
+### 227. City landmark formed from flowing sound waves and frequencies
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-30#poster-branding-30)** · [Original post](https://x.com/Naiknelofar788/status/2107690033688056029)
 
@@ -675,7 +695,7 @@ Clean pale background, intense electric colors mixed with subtle metallic textur
 ```
 
 <a id="poster-branding-31"></a>
-### 205. Sahara desert double-exposure silhouette travel poster
+### 228. Sahara desert double-exposure silhouette travel poster
 
 by [@AiwithLariab](https://x.com/AiwithLariab) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-31#poster-branding-31)** · [Original post](https://x.com/AiwithLariab/status/2106607115733553225)
 
@@ -692,7 +712,7 @@ Composition: vertical 4:5, full-body woman on the right, desert silhouette domin
 ```
 
 <a id="poster-branding-32"></a>
-### 206. Hand-painted watercolor travel poster on textured cream paper
+### 229. Hand-painted watercolor travel poster on textured cream paper
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-32#poster-branding-32)** · [Original post](https://x.com/Goodmanprotocol/status/2108199004546933097)
 
@@ -756,7 +776,7 @@ FORMAT:
 ```
 
 <a id="poster-branding-33"></a>
-### 207. Apparel poster with garment pattern lines and color blocks
+### 230. Apparel poster with garment pattern lines and color blocks
 
 by [@miratechtool](https://x.com/miratechtool) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-33#poster-branding-33)** · [Original post](https://x.com/miratechtool/status/2106410612024639516)
 
@@ -769,7 +789,7 @@ Vertical clothing-brand poster of a girl in her early twenties wearing an ivory 
 ```
 
 <a id="poster-branding-34"></a>
-### 208. Identity-locked 16:9 character production sheet
+### 231. Identity-locked 16:9 character production sheet
 
 by [@meAsifAi](https://x.com/meAsifAi) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-34#poster-branding-34)** · [Original post](https://x.com/meAsifAi/status/2097949170594193427)
 
@@ -997,7 +1017,7 @@ No character redesign, no identity drift, no inconsistent proportions, no changi
 ```
 
 <a id="poster-branding-35"></a>
-### 209. Song-dynasty boudoir 3x3 getting-dressed grid
+### 232. Song-dynasty boudoir 3x3 getting-dressed grid
 
 by [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-35#poster-branding-35)** · [Original post](https://x.com/DeepBlueX0/status/2097630845435572490)
 
@@ -1028,7 +1048,7 @@ by [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ Run on APIKO](https
 ```
 
 <a id="poster-branding-36"></a>
-### 210. Photo-and-illustration vertical split editorial poster
+### 233. Photo-and-illustration vertical split editorial poster
 
 by [@harboriis](https://x.com/harboriis) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-36#poster-branding-36)** · [Original post](https://x.com/harboriis/status/2121992083602833709)
 
@@ -1061,7 +1081,7 @@ High-quality details, balanced layout, elegant negative space, professional art 
 ```
 
 <a id="poster-branding-37"></a>
-### 211. Photo and watercolor vignette split editorial card
+### 234. Photo and watercolor vignette split editorial card
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-37#poster-branding-37)** · [Original post](https://x.com/Naiknelofar788/status/2098053997588557855)
 
@@ -1108,7 +1128,7 @@ Examples:
 ```
 
 <a id="poster-branding-38"></a>
-### 212. Charcoal-and-vermilion street-view travel poster
+### 235. Charcoal-and-vermilion street-view travel poster
 
 by [@Sheldon056](https://x.com/Sheldon056) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-38#poster-branding-38)** · [Original post](https://x.com/Sheldon056/status/2128331411862254014)
 
@@ -1145,7 +1165,7 @@ Other lettering, logos, borders, signatures, watermarks, yellowed paper, landmar
 ```
 
 <a id="poster-branding-39"></a>
-### 213. Gallery-print destination poster with Japanese phrase
+### 236. Gallery-print destination poster with Japanese phrase
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-39#poster-branding-39)** · [Original post](https://x.com/Goodmanprotocol/status/2097608627196744151)
 
@@ -1178,7 +1198,7 @@ Important: Do not use a reference image. Create the entire visual concept from [
 ```
 
 <a id="poster-branding-40"></a>
-### 214. Monochrome diagonal-sunbeam streetwear portrait
+### 237. Monochrome diagonal-sunbeam streetwear portrait
 
 by [@harboriis](https://x.com/harboriis) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-40#poster-branding-40)** · [Original post](https://x.com/harboriis/status/2098051393538134448)
 
@@ -1196,7 +1216,7 @@ Vertical 4:5 composition, medium-full body framing, 50mm lens, sharp facial deta
 ```
 
 <a id="poster-branding-41"></a>
-### 215. Santorini family travel diary split poster
+### 238. Santorini family travel diary split poster
 
 by [@frametheory058](https://x.com/frametheory058) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-41#poster-branding-41)** · [Original post](https://x.com/frametheory058/status/2098253373237875074)
 
@@ -1240,7 +1260,7 @@ No Chinese text. No copied layouts. No generic AI collage aesthetic. No excessiv
 ```
 
 <a id="poster-branding-42"></a>
-### 216. Mid-century screen-print arch portal travel poster
+### 239. Mid-century screen-print arch portal travel poster
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-42#poster-branding-42)** · [Original post](https://x.com/Naiknelofar788/status/2097920025617399875)
 
@@ -1274,7 +1294,7 @@ Minimal, artistic, cohesive, collectible travel-poster aesthetic, not photoreali
 ```
 
 <a id="poster-branding-43"></a>
-### 217. Japanese design-ZINE paper collage city poster
+### 240. Japanese design-ZINE paper collage city poster
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-43#poster-branding-43)** · [Original post](https://x.com/Goodmanprotocol/status/2098025936721707252)
 
@@ -1323,7 +1343,7 @@ No reference image required. Generate the entire visual concept from [LOCATION] 
 ```
 
 <a id="poster-branding-44"></a>
-### 218. 1920s embossed paper-relief travel poster
+### 241. 1920s embossed paper-relief travel poster
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-44#poster-branding-44)** · [Original post](https://x.com/Goodmanprotocol/status/2097674044476887399)
 
@@ -1348,7 +1368,7 @@ Maintain generous negative space, balanced symmetry, sophisticated proportions, 
 ```
 
 <a id="poster-branding-45"></a>
-### 219. Blush-pink sneaker studio poster with petals
+### 242. Blush-pink sneaker studio poster with petals
 
 by [@Strength04_X](https://x.com/Strength04_X) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-45#poster-branding-45)** · [Original post](https://x.com/Strength04_X/status/2098027327850787203)
 
@@ -1363,7 +1383,7 @@ written in soft rose font on the sneaker side. Warm white and blush pink gradien
 ```
 
 <a id="poster-branding-46"></a>
-### 220. Eastern minimalist book cover design workflow
+### 243. Eastern minimalist book cover design workflow
 
 by [@DeepBlueX0](https://x.com/DeepBlueX0) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-46#poster-branding-46)** · [Original post](https://x.com/DeepBlueX0/status/2097724965437210694)
 
@@ -1389,7 +1409,7 @@ Ask clarifying questions to establish title and author, subject and genre, audie
 ```
 
 <a id="poster-branding-47"></a>
-### 221. Predators sculpted from luxury fashion fabrics
+### 244. Predators sculpted from luxury fashion fabrics
 
 by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-47#poster-branding-47)** · [Original post](https://x.com/Gdgtify/status/2097981153760116975)
 
@@ -1406,7 +1426,7 @@ A short prompt to test GPT Image 2.5. Animals rebuilt with fabrics of luxury fas
 ```
 
 <a id="poster-branding-48"></a>
-### 222. 70mm tropical beach luxury eyewear editorial
+### 245. 70mm tropical beach luxury eyewear editorial
 
 by [@livybabie](https://x.com/livybabie) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-48#poster-branding-48)** · [Original post](https://x.com/livybabie/status/2097773821830869048)
 
@@ -1441,7 +1461,7 @@ Avoid: anime face, CGI, doll/plastic skin, opaque lenses, glare, warped hands/fr
 ```
 
 <a id="poster-branding-49"></a>
-### 223. 24mm tilted six-model color-block sky campaign
+### 246. 24mm tilted six-model color-block sky campaign
 
 by [@3three_AI](https://x.com/3three_AI) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-49#poster-branding-49)** · [Original post](https://x.com/3three_AI/status/2097575621870399517)
 
@@ -1456,7 +1476,7 @@ Ground-level 24mm shot tilted 15 degrees featuring six models dressed in electri
 ```
 
 <a id="poster-branding-50"></a>
-### 224. Pastel Korean-Japanese autumn lookbook poster
+### 247. Pastel Korean-Japanese autumn lookbook poster
 
 by [@LiEvanna85716](https://x.com/LiEvanna85716) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-50#poster-branding-50)** · [Original post](https://x.com/LiEvanna85716/status/2097663816339427547)
 
@@ -1484,7 +1504,7 @@ Vertical 3:4 composition, high-resolution commercial fashion photography.
 ```
 
 <a id="poster-branding-51"></a>
-### 225. Long-exposure motion-trail hallway menswear shot
+### 248. Long-exposure motion-trail hallway menswear shot
 
 by [@abs_crea8or](https://x.com/abs_crea8or) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-51#poster-branding-51)** · [Original post](https://x.com/abs_crea8or/status/2097852562611564905)
 
@@ -1513,7 +1533,7 @@ Avoid: distorted hands, duplicated limbs, inconsistent faces, incorrect clothing
 ```
 
 <a id="poster-branding-52"></a>
-### 226. Doll-like Spanish beauty portrait by mint pool
+### 249. Doll-like Spanish beauty portrait by mint pool
 
 by [@johnAGI168](https://x.com/johnAGI168) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-52#poster-branding-52)** · [Original post](https://x.com/johnAGI168/status/2097548765389258913)
 
@@ -1552,7 +1572,7 @@ High-fidelity photographic beauty portrait. Smooth luminous skin with extremely 
 ```
 
 <a id="poster-branding-53"></a>
-### 227. 2x2 Fortune 500 cutaway sculpture dioramas
+### 250. 2x2 Fortune 500 cutaway sculpture dioramas
 
 by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-53#poster-branding-53)** · [Original post](https://x.com/Gdgtify/status/2097767747744628814)
 
@@ -1569,7 +1589,7 @@ A fun way to visualize 4  x Fortune 500 companies. I have done a bunch of these 
 ```
 
 <a id="poster-branding-54"></a>
-### 228. Acid-futurist primary-color modular mech tower
+### 251. Acid-futurist primary-color modular mech tower
 
 by [@listudio](https://x.com/listudio) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-54#poster-branding-54)** · [Original post](https://x.com/listudio/status/2098316254679625917)
 
@@ -1587,7 +1607,7 @@ Made by ➡️
 ```
 
 <a id="poster-branding-55"></a>
-### 229. Magritte Son of Man apple sticky-note desk mockup
+### 252. Magritte Son of Man apple sticky-note desk mockup
 
 by [@cellinlab](https://x.com/cellinlab) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-55#poster-branding-55)** · [Original post](https://x.com/cellinlab/status/2097901637889393064)
 
@@ -1610,7 +1630,7 @@ Flatrouter 的 GPT Image 2.5 报价 ¥0.05/张，1K、2K、4K 同价！
 ```
 
 <a id="poster-branding-56"></a>
-### 230. Model seated on giant lens with 'FOCUS' typography
+### 253. Model seated on giant lens with 'FOCUS' typography
 
 by [@Ottermind_ai](https://x.com/Ottermind_ai) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-56#poster-branding-56)** · [Original post](https://x.com/Ottermind_ai/status/2129245775121060158)
 
@@ -1625,7 +1645,7 @@ A Luxury tech fashion campaign, oversized professional telephoto camera lens pla
 ```
 
 <a id="poster-branding-57"></a>
-### 231. Medium-format Greenland glacier wall and Arctic tern
+### 254. Medium-format Greenland glacier wall and Arctic tern
 
 by [@Andy4aicreate](https://x.com/Andy4aicreate) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-57#poster-branding-57)** · [Original post](https://x.com/Andy4aicreate/status/2130414674298437648)
 
@@ -1648,7 +1668,7 @@ aimikoda
 ```
 
 <a id="poster-branding-58"></a>
-### 232. 1970s airbrushed sci-fi paperback cover 'THE GLASS ORBIT'
+### 255. 1970s airbrushed sci-fi paperback cover 'THE GLASS ORBIT'
 
 by [@superpromptspro](https://x.com/superpromptspro) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-58#poster-branding-58)** · [Original post](https://x.com/superpromptspro/status/2130241321797357752)
 
@@ -1665,7 +1685,7 @@ Retro 1970s science-fiction paperback cover illustration featuring an airbrushed
 ```
 
 <a id="poster-branding-59"></a>
-### 233. Mondrian grid desktop drawer organizer design board
+### 256. Mondrian grid desktop drawer organizer design board
 
 by [@cellinlab](https://x.com/cellinlab) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-59#poster-branding-59)** · [Original post](https://x.com/cellinlab/status/2097875217100296362)
 
@@ -1686,7 +1706,7 @@ by [@cellinlab](https://x.com/cellinlab) · 16:9 · **[▶ Run on APIKO](https:/
 ```
 
 <a id="poster-branding-60"></a>
-### 234. Titanium chronograph watch ad on black marble
+### 257. Titanium chronograph watch ad on black marble
 
 by [@PoyoAPI](https://x.com/PoyoAPI) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-60#poster-branding-60)** · [Original post](https://x.com/PoyoAPI/status/2097665956986097930)
 
@@ -1703,7 +1723,7 @@ Generated for the flex. GPT Image 2.5 energy.
 ```
 
 <a id="poster-branding-61"></a>
-### 235. Matte-black 'SUMMIT ROAST' coffee bag mockup
+### 258. Matte-black 'SUMMIT ROAST' coffee bag mockup
 
 by [@PoyoAPI](https://x.com/PoyoAPI) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-61#poster-branding-61)** · [Original post](https://x.com/PoyoAPI/status/2097665142901149737)
 
@@ -1720,7 +1740,7 @@ Generated for the flex. GPT Image 2.5 energy.
 ```
 
 <a id="poster-branding-62"></a>
-### 236. Sailor-inspired fashion walk in Japanese wooden hall
+### 259. Sailor-inspired fashion walk in Japanese wooden hall
 
 by [@johnAGI168](https://x.com/johnAGI168) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-62#poster-branding-62)** · [Original post](https://x.com/johnAGI168/status/2098031845619237206)
 
@@ -1755,7 +1775,7 @@ Hyperrealistic photography. Real human skin texture with fine pores, subtle subs
 ```
 
 <a id="poster-branding-63"></a>
-### 237. Panning-motion Paris Eiffel Tower hijabi portrait
+### 260. Panning-motion Paris Eiffel Tower hijabi portrait
 
 by [@AIwithSarah_](https://x.com/AIwithSarah_) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-63#poster-branding-63)** · [Original post](https://x.com/AIwithSarah_/status/2097988919602389025)
 
@@ -1795,7 +1815,7 @@ NO vintage print texture, NO paper texture, NO scratches, NO dust overlays, NO h
 ```
 
 <a id="poster-branding-64"></a>
-### 238. Five-pose luxury navy-blazer menswear collage
+### 261. Five-pose luxury navy-blazer menswear collage
 
 by [@abs_crea8or](https://x.com/abs_crea8or) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-64#poster-branding-64)** · [Original post](https://x.com/abs_crea8or/status/2097631732874830108)
 
@@ -1839,7 +1859,7 @@ Composition: vertical portrait format, approximately 2:3 aspect ratio, symmetric
 ```
 
 <a id="poster-branding-65"></a>
-### 239. Upscale 'AKATSUKI SUSHI HOUSE' vertical poster
+### 262. Upscale 'AKATSUKI SUSHI HOUSE' vertical poster
 
 by [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-65#poster-branding-65)** · [Original post](https://x.com/ou_zhen599/status/2097701086702268762)
 
@@ -1890,7 +1910,7 @@ copied original brand name, copied original slogan, generic sushi flyer, ugly ty
 ```
 
 <a id="poster-branding-66"></a>
-### 240. Cobalt-blue 'WILDBLOOM CLUSTERS' snack key visual
+### 263. Cobalt-blue 'WILDBLOOM CLUSTERS' snack key visual
 
 by [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-66#poster-branding-66)** · [Original post](https://x.com/ou_zhen599/status/2097657520555008058)
 
@@ -1941,7 +1961,7 @@ copied original brand name, copied original slogan, generic health-food ad, ugly
 ```
 
 <a id="poster-branding-67"></a>
-### 241. Overflowing 'AURIC FOAM' craft lager poster
+### 264. Overflowing 'AURIC FOAM' craft lager poster
 
 by [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-67#poster-branding-67)** · [Original post](https://x.com/ou_zhen599/status/2097658492459135054)
 
@@ -1992,7 +2012,7 @@ copied original text, generic beer ad, cheap poster layout, ugly font, heavy bla
 ```
 
 <a id="poster-branding-68"></a>
-### 242. Heritage Korean stew 'SEOLGA JANG' flagship poster
+### 265. Heritage Korean stew 'SEOLGA JANG' flagship poster
 
 by [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-68#poster-branding-68)** · [Original post](https://x.com/ou_zhen599/status/2097658335675994423)
 
@@ -2046,7 +2066,7 @@ copied original Korean text, copied headline, generic restaurant flyer, ugly typ
 ```
 
 <a id="poster-branding-69"></a>
-### 243. Code-structured 2x2 surreal fashion-movement grid
+### 266. Code-structured 2x2 surreal fashion-movement grid
 
 by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-69#poster-branding-69)** · [Original post](https://x.com/Gdgtify/status/2098228786156196084)
 
@@ -2061,7 +2081,7 @@ Python-class-driven prompt generating a 16:9 2x2 grid of four fashion movements 
 ```
 
 <a id="poster-branding-70"></a>
-### 244. 16-Panel Editorial Pose Sheet with Hidden Profile
+### 267. 16-Panel Editorial Pose Sheet with Hidden Profile
 
 by [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-70#poster-branding-70)** · [Original post](https://x.com/DeepBlueX0/status/2105563464903356751)
 
@@ -2169,7 +2189,7 @@ Generates a 4x4 vertical pose sheet of one consistent subject over a minimal gra
 ```
 
 <a id="poster-branding-71"></a>
-### 245. Midday Beach Café Candid Smartphone Selfie JSON
+### 268. Midday Beach Café Candid Smartphone Selfie JSON
 
 by [@georgesttock](https://x.com/georgesttock) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-71#poster-branding-71)** · [Original post](https://x.com/georgesttock/status/2101974959807406501)
 
@@ -2279,7 +2299,7 @@ Uses a structured JSON prompt to render an ultra-realistic 9:16 outdoor selfie o
 ```
 
 <a id="poster-branding-72"></a>
-### 246. Split Photo and Minimal Acrylic Paper Poster
+### 269. Split Photo and Minimal Acrylic Paper Poster
 
 by [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-72#poster-branding-72)** · [Original post](https://x.com/saniaspeaks_/status/2102972265541304823)
 
@@ -2300,7 +2320,7 @@ Create a high-end editorial poster using the uploaded photo as the exact referen
 ```
 
 <a id="poster-branding-73"></a>
-### 247. Photo-to-Paper-Cut Layered Editorial Travel Poster
+### 270. Photo-to-Paper-Cut Layered Editorial Travel Poster
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-73#poster-branding-73)** · [Original post](https://x.com/Naiknelofar788/status/2102005089431122308)
 
@@ -2322,7 +2342,7 @@ Make the transition seamless, artistic, emotional, and highly recognizable.
 ```
 
 <a id="poster-branding-74"></a>
-### 248. Minimalist Japanese Washi-Tape Collage Art Poster
+### 271. Minimalist Japanese Washi-Tape Collage Art Poster
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-74#poster-branding-74)** · [Original post](https://x.com/Goodmanprotocol/status/2100452165416374277)
 
@@ -2417,7 +2437,7 @@ Generate everything autonomously from [COUNTRY / LOCATION / SUBJECT] alone. Do n
 ```
 
 <a id="poster-branding-75"></a>
-### 249. Peach Silk Nightgown Mobile E-Commerce Detail Page
+### 272. Peach Silk Nightgown Mobile E-Commerce Detail Page
 
 by [@Mrpinecone888](https://x.com/Mrpinecone888) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-75#poster-branding-75)** · [Original post](https://x.com/Mrpinecone888/status/2102924564787544273)
 
@@ -2432,7 +2452,7 @@ Builds a vertical 9:16 luxury sleepwear product page featuring editorial bedroom
 ```
 
 <a id="poster-branding-76"></a>
-### 250. Split-Frame Eastern Ink Wash Photo Reconstruction
+### 273. Split-Frame Eastern Ink Wash Photo Reconstruction
 
 by [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-76#poster-branding-76)** · [Original post](https://x.com/harboriis/status/2104799948072161492)
 
@@ -2460,7 +2480,7 @@ Contemporary Eastern aesthetics, minimalist ink wash reconstruction, large-scale
 ```
 
 <a id="poster-branding-77"></a>
-### 251. Seamless Photo-to-Storybook Ink Illustration Blend
+### 274. Seamless Photo-to-Storybook Ink Illustration Blend
 
 by [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-77#poster-branding-77)** · [Original post](https://x.com/Ziha_ai/status/2104421880363118667)
 
@@ -2491,7 +2511,7 @@ Composition: vertical 3:4, balanced negative space, strong focal point, seamless
 ```
 
 <a id="poster-branding-78"></a>
-### 252. Vintage Screen-Print Minimalist Travel Lifestyle Poster
+### 275. Vintage Screen-Print Minimalist Travel Lifestyle Poster
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-78#poster-branding-78)** · [Original post](https://x.com/Naiknelofar788/status/2101917074323112015)
 
@@ -2514,7 +2534,7 @@ Generous negative space, elegant editorial composition, vintage screen-print aes
 ```
 
 <a id="poster-branding-79"></a>
-### 253. Early-2000s Y2K Japanese Beauty Magazine Overhead Portrait
+### 276. Early-2000s Y2K Japanese Beauty Magazine Overhead Portrait
 
 by [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-79#poster-branding-79)** · [Original post](https://x.com/BubbleBrain/status/2102322774090133548)
 
@@ -2541,7 +2561,7 @@ Realistic fabric folds, individual hair strands, glossy skin highlights, delicat
 ```
 
 <a id="poster-branding-80"></a>
-### 254. Independent Zine Art Poster with Retro Bubble Type
+### 277. Independent Zine Art Poster with Retro Bubble Type
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-80#poster-branding-80)** · [Original post](https://x.com/Goodmanprotocol/status/2100508937514897577)
 
@@ -2601,7 +2621,7 @@ Generate everything autonomously from [COUNTRY / LOCATION / SUBJECT] alone.
 ```
 
 <a id="poster-branding-81"></a>
-### 255. Swiss Minimalist Red Rally Car Editorial Poster
+### 278. Swiss Minimalist Red Rally Car Editorial Poster
 
 by [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-81#poster-branding-81)** · [Original post](https://x.com/harboriis/status/2104879575096537148)
 
@@ -2645,7 +2665,7 @@ Ultra-realistic, crisp, professional automotive photography, high detail, 8K qua
 ```
 
 <a id="poster-branding-82"></a>
-### 256. Faithful Identity-Locked Oil and Impasto Transformation
+### 279. Faithful Identity-Locked Oil and Impasto Transformation
 
 by [@harboriis](https://x.com/harboriis) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-82#poster-branding-82)** · [Original post](https://x.com/harboriis/status/2103015777360392379)
 
@@ -2688,7 +2708,7 @@ Composition: preserve the exact original composition, framing, camera perspectiv
 ```
 
 <a id="poster-branding-83"></a>
-### 257. Split Travel Photo and Rubber-Stamp Journal Poster
+### 280. Split Travel Photo and Rubber-Stamp Journal Poster
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-83#poster-branding-83)** · [Original post](https://x.com/Goodmanprotocol/status/2100578136010428777)
 
@@ -2768,7 +2788,7 @@ STRICT 4:3 LANDSCAPE | EXACT 50/50 SPLIT | TEXT-ONLY GENERATION | PREMIUM PRINT 
 ```
 
 <a id="poster-branding-85"></a>
-### 258. Minimalist Perler Bead Craft Travel Poster
+### 281. Minimalist Perler Bead Craft Travel Poster
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-85#poster-branding-85)** · [Original post](https://x.com/Goodmanprotocol/status/2102318473997426892)
 
@@ -2808,7 +2828,7 @@ FORMAT: 4:5 vertical, 50/50 balanced composition, small centered Perler Bead art
 ```
 
 <a id="poster-branding-86"></a>
-### 259. Noble-Beige Quiet-Luxury Autumn Gouache Art Print
+### 282. Noble-Beige Quiet-Luxury Autumn Gouache Art Print
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-86#poster-branding-86)** · [Original post](https://x.com/Goodmanprotocol/status/2105170431577870682)
 
@@ -2860,7 +2880,7 @@ FORMAT: 4:5 vertical, generous warm-ivory negative space, refined minimalist com
 ```
 
 <a id="poster-branding-87"></a>
-### 260. Pink-Bob Street Fashion Beside Anime Doodle Wall
+### 283. Pink-Bob Street Fashion Beside Anime Doodle Wall
 
 by [@harboriis](https://x.com/harboriis) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-87#poster-branding-87)** · [Original post](https://x.com/harboriis/status/2100457864431022513)
 
@@ -2885,7 +2905,7 @@ Full-body composition, woman and cat completely visible, vertical framing, camer
 ```
 
 <a id="poster-branding-88"></a>
-### 261. Three-Tier Scenic-Filled Typography Travel Poster
+### 284. Three-Tier Scenic-Filled Typography Travel Poster
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-88#poster-branding-88)** · [Original post](https://x.com/Goodmanprotocol/status/2100089588559802619)
 
@@ -2922,7 +2942,7 @@ Surround the composition with subtle **editorial travel-poster typography**, inc
 ```
 
 <a id="poster-branding-89"></a>
-### 262. Country Landmarks Twisted Into Monumental DNA Helix
+### 285. Country Landmarks Twisted Into Monumental DNA Helix
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-89#poster-branding-89)** · [Original post](https://x.com/Naiknelofar788/status/2100487806481305998)
 
@@ -2949,7 +2969,7 @@ Composition: centered monumental hero sculpture, vertical 4:5, dramatic perspect
 ```
 
 <a id="poster-branding-90"></a>
-### 263. Incognito Industrial Puffer Jacket Smartphone Close-Up
+### 286. Incognito Industrial Puffer Jacket Smartphone Close-Up
 
 by [@weiinberg](https://x.com/weiinberg) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-90#poster-branding-90)** · [Original post](https://x.com/weiinberg/status/2101884475106021421)
 
@@ -2964,7 +2984,7 @@ A straight-on close-up shot features the woemn in reference, almost entirely obs
 ```
 
 <a id="poster-branding-91"></a>
-### 264. Luxury Brass Claw Machine Commercial Product Shot
+### 287. Luxury Brass Claw Machine Commercial Product Shot
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-91#poster-branding-91)** · [Original post](https://x.com/Goodmanprotocol/status/2102257393216463021)
 
@@ -2996,7 +3016,7 @@ Style: Hyper-realistic premium commercial product photography generate for bulda
 ```
 
 <a id="poster-branding-92"></a>
-### 265. Yoruba Agbada Luxury Studio Portrait with Monogram Crest
+### 288. Yoruba Agbada Luxury Studio Portrait with Monogram Crest
 
 by [@abs_crea8or](https://x.com/abs_crea8or) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-92#poster-branding-92)** · [Original post](https://x.com/abs_crea8or/status/2102201212049203309)
 
@@ -3055,7 +3075,7 @@ Composition: full-body portrait, centered subject, straight-on camera angle, sym
 ```
 
 <a id="poster-branding-93"></a>
-### 266. 85mm f/1.2 Optical Bokeh Separation Twin Poster
+### 289. 85mm f/1.2 Optical Bokeh Separation Twin Poster
 
 by [@lovimg_com](https://x.com/lovimg_com) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-93#poster-branding-93)** · [Original post](https://x.com/lovimg_com/status/2100498666763030990)
 
@@ -3158,7 +3178,7 @@ Splits a 3:4 frame between your original phone snapshot above and an optically s
 ```
 
 <a id="poster-branding-95"></a>
-### 267. Minimalist Crimson Titanium Tower on Snowy Tundra
+### 290. Minimalist Crimson Titanium Tower on Snowy Tundra
 
 by [@listudio](https://x.com/listudio) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-95#poster-branding-95)** · [Original post](https://x.com/listudio/status/2100928131880321096)
 
@@ -3173,6 +3193,710 @@ Contrasts an ultra-tall folded crimson quantum tower and long-exposure red light
 最终提示语：竖幅 2:3 的极简未来建筑艺术摄影，冷白冻原上耸立一座极高、极窄的量子观测塔，位置略偏左。塔体不是双刃形，而是由三片错位折叠的深绯红钛金属鳍片构成，中央留出一道深黑垂直负空间，顶部形成不对称切角。塔基只占很小面积，一条细锐红色能量光带沿雪地横向延伸后渐隐。右下远处放置一个极小的黑色人影作为尺度，右侧灰白山坡被低云吞没。天空占据大量留白，画面克制，没有城市与装饰。金属表面微粗糙、边缘精确、红色不饱和偏冷，环境以冰灰、铅白、雾蓝为主。长曝光让山雾如薄纱横移，地面红光拉成平滑光轨，建筑本体保持建筑摄影般清晰。冷峻、神秘、纪念碑尺度、高端科技广告质感。无文字、无 logo、无水印、无飞船、无繁复灯带。
 ----
 Made by ➡️
+```
+
+<a id="poster-branding-96"></a>
+### 291. Seaside Candid Smartphone Portrait
+
+by [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-96#poster-branding-96)** · [Original post](https://x.com/MissDelulu9/status/2115357570722566196)
+
+A natural vertical smartphone travel snapshot of a young woman in a white cap under bright coastal midday sunlight.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-96#poster-branding-96"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-96.webp" width="320" alt="Seaside Candid Smartphone Portrait – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+A real vertical smartphone travel snapshot of a young adult woman in her early 20s at a seaside viewpoint, framed from the top of her white baseball cap to the lower waist in a close front-facing medium portrait. She stands or leans near a wall, very close to the camera, at street. 
+
+She wears a white ribbed scoop-neck tank top and a lightweight white jacket half-slipped off her shoulders, with visible rib texture, wrinkles, snap-button and zipper details, and a small strip of lower abdomen visible above a white bottom waistband. 
+
+Her hair is deep black, long, side-tied or in a low side ponytail, falling over the left shoulder with windblown strands around her face. She has a small oval face, soft jawline, natural East Asian features, sheer clean vacation makeup, muted pink-coral lips, and a calm expression with lips closed. 
+
+Her eyes look gently toward the camera from under the cap brim shadow. Keep the small black logo mark on the cap front, not flipped and not oversized. Strong midday sun from the upper left creates hard highlights and cool ocean-reflected shadows. 
+
+Natural skin texture, slightly imperfect framing, subtle phone compression, deep smartphone depth of field. Avoid plastic skin, studio polish, heavy makeup, exaggerated proportions, wrong logo, app UI, cartoon or CGI style
+```
+
+<a id="poster-branding-97"></a>
+### 292. Photo & Geometric Split Art Poster
+
+by [@Aiwithkami](https://x.com/Aiwithkami) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-97#poster-branding-97)** · [Original post](https://x.com/Aiwithkami/status/2123102660245213379)
+
+A 3:4 Risograph-textured poster pairing the original photograph on top with a Bauhaus geometric abstraction below.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-97#poster-branding-97"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-97.webp" width="320" alt="Photo &amp; Geometric Split Art Poster – GPT Image 2.5"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+create a 3:4 vertical high-end art poster from the uploaded photo, with 50% of the image on each side strictly in the same position, presenting a dual-layer design of 'real photography × abstract geometric art'.
+
+Top half|Real photography
+
+The original image is preserved in its entirety, including the person, posture, composition, natural light, and color atmosphere, with only the color tone being refined, presenting a high-end art photography and independent publication quality. The background can be naturally extended, but the facial features, body shape, or original details of the person cannot be changed.
+
+Bottom half|Abstract visual
+
+The image is extracted from the photo to transform the person's posture, interaction, scene outline, and representative elements into minimalist geometric illustrations and abstract visual symbols. Color blocks, curves, lines, grids, and negative space are re-structured to maintain the original image's recognizability, but not directly copy the photo.
+
+Design style
+
+Combining Bauhaus, deconstructive Swiss flat design, Post-digital Graphic Design, and Japanese art publication aesthetics. The composition is restrained, the proportions are precise, and a large amount of blank space is left, combining rational order with artistic warmth.
+
+Color and Material
+
+Extract the main color from the original image, combined with warm white, low-saturation color tones, and a small amount of contrast color. Add Risograph embossed printing particles, vintage paper texture, subtle offset printing inaccuracies, and scanning noise to create a refined physical print quality.
+
+Layout Details
+
+Only use a very small number of tiny numbers, coordinates, fine line markings, and color tickets as design elements, without using large headlines. All elements must be coordinated with the main visual, avoiding excessive information.
+
+Final Result
+
+A collector's-level poster for high-end design studios, art institutions, or independent publications. The top half is realistic and natural, while the bottom half is abstract yet instantly recognizable as the original image concept. The overall design is refined, minimalist, and stylish, avoiding cheap commercial illustrations and excessive decoration
+```
+
+<a id="poster-branding-98"></a>
+### 293. Emerald Café Lifestyle Fashion Portrait
+
+by [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-98#poster-branding-98)** · [Original post](https://x.com/hey_am_cherry/status/2112044506514440506)
+
+A golden-hour full-body editorial portrait outside a Scandinavian emerald-green café with sage and olive streetwear.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-98#poster-branding-98"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-98.webp" width="320" alt="Emerald Café Lifestyle Fashion Portrait – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a realistic lifestyle fashion portrait, subject stands casually outside a premium modern café with deep emerald green exterior panels and large glass windows revealing a warm, softly lit interior. Minimal Scandinavian café aesthetic with hanging pendant lights, wooden furniture, and subtle reflections on the glass.
+
+The model wears a pastel sage-green baseball cap, fitted white tube top, olive-green denim overall shorts with one strap unfastened, matching green sneakers, delicate gold jewelry, and a luxury black quilted mini handbag with pearl chain placed on a small marble café table beside a takeaway coffee cup.
+
+Natural relaxed pose with one leg slightly crossed, one hand inside the pocket, calm confident expression, looking directly at the camera. Eye-level composition, full-body framing, shallow depth of field, creamy bokeh, soft golden-hour daylight, premium editorial fashion photography, ultra-realistic skin texture, luxury color grading, crisp details, cinematic realism, high-end Vogue campaign quality.
+
+Negative Prompt: low quality, blurry, extra fingers, bad anatomy, distorted face, duplicate person, cartoon, CGI, oversaturated colors, watermark, logo, text, cropped body, unnatural pose, plastic skin, noise.
+```
+
+<a id="poster-branding-99"></a>
+### 294. Full Moon Lake Fantasy Landscape
+
+by [@churvikv](https://x.com/churvikv) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-99#poster-branding-99)** · [Original post](https://x.com/churvikv/status/2109362817786896480)
+
+A 16:9 surreal night landscape featuring a glowing full moon, stone ridge house, lone hooded figure, and metallic-rippled lake.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-99#poster-branding-99"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-99.webp" width="480" alt="Full Moon Lake Fantasy Landscape – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+The way forward is full moon
+
+Model: GPT Image 2.5 Flare
+
+🏞 Prompt to image 1:
+Surreal photorealistic night fantasy landscape, wide 16:9 panoramic composition, cinematic, ultra-detailed.
+
+SKY: an immense star-filled night sky covering the upper half, deep black with dense scattered pinpoint stars and a warm amber nebula glow spreading behind the moon on the right. A huge, luminous full moon with crisp craters hangs high in the upper right, ringed by a soft warm halo, its light bleeding into the stars.
+
+MOUNTAINS: on the left, a towering dark rocky mountain rises steeply, its jagged face catching cold silver moonlight. Further back, distant snow-dusted ridgelines fade into layered cold blue-grey mist. Low rolling clouds and fog spill down between the slopes and hang in the valley.
+
+HOUSE: perched on a forested ridge on the left, a weathered gabled stone house with a steep roof, two chimneys and several small windows glowing warm gold. Dark autumn trees and low bushes cluster around its base, a few leaves turned amber.
+
+FOREGROUND RIGHT: a tall slender tree in full fiery orange and amber autumn foliage stands at the right edge, catching warm rim light from the moon.
+
+GROUND RIGHT: a winding pale dirt path curves from the bottom right corner up along the shore toward the house, edged by soft-lit grass in olive, ochre and warm green. A small dark hooded silhouette of a lone figure stands on the path facing the house, casting a long shadow.
+
+WATER: the entire lower left two-thirds is a vast still lake rendered in fine, dense, perfectly rhythmic concentric water ripples — narrow parallel wavy lines striping the whole surface like engraved metal or fine silk. The water reads as cold silver-grey and pale slate, glowing faintly under the moonlight, with the mountain and shore reflected subtly within the ripple pattern.
+
+PALETTE: near-black, deep navy, cold silver grey, warm amber, fiery orange, ochre, pale gold windows. Photorealistic, high dynamic range, moody and mystical, clean and unmarked, no text or border.
+```
+
+<a id="poster-branding-100"></a>
+### 295. 3D Miniature London Fridge Magnet
+
+by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-100#poster-branding-100)** · [Original post](https://x.com/Goodmanprotocol/status/2116542650321187278)
+
+A 3:4 macro product photo of a hand holding a sculpted 3D London cityscape fridge magnet with Big Ben softly blurred behind.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-100#poster-branding-100"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-100.webp" width="320" alt="3D Miniature London Fridge Magnet – GPT Image 2.5"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+ULTRA-REALISTIC 3D MINIATURE CITY FRIDGE MAGNET
+
+Create an ultra-photorealistic product photograph of a premium 3D miniature cityscape refrigerator magnet featuring LONDON. Generate everything entirely from the text description, without requiring any reference image.
+
+The main subject is a compact, thick, rectangular refrigerator magnet with softly rounded edges, featuring an intricately sculpted miniature London city built directly into its surface. Include Big Ben, the Palace of Westminster, Tower Bridge, the London Eye, St Paul's Cathedral, The Shard, the River Thames, historic buildings, tiny streets, bridges, trees and landscaped gardens. Arrange the landmarks together in a dense, beautifully layered architectural composition, preserving their recognizable real-world designs and proportions.
+
+The miniature should have extraordinary physical depth, realistic architectural textures, tiny windows, detailed rooftops, stone facades and elegant antique bronze and golden metallic accents. Add a small engraved metal nameplate reading "London" along the front edge.
+
+A realistic human hand gently holds the magnet close to the camera, showcasing its intricate miniature craftsmanship. In the background, show the actual Big Ben and Westminster architecture, softly blurred but recognizable, creating a beautiful contrast between the real city and its miniature recreation.
+
+Professional travel souvenir photography, natural daylight, realistic shadows, macro-level detail, shallow depth of field, authentic materials, cinematic composition, DSLR photography and exceptional photorealism.
+
+The final result must look like a real, physically manufactured miniature city refrigerator magnet, not an illustration, poster or digitally floating city.
+
+Aspect ratio: 3:4, vertical composition.
+```
+
+<a id="poster-branding-101"></a>
+### 296. Twilight Vintage Screen-Print Travel Poster
+
+by [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-101#poster-branding-101)** · [Original post](https://x.com/Naiknelofar788/status/2110245562973049248)
+
+A collectible retro travel poster blending vector lines and gouache textures with a twilight-lit landmark and bold typography.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-101#poster-branding-101"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-101.webp" width="320" alt="Twilight Vintage Screen-Print Travel Poster – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a stunning vintage-style travel poster featuring [LANDMARK] in [CITY, COUNTRY] as the main focal point, beautifully illuminated against a dramatic twilight sky. Incorporate iconic local architectural details, cultural elements, and subtle decorative motifs that reflect the destination’s unique identity.
+
+Use bold, elegant retro typography at the top and bottom featuring ”[CITY OR COUNTRY NAME]” and ”[LANDMARK NAME]”. Blend minimalist vector illustration with rich gouache textures, deep indigo and navy skies, soft pastel accents, and warm golden gradients along the horizon. Add delicate local flowers, foliage, or atmospheric elements framing the corners, inspired by the destination’s natural beauty and culture.
+
+Maintain accurate landmark architecture, recognizable proportions, authentic colors, and distinctive details. Use clean lines, balanced composition, sophisticated vintage color palettes, subtle paper grain, and a refined screen-print aesthetic. The final artwork should feel like a timeless, collectible travel poster—visually striking, culturally authentic, elegant, and artistic.
+```
+
+<a id="poster-branding-102"></a>
+### 297. Storybook Vintage Travel Poster
+
+by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-102#poster-branding-102)** · [Original post](https://x.com/Goodmanprotocol/status/2111372178461540580)
+
+A 3:4 hand-painted storybook travel poster with warm coastal colors, cream border, and brush-lettered destination title.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-102#poster-branding-102"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-102.webp" width="320" alt="Storybook Vintage Travel Poster – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a charming 3:4 vertical vintage travel poster of [COUNTRY / CITY / DESTINATION], illustrated in a colorful, storybook-inspired style.
+
+SCENE:
+Show one iconic location with instantly recognizable landmarks, distinctive architecture, beautiful scenery, and authentic local details. Arrange the scene with an elevated viewpoint, layered depth, winding canals or streets, and a few lively elements that capture the destination’s character. Adapt the composition naturally to the location.
+
+ART STYLE:
+Clean hand-painted illustration with elegant outlines, simplified architectural details, rich colors, and a polished vintage travel-poster aesthetic. Make the scene whimsical, inviting, and richly detailed without looking photorealistic.
+
+COLORS & LIGHT:
+Use a harmonious palette of turquoise, sky blue, warm cream, coral, terracotta, golden yellow, and leafy green, adapted to the destination. Add soft clouds, warm sunlight, and a beautiful atmosphere.
+
+POSTER DESIGN:
+Frame the illustration with a subtle cream border. At the bottom, feature the destination’s name in large, elegant brush lettering, followed by the country in small uppercase letters and a short poetic travel-inspired tagline.
+
+Keep the landmark as the focal point, with balanced composition, crisp details, and a collectible vintage postcard finish. Ensure all lettering is correctly spelled and readable.
+
+Avoid photorealism, clutter, excessive decoration, distorted landmarks, illegible text, watermarks, and logos.
+
+FORMAT: 3:4 vertical, full poster composition.
+```
+
+<a id="poster-branding-103"></a>
+### 298. Torn-Paper 3D Miniature Travel Poster
+
+by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-103#poster-branding-103)** · [Original post](https://x.com/Goodmanprotocol/status/2109215948901331160)
+
+A full-bleed 4:5 travel poster where curled, torn vintage paper reveals a detailed 3D miniature landmark world below.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-103#poster-branding-103"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-103.webp" width="320" alt="Torn-Paper 3D Miniature Travel Poster – GPT Image 2.5"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+Create a premium FULL-FRAME 4:5 vertical miniature 3D travel-poster illustration for [COUNTRY / CITY / LOCATION].
+
+TEXT-TO-IMAGE ONLY — generate the entire artwork from the destination name alone. No reference image required.
+
+CORE CONCEPT:
+A vintage travel poster transformed into a breathtaking miniature world emerging from an aged, torn-paper sheet. The upper portion features a large destination title and a warm, cinematic skyline; the lower portion becomes a highly detailed 3D miniature landscape with iconic landmarks, local architecture, streets, and authentic transportation.
+
+COMPOSITION:
+Create one coherent miniature scene featuring the destination’s most recognizable landmarks, realistic architectural proportions, tiny vehicles, street details, and subtle local-life elements. The paper edges curl and tear organically, revealing the miniature world beneath. Use dramatic depth, a slightly elevated perspective, and warm afternoon sunlight.
+
+STYLE:
+Photorealistic miniature diorama, handcrafted architectural models, intricate textures, vintage travel advertising, aged cream paper, softly weathered edges, cinematic shadows, and premium collectible-poster design.
+
+TYPOGRAPHY:
+Place the destination name prominently at the top in bold vintage editorial lettering. Add a small geographic subtitle and a subtle circular travel-stamp emblem. Keep all text destination-specific, correctly spelled, and minimal.
+
+COLOR PALETTE:
+Warm parchment, muted terracotta, sandstone, olive green, dusty blue, and natural architectural colors inspired by the location.
+
+AVOID:
+Flat illustrations, unrelated landmarks, oversized buildings, distorted vehicles, excessive text, logos, watermarks, and mockup framing.
+
+FORMAT:
+Full-bleed 4:5 vertical composition. Fill the entire canvas with the finished artwork, no external borders or empty margins.
+```
+
+<a id="poster-branding-104"></a>
+### 299. Destination Designer-Toy Vinyl Figurine
+
+by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-104#poster-branding-104)** · [Original post](https://x.com/Goodmanprotocol/status/2112560854759879032)
+
+A 4:5 outdoor product shot of a glossy destination-themed vinyl toy on a miniature landmark base with the real skyline blurred behind.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-104#poster-branding-104"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-104.webp" width="320" alt="Destination Designer-Toy Vinyl Figurine – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a premium 4:5 vertical 3D designer-toy collectible inspired by [COUNTRY / CITY / DESTINATION].
+
+CHARACTER:
+Transform the destination’s most iconic symbol, mascot, or landmark into a cute, stylized vinyl figurine. Give it distinctive local features, a playful pose, an expressive face, and a smooth glossy finish. Add a signature sculptural effect inspired by the location, such as flowing water, swirling clouds, sparkling energy, or another culturally relevant element.
+
+DISPLAY BASE:
+Place the figurine on a polished circular base featuring miniature versions of the destination’s most recognizable landmarks, tiny trees, and carefully sculpted local details. Add “[DESTINATION]” in clean white lettering on the front, accompanied by a simple emblem inspired by the location.
+
+SETTING:
+Photograph the collectible outdoors in an authentic, recognizable location, with the real landmark or cityscape softly blurred in the background. Include a tasteful promotional banner reading “[DESTINATION SLOGAN]” and place the toy on a natural surface that complements the setting.
+
+LIGHTING & MATERIALS:
+Bright natural daylight, soft realistic shadows, detailed reflections, polished vinyl, tactile sculpted surfaces, and crisp miniature craftsmanship.
+
+STYLE:
+High-end designer-toy photography meets premium travel-souvenir advertising. Vibrant, joyful, imaginative, and professionally art-directed.
+
+Automatically select a fitting character design, signature effect, miniature landmarks, emblem, and background based on the destination.
+
+Avoid generic characters, inaccurate landmarks, clutter, people in focus, excessive text, watermarks, and logos.
+
+FORMAT: Strict 4:5 vertical composition.
+```
+
+<a id="poster-branding-105"></a>
+### 300. Ribbed Glass Photographic Diptych
+
+by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-105#poster-branding-105)** · [Original post](https://x.com/Goodmanprotocol/status/2112233324760686617)
+
+A 4:5 horizontal split diptych pairing a crisp original scene on top with its fluted-glass refracted reflection below.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-105#poster-branding-105"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-105.webp" width="320" alt="Ribbed Glass Photographic Diptych – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a cinematic 4:5 vertical photographic diptych using [LOCATION / DESTINATION / SUBJECT] as the scene.
+
+COMPOSITION:
+Divide the image into two equal horizontal halves.
+
+TOP HALF — ORIGINAL PHOTOGRAPH:
+Show an authentic, beautifully composed photograph with natural lighting, realistic details, atmospheric depth, and refined editorial color grading. Preserve the destination’s recognizable features and genuine photographic appearance.
+
+BOTTOM HALF — RIBBED GLASS TRANSFORMATION:
+Recreate the same scene through vertically fluted, translucent glass, as though the original photograph is viewed through a textured architectural glass panel. The closely spaced vertical ridges refract and stretch the buildings, trees, water, lights, and reflections into elegant elongated patterns. Preserve the original scene’s overall composition and recognizable silhouettes while creating a soft, mesmerizing optical distortion.
+
+LIGHT & TEXTURE:
+Use natural highlights, subtle reflections, realistic glass refraction, delicate vertical lines, and atmospheric blur. Adapt the lighting and colors to the scene, from lush forest greens to warm sunset oranges or cool coastal blues.
+
+ART DIRECTION:
+Minimalist fine-art photography, sophisticated editorial aesthetics, tactile glass texture, poetic visual storytelling, and seamless visual continuity between both halves. Add tiny, understated editorial typography only if desired.
+
+Avoid excessive distortion, artificial neon colors, heavy blur, random patterns, unrelated elements, borders, and watermarks.
+
+FORMAT: Vertical 4:5, precise 50/50 horizontal split, high resolution.
+```
+
+<a id="poster-branding-106"></a>
+### 301. Playful Gouache Bubble-Type Poster
+
+by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-106#poster-branding-106)** · [Original post](https://x.com/Goodmanprotocol/status/2110939679407427733)
+
+A 3:4 whimsical stationery-style art print with chunky bubble lettering, opaque gouache textures, and subject-themed doodles.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-106#poster-branding-106"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-106.webp" width="320" alt="Playful Gouache Bubble-Type Poster – GPT Image 2.5"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+Create a cute, playful 3:4 vertical illustrated poster of [COUNTRY / CITY / LOCATION / SUBJECT], featuring bold bubble lettering, charming hand-painted illustrations, and a colorful stationery-brand aesthetic.
+
+MAIN SUBJECT: Make the main subject large and instantly recognizable, preserving its defining shape, colors, patterns, and distinctive details. Automatically adapt the illustration to the subject, whether it is food, a product, an animal, a person, a character, or a landscape.
+
+TYPOGRAPHY: Place a huge, chunky, rounded English title across the top, filled with one vibrant accent color. Add a small rounded label and a short playful caption near the bottom. Keep all lettering bold, readable, and naturally arranged.
+
+ILLUSTRATION STYLE: Soft opaque gouache and oil-pastel textures, rounded shapes, expressive details, gentle painted highlights, and subtle handmade imperfections. Keep the main subject beautifully illustrated rather than photorealistic.
+
+DECORATIONS: Add 4–6 small, subject-specific doodles around the main illustration. Choose meaningful objects, symbols, plants, or accessories that complement the subject. Include a small speech bubble only when appropriate.
+
+COLOR & LAYOUT: Use a bright, warm cream background with a vibrant title color and 2–3 complementary accent colors. Keep the composition full and lively but balanced, with generous spacing and no overlapping elements that obscure the subject.
+
+FINAL AESTHETIC: Whimsical collectible art print, bold hand-drawn bubble typography, tactile painted textures, playful editorial design, and cohesive color harmony.
+
+AVOID: White sticker outlines, double borders, excessive doodles, rough scribbling, glossy 3D rendering, vector-flat graphics, clutter, illegible text, logos, and watermarks.
+
+FORMAT: Full-frame 3:4 portrait. Text-to-image only; generate the entire artwork creatively from the subject description, without requiring a reference image.
+```
+
+<a id="poster-branding-108"></a>
+### 302. 1970s Analog Film Travel Magazine Cover
+
+by [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-108#poster-branding-108)** · [Original post](https://x.com/Naiknelofar788/status/2110958934144217161)
+
+A 4:5 nostalgic travel magazine cover capturing a real landmark on faded 1970s 35mm film with refined archival typography.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-108#poster-branding-108"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-108.webp" width="320" alt="1970s Analog Film Travel Magazine Cover – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a stunning vintage travel magazine cover featuring [LANDMARK], [CITY], [COUNTRY], photographed as if captured on a forgotten 35mm film roll in the 1970s.
+
+Show the landmark in its authentic real-world setting, preserving its exact architectural design, proportions, original colors, and historical details. Capture an unposed, natural moment with warm afternoon sunlight, gently weathered walls, old streets, subtle greenery, and a few locals in the distance. The atmosphere should feel like a genuine memory from another era, not a staged tourist photograph.
+
+VISUAL AESTHETIC:
+Authentic 1970s analog film photography, faded olive green, warm sepia, dusty terracotta, muted golden yellow, natural shadows, subtle film grain, slight light leaks, imperfect exposure, and beautifully aged photographic textures. Add delicate imperfections that make the image feel real, nostalgic, and timeless.
+
+MAGAZINE COVER DESIGN:
+Place the landmark as the main visual, with elegant, understated vintage editorial typography.
+
+At the top, write:
+“THE FORGOTTEN FILM ROLL”
+
+Below it, display the location in refined uppercase typography:
+“[CITY], [COUNTRY]”
+
+Add the landmark’s name in a smaller, sophisticated typeface:
+“[LANDMARK]”
+
+At the bottom, include a poetic historical tagline:
+“Some places never leave the past. They carry it into forever.”
+
+Add a small archival-style date stamp reading “A MEMORY PRESERVED IN TIME” and subtle photographic numbering to evoke an authentic vintage print.
+
+Keep the layout artistic, minimal, sophisticated, and beautifully balanced. Typography must be clean and legible, with correct spelling. Avoid excessive text, fantasy elements, oversaturated colors, artificial architecture, and overly polished AI aesthetics.
+
+Overall feeling: A forgotten travel photograph rediscovered decades later—where history, architecture, and memory exist in a single frame.
+
+Aspect ratio: 4:5 vertical. High-detail, photorealistic, timeless editorial photography.
+```
+
+<a id="poster-branding-109"></a>
+### 303. Minimalist Surreal Coffee Brand Poster
+
+by [@PromptTip](https://x.com/PromptTip) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-109#poster-branding-109)** · [Original post](https://x.com/PromptTip/status/2111760631179485583)
+
+A warm beige editorial coffee poster featuring a surreal glass pour-over apparatus, kraft tin, beans, and luxury serif type.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-109#poster-branding-109"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-109.webp" width="320" alt="Minimalist Surreal Coffee Brand Poster – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Premium minimalist coffee brand poster, warm beige studio background, a surreal glass pour-over brewing apparatus with transparent tubes dripping espresso into a matte black mug, kraft paper coffee tin labeled "AROMA", ceramic plates of roasted coffee beans and ground coffee, linen napkin, silver spoon and fork, soft natural shadows, editorial product photography, elegant serif headline "COFFEE VISION" at the bottom, clean luxury ad layout, 4K.
+
+Save this for your next product ad 🔖
+```
+
+<a id="poster-branding-111"></a>
+### 304. Isometric Nighttime Ramen Shop Diorama
+
+by [@Alyssa4aicreate](https://x.com/Alyssa4aicreate) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-111#poster-branding-111)** · [Original post](https://x.com/Alyssa4aicreate/status/2114152038926032952)
+
+A cozy 4:5 isometric cutaway toy diorama of a rainy-night ramen shop with glowing lanterns, steaming bowls, and a tabby cat.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-111#poster-branding-111"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-111.webp" width="320" alt="Isometric Nighttime Ramen Shop Diorama – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Isometric miniature diorama of a tiny nighttime ramen shop, crafted like a detailed collectible toy set on a plain soft-gray studio surface. Cutaway shop box: warm orange interior light, four miniature stools at a narrow counter, steaming bowls with soft vapor curls, tiny chopsticks, a small chalkboard menu with illegible miniature marks (no readable brand names), hanging paper lanterns, a bicycle parked outside the shop front, rain-wet asphalt with puddle reflections, a tiny orange tabby cat under the eaves. Stylized 3D toy/miniature aesthetic, clean plastic and painted wood materials, subtle subsurface glow from interior lamps, shallow depth of field, centered isometric three-quarter view, cheerful cozy mood. No logos, no watermark, no real restaurant brands, no readable English brand text, square-friendly vertical 4:5 composition.
+
+—
+
+Inspired by @Framer_X
+```
+
+<a id="poster-branding-112"></a>
+### 305. Pre-Dawn Foggy Tidal Flat Rowboat
+
+by [@Alyssa4aicreate](https://x.com/Alyssa4aicreate) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-112#poster-branding-112)** · [Original post](https://x.com/Alyssa4aicreate/status/2132631693316288689)
+
+A 4:5 cinematic rendering of a solitary wooden rowboat on wet tidal sand shrouded in cool pre-dawn volumetric fog.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-112#poster-branding-112"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-112.webp" width="320" alt="Pre-Dawn Foggy Tidal Flat Rowboat – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+A cinematic rendering of a solitary wooden rowboat beached on a wide tidal flat, illuminated by cool pre-dawn blue light breaking through the fog, dense volumetric fog creating atmospheric layers, warm backlighting along the horizon, subtle glowing particles drifting at ankle height, deep shadows pooling beneath the hull, dramatic silhouettes of distant cliffs, realistic light scattering across the wet sand, cinematic depth, a quiet and mysterious mood, immersive atmosphere, photorealistic details, high-end cinematic composition. Vertical 4:5 framing. No people, no text, no logos, no watermark.
+
+—
+
+Amira Zairi
+```
+
+<a id="poster-branding-113"></a>
+### 306. Burnt-Orange Coffee Pouch Still Life
+
+by [@DYoung_AI](https://x.com/DYoung_AI) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-113#poster-branding-113)** · [Original post](https://x.com/DYoung_AI/status/2116570731534541231)
+
+A 4:5 moody product still life of a matte burnt-orange coffee pouch on charcoal stone with a tilted copper scoop spilling beans.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-113#poster-branding-113"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-113.webp" width="320" alt="Burnt-Orange Coffee Pouch Still Life – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a 4:5 coffee-ad still life. One burnt-orange matte pouch on dark charcoal stone; its only text is large cream COFFEE. A tilted copper scoop enters from upper left, spilling distinct roasted beans beside the pouch. Keep the label unobscured. One hard warm light from upper right; deep petrol-blue background, crisp shadows and a clear contact shadow under the pack. Tactile paper, copper and stone. Keep the pack fully in frame. No logos, extra text, people or watermark.
+```
+
+<a id="poster-branding-114"></a>
+### 307. Interlocking Toy-Brick Character Sculpture
+
+by [@CryptoRonin2](https://x.com/CryptoRonin2) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-114#poster-branding-114)** · [Original post](https://x.com/CryptoRonin2/status/2112240462870265985)
+
+A dark-void studio product render rebuilding a character portrait from hundreds of molded interlocking plastic bricks.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-114#poster-branding-114"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-114.webp" width="480" alt="Interlocking Toy-Brick Character Sculpture – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+NFT / PFP → PREMIUM INTERLOCKING TOY-BRICK SCULPTURE
+
+SAME CHARACTER × SAME FRAME × SAME POSITION × SAME PROPORTIONS × MULTICOLORED MODULAR PLASTIC × DECONSTRUCTED COLLECTIBLE × BLACK VOID PRODUCT RENDER
+
+🔒 SOURCE HIERARCHY
+
+NFT/PFP = ONLY SOURCE OF CHARACTER IDENTITY + COMPOSITION.
+REFERENCE = ONLY SOURCE OF CONSTRUCTION STYLE, MATERIAL, MODULAR DETAIL, LIGHTING & PRESENTATION.
+
+The NFT determines WHAT the character is.
+The reference determines HOW it is physically constructed and presented.
+
+ABSOLUTE IDENTITY LOCK
+
+Preserve exactly:
+
+- Face, facial structure, expression, eyes, eyebrows, nose, mouth
+- Head shape, hair, hairstyle, hair color
+- Skin/species, anatomy, proportions, silhouette
+- Clothing, armor, headwear, accessories, jewelry
+- Symbols, markings, weapons, props, logos/patterns
+- Original color identity and all defining NFT traits
+
+DO NOT copy the reference character's identity, anatomy, clothing, proportions or minifigure design.
+
+---
+
+🧱 CORE TRANSFORMATION
+
+Rebuild the entire NFT as a premium physical collectible made from hundreds of individual interlocking toy bricks.
+
+INTERLOCKING BRICK SCULPTURE × MODULAR CONSTRUCTION × MULTICOLORED PLASTIC × PREMIUM ART TOY × CONTROLLED DECONSTRUCTION.
+
+The brick system must adapt to the NFT — never force the NFT into generic blocky/minifigure anatomy.
+
+---
+
+🧩 BRICK CONSTRUCTION
+
+Use dense combinations of:
+
+- Small rectangular/square bricks
+- Flat plates and narrow structural pieces
+- Angled/sloped components
+- Circular studs/connectors
+- Layered and overlapping assemblies
+- Irregular but structurally believable pieces
+
+Every visible brick must read as a separate physical component, not a brick texture applied to a smooth model.
+
+Translate the original head, face, torso, limbs, clothing and accessories into brick-built forms while preserving recognizable proportions.
+
+Use smaller pieces for identity-defining details and larger pieces for broad surfaces.
+
+---
+
+🔬 HIGH-DENSITY DETAIL
+
+Show:
+VISIBLE STUDS × BRICK EDGES × SMALL GAPS × RECESSED CONNECTIONS × LAYERED PLATES × OVERLAPPING PIECES × EXPOSED STRUCTURE × COMPLEX MODULAR ASSEMBLY.
+
+Maintain believable interlocking/engineering logic throughout the sculpture.
+
+---
+
+🎨 COLOR + SPECIAL BRICK
+
+Preserve the NFT's original color identity as the priority.
+
+Use vivid modular colors inspired by the reference — red, blue, yellow and darker structural tones — ONLY where compatible with the NFT's original colors.
+
+IMPORTANT: Include at least one clearly visible physical plastic brick/component matching the NFT's original background color. It must look like an actual integrated or subtly exposed construction brick, not a flat background patch.
+
+DO NOT recolor the NFT simply to imitate the reference palette.
+
+---
+
+💎 MATERIAL
+
+Realistic injection-molded toy plastic:
+
+- Smooth manufactured surfaces
+- Satin-to-controlled-gloss finish
+- Subtle independent specular highlights
+- Clean molded edges
+- Realistic plastic thickness
+- Precise studs and connectors
+- Slight manufacturing imperfections
+
+NOT metal, stone, fabric, painted texture or melted plastic.
+
+---
+
+💥 CONTROLLED DECONSTRUCTION
+
+Keep the character fully assembled and immediately recognizable.
+
+Add only a small number of detached bricks/clusters around selected silhouette or structural areas.
+
+Use subtle floating components, separated pieces and small exposed gaps to suggest controlled assembly/disassembly.
+
+NO explosion of scattered bricks.
+```
+
+<a id="poster-branding-115"></a>
+### 308. Inflated-Type Strawberry Juice Ad Poster
+
+by [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-115#poster-branding-115)** · [Original post](https://x.com/ou_zhen599/status/2111034381150339446)
+
+A luxury beverage poster where a pressurized strawberry juice bottle seamlessly inflates into giant 3D sculptural typography.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-115#poster-branding-115"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-115.webp" width="320" alt="Inflated-Type Strawberry Juice Ad Poster – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a premium vertical commercial poster for a fictional overseas juice brand, "VELVABERRY". Design it as a Cannes-level product-first beverage ad where one strawberry juice bottle becomes both the hero package and the engine of the graphic system. The bottle must look soft, overfilled, and under delicious internal pressure, visually inflating into giant sculptural typography that bursts outward from its right side. The result should feel bold, playful, tactile, and highly branded, with clean luxury execution.
+
+Use a close-up low-to-mid angle product composition against a deep black-to-burgundy gradient background with a concentrated crimson glow behind the product. Place one oversized bottle in the left-center foreground, slightly tilted, occupying most of the left half. The bottle body visibly swells and stretches toward the right, seamlessly transforming into a huge inflated slogan built from the same pressurized material language. Keep the lower-right reserved for a compact official info badge, and preserve enough negative space around the top and right edge for the enlarged typographic mass to breathe. The bottle remains the heaviest object even as the typography expands from it.
+
+The hero bottle is a short rounded squeeze-style juice bottle with a ribbed cap, made of soft-touch semi-gloss plastic in saturated strawberry red with subtle berry-coral undertones. It should look elastic and pressurized, with believable volume tension, smooth stretched curves, and controlled deformation, never melted or broken. The front branding must read exactly:
+"VELVABERRY"
+"STRAWBERRY JUICE"
+Add a small shoulder badge:
+"100% REAL STRAWBERRY"
+Add a lower badge:
+"NO ADDED SUGAR"
+Add the volume mark:
+"350ML"
+At the center, include one premium embossed strawberry icon with a tiny fresh green crown integrated into the label system.
+
+On the right side, create an enormous inflated 3D slogan physically extruded from the bottle wall:
+"SQUEEZE
+BACK"
+The letters must feel swollen, juicy, soft, and pressure-filled, with the same strawberry-red material identity as the bottle. Beneath it, in narrow elegant cream-white condensed type, place:
+"JUICE THAT PUSHES BACK."
+The slogan should feel like a direct continuation of the package form, not a separate graphic layer.
+
+Use strong commercial key lighting from upper left with clean highlight control on the cap ridges, bottle shoulders, embossed strawberry icon, and inflated letter surfaces. Add subtle right-edge separation light to keep the expanded typography crisp against the dark field. Build a disciplined palette: 50% strawberry red and berry coral, 25% deep burgundy-black background, 15% cream-white typography and badge accents, 10% tiny green fruit details and soft warm highlight bloom. Increase local contrast on the bottle bulge, cap texture, embossed icon, and inflated typography while avoiding muddy reds, dirty gradients, dead black holes, or cheap plastic shine.
+
+Render everything with elite FMCG poster realism: soft-touch semi-gloss plastic, crisp printed branding, pressure-stretched packaging curvature, embossed fruit emblem, ribbed cap detail, subtle micro-specular rolloff, and inflated typography with believable material continuity from the bottle body. The finish should feel like premium beverage branding fused with playful industrial design and high-end poster sculpture.
+
+In the lower-right corner, add a compact cream badge panel with:
+"VELVABERRY"
+"FRESH PRESS"
+"350ML"
+"KEEP CHILLED"
+"SHAKE WELL"
+This badge must feel official, minimal, and premium, balancing the expressive oversized slogan above.
+
+Premium vertical product poster, exact single-bottle hero, product-first hierarchy, bottle-to-typography fusion, dark luxury background, highly readable branding, and unified commercial finish. Maintain coherent bottle geometry, believable package inflation, crisp legible text, elegant negative space, and strong retail-ad impact. Avoid extra bottles, warped unreadable lettering, melted plastic artifacts, random fruit clutter, messy splashes, chaotic props, cartoon cheapness, muddy color, distorted cap geometry, accidental resemblance to any real beverage brand, or any loss of the bottle as the dominant hero.
+```
+
+<a id="poster-branding-116"></a>
+### 309. 3x3 Burger Brand Campaign Poster Grid
+
+by [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-116#poster-branding-116)** · [Original post](https://x.com/ou_zhen599/status/2114736657610277087)
+
+A full-bleed 3x3 vertical campaign grid showcasing one consistent hero cheeseburger across nine distinct visual worlds and headlines.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-116#poster-branding-116"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-116.webp" width="320" alt="3x3 Burger Brand Campaign Poster Grid – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a premium overseas burger campaign key visual for original fast-casual brand EMBERSTACK, designed as one full-bleed vertical 3x3 grid of nine distinct poster tiles. Each tile features the same monumental realistic cheeseburger as the hero product, while expressing a different advertising language and atmosphere. The full image must read as one unified campaign system: consistent product identity, bold hand-painted typography, cinematic food lighting, strong appetite texture, controlled fantasy worlds, and clear commercial hierarchy.
+
+Use a clean 3x3 grid with nine evenly aligned vertical poster panels, thin dark internal gutters, and no outer decorative border. Every tile uses frontal hero-product framing, with the burger centered or slightly lower-centered and large enough to dominate. Keep the burger structure readable in every panel: glossy toasted sesame bun, crisp lettuce, thick tomato, melted cheddar, char-grilled beef patty, red onion, smoky sauce, and soft bottom bun. The burger must remain consistent across all nine posters, like one product photographed through different campaign worlds.
+
+Organize the grid as a color-and-era campaign system. Top row: fire and impact language with charcoal black, roasted gold, ember orange, and heavy brush headlines. Middle row: night, neon, and cosmic street energy with deep blue-black, magenta-purple, electric red, and stronger glow contrast. Bottom row: freshness, vintage craft, and summit scale with forest green, parchment cream, mountain sky gold, and cleaner editorial spacing. Across all panels, backgrounds, typography, ingredients, and motion graphics must point back toward the burger.
+
+Panel system:
+Top-left: smoky flavor vortex, rough brush headline, flying ingredients pulled inward.
+Top-center: epic sky and floating ingredient cliffs, heroic centered burger, blockbuster poster energy.
+Top-right: fire-ring impact, darker heat, flame arcs behind the burger.
+Middle-left: night street neon scene, magenta-red signage glow, wet pavement reflections.
+Middle-center: cosmic taste portal, orbiting onion rings and tomato fragments.
+Middle-right: vintage parchment print poster, engraved-style treatment while still appetizing.
+Bottom-left: forest freshness, herbs and green leaves spiraling around the burger.
+Bottom-center: new-generation purple energy tunnel, bold youthful brush lettering.
+Bottom-right: mountain summit burger, bright sky, heroic altitude, clean golden rim light.
+
+Each tile uses a different world, but all visual pressure returns to the burger. Flying ingredients, smoke rings, flame arcs, neon streaks, cosmic fragments, forest leaves, parchment grain, and mountain wind frame the product without hiding cheese, patty, tomato, or core food layers. Typography belongs to each poster surface as graphic design, while food fragments and environmental elements follow realistic depth. Avoid restaurant interiors, table clutter, plates, menus, people, mascots, and real brand references.
+
+Use strong cinematic food lighting in every tile. The burger receives warm appetite-focused key light on bun, cheese, patty, and sauce, while cooler or darker backgrounds create separation. Top row uses fire-orange and roasted-gold highlights; middle row uses neon and cosmic rim light; bottom row uses forest, parchment, and mountain daylight. Shadows stay rich but readable, never dead black over the food. Burgers are the sharpest, most realistic elements: crisp sesame seeds, glossy sauce, melted cheese edges, charred patty texture, fresh lettuce folds, tomato moisture, onion translucency, and believable bun pores.
+
+Use only English text. Each tile contains one large rough hand-painted headline with thick pressure variation, uneven handmade edges, and professional readability. Use these exact headline phrases:
+Top-left: “BITE THE IMPACT”
+Top-center: “LEGEND OF FLAVOR”
+Top-right: “TASTE IGNITES”
+Middle-left: “FLAVOR LIGHTS UP”
+Middle-center: “ANOTHER REALITY”
+Middle-right: “ONLY THE BURGER”
+Bottom-left: “FRESHNESS IN BALANCE”
+Bottom-center: “NEW STACK ENERGY”
+Bottom-right: “FLAVOR AT THE PEAK”
+
+Include small brand lines only in selected panels:
+“EMBERSTACK”
+“FLAME-BUILT BURGERS”
+Do not add prices, fake awards, certifications, nutrition claims, ingredient percentages, QR codes, random tiny print, real brand marks, real product names, real person names, or extra slogans.
+
+Output: full-bleed vertical 3x3 campaign grid, no outer border, no decorative frame beyond thin internal gutters. Preserve the unified EMBERSTACK campaign system, consistent hero burger identity, grouped color rhythm, mixed advertising-era languages, bold hand-painted headline system, dramatic food fantasy worlds, and clean commercial burger hierarchy. Avoid collapsed grid structure, uneven panels, missing tiles, warped burger layers, product hidden by typography, duplicate hero burgers inside one tile, chaotic ingredient piles, plastic cheese, dry patty, muddy sauce, overexposed flames, uncontrolled smoke, misspelled headlines, pseudo-text, cartoon mascot style, generic fast-food menu layout, chaotic collage overload, low-resolution food texture, dirty grunge covering the product, or unrelated foods replacing the burger.
+```
+
+<a id="poster-branding-117"></a>
+### 310. Mediterranean Whipped Labneh Luxury Ad
+
+by [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-117#poster-branding-117)** · [Original post](https://x.com/ou_zhen599/status/2110063975635583190)
+
+A sunlit Mediterranean food campaign poster where a sculptural ribbon of whipped labneh rises from a glass jar to lift a flatbread.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-117#poster-branding-117"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-117.webp" width="320" alt="Mediterranean Whipped Labneh Luxury Ad – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a premium vertical poster ad for a fictional Mediterranean dairy maison, "SOLIVIA". The absolute hero is a real glass jar of whipped labneh, centered in the lower third on a sunlit carved limestone pedestal, with the front label fully readable. Build the image as a Cannes-level food campaign where product and serving ritual become one sculptural gesture: a dense ribbon of whipped labneh rises directly from the open jar, twists upward in a refined continuous S-curve, and lifts a freshly folded flatbread wrap at the crest as if the cream itself carries the bite into the air.
+
+Use a slightly low-angle luxury product shot, with the jar large and dominant, the cream ribbon on the central vertical axis, and the flatbread suspended in the upper-left quadrant. The jar must remain the heaviest visual object. The cream arc should feel controlled, elegant, and physically plausible, with soft peaks, tensile flow, and subtle directional momentum rather than chaotic splash energy. The folded bread should show one clean appetizing bite revealing whipped labneh, tomato slices, and green herbs inside. Keep it warm-toned, lightly blistered, soft yet structured, with believable crumb and toasted surface texture.
+
+The jar must feel collectible and shelf-ready: thick clear glass, precise rim thickness, premium printed label, clean open mouth, dense luminous white labneh, and subtle internal cream texture visible through the glass. The front label must read exactly "SOLIVIA" and "Whipped Labneh". Branding should feel globally premium and Mediterranean, using deep cobalt blue, soft cream white, and restrained olive-gold accents. The jar should look cool, fresh, and tactile without frost or messy condensation.
+
+Around the cream ribbon, place a restrained orbit of small basil leaves, cherry tomato halves, and a few suspended olive-oil droplets, each precisely spaced and weight-balanced. These accents should feel like flavor notes, not clutter. Keep all garnish secondary to the jar and cream sculpture. No plates, extra utensils, random ingredients, or tabletop mess.
+
+Set the scene in a sun-drenched Mediterranean hillside with olive trees, terraced stone walls, distant sea glow, and a soft late-afternoon sky. The background should feel aspirational and real, but softened enough to preserve product-first clarity. Add subtle foreground foliage blur at the extreme edges and crisp stone texture under the jar to create layered depth. The space should feel like a luxury Mediterranean landscape distilled into a clean brand world, halfway between real place and curated exhibition setting.
+
+Use warm directional sunlight from the upper left with gentle golden falloff, elegant reflected fill on the glass and cream, controlled specular highlights on olive-oil droplets, and soft luminous edges on the bread and basil. Palette: 45% warm dairy white and cream, 20% beige stone and toasted flatbread, 20% Mediterranean sky blue and olive green, 15% tomato red and olive-oil gold accents. Increase local contrast on cream folds, jar edges, label print, bread blistering, tomato translucency, and basil veins so the image feels tactile, fresh, and expensive, while avoiding dirty shadows, dead blacks, greasy highlights, or overprocessed gloss.
+
+Typography must be minimal and premium. In the upper central negative space, place the headline "SPREAD THE SUN". Beneath it: "Whipped labneh with a luminous Mediterranean soul." Add a small official logo lockup in the upper-right reading "SOLIVIA". Add one tiny lower-corner signature line: "cultured cream, lifted lightly". Typography should be airy, beautifully spaced, and integrated into the open sky area without touching the cream ribbon, bread, or jar.
+
+The final image must merge stronger cream sculpture and product dominance, richer material realism and food desire, and a more curatorial Mediterranean atmosphere with quiet luxury restraint. Maintain exact single-jar hero hierarchy, coherent cream physics, believable bread scale, appetizing ingredient freshness, elegant negative space, and pristine luxury food-ad polish. Avoid chaotic splashes, duplicated garnish, warped jar geometry, unreadable label text, muddy lighting, greasy cream texture, background clutter, cheap typography, accidental resemblance to any real dairy brand, or any loss of the jar as the central hero.
 ```
 
 [← Back to the README](../README.md)

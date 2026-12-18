@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-391_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README_zh-TW.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 📷 人像攝影 · Awesome GPT Image 2.5 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 76 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 82 則。提示詞保持原文，未翻譯。
 
 > 像攝影師的拍攝需求一樣寫：鏡頭、光線、皮膚質感與情緒。
 
@@ -96,6 +96,12 @@
 - [經典老物件轉譯未來地標建築四聯圖](#portrait-photography-78)
 - [線上車市4K專業修圖與車牌模糊](#portrait-photography-80)
 - [夏日鄉間公路水手領短髮寫實人像](#portrait-photography-81)
+- [手繪速寫本與實景地標錯位攝影](#portrait-photography-82)
+- [四時代等軸測建築剖面四宮格](#portrait-photography-83)
+- [冰息凝結成隧道的奇異生物 3D](#portrait-photography-84)
+- [2x2 日常數碼小物變身地標建築](#portrait-photography-85)
+- [巨型單車輪化作環形地貌奇觀](#portrait-photography-87)
+- [巨型高頂禮帽異獸 3D 渲染](#portrait-photography-88)
 
 <a id="portrait-photography-01"></a>
 ### 1. 漁船上補網的飽經風霜老水手
@@ -1378,6 +1384,159 @@ create images based on this, to publish on online marketplaces to sell the car. 
 
 ```text
 9:16竖画幅。户外自然日光真实感街头人像写实摄影，超高清纯净画质与高信噪比，整体呈现澄澈天空蓝、纯净白与青翠原野交织的明朗日系色调，伴随大光圈柔和景深与真实日光漫反射。正视略带微仰的胸腰半身中近景构图，主体端立于画面正中央偏左，公路路沿石斜向延伸拉开空间纵深，右侧展现辽阔的草坪与田野。一位气质清甜纯净与微冷高级感的22岁短发女性伫立于乡间路侧；身姿端庄挺拔，双肩舒展平直，头部轻微侧倾凝视镜头，展现出随性自然的青春动势张力。她双臂自然垂于身侧，右手腕佩戴精致的金色细手链，手指轻搭在低腰裤腰边缘；腰腹平坦紧致，露出光洁白皙的腹部线条与优美锁骨；双足平稳立于平整的沥青路面边缘。她身穿一件修身纯白色无袖针织短款背心，衣身覆有立体精致的菱形暗纹编织肌理，领口拼接大翻领水手领并饰以立体蝴蝶结与黑色波浪蕾丝滚边，下着一条低腰深灰色牛仔短裤；颈间佩戴纤细的银色蝴蝶吊坠项链；一头乌黑顺直的日系齐耳短发（波波头）内扣修饰着巴掌脸，轻薄齐刘海温顺垂落额前，一双清澈透亮的灰绿色彩瞳灵动深邃，唇上涂抹着明艳水润的水红色唇釉。灰绿色的宝石双眸清亮深情直视镜头，眼波澄澈含光，双颊泛着阳光烘烤出的自然粉晕（表征层），嘴角想要保持平直冷峻却在边缘隐隐漾开一丝若有若无的清甜浅笑🌸✨。晴朗炽烈的斜向日光倾泻而下，在冷白透亮的凝脂肌肤上形成通透温润的粉橘次表面漫反射，肩颈、锁骨与平坦腹部泛着细腻的奶油水光高光，针织菱形织纹与牛仔布料呈现出真实立体的阴影反差；空灵、流萤与微醺幻觉交织出极致纯净明朗的夏日诗意，背景由干净平整的乡间沥青道路、白色道沿石、远处青翠草地与无垠纯净的湛蓝天幕极简铺展，光影雕琢至像素级生动瑰丽。
+```
+
+<a id="portrait-photography-82"></a>
+### 77. 手繪速寫本與實景地標錯位攝影
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-82#portrait-photography-82)** · [原帖](https://x.com/Naiknelofar788/status/2109867363743215809)
+
+4:5 寫實旅行攝影，手持黑白鋼筆建築速寫本與背景真實地標精準對齊，呈現虛實交融的旅途紀錄。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-82#portrait-photography-82"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-82.webp" width="320" alt="手繪速寫本與實景地標錯位攝影 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Create a stunning, photorealistic travel photograph of a person standing at the exact real-world location of [LANDMARK], holding an open pocket-sized sketchbook in the foreground. The sketchbook contains a beautiful, hand-drawn black-ink architectural sketch of that exact landmark, with fine pen strokes, intricate details, natural imperfections, and handwritten travel-journal notes.
+
+The magic is in the composition: The real landmark stands directly behind the sketchbook, perfectly aligned with its hand-drawn version, creating a beautiful visual connection between the real world and the artist’s drawing. The sketch should look like someone visited the place, sat nearby, and carefully drew the architecture by hand.
+
+Capture the person’s hand naturally holding the sketchbook, with the landmark clearly visible in the background. Use shallow depth of field, soft natural daylight, realistic shadows, subtle film grain, and an authentic travel-photography aesthetic.
+
+The sketchbook should have slightly textured cream-colored pages, a simple binding, and a delicate ribbon bookmark. The drawing must remain monochrome, using only black ink and fine pencil lines.
+
+Important details:
+
+Keep the actual landmark architecturally accurate and instantly recognizable.
+Match the sketch to the real building’s exact structure, proportions, windows, towers, and distinctive features.
+Make the background location feel authentic, including its surrounding streets and buildings.
+Keep the hand and sketchbook sharp, with the real landmark slightly softened but still recognizable.
+Natural human hand anatomy, realistic perspective, professional travel photography.
+No cartoon effects, no 3D render, no artificial-looking architecture, no excessive filters.
+
+Overall mood: Artistic, nostalgic, authentic, and travel-journal inspired — like a beautiful moment captured during a real trip.
+
+Aspect ratio: 4:5, vertical composition.
+```
+
+<a id="portrait-photography-83"></a>
+### 78. 四時代等軸測建築剖面四宮格
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-83#portrait-photography-83)** · [原帖](https://x.com/Gdgtify/status/2113546971243778189)
+
+16:9 四宮格橫跨四個年代，以清晰等軸測剖面展示多層室內功能分區、敘事家具與微縮人物活動。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-83#portrait-photography-83"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-83.webp" width="480" alt="四時代等軸測建築剖面四宮格 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+2x2 grid, 16:9, do this for 4 decades: 1880, 1920, 1990, 2025 A₁  ISOMETRIC SECTION CUT (master)   true isometric/dimetric camera angle; the building's roof and at least one facade 
+      wall are sliced away (section cut) to expose all interior floors and rooms simultaneously.   ¬A₁ = perspective camera / solid exterior / no cutaway / single floor.
+A₂  PROGRAMMATIC ZONING   the building is divided into distinct functional zones/rooms across multiple levels, each 
+      serving a specific, logical purpose related to the topic.   ¬A₂ = single use / illogical layout / empty floors.
+A₃  NARRATIVE FURNISHING   every exposed room is densely populated with topic-specific furniture, equipment, and props 
+      that clearly communicate its function and tell a story.   ¬A₃ = empty rooms / generic furniture / props unrelated to topic.
+A₄  SCALE FIGURES & ACTION   architectural-scale tiny people (1:50 or 1:100) are placed throughout the spaces, actively 
+      using the furniture and props, providing scale and life.   ¬A₄ = no people / static mannequins / wrong scale / giant people.
+A₅  CONTEXTUAL BASE & MATERIALITY   the building sits on a detailed ground plane (landscaping, hardscape, street) and is 
+      rendered in a cohesive, high-fidelity material palette (concrete, wood, glass) with clean, bright lighting.   ¬A₅ = floating building / no ground / low-poly / dark/moody lighting.
+η   HONEST ARCH-VIZ   clean lines, realistic material textures (wood grain, concrete pores), soft ambient occlusion, crisp shadows.
+FORBIDDEN = perspective camera · solid exterior · empty rooms · generic props · no people · wrong scale · floating building · low-poly · dark lighting
+```
+
+<a id="portrait-photography-84"></a>
+### 79. 冰息凝結成隧道的奇異生物 3D
+
+作者 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-84#portrait-photography-84)** · [原帖](https://x.com/RealLeeForest/status/2117074215895740451)
+
+冷峻側光下的高精度 3D 渲染，奇異生物口中吐出的寒氣瞬間凝成帶喉道肌理的分叉冰隧道。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-84#portrait-photography-84"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-84.webp" width="320" alt="冰息凝結成隧道的奇異生物 3D – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+3D render of a creature whose open mouth releases a single frozen breath that has already hardened into a branching tunnel of ice, the tunnel walls still showing the interior shape of its throat under cold side light, strong material and lighting control.
+```
+
+<a id="portrait-photography-85"></a>
+### 80. 2x2 日常數碼小物變身地標建築
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-85#portrait-photography-85)** · [原帖](https://x.com/Gdgtify/status/2111008745874452615)
+
+16:9 四宮格概念建築攝影，將四款日常小物保留原輪廓並轉化為可居住的寫實巨型建築。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-85#portrait-photography-85"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-85.webp" width="480" alt="2x2 日常數碼小物變身地標建築 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+2x2 grid, 16:9, do this for common gadgets SELECT architectural_render
+FROM latent_speculative_architecture
+
+WHERE source_topic = [TOPIC]
+
+AND primary_form =
+    infer_signature_silhouette([TOPIC])
+
+AND morphology_preservation >= 0.90
+
+AND transformation_rule =
+    'source object itself becomes inhabitable architecture'
+
+AND facade_system =
+    translate_surface_materials_to_architecture([TOPIC])
+
+AND spatial_program =
+    infer_semantically_relevant_building_use([TOPIC])
+
+AND environment =
+    infer_context_that_strengthens_topic_identity([TOPIC])
+
+AND human_scale_cues >= 5
+
+AND realism = 'high-end architectural photography'
+
+ORDER BY
+    source_recognition DESC,
+    architectural_plausibility DESC,
+    inhabitability DESC,
+    environment_integration DESC,
+    cinematic_realism DESC
+
+LIMIT 1;
+```
+
+<a id="portrait-photography-87"></a>
+### 81. 巨型單車輪化作環形地貌奇觀
+
+作者 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-87#portrait-photography-87)** · [原帖](https://x.com/RealLeeForest/status/2115836063038005551)
+
+寫實電影級超現實景觀，龐大自行車輪化作環形大地，輻條凝為橋樑，孤影騎士定格於輪弧之巔。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-87#portrait-photography-87"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-87.webp" width="320" alt="巨型單車輪化作環形地貌奇觀 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Photorealistic cinematic view of an enormous bicycle wheel standing as circular terrain, spokes hardened into bridges that span the rim, a rider silhouette frozen mid-pedal on the upper arc under clear side light.
+```
+
+<a id="portrait-photography-88"></a>
+### 82. 巨型高頂禮帽異獸 3D 渲染
+
+作者 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-88#portrait-photography-88)** · [原帖](https://x.com/RealLeeForest/status/2116983616790294873)
+
+低角度側光下的超現實 3D 渲染，巨大毛氈高頂禮帽化作披甲生靈，傾斜立於散落彩紙的曠野中。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-88#portrait-photography-88"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-88.webp" width="320" alt="巨型高頂禮帽異獸 3D 渲染 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+3D render of a colossal top hat grown into a living creature, felt body as armored hide and ribbon as a trailing spine, frozen mid-tilt across a plain of scattered confetti under low side light, strong material and lighting control.
 ```
 
 [← 回到 README](../README_zh-TW.md)

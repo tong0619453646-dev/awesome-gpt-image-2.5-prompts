@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-391_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🏞️ 장면과 일러스트 · Awesome GPT Image 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 53개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 63개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 도시, 미니어처, 회화, 초현실 장면을 구체적인 매체나 시대로 지정합니다.
 
@@ -73,9 +73,19 @@
 - [당나라 핑크 금자수 예복 CG](#scenes-illustration-52)
 - [연꽃 연못 물소매 춤 16컷 보드](#scenes-illustration-53)
 - [참조 톤 매칭 거리 인터뷰 스냅](#scenes-illustration-54)
+- [입체 임파스토 나이프 유화](#scenes-illustration-55)
+- [진주빛 하늘 임파스토 단풍 풍경화](#scenes-illustration-56)
+- [앤티크 서재 속 미니어처 대도시](#scenes-illustration-57)
+- [빛나는 골판지 공중 도시](#scenes-illustration-58)
+- [아이소메트릭 클레이 교육 일러스트](#scenes-illustration-59)
+- [얼어붙은 벨벳 커튼 극장 협곡](#scenes-illustration-60)
+- [황금 벽돌길과 수정 양귀비 들판](#scenes-illustration-61)
+- [황혼의 아르데코 수정 도시](#scenes-illustration-62)
+- [할로윈 호박과 해골 손 라떼 정물화](#scenes-illustration-64)
+- [2층 통나무집 아이소메트릭 단면도](#scenes-illustration-65)
 
 <a id="scenes-illustration-01"></a>
-### 122. 집에 혼자 남은 반려동물 4컷 만화
+### 135. 집에 혼자 남은 반려동물 4컷 만화
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-story-into-a-comic-strip) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-01#scenes-illustration-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-story-into-a-comic-strip)
 
@@ -92,7 +102,7 @@ Panel 4: The door opens. The pet is seated perfectly by the entrance, alert and 
 ```
 
 <a id="scenes-illustration-02"></a>
-### 123. 사람 없는 어두운 서사시풍 거대 구조물
+### 136. 사람 없는 어두운 서사시풍 거대 구조물
 
 작성자 [@VoxcatAI](https://x.com/VoxcatAI/status/2097421155292660066) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-02#scenes-illustration-02)** · [원본 게시물](https://x.com/VoxcatAI/status/2097421155292660066)
 
@@ -117,7 +127,7 @@ Panel 4: The door opens. The pet is seated perfectly by the entrance, alert and 
 ```
 
 <a id="scenes-illustration-03"></a>
-### 124. 고밀도 프레임: 90년대 셀 애니메이션 대결
+### 137. 고밀도 프레임: 90년대 셀 애니메이션 대결
 
 작성자 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-03#scenes-illustration-03)** · [원본 게시물](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -130,7 +140,7 @@ a still from a hand drawn Japanese animated film, late 1990s cel style, painted 
 ```
 
 <a id="scenes-illustration-04"></a>
-### 125. 인상주의 구아슈 도시 풍경
+### 138. 인상주의 구아슈 도시 풍경
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-04#scenes-illustration-04)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md)
 
@@ -147,7 +157,7 @@ Mid-century California plein-air painting feeling. 3:4. No text. No photographic
 ```
 
 <a id="scenes-illustration-05"></a>
-### 126. 절제된 색감의 사이버펑크 밤 도시
+### 139. 절제된 색감의 사이버펑크 밤 도시
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/12-cyberpunk.md) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-05#scenes-illustration-05)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/12-cyberpunk.md)
 
@@ -162,7 +172,7 @@ Restrained cyberpunk rather than colorful neon overload. 16:9. No text. No rainb
 ```
 
 <a id="scenes-illustration-06"></a>
-### 127. 1950년대 궤도 식민지 레트로 퓨처
+### 140. 1950년대 궤도 식민지 레트로 퓨처
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/13-retrofuturism.md) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-06#scenes-illustration-06)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/13-retrofuturism.md)
 
@@ -177,7 +187,7 @@ No modern clothing, no dystopia, no cyberpunk.
 ```
 
 <a id="scenes-illustration-07"></a>
-### 128. 우주에 거꾸로 매달린 도시
+### 141. 우주에 거꾸로 매달린 도시
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/14-sci-fi-surrealism.md) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-07#scenes-illustration-07)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/14-sci-fi-surrealism.md)
 
@@ -198,7 +208,7 @@ The surreal geometry should feel physically convincing despite being impossible.
 ```
 
 <a id="scenes-illustration-08"></a>
-### 129. 손으로 만든 도자기 모자이크 지구
+### 142. 손으로 만든 도자기 모자이크 지구
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/16-mosaic.md) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-08#scenes-illustration-08)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/16-mosaic.md)
 
@@ -218,7 +228,7 @@ Straight-on photograph of the finished mosaic wall, even museum lighting, extrem
 ```
 
 <a id="scenes-illustration-09"></a>
-### 130. 사막 천문대 시네마틱 키프레임
+### 143. 사막 천문대 시네마틱 키프레임
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/18-desert-observatory-keyframe.md) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-09#scenes-illustration-09)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/18-desert-observatory-keyframe.md)
 
@@ -231,7 +241,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-10"></a>
-### 131. 젖빛 유리 뒤 코기 실루엣
+### 144. 젖빛 유리 뒤 코기 실루엣
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/021-imported-.md) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-10#scenes-illustration-10)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/021-imported-.md)
 
@@ -244,7 +254,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-11"></a>
-### 132. 바로 인쇄하는 어린이 색칠 도안
+### 145. 바로 인쇄하는 어린이 색칠 도안
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/025-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-11#scenes-illustration-11)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/025-imported-.md)
 
@@ -257,7 +267,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-12"></a>
-### 133. 연필 사자와 컬러 금붕어의 눈맞춤
+### 146. 연필 사자와 컬러 금붕어의 눈맞춤
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/028-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-12#scenes-illustration-12)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/028-imported-.md)
 
@@ -270,7 +280,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-13"></a>
-### 134. 레고 블록으로 만든 상하이 와이탄
+### 147. 레고 블록으로 만든 상하이 와이탄
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-13#scenes-illustration-13)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md)
 
@@ -283,7 +293,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-14"></a>
-### 135. 수정구 속 눈 내리는 이야기 장면
+### 148. 수정구 속 눈 내리는 이야기 장면
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/034-imported-.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-14#scenes-illustration-14)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/034-imported-.md)
 
@@ -296,7 +306,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-15"></a>
-### 136. 틸트시프트 미니어처 사이버펑크 도시
+### 149. 틸트시프트 미니어처 사이버펑크 도시
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/037-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-15#scenes-illustration-15)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/037-imported-.md)
 
@@ -309,7 +319,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-16"></a>
-### 137. 노란 배경의 황동 망원경 실루엣
+### 150. 노란 배경의 황동 망원경 실루엣
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/038-imported-.md) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-16#scenes-illustration-16)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/038-imported-.md)
 
@@ -322,7 +332,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-17"></a>
-### 138. 눈송이 이모지를 부드러운 실크로
+### 151. 눈송이 이모지를 부드러운 실크로
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/041-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-17#scenes-illustration-17)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/041-imported-.md)
 
@@ -335,7 +345,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-18"></a>
-### 139. 황동 기어 스팀펑크 기계 물고기
+### 152. 황동 기어 스팀펑크 기계 물고기
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/043-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-18#scenes-illustration-18)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/043-imported-.md)
 
@@ -348,7 +358,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-19"></a>
-### 140. 칭하이호 위의 고래 모양 구름
+### 153. 칭하이호 위의 고래 모양 구름
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/048-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-19#scenes-illustration-19)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/048-imported-.md)
 
@@ -361,7 +371,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-20"></a>
-### 141. 테이크아웃 컵 모양의 미니 카페
+### 154. 테이크아웃 컵 모양의 미니 카페
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-20#scenes-illustration-20)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md)
 
@@ -374,7 +384,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-21"></a>
-### 142. SD 서유기 틸트시프트 디오라마
+### 155. SD 서유기 틸트시프트 디오라마
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/063-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-21#scenes-illustration-21)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/063-imported-.md)
 
@@ -387,7 +397,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-22"></a>
-### 143. CRT 모니터 머리 카툰 캐릭터
+### 156. CRT 모니터 머리 카툰 캐릭터
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/064-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-22#scenes-illustration-22)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/064-imported-.md)
 
@@ -400,7 +410,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-23"></a>
-### 144. 마크다운 규격으로 그린 미니멀 3D 변기
+### 157. 마크다운 규격으로 그린 미니멀 3D 변기
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/067-imported-3d-markdown.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-23#scenes-illustration-23)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/067-imported-3d-markdown.md)
 
@@ -413,7 +423,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-24"></a>
-### 145. 팝업 종이 조각 책: 나타의 바다 소동
+### 158. 팝업 종이 조각 책: 나타의 바다 소동
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/070-imported-.md) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-24#scenes-illustration-24)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/070-imported-.md)
 
@@ -426,7 +436,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-25"></a>
-### 146. 35mm 필름 느낌의 리스본 공중 섬
+### 159. 35mm 필름 느낌의 리스본 공중 섬
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/072-imported-35mm.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-25#scenes-illustration-25)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/072-imported-35mm.md)
 
@@ -439,7 +449,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-27"></a>
-### 147. 도시 야경이 보이는 귀여운 3D 방
+### 160. 도시 야경이 보이는 귀여운 3D 방
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/083-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-27#scenes-illustration-27)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/083-imported-.md)
 
@@ -452,7 +462,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-28"></a>
-### 148. 지브리풍 여름 꽃밭의 소녀와 고양이
+### 161. 지브리풍 여름 꽃밭의 소녀와 고양이
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/086-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-28#scenes-illustration-28)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/086-imported-.md)
 
@@ -465,7 +475,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-29"></a>
-### 149. 양피지에 그린 가상 섬 보물 지도
+### 162. 양피지에 그린 가상 섬 보물 지도
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/096-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-29#scenes-illustration-29)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/096-imported-.md)
 
@@ -478,7 +488,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-30"></a>
-### 150. 요리 장면을 손그림 컷으로 풀기
+### 163. 요리 장면을 손그림 컷으로 풀기
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-30#scenes-illustration-30)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md)
 
@@ -497,7 +507,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-31"></a>
-### 151. 아침 햇살 속 애니메이션 도시
+### 164. 아침 햇살 속 애니메이션 도시
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/123-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-31#scenes-illustration-31)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/123-imported-.md)
 
@@ -510,7 +520,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-32"></a>
-### 152. 역채색 스테인드글라스풍 비 오는 아침 햄스터
+### 165. 역채색 스테인드글라스풍 비 오는 아침 햄스터
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/124-imported-.md) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-32#scenes-illustration-32)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/124-imported-.md)
 
@@ -523,7 +533,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-33"></a>
-### 153. 흑백 쌍두 지옥견의 돌진
+### 166. 흑백 쌍두 지옥견의 돌진
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/125-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-33#scenes-illustration-33)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/125-imported-.md)
 
@@ -536,7 +546,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-34"></a>
-### 154. 거대한 모란 속 티 파티
+### 167. 거대한 모란 속 티 파티
 
 작성자 [@johnAGI168](https://x.com/johnAGI168/status/2097523873059147957) · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-34#scenes-illustration-34)** · [원본 게시물](https://x.com/johnAGI168/status/2097523873059147957)
 
@@ -557,7 +567,7 @@ Captured with a wide-latitude cinema look and a vintage 2x anamorphic character 
 ```
 
 <a id="scenes-illustration-35"></a>
-### 155. 아이소메트릭 국가 미니어처 포스터
+### 168. 아이소메트릭 국가 미니어처 포스터
 
 작성자 [@abxxai](https://x.com/abxxai/status/2097651231569399814) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-35#scenes-illustration-35)** · [원본 게시물](https://x.com/abxxai/status/2097651231569399814)
 
@@ -580,7 +590,7 @@ Minimalist editorial poster aesthetic, premium print quality, 4:5 aspect ratio.�
 ```
 
 <a id="scenes-illustration-36"></a>
-### 156. 제록스 인쇄풍 용과 사무라이
+### 169. 제록스 인쇄풍 용과 사무라이
 
 작성자 [@higgsfield](https://x.com/higgsfield/status/2097520952242524190) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-36#scenes-illustration-36)** · [원본 게시물](https://x.com/higgsfield/status/2097520952242524190)
 
@@ -612,7 +622,7 @@ No smooth gradients, glossy CGI, clean anime shading, soft lighting, orange-red 
 ```
 
 <a id="scenes-illustration-37"></a>
-### 157. 참조 사진 속 오래된 집을 1:24 비율로 재현한 미니어처 모형
+### 170. 참조 사진 속 오래된 집을 1:24 비율로 재현한 미니어처 모형
 
 작성자 [@MrGafish](https://x.com/MrGafish) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-37#scenes-illustration-37)** · [원본 게시물](https://x.com/MrGafish/status/2108382775191757286)
 
@@ -625,7 +635,7 @@ No smooth gradients, glossy CGI, clean anime shading, soft lighting, orange-red 
 ```
 
 <a id="scenes-illustration-38"></a>
-### 158. 굵은 붓 터치가 살아 있는 빈티지 유럽 카페 유화 일러스트
+### 171. 굵은 붓 터치가 살아 있는 빈티지 유럽 카페 유화 일러스트
 
 작성자 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-38#scenes-illustration-38)** · [원본 게시물](https://x.com/hey_am_cherry/status/2106245541508382774)
 
@@ -685,7 +695,7 @@ No smooth gradients, glossy CGI, clean anime shading, soft lighting, orange-red 
 ```
 
 <a id="scenes-illustration-39"></a>
-### 159. 잉크 윤곽선이 어우러진 코럴 배경의 셀카 패션 일러스트
+### 172. 잉크 윤곽선이 어우러진 코럴 배경의 셀카 패션 일러스트
 
 작성자 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-39#scenes-illustration-39)** · [원본 게시물](https://x.com/hey_am_cherry/status/2107687505248256083)
 
@@ -797,7 +807,7 @@ No smooth gradients, glossy CGI, clean anime shading, soft lighting, orange-red 
 ```
 
 <a id="scenes-illustration-40"></a>
-### 160. 무지갯빛 호일 위에 겹쳐 만든 검은 종이 오리기 석양 풍경
+### 173. 무지갯빛 호일 위에 겹쳐 만든 검은 종이 오리기 석양 풍경
 
 작성자 [@churvikv](https://x.com/churvikv) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-40#scenes-illustration-40)** · [원본 게시물](https://x.com/churvikv/status/2107542566191419650)
 
@@ -820,7 +830,7 @@ TEXTURE: visible cut-paper edges, slight drop shadows under each layer for real 
 ```
 
 <a id="scenes-illustration-41"></a>
-### 161. 수박을 먹는 유쾌한 표정의 에디토리얼 스케치북 일러스트
+### 174. 수박을 먹는 유쾌한 표정의 에디토리얼 스케치북 일러스트
 
 작성자 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-41#scenes-illustration-41)** · [원본 게시물](https://x.com/hey_am_cherry/status/2108424213132697763)
 
@@ -839,7 +849,7 @@ IMPORTANT STYLE: semi-realistic human illustration, NOT cartoon, NOT anime, NOT 
 ```
 
 <a id="scenes-illustration-42"></a>
-### 162. 점토와 펠트로 빚은 듯한 동화책 스타일의 미니어처 국가 풍경
+### 175. 점토와 펠트로 빚은 듯한 동화책 스타일의 미니어처 국가 풍경
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-42#scenes-illustration-42)** · [원본 게시물](https://x.com/Naiknelofar788/status/2106233142994481153)
 
@@ -862,7 +872,7 @@ Ultra-detailed, tactile textures, miniature photography aesthetic, whimsical fan
 ```
 
 <a id="scenes-illustration-43"></a>
-### 163. 실제 여행 풍경에 흰색 손그림 낙서 캐릭터가 어우러진 아트워크
+### 176. 실제 여행 풍경에 흰색 손그림 낙서 캐릭터가 어우러진 아트워크
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-43#scenes-illustration-43)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2108112844239892599)
 
@@ -908,7 +918,7 @@ OUTPUT:
 ```
 
 <a id="scenes-illustration-44"></a>
-### 164. 거대한 금속 지퍼가 열리며 실제 명소가 드러나는 초현실 사진
+### 177. 거대한 금속 지퍼가 열리며 실제 명소가 드러나는 초현실 사진
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-44#scenes-illustration-44)** · [원본 게시물](https://x.com/Naiknelofar788/status/2108558447663071286)
 
@@ -957,7 +967,7 @@ Final result: A visually extraordinary yet convincing photorealistic image in wh
 ```
 
 <a id="scenes-illustration-45"></a>
-### 165. 질감 있는 종이 위 수공예 미니어처 랜드마크
+### 178. 질감 있는 종이 위 수공예 미니어처 랜드마크
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-45#scenes-illustration-45)** · [원본 게시물](https://x.com/Naiknelofar788/status/2097646788258021837)
 
@@ -981,7 +991,7 @@ Use soft natural lighting, gentle shadows, pastel yet realistic colors, miniatur
 ```
 
 <a id="scenes-illustration-46"></a>
-### 166. 열대 해변 카페 9:16 라이프스타일 여행 인물
+### 179. 열대 해변 카페 9:16 라이프스타일 여행 인물
 
 작성자 [@abs_crea8or](https://x.com/abs_crea8or) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-46#scenes-illustration-46)** · [원본 게시물](https://x.com/abs_crea8or/status/2097491929990844513)
 
@@ -1008,7 +1018,7 @@ Pose him looking calmly toward the ocean with a relaxed, peaceful expression. Us
 ```
 
 <a id="scenes-illustration-47"></a>
-### 167. 일본 벚꽃 정원 사진의 코닥 포트라 400 무손실 색보정
+### 180. 일본 벚꽃 정원 사진의 코닥 포트라 400 무손실 색보정
 
 작성자 [@HoodyLiu](https://x.com/HoodyLiu) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-47#scenes-illustration-47)** · [원본 게시물](https://x.com/HoodyLiu/status/2099115784417251690)
 
@@ -1023,7 +1033,7 @@ Pose him looking calmly toward the ocean with a relaxed, peaceful expression. Us
 ```
 
 <a id="scenes-illustration-48"></a>
-### 168. 수면 아래 거대 구조물이 비치는 황혼 평원 영화 스틸
+### 181. 수면 아래 거대 구조물이 비치는 황혼 평원 영화 스틸
 
 작성자 [@JohnnyWang8802](https://x.com/JohnnyWang8802) · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-48#scenes-illustration-48)** · [원본 게시물](https://x.com/JohnnyWang8802/status/2097458513702515165)
 
@@ -1038,7 +1048,7 @@ A film still, 2.39:1. A flooded plain at civil twilight, water 20 cm deep and mi
 ```
 
 <a id="scenes-illustration-49"></a>
-### 169. 거대한 용암 돌 골렘과 맞선 카툰 렌더링 영웅
+### 182. 거대한 용암 돌 골렘과 맞선 카툰 렌더링 영웅
 
 작성자 [@superpromptspro](https://x.com/superpromptspro) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-49#scenes-illustration-49)** · [원본 게시물](https://x.com/superpromptspro/status/2129516454672277631)
 
@@ -1053,7 +1063,7 @@ Cel-shaded action game key moment: a small hero with a glowing sword faces a col
 ```
 
 <a id="scenes-illustration-50"></a>
-### 170. 비 내리는 승강장과 도시 하늘을 유영하는 비단잉어 애니
+### 183. 비 내리는 승강장과 도시 하늘을 유영하는 비단잉어 애니
 
 작성자 [@morphedai](https://x.com/morphedai) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-50#scenes-illustration-50)** · [원본 게시물](https://x.com/morphedai/status/2097912956189048939)
 
@@ -1072,7 +1082,7 @@ A frame from an anime that doesn't exist. Rain on the platform, a train pulling 
 ```
 
 <a id="scenes-illustration-51"></a>
-### 171. 홍루몽 군방야연 13인 공필화
+### 184. 홍루몽 군방야연 13인 공필화
 
 작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 1:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-51#scenes-illustration-51)** · [원본 게시물](https://x.com/DeepBlueX0/status/2102218694873248214)
 
@@ -1090,7 +1100,7 @@ A frame from an anime that doesn't exist. Rain on the platform, a train pulling 
 ```
 
 <a id="scenes-illustration-52"></a>
-### 172. 당나라 핑크 금자수 예복 CG
+### 185. 당나라 핑크 금자수 예복 CG
 
 작성자 [@Mrpinecone888](https://x.com/Mrpinecone888) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-52#scenes-illustration-52)** · [원본 게시물](https://x.com/Mrpinecone888/status/2102221542465880158)
 
@@ -1105,7 +1115,7 @@ A frame from an anime that doesn't exist. Rain on the platform, a train pulling 
 ```
 
 <a id="scenes-illustration-53"></a>
-### 173. 연꽃 연못 물소매 춤 16컷 보드
+### 186. 연꽃 연못 물소매 춤 16컷 보드
 
 작성자 [@Mrpinecone888](https://x.com/Mrpinecone888) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-53#scenes-illustration-53)** · [원본 게시물](https://x.com/Mrpinecone888/status/2101651915407085704)
 
@@ -1120,7 +1130,7 @@ A frame from an anime that doesn't exist. Rain on the platform, a train pulling 
 ```
 
 <a id="scenes-illustration-54"></a>
-### 174. 참조 톤 매칭 거리 인터뷰 스냅
+### 187. 참조 톤 매칭 거리 인터뷰 스냅
 
 작성자 [@spect3ral](https://x.com/spect3ral) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-54#scenes-illustration-54)** · [원본 게시물](https://x.com/spect3ral/status/2102096417388937684)
 
@@ -1134,6 +1144,185 @@ A frame from an anime that doesn't exist. Rain on the platform, a train pulling 
 
 ```text
 Use the reference only for lighting, color, grain and camera feel. New scene: a woman in her late 20s, stopped mid-stride on a busy sidewalk for a street interview. An interviewer's mic pokes in from frame left. She's laughing, caught off guard. Curly dark hair, freckles, visible skin texture, beige trench coat. Shot on a phone, natural daylight, unretouched.
+```
+
+<a id="scenes-illustration-55"></a>
+### 188. 입체 임파스토 나이프 유화
+
+작성자 [@azed_ai](https://x.com/azed_ai) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-55#scenes-illustration-55)** · [원본 게시물](https://x.com/azed_ai/status/2110324004523515947)
+
+두꺼운 팔레트 나이프 질감과 풍부한 유화 물감, 극적인 조명을 강조하는 현대 유화 템플릿입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-55#scenes-illustration-55"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-55.webp" width="480" alt="입체 임파스토 나이프 유화 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Expressive impasto oil painting of [subject] in [setting], featuring [distinctive visual elements], [dynamic composition], [color palette], thick sculptural brushstrokes, heavily layered oil pigments, dramatic palette knife textures, bold gestural mark-making, exaggerated forms, rich saturated colors, visible paint ridges, expressive movement, tactile three-dimensional paint buildup, striking contrasts, dramatic directional lighting, contemporary fine art aesthetic, white background
+
+Try it and share yours ✨
+```
+
+<a id="scenes-illustration-56"></a>
+### 189. 진주빛 하늘 임파스토 단풍 풍경화
+
+작성자 [@churvikv](https://x.com/churvikv) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-56#scenes-illustration-56)** · [원본 게시물](https://x.com/churvikv/status/2111082882315755584)
+
+진주빛 파스텔 하늘 아래 황금 단풍과 자작나무가 물에 비친 16:9 두꺼운 나이프 유화 풍경입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-56#scenes-illustration-56"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-56.webp" width="480" alt="진주빛 하늘 임파스토 단풍 풍경화 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Extremely thick impasto oil painting on rough grainy ground, sculptural palette-knife paint standing up in real three-dimensional petals and slabs, wide 16:9 panoramic composition. Edge to edge, no frame, no border.
+
+SKY: a luminous iridescent sky fills the upper middle, washed in soft pastel lavender, mint green, pale turquoise, blush pink and peach, shimmering like mother-of-pearl and crinkled foil. Behind it, distant slender tree trunks fade into a pale violet and green haze.
+
+LEFT: the hero, one young maple tree in brilliant golden-orange, its leaves raised into thick knife-petals of amber, ochre, burnt orange and pale yellow, each leaf a sculpted curl catching light, thin dark branches rising from a narrow trunk.
+
+RIGHT: a stand of slender birches, white trunks marked with rough black dashes, crowned with small green and yellow leaves in crisp short dabs, rising to the top edge.
+
+MIDDLE: a pale bank of drifted snow and cream ground runs between the trees, cracked into heavy ridges, with low green shrubs and dry orange leaves lying along the waterline.
+
+WATER: the bottom half is a still flooded surface reflecting everything above in broken marbled bands — slabs of gold, amber and white for the maple, long vertical green and white streaks for the birches, and a wide band of iridescent mint, pink and turquoise at the centre. The reflections lie as separate thick paint slabs, each edged with a bright rim.
+
+GROUND: bare areas of unpainted canvas show as pale cream, coarse and grainy, scattering the lower corners and left edge with heavy texture.
+
+PALETTE: golden amber, burnt orange, ivory cream, pale mint, turquoise, blush pink, soft violet, deep green, black. Heavy tactile ridges, glossy thick paint, clean and unmarked.
+```
+
+<a id="scenes-illustration-57"></a>
+### 190. 앤티크 서재 속 미니어처 대도시
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-57#scenes-illustration-57)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2114363628715663450)
+
+호두나무 책장과 샹들리에가 있는 고풍스러운 서재 안에 정교하게 지어진 4:5 미니어처 도시 디오라마입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-57#scenes-illustration-57"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-57.webp" width="320" alt="앤티크 서재 속 미니어처 대도시 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+ASPECT RATIO: 4:5 VERTICAL PORTRAIT. Create an ultra-detailed, photorealistic miniature diorama of an entire city contained inside a luxurious antique study. Show a complete, intricately constructed miniature metropolis with recognizable landmarks, skyscrapers, roads, bridges, tiny vehicles, parks, and pedestrians, surrounded by towering dark wooden bookshelves, antique globes, brass telescopes, framed historical maps, ornate Persian rugs, carved furniture, and a magnificent crystal chandelier. Warm golden lighting and soft daylight illuminate the miniature architecture, revealing realistic textures, tiny windows, intricate facades, and extraordinary handcrafted details. Capture the entire room from a wide-angle, slightly elevated viewpoint, balancing the miniature city in the foreground and middle ground with the elaborate antique interior in the background. Rich walnut wood, antique gold, deep burgundy, cinematic shadows, realistic scale contrast, architectural photography, museum-quality craftsmanship, exceptional depth and detail. The city must look physically built inside the room, not floating or digitally overlaid. Ultra-photorealistic, cinematic, high resolution, no cartoon styling, no illustration.
+```
+
+<a id="scenes-illustration-58"></a>
+### 191. 빛나는 골판지 공중 도시
+
+작성자 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-58#scenes-illustration-58)** · [원본 게시물](https://x.com/RealLeeForest/status/2115609568474800448)
+
+단단한 골판지가 탑과 다리로 펼쳐져 틈새로 빛이 새어 나오는 시네마틱 매트 페인팅 공중 도시입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-58#scenes-illustration-58"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-58.webp" width="320" alt="빛나는 골판지 공중 도시 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Cinematic matte painting of a floating city of rigid cardboard panels unfolded into towers and bridges, seams glowing from within, a single small sled resting on one outer edge under low golden light.
+```
+
+<a id="scenes-illustration-59"></a>
+### 192. 아이소메트릭 클레이 교육 일러스트
+
+작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-59#scenes-illustration-59)** · [원본 게시물](https://x.com/Gdgtify/status/2111223411112353853)
+
+파스텔 배경 위의 두툼한 등각 클레이 디오라마 위에 손그림 잉크 설명을 겹친 믹스드 미디어 도해입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-59#scenes-illustration-59"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-59.webp" width="480" alt="아이소메트릭 클레이 교육 일러스트 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+{
+  "Scene_Aesthetic": "Mixed-Media Educational Illustration, Isometric Claymation",
+  "Subject": "[TOPIC]",
+  "Layers": {
+    "Background": "Solid warm pastel color, zero depth.",
+    "The_3D_Diorama": "AI_INFER(An isometric slice of earth/water relevant to [TOPIC]). Thick, chunky clay textures.",
+    "The_Subjects": "AI_INFER(Tiny, adorable clay figures representing the actors of [TOPIC])",
+    "The_2D_Overlay": {
+      "Style": "Hand-drawn ink illustration on top of the 3D render",
+      "Content": "AI_INFER(Educational call-out boxes, warning signs, and scribbled notes explaining the science of [TOPIC])"
+    }
+  },
+  "Lighting": "Softbox studio lighting, creating soft drop-shadows from the 3D clay onto the flat background."
+}
+```
+
+<a id="scenes-illustration-60"></a>
+### 193. 얼어붙은 벨벳 커튼 극장 협곡
+
+작성자 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-60#scenes-illustration-60)** · [원본 게시물](https://x.com/RealLeeForest/status/2116515531461099936)
+
+거대한 벨벳 무대 커튼이 절벽이 되고 단단한 스포트라이트 빛줄기가 다리가 된 시네마틱 매트 페인팅입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-60#scenes-illustration-60"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-60.webp" width="320" alt="얼어붙은 벨벳 커튼 극장 협곡 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Cinematic matte painting of a vast theater canyon whose walls are frozen stage curtains, heavy velvet folds hardened into cliffs while solid beams of spotlight form permanent bridges across the proscenium under warm theatrical light.
+```
+
+<a id="scenes-illustration-61"></a>
+### 194. 황금 벽돌길과 수정 양귀비 들판
+
+작성자 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-61#scenes-illustration-61)** · [원본 게시물](https://x.com/RealLeeForest/status/2115881353753530550)
+
+에메랄드빛 하늘 아래 수정 양귀비 밭을 가로질러 액체처럼 빛나는 황금 벽돌길의 초현실 매트 페인팅입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-61#scenes-illustration-61"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-61.webp" width="320" alt="황금 벽돌길과 수정 양귀비 들판 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Cinematic matte painting of a winding path of solid gold bricks frozen mid-flow across a field of crystalline poppies, the bricks still catching light as if liquid while emerald sky light holds the whole plain in place.
+```
+
+<a id="scenes-illustration-62"></a>
+### 195. 황혼의 아르데코 수정 도시
+
+작성자 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-62#scenes-illustration-62)** · [원본 게시물](https://x.com/RealLeeForest/status/2115247181447975072)
+
+아르데코 기하학이 살아 있는 수정 탑으로 자라나 황혼빛을 무지개 아치로 굴절시키는 매트 페인팅입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-62#scenes-illustration-62"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-62.webp" width="320" alt="황혼의 아르데코 수정 도시 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Cinematic matte painting of a crystalline city at twilight whose Art Deco geometry has grown into living towers, sharp chevrons and sunbursts refracting the last light into permanent rainbow arches that lock the skyline in place.
+```
+
+<a id="scenes-illustration-64"></a>
+### 196. 할로윈 호박과 해골 손 라떼 정물화
+
+작성자 [@heathergreen](https://x.com/heathergreen) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-64#scenes-illustration-64)** · [원본 게시물](https://x.com/heathergreen/status/2114009025851658392)
+
+호박과 해바라기 뒤에서 해골 손이 김 나는 라떼 잔을 들어 올리는 흰 배경의 할로윈 정물 일러스트입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-64#scenes-illustration-64"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-64.webp" width="320" alt="할로윈 호박과 해골 손 라떼 정물화 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+An illustration features a Halloween-themed still life composition with a blend of autumnal and spooky elements. The color palette is dominated by warm oranges, yellows, and browns, contrasted with black and white accents. In the foreground, several pumpkins of varying sizes are clustered together, their smooth surfaces reflecting light. Adjacent to the pumpkins, a large sunflower with golden petals and a dark center stands out, accompanied by smaller sunflowers and autumn leaves in shades of brown and orange. A white coffee cup is held by a skeletal hand that is coming up into the scene from behind the pumpkins, adding a macabre touch. The cup contains a latte with intricate latte art, and steam rises from the surface. The background is plain white. The composition is balanced, with elements arranged to guide the eye through the scene, creating a visually appealing and festive image.
+```
+
+<a id="scenes-illustration-65"></a>
+### 197. 2층 통나무집 아이소메트릭 단면도
+
+작성자 [@SparkianAI](https://x.com/SparkianAI) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-65#scenes-illustration-65)** · [원본 게시물](https://x.com/SparkianAI/status/2131433838685425989)
+
+주방과 다락, 장작 난로를 깔끔하게 보여주는 흰 배경의 부드러운 그림자 2층 목조 오두막 등각 단면도입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-65#scenes-illustration-65"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-65.webp" width="480" alt="2층 통나무집 아이소메트릭 단면도 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+A clean cutaway illustration of a two-story timber cabin showing the kitchen, the loft and a wood stove. Isometric view, soft shadows, white background, no text.
 ```
 
 [← README로 돌아가기](../README_ko.md)

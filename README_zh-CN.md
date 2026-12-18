@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="assets/banner.jpg" alt="Awesome GPT Image 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-391_cases-111111)](README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](README_zh-CN.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -19,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 简介
 
-**GPT Image 2.5 提示词：391 条可直接复制的示例，附效果图，涵盖人像、海报、界面设计、精灵图和图片编辑。**
+**GPT Image 2.5 提示词：453 条可直接复制的示例，附效果图，涵盖人像、海报、界面设计、精灵图和图片编辑。**
 
 复制一条已经出过好图的 GPT Image 2.5 提示词，或发送到试用台改几处细节再跑。
 
@@ -86,14 +86,14 @@ done
 ## 📑 目录
 
 - [⭐ 精选](#featured) (6)
-- [📷 人像摄影](prompts/portrait-photography_zh-CN.md) (76) — 按摄影师的拍摄需求写：镜头、光线、皮肤质感和情绪。
-- [🧩 角色与贴纸](prompts/characters-stickers_zh-CN.md) (45) — 角色设定页、Q 版手办、表情包和像素精灵图，按固定网格排布。
-- [🏞️ 场景与插画](prompts/scenes-illustration_zh-CN.md) (53) — 城市、微缩模型、绘画和超现实画面，都指定了具体媒介或年代。
-- [🪧 海报与品牌](prompts/poster-branding_zh-CN.md) (93) — 海报、封面、标志和卡片，文字必须一字不差。
-- [📣 产品与广告](prompts/product-ads_zh-CN.md) (34) — 产品图、包装、广告牌和广告创意，包括把 emoji 变成实物。
+- [📷 人像摄影](prompts/portrait-photography_zh-CN.md) (82) — 按摄影师的拍摄需求写：镜头、光线、皮肤质感和情绪。
+- [🧩 角色与贴纸](prompts/characters-stickers_zh-CN.md) (52) — 角色设定页、Q 版手办、表情包和像素精灵图，按固定网格排布。
+- [🏞️ 场景与插画](prompts/scenes-illustration_zh-CN.md) (63) — 城市、微缩模型、绘画和超现实画面，都指定了具体媒介或年代。
+- [🪧 海报与品牌](prompts/poster-branding_zh-CN.md) (113) — 海报、封面、标志和卡片，文字必须一字不差。
+- [📣 产品与广告](prompts/product-ads_zh-CN.md) (41) — 产品图、包装、广告牌和广告创意，包括把 emoji 变成实物。
 - [🖥️ 界面与网页设计](prompts/ui-web_zh-CN.md) (34) — 应用界面、落地页区块和桌面截图，逐个组件写清楚。
-- [📊 信息图](prompts/infographics_zh-CN.md) (22) — 图解、教学图、食谱和幻灯片，标签与版式都写明。
-- [✏️ 图片编辑](prompts/image-editing_zh-CN.md) (34) — 只改上传照片里的一处，其余保持不动的提示词。
+- [📊 信息图](prompts/infographics_zh-CN.md) (30) — 图解、教学图、食谱和幻灯片，标签与版式都写明。
+- [✏️ 图片编辑](prompts/image-editing_zh-CN.md) (38) — 只改上传照片里的一处，其余保持不动的提示词。
 - [❓ 常见问题](#faq)
 - [🔗 相关链接](#related)
 
@@ -101,7 +101,7 @@ done
 ## ⭐ 精选
 
 <a id="poster-branding-05"></a>
-### 179. 昭和风日本旅行海报
+### 202. 昭和风日本旅行海报
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2097542746273726753) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-05#poster-branding-05)** · [原帖](https://x.com/Goodmanprotocol/status/2097542746273726753)
 
@@ -160,7 +160,7 @@ IMPORTANT: Make [LOCATION] immediately recognizable. Prioritize iconic local lan
 ```
 
 <a id="scenes-illustration-13"></a>
-### 134. 乐高积木版上海外滩
+### 147. 乐高积木版上海外滩
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-13#scenes-illustration-13)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md)
 
@@ -173,7 +173,7 @@ IMPORTANT: Make [LOCATION] immediately recognizable. Prioritize iconic local lan
 ```
 
 <a id="characters-stickers-03"></a>
-### 79. 九枚透明背景 3D 表情贴纸
+### 85. 九枚透明背景 3D 表情贴纸
 
 作者 [@BAXSCTO](https://x.com/BAXSCTO/status/2097554076494102704) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-03#characters-stickers-03)** · [原帖](https://x.com/BAXSCTO/status/2097554076494102704)
 
@@ -207,7 +207,7 @@ The image should feel honest and unposed, with real skin texture, worn materials
 ```
 
 <a id="poster-branding-08"></a>
-### 182. 中世纪现代风 3×3 海报阵列
+### 205. 中世纪现代风 3×3 海报阵列
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/06-mid-century-modern-posters.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-08#poster-branding-08)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/06-mid-century-modern-posters.md)
 
@@ -222,7 +222,7 @@ Flat printed poster aesthetic, equal gutters, no mockup frames.
 ```
 
 <a id="scenes-illustration-04"></a>
-### 125. 印象派水粉厚涂城市风景
+### 138. 印象派水粉厚涂城市风景
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-04#scenes-illustration-04)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md)
 
@@ -238,14 +238,14 @@ Joyful saturated palette, loose confident brushwork, visible thick paint texture
 Mid-century California plein-air painting feeling. 3:4. No text. No photographic rendering.
 ```
 
-- **[📷 查看「人像摄影」全部 76 条](prompts/portrait-photography_zh-CN.md)**
-- **[🧩 查看「角色与贴纸」全部 45 条](prompts/characters-stickers_zh-CN.md)**
-- **[🏞️ 查看「场景与插画」全部 53 条](prompts/scenes-illustration_zh-CN.md)**
-- **[🪧 查看「海报与品牌」全部 93 条](prompts/poster-branding_zh-CN.md)**
-- **[📣 查看「产品与广告」全部 34 条](prompts/product-ads_zh-CN.md)**
+- **[📷 查看「人像摄影」全部 82 条](prompts/portrait-photography_zh-CN.md)**
+- **[🧩 查看「角色与贴纸」全部 52 条](prompts/characters-stickers_zh-CN.md)**
+- **[🏞️ 查看「场景与插画」全部 63 条](prompts/scenes-illustration_zh-CN.md)**
+- **[🪧 查看「海报与品牌」全部 113 条](prompts/poster-branding_zh-CN.md)**
+- **[📣 查看「产品与广告」全部 41 条](prompts/product-ads_zh-CN.md)**
 - **[🖥️ 查看「界面与网页设计」全部 34 条](prompts/ui-web_zh-CN.md)**
-- **[📊 查看「信息图」全部 22 条](prompts/infographics_zh-CN.md)**
-- **[✏️ 查看「图片编辑」全部 34 条](prompts/image-editing_zh-CN.md)**
+- **[📊 查看「信息图」全部 30 条](prompts/infographics_zh-CN.md)**
+- **[✏️ 查看「图片编辑」全部 38 条](prompts/image-editing_zh-CN.md)**
 
 <a id="faq"></a>
 ## ❓ 常见问题
@@ -327,6 +327,7 @@ APIKO 文档里两者的参数、尺寸、参考图上限和 token 计费完全�
 
 **更多提示词合集**
 
+- [Awesome Kling 4.5 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.5-prompts/blob/main/README_zh-CN.md)
 - [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts/blob/main/README_zh-CN.md)
 - [Awesome Seedance 2.5 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.5-prompts/blob/main/README_zh-CN.md)
 - [Awesome Seedance 2.0 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.0-prompts/blob/main/README_zh-CN.md)

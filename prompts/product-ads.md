@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-391_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 📣 Product and ads · Awesome GPT Image 2.5 Prompts
 
-[← Back to the README](../README.md) · 34 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 41 cases on this page. The prompts are not translated.
 
 > Product shots, packaging, billboards and ad concepts, including emoji turned into objects.
 
@@ -54,9 +54,16 @@
 - [AAA 3D Hard-Surface Game Prop Concept Sheet](#product-ads-32)
 - [Glossy Vinyl Designer Toy Floating Head Render](#product-ads-33)
 - [Minimalist Clay 3D Negative-Space Loss Infographic](#product-ads-34)
+- [French Picture Book Character Sheet](#product-ads-35)
+- [Red Circle Minimal Editorial Portrait](#product-ads-36)
+- [Rainy City & Gold Maple Impasto](#product-ads-37)
+- [Printable Landmark Papercraft Cut-Out Sheet](#product-ads-38)
+- [Moonlit Cloud Village Collage](#product-ads-39)
+- [Wet-Hair Editorial Beauty Close-Up](#product-ads-40)
+- [Reference-Based Picture Book Character Sheet](#product-ads-41)
 
 <a id="product-ads-01"></a>
-### 268. Shampoo billboard on a highway
+### 311. Shampoo billboard on a highway
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-01#product-ads-01)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image)
 
@@ -74,7 +81,7 @@ No watermarks, no logos.
 ```
 
 <a id="product-ads-02"></a>
-### 269. Collectible vintage toy plane packaging
+### 312. Collectible vintage toy plane packaging
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-02#product-ads-02)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise)
 
@@ -106,7 +113,7 @@ Include ONLY this packaging text (verbatim):
 ```
 
 <a id="product-ads-03"></a>
-### 270. Person holding your product, styled from a JSON reference
+### 313. Person holding your product, styled from a JSON reference
 
 by [@Mho_23](https://x.com/Mho_23/status/2097483045221917131) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-03#product-ads-03)** · [Original post](https://x.com/Mho_23/status/2097483045221917131)
 
@@ -119,7 +126,7 @@ Using this JSON as reference, generate a person holding my product.
 ```
 
 <a id="product-ads-04"></a>
-### 271. UGC first frame: phone showing the app
+### 314. UGC first frame: phone showing the app
 
 by [@eptwts](https://x.com/eptwts/status/2097477534057128376) · 2:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-04#product-ads-04)** · [Original post](https://x.com/eptwts/status/2097477534057128376)
 
@@ -132,7 +139,7 @@ create a HQ hyper-realistic photo of a gen Z girl holding a phone up with this s
 ```
 
 <a id="product-ads-05"></a>
-### 272. Dense frame: 1994 infomercial freeze-frame
+### 315. Dense frame: 1994 infomercial freeze-frame
 
 by [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-05#product-ads-05)** · [Original post](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -145,7 +152,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-06"></a>
-### 273. Real retro camera with hand-drawn doodles
+### 316. Real retro camera with hand-drawn doodles
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/019-imported-.md) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-06#product-ads-06)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/019-imported-.md)
 
@@ -158,7 +165,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-07"></a>
-### 274. Chrome star emoji badge on a display card
+### 317. Chrome star emoji badge on a display card
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/024-imported-emoji.md) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-07#product-ads-07)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/024-imported-emoji.md)
 
@@ -171,7 +178,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-08"></a>
-### 275. Panda silicone wrist rest product shot
+### 318. Panda silicone wrist rest product shot
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/029-imported-.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-08#product-ads-08)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/029-imported-.md)
 
@@ -184,7 +191,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-09"></a>
-### 276. Bookshelf shaped like an infinity symbol
+### 319. Bookshelf shaped like an infinity symbol
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/036-imported-logo.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-09#product-ads-09)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/036-imported-logo.md)
 
@@ -197,7 +204,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-10"></a>
-### 277. Fantasy underwater world inside a popsicle
+### 320. Fantasy underwater world inside a popsicle
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/042-imported-.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-10#product-ads-10)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/042-imported-.md)
 
@@ -210,7 +217,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-11"></a>
-### 278. Strawberry emoji ice cream bar
+### 321. Strawberry emoji ice cream bar
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/044-imported-emoji.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-11#product-ads-11)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/044-imported-emoji.md)
 
@@ -223,7 +230,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-12"></a>
-### 279. Dinosaur emoji tufted rug
+### 322. Dinosaur emoji tufted rug
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/046-imported-emoji.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-12#product-ads-12)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/046-imported-emoji.md)
 
@@ -236,7 +243,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-13"></a>
-### 280. Shiba-shaped ceramic succulent planter
+### 323. Shiba-shaped ceramic succulent planter
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/051-imported-.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-13#product-ads-13)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/051-imported-.md)
 
@@ -249,7 +256,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-14"></a>
-### 281. Inflatable teary-face emoji cushion
+### 324. Inflatable teary-face emoji cushion
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/053-imported-emoji.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-14#product-ads-14)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/053-imported-emoji.md)
 
@@ -262,7 +269,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-15"></a>
-### 282. Mini workspace inside an ESC keycap
+### 325. Mini workspace inside an ESC keycap
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/059-imported-esc.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-15#product-ads-15)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/059-imported-esc.md)
 
@@ -275,7 +282,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-16"></a>
-### 283. Concept ad for a coffee-brown happiness capsule
+### 326. Concept ad for a coffee-brown happiness capsule
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/060-imported-.md) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-16#product-ads-16)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/060-imported-.md)
 
@@ -288,7 +295,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-17"></a>
-### 284. Soft clay-style 3D earbud ad
+### 327. Soft clay-style 3D earbud ad
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/066-imported-3d.md) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-17#product-ads-17)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/066-imported-3d.md)
 
@@ -301,7 +308,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-18"></a>
-### 285. Pumpkin emoji turned into a fluffy object
+### 328. Pumpkin emoji turned into a fluffy object
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/068-imported-.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-18#product-ads-18)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/068-imported-.md)
 
@@ -314,7 +321,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-19"></a>
-### 286. 3D-printed China diorama in a cardboard box
+### 329. 3D-printed China diorama in a cardboard box
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/077-imported-.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-19#product-ads-19)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/077-imported-.md)
 
@@ -327,7 +334,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-20"></a>
-### 287. Painting subject in a breakfast-cereal ad
+### 330. Painting subject in a breakfast-cereal ad
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/091-imported-.md) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-20#product-ads-20)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/091-imported-.md)
 
@@ -340,7 +347,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="product-ads-21"></a>
-### 288. Cinematic storyboard board for a SaaS ad
+### 331. Cinematic storyboard board for a SaaS ad
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/139-adrevival-storyboard.md) · 21:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-21#product-ads-21)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/139-adrevival-storyboard.md)
 
@@ -495,7 +502,7 @@ Extremely polished, coherent art direction, readable typography, consistent logo
 ```
 
 <a id="product-ads-22"></a>
-### 289. Store window ad with reflection and etched type
+### 332. Store window ad with reflection and etched type
 
 by [@opener_ai](https://x.com/opener_ai/status/2097692821272862944) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-22#product-ads-22)** · [Original post](https://x.com/opener_ai/status/2097692821272862944)
 
@@ -510,7 +517,7 @@ An advertising photo of a flagship store's glass display window at dusk, showing
 ```
 
 <a id="product-ads-23"></a>
-### 290. Wooden chess knight turntable shot
+### 333. Wooden chess knight turntable shot
 
 by [@higgsfield](https://x.com/higgsfield/status/2097519422407872858) · 2:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-23#product-ads-23)** · [Original post](https://x.com/higgsfield/status/2097519422407872858)
 
@@ -535,7 +542,7 @@ No camera movement, zoom, cuts, wobbling, floating, deformation, changing propor
 ```
 
 <a id="product-ads-24"></a>
-### 291. Flash mirror selfie with anime-styled cosplayers
+### 334. Flash mirror selfie with anime-styled cosplayers
 
 by [@underwoodxie96](https://x.com/underwoodxie96) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-24#product-ads-24)** · [Original post](https://x.com/underwoodxie96/status/2097536477500452937)
 
@@ -550,7 +557,7 @@ Holding a phone with the flash on, taking a mirror selfie in a slightly messy, c
 ```
 
 <a id="product-ads-25"></a>
-### 292. Candid 9:16 nighttime living-room loungewear photo
+### 335. Candid 9:16 nighttime living-room loungewear photo
 
 by [@Aimi_kute](https://x.com/Aimi_kute) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-25#product-ads-25)** · [Original post](https://x.com/Aimi_kute/status/2097832705711018120)
 
@@ -583,7 +590,7 @@ Photorealistic, natural skin texture, fine individual hair strands, realistic kn
 ```
 
 <a id="product-ads-26"></a>
-### 293. Woman framed by pink blossoms in blue corset top
+### 336. Woman framed by pink blossoms in blue corset top
 
 by [@dreamydigiarts](https://x.com/dreamydigiarts) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-26#product-ads-26)** · [Original post](https://x.com/dreamydigiarts/status/2097520379791135019)
 
@@ -609,7 +616,7 @@ The photorealism is high
 ```
 
 <a id="product-ads-27"></a>
-### 294. 4:5 custom gold-trimmed 8-piece enamel pin set
+### 337. 4:5 custom gold-trimmed 8-piece enamel pin set
 
 by [@miratechtool](https://x.com/miratechtool) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-27#product-ads-27)** · [Original post](https://x.com/miratechtool/status/2097710852413497646)
 
@@ -626,7 +633,7 @@ Create a hyper-realistic enamel pin collection in a vertical 4:5 composition on 
 ```
 
 <a id="product-ads-28"></a>
-### 295. Morning kitchen coffee lifestyle portrait (4:5)
+### 338. Morning kitchen coffee lifestyle portrait (4:5)
 
 by [@Ankit_patel211](https://x.com/Ankit_patel211) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-28#product-ads-28)** · [Original post](https://x.com/Ankit_patel211/status/2097479641053463004)
 
@@ -645,7 +652,7 @@ Environment: large luxury-modern kitchen with warm wood cabinetry, marble counte
 ```
 
 <a id="product-ads-29"></a>
-### 296. 4:3 nighttime bedroom selfie in blush satin sleepwear
+### 339. 4:3 nighttime bedroom selfie in blush satin sleepwear
 
 by [@listudio](https://x.com/listudio) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-29#product-ads-29)** · [Original post](https://x.com/listudio/status/2098007812228120782)
 
@@ -670,7 +677,7 @@ A warm bedside lamp provides soft side lighting, gently illuminating her face, t
 ```
 
 <a id="product-ads-30"></a>
-### 297. Country Sculpted Inside Broken Luxury Chocolate Bar
+### 340. Country Sculpted Inside Broken Luxury Chocolate Bar
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-30#product-ads-30)** · [Original post](https://x.com/Naiknelofar788/status/2100164588721651910)
 
@@ -715,7 +722,7 @@ Composition: vertical 4:5, centered hero object, dramatic perspective, clean lux
 ```
 
 <a id="product-ads-31"></a>
-### 298. 2x5 Photo-Booth Romance Migration Contact Sheet
+### 341. 2x5 Photo-Booth Romance Migration Contact Sheet
 
 by [@frametheory058](https://x.com/frametheory058) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-31#product-ads-31)** · [Original post](https://x.com/frametheory058/status/2100583390806442370)
 
@@ -852,7 +859,7 @@ A photograph someone would instantly stop scrolling to understand — first they
 ```
 
 <a id="product-ads-32"></a>
-### 299. AAA 3D Hard-Surface Game Prop Concept Sheet
+### 342. AAA 3D Hard-Surface Game Prop Concept Sheet
 
 by [@meAsifAi](https://x.com/meAsifAi) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-32#product-ads-32)** · [Original post](https://x.com/meAsifAi/status/2101762733679296944)
 
@@ -871,7 +878,7 @@ COMPOSITION — one single wide 16:9 image. Left 60%: front view, 90-degree side
 ```
 
 <a id="product-ads-33"></a>
-### 300. Glossy Vinyl Designer Toy Floating Head Render
+### 343. Glossy Vinyl Designer Toy Floating Head Render
 
 by [@meAsifAi](https://x.com/meAsifAi) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-33#product-ads-33)** · [Original post](https://x.com/meAsifAi/status/2100057090332995927)
 
@@ -888,7 +895,7 @@ Turns uploaded subjects into sleek floating vinyl toy heads wearing bold retro w
 ```
 
 <a id="product-ads-34"></a>
-### 301. Minimalist Clay 3D Negative-Space Loss Infographic
+### 344. Minimalist Clay 3D Negative-Space Loss Infographic
 
 by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-34#product-ads-34)** · [Original post](https://x.com/Gdgtify/status/2100848044518592693)
 
@@ -900,6 +907,166 @@ Uses a 2x2 isometric clay grid to visualize statistical loss—such as missing s
 
 ```text
 2x2 grid, 16:9, AI infers viral topics: Create a haunting, minimalist 3D visualization that represents what is missing, lost, avoided, delayed, or erased because of [TOPIC]. The AI should choose a statistic involving loss: missing sleep, lost time, extinct species, unbuilt homes, unpaid wages, wasted food, lost attention, preventable deaths, disappearing land, delayed care, or unrealized potential.  Instead of showing the object directly, represent it as negative space: empty chairs, ghost outlines, hollow cubes, missing city blocks, erased silhouettes, transparent containers, absent books, unfilled beds, or a carved-out void in a solid mass. The missing quantity should feel physically present through absence.  Style: museum-grade isometric 3D render, matte clay and translucent materials, soft directional lighting, quiet shadows, neutral grey backdrop. Use one oversized numeral as a solemn anchor. Caption: what is missing, time period, metric, and source year. Add a tiny human silhouette for emotional scale.  The spirit: make absence feel heavier than presence.
+```
+
+<a id="product-ads-35"></a>
+### 345. French Picture Book Character Sheet
+
+by [@azed_ai](https://x.com/azed_ai) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-35#product-ads-35)** · [Original post](https://x.com/azed_ai/status/2113223607539368049)
+
+A watercolor and colored-pencil character design sheet featuring turnarounds, expressions, action poses, and French labels.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-35#product-ads-35"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-35.webp" width="480" alt="French Picture Book Character Sheet – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Children’s picture book character sheet of an anthropomorphic [character] named “[name]”, wearing [outfit] with [accessories], featuring [distinctive features], French picture book illustration style, delicate watercolor washes, soft colored pencil textures, charming hand-painted details, light cream background, large full-body character portrait, front, side, back turnaround views, five facial expressions showing [emotions], four action poses depicting [activities], handwritten French labels, coordinated color palette swatches, separate clothing and accessory studies, consistent character proportions, expressive personality, whimsical editorial layout, professional character design sheet
+
+Try it and share yours ✨
+```
+
+<a id="product-ads-36"></a>
+### 346. Red Circle Minimal Editorial Portrait
+
+by [@harboriis](https://x.com/harboriis) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-36#product-ads-36)** · [Original post](https://x.com/harboriis/status/2110714603965726893)
+
+A clean 4:5 studio portrait of a smiling young man holding a DSLR camera against a cream backdrop with a bold red circle.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-36#product-ads-36"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-36.webp" width="320" alt="Red Circle Minimal Editorial Portrait – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create Photorealistic editorial 4:5 portrait of a young man standing mostly straight in a relaxed, stylish pose, body turned slightly sideways so his chest is not directly facing the camera, with one shoulder subtly angled forward. He
+
+is not too thin, with natural, balanced proportions. He wears an oversized red short-sleeve T-shirt, black pants, black wristwatch, and black camera strap, holding a black
+
+DSLR camera naturally with both hands, slightly away from his face. He looks slightly downward at the camera he is holding, not at his eyes, with a soft, happy, confident smile. Thick curly dark hair. Clean warm off-white/cream background with a large red circle positioned directly behind his upper shoulders and head, with his hair and
+
+shoulder overlapping into the circle. Soft studio lighting, subtle vintage texture, clean minimal composition, realistic proportions. Small black uppercase text "OWN YOUR VIBE." centered at the very top above the circle.
+```
+
+<a id="product-ads-37"></a>
+### 347. Rainy City & Gold Maple Impasto
+
+by [@churvikv](https://x.com/churvikv) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-37#product-ads-37)** · [Original post](https://x.com/churvikv/status/2111408437963694264)
+
+A moody 16:9 impasto oil painting contrasting a rain-slicked downtown street and headlights with sculpted gold maple leaves.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-37#product-ads-37"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-37.webp" width="480" alt="Rainy City &amp; Gold Maple Impasto – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Textured impasto oil painting on coarse canvas, thick sculptural palette-knife strokes standing in real ridges, wide 16:9 panoramic composition. Edge to edge, no frame and no border.
+
+LEAVES: across the upper right and down the whole right edge hangs a dense canopy of large maple leaves on thin dark branches, each leaf a separate thick knife-sculpted plaque with crisp pointed lobes and raised veins. Colours alternate between brilliant metallic gold and deep burgundy-maroon, some leaves glowing with pale warm highlights, others matte and shadowed. Loose leaves drift down through the middle of the frame.
+
+CITY: the left two-thirds is a wet downtown avenue in heavy rain. Tall dark skyscraper silhouettes rise on the left in near-black vertical slabs with ochre, grey and tan paint dragged across them. Behind them, a pale luminous haze of cream and warm grey light glows between the towers, and a slender spire stands at the centre of the skyline, with softer tower shapes fading into the fog further back.
+
+CAR: low left of centre, a boxy eighties silver-grey sedan drives toward the viewer, headlights switched on and flaring bright warm yellow, chrome grille and bumper catching light, dark windows, black tyres. A second car sits far back in the mist, its red tail lights barely visible.
+
+ROAD: the lower half is wet asphalt rendered in long violent vertical knife-scrapes — black, charcoal, ochre and grey ridges with bold white painted lane lines and a scattering of glowing gold reflections that pool and streak toward the viewer.
+
+SKY: the upper left and top edge is dark charcoal and black, scumbled and scraped with heavy texture, broken by pale cream patches that read as rain-lit cloud.
+
+PALETTE: near-black, charcoal, ochre, warm cream, brilliant gold, burgundy maroon, silver grey. Heavy tactile ridges, matte finish, moody and cinematic, clean and unmarked.
+```
+
+<a id="product-ads-38"></a>
+### 348. Printable Landmark Papercraft Cut-Out Sheet
+
+by [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-38#product-ads-38)** · [Original post](https://x.com/Naiknelofar788/status/2111319572859249042)
+
+A flat overhead photo of an unfolded DIY papercraft cube template for a landmark, complete with fold lines and glue tabs.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-38#product-ads-38"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-38.webp" width="480" alt="Printable Landmark Papercraft Cut-Out Sheet – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Use the selected landmark as the only source of architectural reference. Create a realistic, printable papercraft cube model of [LANDMARK NAME, CITY, COUNTRY], preserving its recognizable identity and unique architectural features: original silhouette, proportions, rooflines, towers, arches, windows, columns, decorative patterns, materials, and signature colors.
+
+Transform the landmark into a handmade paper craft 3D model using a low-poly geometric cube style, similar to a professional DIY papercraft kit. Show the complete unfolded cut-out template pieces laid flat on a clean white background, with clearly separated sections for the main structure, towers, roof, entrance, architectural extensions, decorative elements, and supporting base.
+
+The template must include:
+
+Main structure: A cube-shaped central building featuring the landmark’s authentic façade, recognizable architectural details, original colors, and realistic printed stone, brick, or surface textures.
+Roof and upper sections: Separate foldable pieces that accurately reproduce the landmark’s distinctive roof shape, domes, spires, ridges, or other defining features.
+Towers and extensions: Individual papercraft components for recognizable towers, minarets, bell towers, columns, arches, or side structures, depending on the landmark.
+Windows and entrances: Precisely positioned printed details that preserve the landmark’s original architectural identity.
+Decorative elements: Small foldable pieces for signature ornaments, railings, clock faces, carvings, or other historically recognizable features.
+Supporting base: A printable base with subtle ground textures and a small engraved-style label displaying the landmark’s name, city, and country.
+
+Printable template design: Every component must be unfolded and arranged flat, with visible solid cutting lines, dashed folding lines, numbered assembly sections, and properly sized glue tabs. All pieces should be logically connected or clearly separated, with realistic dimensions and enough white space to distinguish each component. The template must look like a genuine, usable papercraft kit rather than an assembled model photographed from above.
+
+Texture and realism: Print the landmark’s authentic architectural textures and colors directly onto the paper surfaces. Use realistic stonework, weathered brick, aged plaster, ceramic tiles, wood, or other materials appropriate to the actual building. Maintain the landmark’s recognizable proportions and historical character while adapting its structure into clean geometric paper components.
+
+Presentation: High-quality product photography, perfectly flat overhead view, pure white background, crisp paper edges, subtle natural shadows, fine printed textures, precise geometric folds, professional printable craft-sheet layout, and exceptional detail.
+
+Architectural accuracy is essential. Do not invent architectural features, alter the landmark’s silhouette, change its defining colors, or replace its recognizable details with generic decorations. Do not turn it into a cartoon, toy building, fantasy castle, or glossy 3D render. The result must look like a carefully engineered paper model of the actual landmark.
+
+Final output: A high-resolution, portrait-oriented printable papercraft template featuring all necessary cut-out pieces, folding guides, glue tabs, and assembly labels, with the completed cube-style landmark clearly represented by its unfolded components.
+
+The finished craft should feel like a collectible architectural miniature that can be printed, cut, folded, and assembled by hand.
+```
+
+<a id="product-ads-39"></a>
+### 349. Moonlit Cloud Village Collage
+
+by [@RenRose321](https://x.com/RenRose321) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-39#product-ads-39)** · [Original post](https://x.com/RenRose321/status/2115227167994863801)
+
+A 3:4 torn-paper double-exposure collage showing a tiny lit seaside village and silver train nestled inside a glowing cloud.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-39#product-ads-39"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-39.webp" width="320" alt="Moonlit Cloud Village Collage – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Surreal double-exposure collage of one broad glowing cloud drifting above a moonlit bay. Inside its translucent silhouette sits a tiny seaside village with three warmly lit houses and a small silver train curling between them. Torn-paper edges, translucent color layers, pearly highlights, and visible handmade collage textures in lilac, blue, and cream. Keep the cloud large and the surroundings spacious. Portrait 3:4, no readable text.
+```
+
+<a id="product-ads-40"></a>
+### 350. Wet-Hair Editorial Beauty Close-Up
+
+by [@thepromptpulse](https://x.com/thepromptpulse) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-40#product-ads-40)** · [Original post](https://x.com/thepromptpulse/status/2109518829705740320)
+
+A 4:5 intimate cinematic beauty close-up preserving facial identity with wet chestnut strands, dusty-rose tones, and soft side light.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-40#product-ads-40"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-40.webp" width="320" alt="Wet-Hair Editorial Beauty Close-Up – GPT Image 2.5"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+Hyper-realistic IMAX-level Netflix-style cinematic extreme close-up beauty portrait, 4:5 vertical. Use the uploaded image as the primary visual reference and preserve the exact facial identity, proportions, and defining features. Create a woman with her face filling almost the entire frame, her head tilted slightly downward and turned subtly sideways while her gaze lifts directly toward the camera. Her fingertips rest gently against her lower lip and chin, with naturally curved fingers. Her blue-green eyes are sharply focused and slightly narrowed beneath relaxed, defined eyebrows, framed by muted rose-red eyeshadow and softly darkened lash lines; her lips are slightly parted with a dusty-rose tint, conveying a quiet, intense, contemplative mood. Her long, dark chestnut-brown hair is visibly wet and tousled, with numerous thin, separated strands clinging to her forehead and crossing both eyebrows, partially veiling her eyelids, running over the bridge of her nose and trailing across her cheeks and lips; damp strands frame both sides of her face while heavier wet sections fall along her temples. Fair luminous porcelain skin with a bright ivory to light beige tone, neutral-cool undertones, visible natural pores and delicate moisture highlights. Soft directional light from the upper left illuminates the eyes, nose and cheekbones, while gentle shadows deepen the opposite side of her face against a blurred warm taupe background. Use muted beige skin tones, dusty rose makeup, deep chocolate-brown hair, restrained saturation and rich yet natural contrast, with subtle film grain and an intimate, moody editorial finish. Keep the eyes and wet hair strands crisp while allowing the outer edges to fall softly out of focus. Negative prompt: altered identity, dry hair, neatly arranged hair, missing facial strands, obscured eyes, unnatural eyes, plastic skin, distorted fingers, excessive sharpening, text, watermark.
+```
+
+<a id="product-ads-41"></a>
+### 351. Reference-Based Picture Book Character Sheet
+
+by [@deebeeeff](https://x.com/deebeeeff) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-41#product-ads-41)** · [Original post](https://x.com/deebeeeff/status/2113264222318772633)
+
+A French watercolor character turnaround sheet adapting an uploaded character reference into five expressions and four action poses.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-41#product-ads-41"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-41.webp" width="480" alt="Reference-Based Picture Book Character Sheet – GPT Image 2.5"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+CHARACTER = see attached image of Lumper (last image)
+NAME=Lumper
+OUTFIT=see attached image
+ACCESSORIES=as needed for each pose
+FEATURES=see attached image
+5_EMOTIONS=happy, sad, angry, confused, sleepy
+4_ACTIVITIES=chopping wood, sipping tea and reading a book by the fire, eating breakfast at the table, holding a butterfly in his hand
+
+Using the attached images for reference, Children’s picture book character sheet of an anthropomorphic [CHARACTER ] named “[NAME]”, wearing [OUTFIT] with [ACCESSORIES], featuring [FEATURES], French picture book illustration style, delicate watercolor washes, soft colored pencil textures, charming hand-painted details, light cream background, large full-body character portrait, front, side, back turnaround views, five facial expressions showing [5_EMOTIONS], four action poses depicting [4_ACTIVITIES], handwritten French labels, coordinated color palette swatches, separate clothing and accessory studies, consistent character proportions, expressive personality, whimsical editorial layout, professional character design sheet.
 ```
 
 [← Back to the README](../README.md)

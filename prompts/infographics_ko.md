@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-391_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 📊 인포그래픽 · Awesome GPT Image 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 22개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 30개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 라벨과 레이아웃을 구체적으로 적은 도식, 교육 자료, 레시피, 슬라이드입니다.
 
@@ -42,9 +42,17 @@
 - [클래식 슈퍼카 공장 설계도](#infographics-21)
 - [식재료 원산지 추적 인포그래픽](#infographics-22)
 - [흑백 분할 나이키 패딩 블루프린트](#infographics-23)
+- [한붓그리기 색연필 여행 포스터](#infographics-24)
+- [빈티지 지도에서 솟아오른 미니어처 도시](#infographics-25)
+- [파스텔 고메 도넛 인포그래픽 포스터](#infographics-26)
+- [2x2 키토 요리 AR 분해 인포그래픽](#infographics-27)
+- [2x2 세계 매운 요리 AR 푸드 그리드](#infographics-28)
+- [스위스 그리드 3D 와이어프레임 포스터](#infographics-29)
+- [2x2 수학 기호 거대 인프라 디오라마](#infographics-30)
+- [2x2 고서에서 피어난 전래동화 디오라마](#infographics-31)
 
 <a id="infographics-01"></a>
-### 336. 커피머신 작동 흐름 인포그래픽
+### 386. 커피머신 작동 흐름 인포그래픽
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-01#infographics-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually)
 
@@ -59,7 +67,7 @@ I'd like to understand technically and visually the flow.
 ```
 
 <a id="infographics-02"></a>
-### 337. 세포 호흡 교육용 도식
+### 387. 세포 호흡 교육용 도식
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-02#infographics-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals)
 
@@ -78,7 +86,7 @@ Avoid tiny text, extra decoration, or anything that makes the diagram hard to un
 ```
 
 <a id="infographics-03"></a>
-### 338. 시장 기회 투자 피치덱 슬라이드
+### 388. 시장 기회 투자 피치덱 슬라이드
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-03#infographics-03)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts)
 
@@ -107,7 +115,7 @@ Avoid clip art, stock photography, gradients, shadows, decorative elements, or a
 ```
 
 <a id="infographics-04"></a>
-### 339. 고밀도 프레임: 에스프레소 머신 단면도
+### 389. 고밀도 프레임: 에스프레소 머신 단면도
 
 작성자 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-04#infographics-04)** · [원본 게시물](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -120,7 +128,7 @@ a domestic espresso machine drawn in section, 1960s service manual style, fine b
 ```
 
 <a id="infographics-05"></a>
-### 340. 고밀도 프레임: 6칸 일요일 신문 만화
+### 390. 고밀도 프레임: 6칸 일요일 신문 만화
 
 작성자 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-05#infographics-05)** · [원본 게시물](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -133,7 +141,7 @@ a 1960s Sunday newspaper comic strip on yellowed newsprint, six panels in two ro
 ```
 
 <a id="infographics-06"></a>
-### 341. 고밀도 프레임: 웨일스 우체국 게시판
+### 391. 고밀도 프레임: 웨일스 우체국 게시판
 
 작성자 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-06#infographics-06)** · [원본 게시물](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -146,7 +154,7 @@ a cork notice board outside a Welsh village post office, overcast light, seven p
 ```
 
 <a id="infographics-07"></a>
-### 342. 과학 주제 슬라이드 화면 캡처
+### 392. 과학 주제 슬라이드 화면 캡처
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-07#infographics-07)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md)
 
@@ -161,7 +169,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-08"></a>
-### 343. 푸른 빛 선으로 그린 알바트로스 해부도
+### 393. 푸른 빛 선으로 그린 알바트로스 해부도
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-08#infographics-08)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md)
 
@@ -174,7 +182,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-09"></a>
-### 344. 날씨를 보여 주는 상하이 미니어처
+### 394. 날씨를 보여 주는 상하이 미니어처
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-09#infographics-09)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md)
 
@@ -187,7 +195,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-10"></a>
-### 345. JSON 코드처럼 만든 명함
+### 395. JSON 코드처럼 만든 명함
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-10#infographics-10)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md)
 
@@ -200,7 +208,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-11"></a>
-### 346. 손그림 9:16 몰입 업무 인포 카드
+### 396. 손그림 9:16 몰입 업무 인포 카드
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-11#infographics-11)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md)
 
@@ -213,7 +221,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-12"></a>
-### 347. 흑백 영어 에디토리얼 지면 레이아웃
+### 397. 흑백 영어 에디토리얼 지면 레이아웃
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-12#infographics-12)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md)
 
@@ -240,7 +248,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-13"></a>
-### 348. 4컷 바나나 스무디 레시피
+### 398. 4컷 바나나 스무디 레시피
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-13#infographics-13)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md)
 
@@ -263,7 +271,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-15"></a>
-### 349. 45도 아이소메트릭 분해 인포그래픽
+### 399. 45도 아이소메트릭 분해 인포그래픽
 
 작성자 [@TechieBySA](https://x.com/TechieBySA/status/2097692061554118999) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-15#infographics-15)** · [원본 게시물](https://x.com/TechieBySA/status/2097692061554118999)
 
@@ -289,7 +297,7 @@ Output: 1080×1080, ultra-crisp, social-feed optimized.”
 ```
 
 <a id="infographics-16"></a>
-### 350. 색연필과 크레용 한 줄 그리기로 완성한 도시 파노라마
+### 400. 색연필과 크레용 한 줄 그리기로 완성한 도시 파노라마
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-16#infographics-16)** · [원본 게시물](https://x.com/Naiknelofar788/status/2108048878234673467)
 
@@ -302,7 +310,7 @@ Create a visually stunning minimalist colored-pencil and wax-crayon artwork of [
 ```
 
 <a id="infographics-17"></a>
-### 351. 음식 실사와 재료 관찰 스케치를 함께 담은 에디토리얼 포스터
+### 401. 음식 실사와 재료 관찰 스케치를 함께 담은 에디토리얼 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-17#infographics-17)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2108555814604812483)
 
@@ -354,7 +362,7 @@ FORMAT:
 ```
 
 <a id="infographics-18"></a>
-### 352. 지도 알림 스마트폰과 접이식 페이퍼크래프트 여행 맵
+### 402. 지도 알림 스마트폰과 접이식 페이퍼크래프트 여행 맵
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-18#infographics-18)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2097890291860865291)
 
@@ -410,7 +418,7 @@ The final image should feel like a world-class handcrafted travel campaign-insta
 ```
 
 <a id="infographics-19"></a>
-### 353. 철갑 벙커 문을 부수고 돌진하는 에버서 어쌔신
+### 403. 철갑 벙커 문을 부수고 돌진하는 에버서 어쌔신
 
 작성자 [@HairnetNation](https://x.com/HairnetNation) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-19#infographics-19)** · [원본 게시물](https://x.com/HairnetNation/status/2130444912575590770)
 
@@ -428,7 +436,7 @@ Made with GPT Image 2.5 Sunburst Extra High Detail
 ```
 
 <a id="infographics-20"></a>
-### 354. 스포츠·체스 전설을 기리는 영웅 헌정 콜라주 포스터
+### 404. 스포츠·체스 전설을 기리는 영웅 헌정 콜라주 포스터
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-20#infographics-20)** · [원본 게시물](https://x.com/Gdgtify/status/2098095155576246642)
 
@@ -443,7 +451,7 @@ Made with GPT Image 2.5 Sunburst Extra High Detail
 ```
 
 <a id="infographics-21"></a>
-### 355. 클래식 슈퍼카 공장 설계도
+### 405. 클래식 슈퍼카 공장 설계도
 
 작성자 [@iamrealsnow](https://x.com/iamrealsnow) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-21#infographics-21)** · [원본 게시물](https://x.com/iamrealsnow/status/2100892897638019274)
 
@@ -468,7 +476,7 @@ Highly detailed, realistic automotive rendering blended with hand-drawn technica
 ```
 
 <a id="infographics-22"></a>
-### 356. 식재료 원산지 추적 인포그래픽
+### 406. 식재료 원산지 추적 인포그래픽
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-22#infographics-22)** · [원본 게시물](https://x.com/Gdgtify/status/2101941248022249841)
 
@@ -485,7 +493,7 @@ A new food prompt I am testing with GPT Image 2.5. I am going to work on it a bi
 ```
 
 <a id="infographics-23"></a>
-### 357. 흑백 분할 나이키 패딩 블루프린트
+### 407. 흑백 분할 나이키 패딩 블루프린트
 
 작성자 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-23#infographics-23)** · [원본 게시물](https://x.com/harboriis/status/2102012943433167168)
 
@@ -558,6 +566,469 @@ and
 Color palette strictly monochrome grayscale: jet black, off-white, mid gray.
 
 Style: Nike premium design editorial campaign, technical blueprint aesthetic with high-fashion black and white photography, photorealistic model, cinematic contrast, luxury sportswear campaign, 8K quality, museum-level poster.
+```
+
+<a id="infographics-24"></a>
+### 408. 한붓그리기 색연필 여행 포스터
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-24#infographics-24)** · [원본 게시물](https://x.com/Naiknelofar788/status/2109504680875446295)
+
+하나의 손그림 색연필 선이 랜드마크와 거리를 이어 그리는 4:5 수집용 빈티지 여행 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-24#infographics-24"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-24.webp" width="320" alt="한붓그리기 색연필 여행 포스터 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a stunning collectible art poster featuring [CITY / COUNTRY / LANDMARK], illustrated entirely with expressive colored-pencil strokes and rich wax-crayon textures on warm, textured paper.
+
+THE CENTRAL IDEA: One continuous, imperfect hand-drawn line travels across the composition, gradually forming the recognizable silhouette of [LANDMARK]. The line continues into surrounding architectural details, winding streets, distant mountains, trees, and tiny everyday scenes inspired by the real location.
+
+Keep the landmark architecturally accurate and instantly recognizable. Use bold, imperfect pencil strokes, visible crayon layering, subtle scribbles, crosshatching, and beautiful areas of unfinished sketchwork.
+
+DESIGN: Sophisticated editorial travel-poster composition, oversized central landmark, playful hand-drawn details, generous negative space, asymmetrical balance, and elegant vintage typography displaying the location’s name.
+
+COLOR PALETTE: Limited but striking combination of cobalt blue, burnt orange, butter yellow, forest green, and warm ivory. Colors should feel hand-layered, tactile, and slightly imperfect.
+
+Add tiny hand-drawn stars, directional arrows, abstract map marks, and miniature location-inspired symbols without overcrowding the design.
+
+The final artwork should feel like a rare art-print poster created by an imaginative contemporary illustrator — modern, nostalgic, artistic, visually distinctive, and instantly eye-catching.
+
+Portrait 4:5 composition, print-ready appearance, no photorealism, no 3D rendering, no glossy digital gradients, no generic AI fantasy elements, no watermark.
+```
+
+<a id="infographics-25"></a>
+### 409. 빈티지 지도에서 솟아오른 미니어처 도시
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-25#infographics-25)** · [원본 게시물](https://x.com/Naiknelofar788/status/2109226850203619656)
+
+오래된 종이 지도 위로 실제 도시의 랜드마크와 거리가 입체적으로 솟아오르는 초현실 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-25#infographics-25"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-25.webp" width="320" alt="빈티지 지도에서 솟아오른 미니어처 도시 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+A real city appears to be physically breaking free from an old paper map, with its actual streets, buildings, and famous landmark rising out of the printed geography into the real world.
+
+Create a breathtaking, surreal-meets-realistic art composition of [CITY, COUNTRY], emerging from an enormous vintage paper map laid flat on a warm ivory surface.
+
+The city’s REAL architecture and geography rise naturally from the map like a miniature three-dimensional world. Its famous landmark stands tall at the center, surrounded by accurately recognizable buildings, winding streets, bridges, rivers, and local architectural details. The printed roads on the map seamlessly transform into actual city streets, while tiny buildings gradually rise from flat ink illustrations into detailed miniature structures.
+
+A single delicate red thread travels across the map, following the city’s real street layout before spiraling around its most famous landmark. Tiny handwritten location coordinates appear in the margin.
+
+Use a stunning combination of architectural realism, miniature diorama photography, vintage cartography, subtle paper textures, and cinematic lighting. Warm sunlight creates long, beautiful shadows across the map. Keep the background minimal and elegant, with the city as the undeniable focal point.
+
+At the top, display the city’s name in sophisticated vintage typography, with its country name and geographical coordinates beneath it.
+
+The result should feel like a real city has magically escaped its map — imaginative, visually striking, geographically recognizable, and beautifully detailed.
+
+Ultra-high detail, realistic materials, exceptional composition, premium art-poster aesthetic, no distorted buildings, no fictional architecture, no clutter.
+```
+
+<a id="infographics-26"></a>
+### 410. 파스텔 고메 도넛 인포그래픽 포스터
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-26#infographics-26)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2116856596928303163)
+
+윤기 나는 도넛을 중심으로 재료와 토핑을 손글씨 화살표로 안내하는 1:1 파스텔 푸드 인포그래픽입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-26#infographics-26"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-26.webp" width="480" alt="파스텔 고메 도넛 인포그래픽 포스터 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+UNIVERSAL PROMPT - PASTEL GOURMET DONUT INFOGRAPHIC POSTER
+
+Create an ultra-realistic, beautifully designed gourmet donut promotional infographic poster featuring [DONUT FLAVOUR / THEME]. Generate everything entirely from text, without requiring a reference image.
+
+1. MAIN SUBJECT
+
+Display one large, freshly baked, appetizing ring donut in the centre, topped with a generous, glossy, flavour-specific icing. Add realistic toppings such as fresh fruits, mint leaves, chocolate chips, sprinkles or other ingredients that complement the selected flavour.
+
+The donut should look incredibly delicious, with detailed golden-brown dough, soft texture, creamy icing, natural highlights and realistic food photography.
+
+2. POSTER DESIGN
+
+Use a clean, playful pastel aesthetic with a warm white background, soft pink, mint green and baby-blue abstract corner shapes. Add delicate botanical illustrations, tiny decorative doodles, stars and subtle hand-drawn elements.
+
+3. TYPOGRAPHY & INFORMATION
+
+At the top, display a large, bold, rounded headline featuring the donut flavour, followed by a short, playful tagline.
+
+Add small handwritten-style annotations around the donut, using elegant curved arrows to identify its ingredients and features. Include details such as:
+
+- Main icing or glaze
+- Fresh toppings
+- Dough texture
+- Special ingredients
+
+Add subtle promotional text such as "Fresh Daily" and a tiny bakery-style branding footer.
+
+4. VISUAL QUALITY
+
+Premium commercial food photography, photorealistic textures, soft natural lighting, vibrant yet balanced pastel colours, beautiful composition, crisp typography, polished editorial infographic design.
+
+FORMAT: 1:1 square poster, high resolution, suitable for Instagram carousel posts.
+
+IMPORTANT: Automatically adapt the ingredients, icing colour, toppings, annotations, headline and tagline to the selected flavour. Ensure all text is correctly spelled, readable and professionally positioned. Each generated poster should have a consistent visual identity while featuring a distinctly different donut flavour.
+```
+
+<a id="infographics-27"></a>
+### 411. 2x2 키토 요리 AR 분해 인포그래픽
+
+작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-27#infographics-27)** · [원본 게시물](https://x.com/Gdgtify/status/2114406635397591336)
+
+미니어처 셰프 피규어와 반투명 AR 풍미 레이더 UI로 4가지 키토 요리를 분해한 2x2 스튜디오 그리드입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-27#infographics-27"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-27.webp" width="480" alt="2x2 키토 요리 AR 분해 인포그래픽 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+2x2 grid, do this for 4 famous keto meals.  scene: "AR Culinary Deconstruction" target_variable: "$DISH_NAME" environment: "Clean white studio, soft overhead softbox" physical_layer:   base: "Textured dark slate + clean white plate"   food: "Semantic inference: Separate primary ingredients of $ DISH_NAME"   actor: "1/12 scale plastic country of origin chef action figure posing with tools"   prop: "Background Menu box displaying completed $ DISH_NAME" digital_layer:   ui_type: "Frosted glass spatial UI cards"   ui_content: "Semantic inference: Flavor radar chart for $ DISH_NAME"   fx: "Floating flat graphic steam and herbs
+```
+
+<a id="infographics-28"></a>
+### 412. 2x2 세계 매운 요리 AR 푸드 그리드
+
+작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-28#infographics-28)** · [원본 게시물](https://x.com/Gdgtify/status/2115479957828702510)
+
+미니어처 셰프와 반투명 풍미 레이더 UI로 4가지 세계 매운 요리를 분해 연출한 16:9 푸드 사진입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-28#infographics-28"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-28.webp" width="480" alt="2x2 세계 매운 요리 AR 푸드 그리드 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+2x2 grid, 16:9, do this for highly underrated international spicy meals: void main() {
+    string dish = "[DISH_NAME]";
+    
+    // Optical Materials
+    vec4 ar_panel = refraction(frosted_glass) + opacity(0.7);
+    vec3 food_material = subsurface_scattering(high) + moisture(glossy);
+    vec3 toy_material = plastic_roughness(0.4) + visible_joints(true);
+    
+    // Semantic Generation
+    vec3 ingredients = generateDeconstructed(dish, food_material);
+    vec3 charts = generateFlavorRadar(dish);
+    
+    // Layout
+    plateOn(slate_board, ingredients);
+    placeActor(miniature_chef, toy_material, gripping: tongs);
+    orbitUI(ar_panel, charts, around: plate);
+    setBackground(depth_of_field: extreme, focus: foreground, prop: menu_box(dish));
+}
+Illumination: bright, soft, diffused studio lighting, making colors pop, subtle reflections on the plate, no harsh shadows::1.6
+Render Stack: high-end food photography, top-down or 45-degree angle, extremely shallow DOF, hyper-realistic focus on the food textures::1.2
+Negative: messy presentation, dark and moody lighting, plastic-looking food, cluttered background, cartoonish:: -1.2
+```
+
+<a id="infographics-29"></a>
+### 413. 스위스 그리드 3D 와이어프레임 포스터
+
+작성자 [@LeoZuo_AI](https://x.com/LeoZuo_AI) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-29#infographics-29)** · [원본 게시물](https://x.com/LeoZuo_AI/status/2116736472233427001)
+
+밝은 무채색 배경 위에 정밀 3D 코어와 기하학 선, 깔끔한 데이터 열을 배치한 이성적 인포그래픽 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-29#infographics-29"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-29.webp" width="320" alt="스위스 그리드 3D 와이어프레임 포스터 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+poster. A large three-dimensional core form expands outward, a fine geometric wireframe hugs its outline, and small forms create sharp scale contrast with the core, building tension between 3D volume and line. Asymmetric grid: hero visual and title in the upper part, tidy data columns below; main form right of center, a stable vertical text block on the left, columns balanced by hairline rules. Reading path: big title → main form → data cells. Multi-level clean sans-serif typography, even spacing, white space around title and form; flat light background, no scenery. Rendering: 3D medical-grade modeling with soft shadows and real depth of field, vector line drawing for geometry, flat charts for supporting info, crisp type on top. Color: high-key, cool, low-chroma neutral base with one saturated accent color only on the title, key marks and data highlights. Mood: rational, clear, calm. Theme: [your theme]. Exact text: title
+```
+
+<a id="infographics-30"></a>
+### 414. 2x2 수학 기호 거대 인프라 디오라마
+
+작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-30#infographics-30)** · [원본 게시물](https://x.com/Gdgtify/status/2116454379242877378)
+
+수학사의 4가지 상징 기호를 실제 작동하는 미니어처 건축 인프라로 재해석한 16:9 에디토리얼 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-30#infographics-30"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-30.webp" width="480" alt="2x2 수학 기호 거대 인프라 디오라마 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+2x2 grid, 16:9, do this for 4 days that changed math: <symbol_infrastructure_engine>
+CORE IDEA:
+Transform the subject into one monumental symbol, emblem, silhouette, logo-like form, or iconic object that becomes functioning architecture and infrastructure.
+MEDIUM:
+Editorial architectural poster × isometric micro-diorama × symbolic industrial design × technical infographic.
+PALETTE:
+Dominant cream / ivory background.
+Structural colors: black, charcoal, white.
+Accent: one strong signal color inferred from the subject, usually red or another high-contrast hue.
+SYMBOL_SELECTION:
+Infer the simplest recognizable visual symbol associated with the subject:
+emblem,
+initial,
+object silhouette,
+icon,
+abstract mark,
+or short wordform.
+The symbol must remain immediately readable at thumbnail scale.
+ARCHITECTURE:
+The symbol becomes:
+building,
+factory,
+transport system,
+campus,
+machine,
+warehouse,
+public space,
+or operational ecosystem.
+</symbol_infrastructure_engine>
+<transformation> - Convert the subject’s strongest visual symbol into a monumental physical structure.
+Hollow, cut, stack, bridge, terrace, extrude, or segment the symbol so that people and systems can inhabit it.
+Translate the subject’s real functions into architecture:
+production → factory floors,
+communication → bridges and networks,
+logistics → conveyors and transport loops,
+knowledge → offices and archives,
+commerce → exchange floors,
+energy → pipes, tanks, engines,
+creativity → studios and collaborative spaces.
+Populate the structure with tiny workers, visitors, tools, vehicles, products, machines, furniture, and subject-relevant micro-scenes.
+Use the subject’s operational logic to determine how people move through the structure.
+Convert important processes into visible spatial systems:
+stairs,
+ramps,
+belts,
+rails,
+tunnels,
+elevators,
+assembly lines,
+circulation loops,
+storage grids,
+pipelines.
+Preserve the symbol’s recognizability even after architectural transformation.
+Let the accent color identify active systems, key circulation paths, interfaces, or important zones.
+Keep external scenery minimal; the symbol itself should function as the entire world.
+</transformation>
+<micro_world_rules>
+Every miniature figure should appear to be doing something relevant.
+Avoid decorative crowds with no function.
+Use tiny figures and vehicles to exaggerate scale.
+Mix public zones, backstage infrastructure, and hidden systems.
+Allow cutaways to reveal interior activity.
+</micro_world_rules>
+<composition_rules>
+Large centered or three-quarter symbol.
+Slightly elevated architectural viewpoint.
+Clean cream negative space.
+Optional small title, Roman numeral, category label, or emblem above.
+Keep typography outside the main symbol unless physically integrated into the architecture.
+</composition_rules>
+<finish> - Monumental symbolic infrastructure poster. - Graphic from a distance, intricate up close. - Clean, intelligent, architectural, operational, and highly collectible. - Feels like a corporate identity system turned into an impossible functioning city. </finish>
+<avoid> - Avoid generic buildings placed behind a symbol. - Avoid unreadable silhouettes. - Avoid unrelated machinery. - Avoid full-color clutter. - Avoid random micro-scenes. - Avoid photoreal environmental backgrounds. - Avoid making the symbol merely decorative; it must physically organize the world. </avoid>
+```
+
+<a id="infographics-31"></a>
+### 415. 2x2 고서에서 피어난 전래동화 디오라마
+
+작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-31#infographics-31)** · [원본 게시물](https://x.com/Gdgtify/status/2116431478729159101)
+
+학자의 책상 위 펼쳐진 고서에서 4편의 세계 전래동화가 입체 미니어처 세계로 솟아오른 16:9 디오라마입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-31#infographics-31"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-31.webp" width="480" alt="2x2 고서에서 피어난 전래동화 디오라마 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+2x2 grid, 16:9, do this for 4 non-copyrighted public domain tales that parents tell their children internationally: INPUT: $ SUBJECT
+ 
+// 1. INTERPRET SUBJECT AS A WORLD
+
+S = analyze_or_research($ SUBJECT)
+
+WORLD = {
+    central_idea       : infer_core_worldview(S),
+    setting            : infer_primary_environment(S),
+    protagonists       : infer_key_agents(S),
+    objects            : infer_iconic_objects(S, 5..12),
+    architecture       : infer_architecture(S),
+    conflict           : infer_primary_tension(S),
+    mood               : infer_emotional_atmosphere(S),
+    written_sources    : infer_documents_or_textual_traces(S),
+    visual_period      : infer_period_language(S)
+}
+
+// 2. CREATE THE PHYSICAL SOURCE DOCUMENT
+
+SOURCE_OBJECT = choose_semantically(
+    old_open_book,
+    manuscript,
+    notebook,
+    blueprint,
+    newspaper,
+    map,
+    scientific journal,
+    dossier
+)
+
+Place SOURCE_OBJECT on a physical desk.
+
+Its printed/drawn contents do not remain flat.
+
+The subject rises physically OUT OF THE PAGE.
+
+Paper streets become roads.
+Ink lines become architecture.
+Diagrams become machines.
+Margins become cliffs.
+Paragraphs become terrain.
+Illustrations become inhabited three-dimensional scenes.
+
+// 3. EMERGENCE PHYSICS
+
+Define z = height_above_page
+
+importance(concept) ↑
+    => z ↑
+
+narrative centrality ↑
+    => physical scale ↑
+
+background detail
+    => remains printed / engraved
+
+major concept
+    => becomes fully dimensional
+
+This produces a gradient:
+
+PRINTED PAGE
+      ↓
+RELIEF
+      ↓
+PAPER SCULPTURE
+      ↓
+FULL MINIATURE WORLD
+
+// 4. SEMANTIC WORLD BUILDING
+ 
+Construct 3–7 visual zones inside the emerging world.
+
+Each represents a major theme of $ SUBJECT.
+
+zones should communicate through:
+
+    architecture,
+    terrain,
+    people,
+    machinery,
+    props,
+    signage,
+    environmental condition.
+
+Do not label every concept.
+
+Let the miniature scene communicate meaning visually.
+
+// 5. DESK ARCHAEOLOGY
+
+Around the book/source object place
+only subject-relevant research artifacts:
+
+    typewriter,
+    spectacles,
+    drafts,
+    maps,
+    diagrams,
+    photographs,
+    engineering tools,
+    notes,
+    letters,
+    measuring tools,
+    scientific instruments,
+    period objects.
+
+Select them from $ SUBJECT.
+
+Never use the same desk props for every topic.
+
+// 6. DOCUMENT LAYERS
+
+Behind or beneath the miniature world:
+
+include fragments of authentic-looking source material:
+
+    quotations represented as short fragments,
+    sketches,
+    maps,
+    marginalia,
+    diagrams,
+    chapter headings,
+    dates,
+    revisions,
+    stamps.
+
+These should appear physically printed,
+typed, handwritten, pasted, folded, or clipped.
+
+// 7. LIGHTING + MOOD
+ 
+LIGHTING =
+    warm tungsten archival desk light
+    + selective glow generated by the miniature world
+
+The physical desk remains grounded and believable.
+
+World illumination should respond to the subject:
+
+utopian subject
+    => luminous horizon
+
+industrial subject
+    => furnace glow + smoke
+
+scientific discovery
+    => laboratory glow
+
+war/conflict
+    => fires + damaged architecture
+
+philosophical subject
+    => restrained symbolic light
+
+// 8. CAMERA
+
+camera =
+    elevated oblique tabletop view
+
+lens =
+    40–55mm equivalent
+
+focus =
+    miniature world sharp,
+    desk edges gradually softer
+
+scale =
+    unmistakably handcrafted miniature
+
+// 9. OUTPUT
+
+Create a physical literary/research diorama for $ SUBJECT
+where the subject's world grows out of its own documentary source.
+
+It should feel like:
+
+an archival scholar's desk
+× pop-up museum
+× miniature civilization
+× historical research artifact.
+
+Avoid:
+ordinary open-book pop-up art,
+generic fantasy villages,
+unrelated vintage props,
+random typewriter decoration,
+flat collage,
+four disconnected scenes.
 ```
 
 [← README로 돌아가기](../README_ko.md)
