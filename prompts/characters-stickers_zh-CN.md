@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-501_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🧩 角色与贴纸 · Awesome GPT Image 2.5 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 52 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 54 条。提示词保持原文，未翻译。
 
 > 角色设定页、Q 版手办、表情包和像素精灵图，按固定网格排布。
 
@@ -72,9 +72,11 @@
 - [高作画手绘吸血鬼动作动漫](#characters-stickers-51)
 - [原创动画角色设定与八格分镜板](#characters-stickers-52)
 - [《红围巾》3D 动画角色与 14 格分镜板](#characters-stickers-53)
+- [16:9 仙侠古装工业设计图与服装爆炸拆解图](#characters-stickers-54)
+- [月夜门廊南瓜灯与黑猫油画感万圣节肖像](#characters-stickers-55)
 
 <a id="characters-stickers-01"></a>
-### 83. 绘本主角的角色设定页
+### 91. 绘本主角的角色设定页
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#establish-the-character) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-01#characters-stickers-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#establish-the-character)
 
@@ -107,7 +109,7 @@ Constraints:
 ```
 
 <a id="characters-stickers-02"></a>
-### 84. 绘本主角救助松鼠的续篇
+### 92. 绘本主角救助松鼠的续篇
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#continue-the-story) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-02#characters-stickers-02)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#continue-the-story)
 
@@ -140,7 +142,7 @@ Constraints:
 ```
 
 <a id="characters-stickers-03"></a>
-### 85. 九枚透明背景 3D 表情贴纸
+### 93. 九枚透明背景 3D 表情贴纸
 
 作者 [@BAXSCTO](https://x.com/BAXSCTO/status/2097554076494102704) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-03#characters-stickers-03)** · [原帖](https://x.com/BAXSCTO/status/2097554076494102704)
 
@@ -157,7 +159,7 @@ Constraints:
 ```
 
 <a id="characters-stickers-04"></a>
-### 86. 哥布林弓箭手 16 帧精灵图
+### 94. 哥布林弓箭手 16 帧精灵图
 
 作者 [@Fomsky_Wei](https://x.com/Fomsky_Wei/status/2097559943075533257) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-04#characters-stickers-04)** · [原帖](https://x.com/Fomsky_Wei/status/2097559943075533257)
 
@@ -170,7 +172,7 @@ Constraints:
 ```
 
 <a id="characters-stickers-05"></a>
-### 87. 战斗动作像素精灵图
+### 95. 战斗动作像素精灵图
 
 作者 [@8co28](https://x.com/8co28/status/2097423580229521849) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-05#characters-stickers-05)** · [原帖](https://x.com/8co28/status/2097423580229521849)
 
@@ -183,7 +185,7 @@ Create a combat-motion sprite sheet of this character as simplified 128 px pixel
 ```
 
 <a id="characters-stickers-06"></a>
-### 88. 动画角色设定页：访客 GUEST
+### 96. 动画角色设定页：访客 GUEST
 
 作者 [@EHuanglu](https://x.com/EHuanglu/status/2097519538632024103) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-06#characters-stickers-06)** · [原帖](https://x.com/EHuanglu/status/2097519538632024103)
 
@@ -196,7 +198,7 @@ Character-design reference sheet on a clean light cream background, laid out lik
 ```
 
 <a id="characters-stickers-07"></a>
-### 89. 动画角色设定页：厨师 CHEF
+### 97. 动画角色设定页：厨师 CHEF
 
 作者 [@EHuanglu](https://x.com/EHuanglu/status/2097519538632024103) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-07#characters-stickers-07)** · [原帖](https://x.com/EHuanglu/status/2097519538632024103)
 
@@ -209,7 +211,7 @@ Character-design reference sheet on a clean light cream background, laid out lik
 ```
 
 <a id="characters-stickers-08"></a>
-### 90. 由角色参考图生成像素待机动画
+### 98. 由角色参考图生成像素待机动画
 
 作者 [@Mayz1169](https://x.com/Mayz1169/status/2097533706022056339) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-08#characters-stickers-08)** · [原帖](https://x.com/Mayz1169/status/2097533706022056339)
 
@@ -263,7 +265,7 @@ Before exporting, inspect all 16 frames. Remove stray pixels and any fragments f
 ```
 
 <a id="characters-stickers-09"></a>
-### 91. 比例固定的九个像素动作姿势
+### 99. 比例固定的九个像素动作姿势
 
 作者 [@elle_elle_e](https://x.com/elle_elle_e/status/2097439673308389840) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-09#characters-stickers-09)** · [原帖](https://x.com/elle_elle_e/status/2097439673308389840)
 
@@ -276,7 +278,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-10"></a>
-### 92. 超写实 3D 的 2008 年即时战略女主角
+### 100. 超写实 3D 的 2008 年即时战略女主角
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/040-imported-3d.md) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-10#characters-stickers-10)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/040-imported-3d.md)
 
@@ -289,7 +291,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-11"></a>
-### 93. 极简 8 位像素汉堡图标
+### 101. 极简 8 位像素汉堡图标
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/049-imported-8.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-11#characters-stickers-11)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/049-imported-8.md)
 
@@ -302,7 +304,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-12"></a>
-### 94. 剪纸风火焰 emoji 图标
+### 102. 剪纸风火焰 emoji 图标
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/054-imported-emoji.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-12#characters-stickers-12)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/054-imported-emoji.md)
 
@@ -315,7 +317,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-13"></a>
-### 95. 拍立得相机体素 3D 图标
+### 103. 拍立得相机体素 3D 图标
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/058-imported-3d.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-13#characters-stickers-13)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/058-imported-3d.md)
 
@@ -328,7 +330,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-14"></a>
-### 96. 航空航天主题的 3D Q 版高校吉祥物
+### 104. 航空航天主题的 3D Q 版高校吉祥物
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/061-imported-3d-q.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-14#characters-stickers-14)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/061-imported-3d-q.md)
 
@@ -341,7 +343,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-15"></a>
-### 97. RPG 风格的角色收藏卡
+### 105. RPG 风格的角色收藏卡
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/062-imported-rpg.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-15#characters-stickers-15)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/062-imported-rpg.md)
 
@@ -354,7 +356,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-16"></a>
-### 98. 六枚原创忍者动漫贴纸
+### 106. 六枚原创忍者动漫贴纸
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/071-imported-.md) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-16#characters-stickers-16)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/071-imported-.md)
 
@@ -367,7 +369,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-17"></a>
-### 99. 动漫手办与主人同框
+### 107. 动漫手办与主人同框
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/076-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-17#characters-stickers-17)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/076-imported-.md)
 
@@ -380,7 +382,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-18"></a>
-### 100. 花瓣拱门下的 Q 版 3D 求婚
+### 108. 花瓣拱门下的 Q 版 3D 求婚
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/085-imported-q.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-18#characters-stickers-18)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/085-imported-q.md)
 
@@ -393,7 +395,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-19"></a>
-### 101. 深夜程序员书房的 Q 版 3D
+### 109. 深夜程序员书房的 Q 版 3D
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/087-imported-3d-q.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-19#characters-stickers-19)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/087-imported-3d-q.md)
 
@@ -406,7 +408,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-20"></a>
-### 102. 皮克斯风原创退休魔术师爷爷
+### 110. 皮克斯风原创退休魔术师爷爷
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/088-imported-3d.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-20#characters-stickers-20)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/088-imported-3d.md)
 
@@ -419,7 +421,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-21"></a>
-### 103. 九宫格 Q 版表情包
+### 111. 九宫格 Q 版表情包
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/089-imported-q.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-21#characters-stickers-21)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/089-imported-q.md)
 
@@ -432,7 +434,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-22"></a>
-### 104. 侦探 Funko Pop 风包装盒
+### 112. 侦探 Funko Pop 风包装盒
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/090-imported-funko-pop.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-22#characters-stickers-22)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/090-imported-funko-pop.md)
 
@@ -445,7 +447,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-23"></a>
-### 105. 名画人物的 Q 版套娃
+### 113. 名画人物的 Q 版套娃
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/092-imported-q.md) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-23#characters-stickers-23)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/092-imported-q.md)
 
@@ -458,7 +460,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-24"></a>
-### 106. 魔法图书管理员珐琅徽章
+### 114. 魔法图书管理员珐琅徽章
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/093-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-24#characters-stickers-24)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/093-imported-.md)
 
@@ -471,7 +473,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-25"></a>
-### 107. 钓鱼老爷爷摇头娃娃产品照
+### 115. 钓鱼老爷爷摇头娃娃产品照
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/097-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-25#characters-stickers-25)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/097-imported-.md)
 
@@ -484,7 +486,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-26"></a>
-### 108. 手机随拍的原创动漫手办
+### 116. 手机随拍的原创动漫手办
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/098-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-26#characters-stickers-26)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/098-imported-.md)
 
@@ -497,7 +499,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-27"></a>
-### 109. 霓虹战场上的犬耳女剑客
+### 117. 霓虹战场上的犬耳女剑客
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/118-imported-.md) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-27#characters-stickers-27)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/118-imported-.md)
 
@@ -510,7 +512,7 @@ Create nine variation images for a GIF, each as a separate image. Base them on t
 ```
 
 <a id="characters-stickers-28"></a>
-### 110. 树脂手办 360° 分屏展示
+### 118. 树脂手办 360° 分屏展示
 
 作者 [@higgsfield](https://x.com/higgsfield/status/2097486959296057609) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-28#characters-stickers-28)** · [原帖](https://x.com/higgsfield/status/2097486959296057609)
 
@@ -523,7 +525,7 @@ Create a continuous 6-second split-screen animation from the supplied image. Pre
 ```
 
 <a id="characters-stickers-29"></a>
-### 111. 像素女主角连续动作关键帧
+### 119. 像素女主角连续动作关键帧
 
 作者 [@higgsfield_ai](https://x.com/higgsfield_ai/status/2097486391613792518) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-29#characters-stickers-29)** · [原帖](https://x.com/higgsfield_ai/status/2097486391613792518)
 
@@ -536,7 +538,7 @@ Animate the supplied pixel-art heroine in one continuous 8-second side-view shot
 ```
 
 <a id="characters-stickers-30"></a>
-### 112. 魔法书事故 16 帧循环图
+### 120. 魔法书事故 16 帧循环图
 
 作者 [@higgsfield](https://x.com/higgsfield/status/2097501257581965739) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-30#characters-stickers-30)** · [原帖](https://x.com/higgsfield/status/2097501257581965739)
 
@@ -552,7 +554,7 @@ Same character, same proportions, same colors in all 16 frames, consistent sprit
 ```
 
 <a id="characters-stickers-31"></a>
-### 113. 128 像素出招回位精灵图
+### 121. 128 像素出招回位精灵图
 
 作者 [@HitPawofficial](https://x.com/HitPawofficial/status/2097570316679884838) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-31#characters-stickers-31)** · [原帖](https://x.com/HitPawofficial/status/2097570316679884838)
 
@@ -565,7 +567,7 @@ Same character, same proportions, same colors in all 16 frames, consistent sprit
 ```
 
 <a id="characters-stickers-32"></a>
-### 114. 可复用的 16 帧精灵图模板
+### 122. 可复用的 16 帧精灵图模板
 
 作者 [@underwoodxie96](https://x.com/underwoodxie96/status/2097554154554314891) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-32#characters-stickers-32)** · [原帖](https://x.com/underwoodxie96/status/2097554154554314891)
 
@@ -580,7 +582,7 @@ Create a pixel-art animation sprite sheet of the character in the reference imag
 ```
 
 <a id="characters-stickers-33"></a>
-### 115. 参考照片变 Q 版像素待机循环
+### 123. 参考照片变 Q 版像素待机循环
 
 作者 [@hahazwei](https://x.com/hahazwei/status/2097591465329488095) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-33#characters-stickers-33)** · [原帖](https://x.com/hahazwei/status/2097591465329488095)
 
@@ -625,7 +627,7 @@ Create a pixel-art animation sprite sheet of the character in the reference imag
 ```
 
 <a id="characters-stickers-34"></a>
-### 116. 魔法少女 30 帧变身图
+### 124. 魔法少女 30 帧变身图
 
 作者 [@Chengzilhy](https://x.com/Chengzilhy/status/2097663816230478149) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-34#characters-stickers-34)** · [原帖](https://x.com/Chengzilhy/status/2097663816230478149)
 
@@ -788,7 +790,7 @@ Frame 14： 新服装第一次明显出现。 Frame 15： 新服装完成约 80�
 ```
 
 <a id="characters-stickers-35"></a>
-### 117. LINE 风 16 帧表情动画
+### 125. LINE 风 16 帧表情动画
 
 作者 [@Gorden_Sun](https://x.com/Gorden_Sun/status/2097508341992083824) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-35#characters-stickers-35)** · [原帖](https://x.com/Gorden_Sun/status/2097508341992083824)
 
@@ -805,7 +807,7 @@ Frame 14： 新服装第一次明显出现。 Frame 15： 新服装完成约 80�
 ```
 
 <a id="characters-stickers-36"></a>
-### 118. 参考水粉画风的高定神谕角色设定页
+### 126. 参考水粉画风的高定神谕角色设定页
 
 作者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-36#characters-stickers-36)** · [原帖](https://x.com/itsPixieVerse/status/2099712708908319052)
 
@@ -834,7 +836,7 @@ Layout Composition:
 ```
 
 <a id="characters-stickers-37"></a>
-### 119. 手忙脚乱的煎饼早餐绘本水彩插画
+### 127. 手忙脚乱的煎饼早餐绘本水彩插画
 
 作者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-37#characters-stickers-37)** · [原帖](https://x.com/hey_am_cherry/status/2128356878086512755)
 
@@ -851,7 +853,7 @@ Layout Composition:
 ```
 
 <a id="characters-stickers-38"></a>
-### 120. 黄金时刻湖畔四视角 35mm 胶片人物设定
+### 128. 黄金时刻湖畔四视角 35mm 胶片人物设定
 
 作者 [@abxxai](https://x.com/abxxai) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-38#characters-stickers-38)** · [原帖](https://x.com/abxxai/status/2098061897702805800)
 
@@ -870,7 +872,7 @@ Shot on 35mm film, fine warm grain visible in both light and shadow, visible ski
 ```
 
 <a id="characters-stickers-39"></a>
-### 121. 温馨童梦卧室小女孩玩耍动画场景
+### 129. 温馨童梦卧室小女孩玩耍动画场景
 
 作者 [@KrishnaBio1](https://x.com/KrishnaBio1) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-39#characters-stickers-39)** · [原帖](https://x.com/KrishnaBio1/status/2097980339490574356)
 
@@ -902,7 +904,7 @@ Create 16 consecutive frames of a seamless gentle loop. The little girl slowly m
 ```
 
 <a id="characters-stickers-40"></a>
-### 122. 白底 4×4 十六种编号 Q 版动作角色表
+### 130. 白底 4×4 十六种编号 Q 版动作角色表
 
 作者 [@zibxx](https://x.com/zibxx) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-40#characters-stickers-40)** · [原帖](https://x.com/zibxx/status/2098026042946400703)
 
@@ -919,7 +921,7 @@ GPT Image 2.5 genera UNA SOLA imagen con 16 poses del MISMO personaje. Consisten
 ```
 
 <a id="characters-stickers-41"></a>
-### 123. 捧书捂额的戏剧化角色吐槽瞬间
+### 131. 捧书捂额的戏剧化角色吐槽瞬间
 
 作者 [@letsgen_daily](https://x.com/letsgen_daily) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-41#characters-stickers-41)** · [原帖](https://x.com/letsgen_daily/status/2128535394153328917)
 
@@ -941,7 +943,7 @@ Made with GPT Image 2.5.
 ```
 
 <a id="characters-stickers-42"></a>
-### 124. 128px 透明背景 4×4 格斗像素动作精灵图
+### 132. 128px 透明背景 4×4 格斗像素动作精灵图
 
 作者 [@Studio_Tora_lab](https://x.com/Studio_Tora_lab) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-42#characters-stickers-42)** · [原帖](https://x.com/Studio_Tora_lab/status/2097825288868499882)
 
@@ -956,7 +958,7 @@ Create a sprite sheet of this character's battle motion. 128px simplified pixel 
 ```
 
 <a id="characters-stickers-43"></a>
-### 125. 可自定动作的参考角色 128px 透明战斗精灵图
+### 133. 可自定动作的参考角色 128px 透明战斗精灵图
 
 作者 [@Re7_AI](https://x.com/Re7_AI) · 5:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-43#characters-stickers-43)** · [原帖](https://x.com/Re7_AI/status/2097595063153090824)
 
@@ -974,7 +976,7 @@ Create a sprite sheet of this character's battle motion. 128px simplified pixel 
 ```
 
 <a id="characters-stickers-45"></a>
-### 126. 国庆黄金周立体Emoji人脸人海
+### 134. 国庆黄金周立体Emoji人脸人海
 
 作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-45#characters-stickers-45)** · [原帖](https://x.com/DeepBlueX0/status/2105169318598365366)
 
@@ -992,7 +994,7 @@ Create a sprite sheet of this character's battle motion. 128px simplified pixel 
 ```
 
 <a id="characters-stickers-46"></a>
-### 127. 当代儿童绘本彩铅蜡笔极简插画
+### 135. 当代儿童绘本彩铅蜡笔极简插画
 
 作者 [@MahiraEhan](https://x.com/MahiraEhan) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-46#characters-stickers-46)** · [原帖](https://x.com/MahiraEhan/status/2102263940549845033)
 
@@ -1009,7 +1011,7 @@ The composition should be very clean, airy, and spacious, with plenty of white s
 ```
 
 <a id="characters-stickers-47"></a>
-### 128. Y2K 潮玩盲盒 3D 手办
+### 136. Y2K 潮玩盲盒 3D 手办
 
 作者 [@azed_ai](https://x.com/azed_ai) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-47#characters-stickers-47)** · [原帖](https://x.com/azed_ai/status/2111774317289889900)
 
@@ -1026,7 +1028,7 @@ Try it and share yours ✨
 ```
 
 <a id="characters-stickers-48"></a>
-### 129. 废土机甲改造 3D 冒险者
+### 137. 废土机甲改造 3D 冒险者
 
 作者 [@azed_ai](https://x.com/azed_ai) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-48#characters-stickers-48)** · [原帖](https://x.com/azed_ai/status/2111050036905939238)
 
@@ -1043,7 +1045,7 @@ Try it and share yours ✨
 ```
 
 <a id="characters-stickers-49"></a>
-### 130. 奇幻哥特风卡通角色设计
+### 138. 奇幻哥特风卡通角色设计
 
 作者 [@azed_ai](https://x.com/azed_ai) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-49#characters-stickers-49)** · [原帖](https://x.com/azed_ai/status/2112135940953260039)
 
@@ -1060,7 +1062,7 @@ Try it and share yours ✨
 ```
 
 <a id="characters-stickers-50"></a>
-### 131. 东方凤翎幻想 3D 女性角色
+### 139. 东方凤翎幻想 3D 女性角色
 
 作者 [@liyue_ai](https://x.com/liyue_ai) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-50#characters-stickers-50)** · [原帖](https://x.com/liyue_ai/status/2111858511537955077)
 
@@ -1080,7 +1082,7 @@ Try it and share yours ✨
 ```
 
 <a id="characters-stickers-51"></a>
-### 132. 高作画手绘吸血鬼动作动漫
+### 140. 高作画手绘吸血鬼动作动漫
 
 作者 [@aimikoda](https://x.com/aimikoda) · 1:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-51#characters-stickers-51)** · [原帖](https://x.com/aimikoda/status/2110360670944317651)
 
@@ -1097,7 +1099,7 @@ Premium hand-painted 2D anime animation fused with explosive high-sakuga superna
 ```
 
 <a id="characters-stickers-52"></a>
-### 133. 原创动画角色设定与八格分镜板
+### 141. 原创动画角色设定与八格分镜板
 
 作者 [@Andy4aicreate](https://x.com/Andy4aicreate) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-52#characters-stickers-52)** · [原帖](https://x.com/Andy4aicreate/status/2131862638309114339)
 
@@ -1213,7 +1215,7 @@ Abhishek
 ```
 
 <a id="characters-stickers-53"></a>
-### 134. 《红围巾》3D 动画角色与 14 格分镜板
+### 142. 《红围巾》3D 动画角色与 14 格分镜板
 
 作者 [@Andy4aicreate](https://x.com/Andy4aicreate) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-53#characters-stickers-53)** · [原帖](https://x.com/Andy4aicreate/status/2131140401469743168)
 
@@ -1417,6 +1419,36 @@ B部分 — 故事板
 —
 
 Abhishek
+```
+
+<a id="characters-stickers-54"></a>
+### 143. 16:9 仙侠古装工业设计图与服装爆炸拆解图
+
+作者 [@Mrpinecone888](https://x.com/Mrpinecone888) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-54#characters-stickers-54)** · [原帖](https://x.com/Mrpinecone888/status/2104462248072843409)
+
+16:9 横版游戏级 PBR 3D 渲染设定图，左侧展示青黛烟紫仙侠女角色全身站姿，右侧与下方拆解穿戴顺序、刺绣袖口与织物鞋底结构。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-54#characters-stickers-54"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/characters-stickers-54.webp" width="480" alt="16:9 仙侠古装工业设计图与服装爆炸拆解图 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+16:9横版仙侠服装工业设计图，成年东方女性角色，黑色长发束成高髻，佩戴简洁银冠，正面全身自然站姿，头部轻微转向右侧，表情雅致平静。服装为青黛与烟紫配色的仙侠风古装，由窄袖织锦内衬、深色束腰、半透明长外袍、双层披肩、侧开式长裙片、轻纱披帛和金属流苏组成。裙摆开合仅用于清晰展示下层结构，内搭完整安全；腿部搭配哑光黑色连裤袜，细腻编织纹理、低光泽、真实张力和自然褶皱，配黑色软底长靴。右侧安排服装爆炸拆解图，以箭头标明穿着顺序；下方展示袖口刺绣、腰封搭扣、披帛固定方式、丝袜织物样本、鞋底结构与配饰尺寸。写实3D CG、游戏级建模质感、影棚级渲染、PBR丝绸和金属，高分辨率，清晰留白，非情色、非恋物、无塑料皮肤、无结构错误。
+```
+
+<a id="characters-stickers-55"></a>
+### 144. 月夜门廊南瓜灯与黑猫油画感万圣节肖像
+
+作者 [@StormriderStory](https://x.com/StormriderStory) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-55#characters-stickers-55)** · [原帖](https://x.com/StormriderStory/status/2107902068459790479)
+
+厚涂油画质感万圣节人像，人物身穿原创优雅装扮立于落叶门廊，暖黄南瓜灯映照面庞，脚边伏着黑猫与冷蓝月色形成对比。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-55#characters-stickers-55"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/characters-stickers-55.webp" width="320" alt="月夜门廊南瓜灯与黑猫油画感万圣节肖像 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+A painterly Halloween portrait of [WHO] standing on a moonlit porch, wearing an elegant costume that is clearly their own idea, not a famous character. Warm jack-o’-lantern light on the face, cool blue moonlight behind. Autumn leaves on the steps, a black cat at their feet, faint fog, one carved pumpkin glowing in the foreground. Rich oil-painting texture, cinematic but kind, no text, no watermark.
 ```
 
 [← 返回 README](../README_zh-CN.md)

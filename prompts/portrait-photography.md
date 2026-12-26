@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-501_cases-111111)](../README.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 📷 Portrait photography · Awesome GPT Image 2.5 Prompts
 
-[← Back to the README](../README.md) · 82 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 90 cases on this page. The prompts are not translated.
 
 > People and candid scenes written like a photographer's brief: lens, light, skin texture and mood.
 
@@ -102,6 +102,14 @@
 - [2x2 Everyday Gadgets as Architecture](#portrait-photography-85)
 - [Colossal Bicycle Wheel Bridge Terrain](#portrait-photography-87)
 - [Living Colossal Top Hat Creature 3D](#portrait-photography-88)
+- [Tiny Planet 360-degree planetary landmark panorama](#portrait-photography-90)
+- [Vast brass canyon inside a 1920s gramophone horn](#portrait-photography-92)
+- [Long coat transforming into frozen rain mid-step](#portrait-photography-93)
+- [9:16 vertical piano-practice life journal photo collage](#portrait-photography-94)
+- [Colossal skyscraper-facade ape creature 3D render](#portrait-photography-95)
+- [Vast brass canyon carved from an enormous saxophone](#portrait-photography-96)
+- [Enormous mid-flight golf ball as cratered terrain](#portrait-photography-98)
+- [Misty mountain lake at dawn with wooden rowboat](#portrait-photography-102)
 
 <a id="portrait-photography-01"></a>
 ### 1. Weathered sailor mending a net on a fishing boat
@@ -1537,6 +1545,128 @@ A 3D render of a giant top hat transformed into an armored living creature tilte
 
 ```text
 3D render of a colossal top hat grown into a living creature, felt body as armored hide and ribbon as a trailing spine, frozen mid-tilt across a plain of scattered confetti under low side light, strong material and lighting control.
+```
+
+<a id="portrait-photography-90"></a>
+### 83. Tiny Planet 360-degree planetary landmark panorama
+
+by [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-90#portrait-photography-90)** · [Original post](https://x.com/DeepBlueX0/status/2105120341731520891)
+
+Short conceptual prompt wrapping an authentic Earth panorama and planet-scale magnified city landmark into a 360-degree Tiny Planet perspective.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-90#portrait-photography-90"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-90.webp" width="320" alt="Tiny Planet 360-degree planetary landmark panorama – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Tiny Planet 360°全景× 唯一真实地球实景环绕 × 行星尺度放大真实【城市地标】
+```
+
+<a id="portrait-photography-92"></a>
+### 84. Vast brass canyon inside a 1920s gramophone horn
+
+by [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-92#portrait-photography-92)** · [Original post](https://x.com/RealLeeForest/status/2115564272398831700)
+
+Photorealistic surreal vista where a colossal 1920s gramophone horn forms a glowing brass canyon above a black vinyl-record lake with a locked needle.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-92#portrait-photography-92"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-92.webp" width="320" alt="Vast brass canyon inside a 1920s gramophone horn – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Photorealistic cinematic view of a vast brass canyon formed by the horn of a single enormous 1920s gramophone, a black record lake below with the needle locked mid-groove and warm light pooling inside the metal.
+```
+
+<a id="portrait-photography-93"></a>
+### 85. Long coat transforming into frozen rain mid-step
+
+by [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-93#portrait-photography-93)** · [Original post](https://x.com/RealLeeForest/status/2117028917513187710)
+
+Cinematic film still of a walking figure whose long coat turns from woven cloth at the shoulders into solid, droplet-locked rain at the hem.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-93#portrait-photography-93"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-93.webp" width="320" alt="Long coat transforming into frozen rain mid-step – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Cinematic film still of a figure in a long coat frozen mid-step, the lower half of the fabric already solid rain while the shoulders remain cloth, each droplet locked in place as the coat itself becomes the weather.
+```
+
+<a id="portrait-photography-94"></a>
+### 86. 9:16 vertical piano-practice life journal photo collage
+
+by [@Mrpinecone888](https://x.com/Mrpinecone888) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-94#portrait-photography-94)** · [Original post](https://x.com/Mrpinecone888/status/2104463222548099112)
+
+Reference-locked overhead scan of a 9:16 scrapbook page arranging four piano-practice photos along a hand-drawn music staff with sheet-paper layers and notes.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-94#portrait-photography-94"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-94.webp" width="320" alt="9:16 vertical piano-practice life journal photo collage – GPT Image 2.5"></a>
+
+> 📎 Upload your own reference image for this one.
+
+**Prompt:**
+
+```text
+生成一张9:16竖版真人练琴生活手账，以“练习一首虚构旋律”为创意主题，参考图1为唯一成年主体，锁定其脸型、发型、肤色和体型；4张人物照片沿手绘五线谱上下错落排列，分别表现坐在立式钢琴前准备、专注弹奏、停下来铅笔标记、合上琴盖轻笑，第二张最大，人物照片占页面约七成，统一穿炭灰针织上衣。以黑色照片角贴固定微黄白框，插入虚构练习便签、节拍器小快照、标签机文字“TAKE 04”和一小段原创装饰性音符；象牙白、墨黑与暗红配色，旧乐谱纸叠贴半透明描图纸，留白写“今天比昨天顺了一点”，日期“20XX.XX.XX”。高清俯拍扫描，展示铅笔擦痕、纸边翘曲、胶痕与自然层次；禁止复制完整真实乐谱、手指数量错误、键盘结构扭曲、不同照片换脸、误切身体、乱码、私人编号和悬浮纸片。
+```
+
+<a id="portrait-photography-95"></a>
+### 87. Colossal skyscraper-facade ape creature 3D render
+
+by [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-95#portrait-photography-95)** · [Original post](https://x.com/RealLeeForest/status/2115790762784997536)
+
+Dramatic 3D render of a giant ape-like creature mid-climb whose body is built from illuminated skyscraper windows and living architectural facade.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-95#portrait-photography-95"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-95.webp" width="320" alt="Colossal skyscraper-facade ape creature 3D render – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+3D render of a colossal ape-like creature whose hide is the skyscraper itself, frozen mid-climb, windows serving as scales, interior light leaking through the joints of the living facade, strong material and lighting control.
+```
+
+<a id="portrait-photography-96"></a>
+### 88. Vast brass canyon carved from an enormous saxophone
+
+by [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-96#portrait-photography-96)** · [Original post](https://x.com/RealLeeForest/status/2115971954976997876)
+
+Photorealistic cinematic scene transforming a giant curved brass saxophone into a towering canyon with solid sound ripples hovering above the bell.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-96#portrait-photography-96"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-96.webp" width="320" alt="Vast brass canyon carved from an enormous saxophone – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Photorealistic cinematic view of a vast canyon of curved brass formed by a single enormous saxophone, solid ripples of sound locked in the air above the bell while warm light pools along the metal interior.
+```
+
+<a id="portrait-photography-98"></a>
+### 89. Enormous mid-flight golf ball as cratered terrain
+
+by [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-98#portrait-photography-98)** · [Original post](https://x.com/RealLeeForest/status/2116243747818377419)
+
+Photorealistic surreal view of a giant golf ball frozen mid-flight whose dimples become dramatic valleys and ridges trailed by a solid arc of trajectory light.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-98#portrait-photography-98"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-98.webp" width="320" alt="Enormous mid-flight golf ball as cratered terrain – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Photorealistic cinematic view of an enormous golf ball frozen mid-flight as cratered terrain, dimples hardened into valleys and ridges, a thin arc of solid trajectory light still trailing from its surface under clear side illumination.
+```
+
+<a id="portrait-photography-102"></a>
+### 90. Misty mountain lake at dawn with wooden rowboat
+
+by [@promptdig](https://x.com/promptdig) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-102#portrait-photography-102)** · [Original post](https://x.com/promptdig/status/2111517544938962982)
+
+Quiet, film-grained dawn landscape photograph showing soft blue water, lavender mist, peach-lit mountain peaks, and a small wooden rowboat near shore.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-102#portrait-photography-102"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-102.webp" width="480" alt="Misty mountain lake at dawn with wooden rowboat – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Photorealistic misty mountain lake at dawn. Soft blue water, lavender mist, peach light on the peaks. Small wooden rowboat near shore, left of center. Low-detail sky, calm dark water. Film grain. No text, no people, no birds.
 ```
 
 [← Back to the README](../README.md)

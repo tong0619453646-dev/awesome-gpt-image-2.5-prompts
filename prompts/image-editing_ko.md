@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-501_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # ✏️ 이미지 편집 · Awesome GPT Image 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 38개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 42개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 올린 사진에서 한 가지만 바꾸고 나머지는 그대로 두는 프롬프트입니다.
 
@@ -58,9 +58,13 @@
 - [오트 쿠튀르 잉크 패션 일러스트](#image-editing-38)
 - [따뜻한 실내 문가 시네마틱 인물](#image-editing-39)
 - [산해경 신수 전시 공간 서예 포스터](#image-editing-40)
+- [카페 탑뷰 푸드·음료 에디토리얼 촬영 템플릿](#image-editing-41)
+- [영화 명대사와 시각적 기억을 담은 미니멀 아트 카드](#image-editing-42)
+- [창가 유리 속 기억이 비치는 아트하우스 인물 사진](#image-editing-43)
+- [실사 풍경과 어린이 크레용 그림의 상하 분할 아트워크](#image-editing-44)
 
 <a id="image-editing-01"></a>
-### 416. 인포그래픽을 스페인어로 번역, 레이아웃 유지
+### 460. 인포그래픽을 스페인어로 번역, 레이아웃 유지
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#translate-while-preserving-layout) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-01#image-editing-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#translate-while-preserving-layout)
 
@@ -75,7 +79,7 @@ Translate the text in the infographic to Spanish. Do not change any other aspect
 ```
 
 <a id="image-editing-02"></a>
-### 417. 참조 이미지 스타일로 오토바이 라이더 그리기
+### 461. 참조 이미지 스타일로 오토바이 라이더 그리기
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#transfer-a-visual-style) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-02#image-editing-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#transfer-a-visual-style)
 
@@ -90,7 +94,7 @@ Use the same style from the input image and generate a man riding a motorcycle o
 ```
 
 <a id="image-editing-03"></a>
-### 418. 옷만 바꾸고 얼굴은 그대로
+### 462. 옷만 바꾸고 얼굴은 그대로
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#preserve-identity-and-change-clothing) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-03#image-editing-03)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#preserve-identity-and-change-clothing)
 
@@ -105,7 +109,7 @@ Edit the image to dress the woman using the provided clothing images. Do not cha
 ```
 
 <a id="image-editing-04"></a>
-### 419. 한 사진의 강아지를 다른 거리 장면에 합성
+### 463. 한 사진의 강아지를 다른 거리 장면에 합성
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#combine-references) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-04#image-editing-04)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#combine-references)
 
@@ -120,7 +124,7 @@ Place the dog from the second image into the setting of image 1, right next to t
 ```
 
 <a id="image-editing-05"></a>
-### 420. 제품을 투명 배경으로 누끼 따기
+### 464. 제품을 투명 배경으로 누끼 따기
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-a-transparent-product-cutout) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-05#image-editing-05)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#create-a-transparent-product-cutout)
 
@@ -139,7 +143,7 @@ Do not restyle the product; remove the background and preserve clean alpha trans
 ```
 
 <a id="image-editing-06"></a>
-### 421. 그림을 사실적인 사진으로 바꾸기
+### 465. 그림을 사실적인 사진으로 바꾸기
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-drawing-into-a-realistic-image) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-06#image-editing-06)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-drawing-into-a-realistic-image)
 
@@ -157,7 +161,7 @@ Do not add new elements or text.
 ```
 
 <a id="image-editing-07"></a>
-### 422. 손에 든 꽃 지우기
+### 466. 손에 든 꽃 지우기
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#remove-an-object) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-07#image-editing-07)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#remove-an-object)
 
@@ -172,7 +176,7 @@ Remove the flower from man's hand. Do not change anything else.
 ```
 
 <a id="image-editing-08"></a>
-### 423. 광고판 장면을 눈 오는 겨울밤으로
+### 467. 광고판 장면을 눈 오는 겨울밤으로
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#change-one-condition) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-08#image-editing-08)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#change-one-condition)
 
@@ -187,7 +191,7 @@ Make it look like a winter evening with snowfall.
 ```
 
 <a id="image-editing-09"></a>
-### 424. 흰 의자만 나무 의자로 교체
+### 468. 흰 의자만 나무 의자로 교체
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#change-furniture-in-a-room) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-09#image-editing-09)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#change-furniture-in-a-room)
 
@@ -205,7 +209,7 @@ Photorealistic contact shadows and fabric texture.
 ```
 
 <a id="image-editing-10"></a>
-### 425. 저해상도 이미지를 같은 스타일로 복원
+### 469. 저해상도 이미지를 같은 스타일로 복원
 
 작성자 [@k_matsumaru](https://x.com/k_matsumaru/status/2097506834659893340) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-10#image-editing-10)** · [원본 게시물](https://x.com/k_matsumaru/status/2097506834659893340)
 
@@ -220,7 +224,7 @@ Upscale this low-resolution image. Do not introduce any new artifacts. Preserve 
 ```
 
 <a id="image-editing-11"></a>
-### 426. 스탠드를 옮기고 조명 갱신
+### 470. 스탠드를 옮기고 조명 갱신
 
 작성자 [@higgsfield_ai](https://x.com/higgsfield_ai/status/2097515081802379736) · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-11#image-editing-11)** · [원본 게시물](https://x.com/higgsfield_ai/status/2097515081802379736)
 
@@ -235,7 +239,7 @@ Move the lamp to the right
 ```
 
 <a id="image-editing-12"></a>
-### 427. 이미지의 AI 티 나는 흔적 제거
+### 471. 이미지의 AI 티 나는 흔적 제거
 
 작성자 [@higgsfield_ai](https://x.com/higgsfield_ai/status/2097556101155955113) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-12#image-editing-12)** · [원본 게시물](https://x.com/higgsfield_ai/status/2097556101155955113)
 
@@ -250,7 +254,7 @@ remove slop
 ```
 
 <a id="image-editing-13"></a>
-### 428. 포스터를 새 각도로 다시 촬영, 레이아웃 유지
+### 472. 포스터를 새 각도로 다시 촬영, 레이아웃 유지
 
 작성자 [@ponzponz15](https://x.com/ponzponz15/status/2097513870969688188) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-13#image-editing-13)** · [원본 게시물](https://x.com/ponzponz15/status/2097513870969688188)
 
@@ -265,7 +269,7 @@ Keep the composition and world of the original design on the right, but remake i
 ```
 
 <a id="image-editing-14"></a>
-### 429. 스케치대로 구도 바꾸기
+### 473. 스케치대로 구도 바꾸기
 
 작성자 [@Synthetic_Copy](https://x.com/Synthetic_Copy/status/2097461076866560320) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-14#image-editing-14)** · [원본 게시물](https://x.com/Synthetic_Copy/status/2097461076866560320)
 
@@ -280,7 +284,7 @@ change the composition to this
 ```
 
 <a id="image-editing-15"></a>
-### 430. 스케치를 미래형 건축물로
+### 474. 스케치를 미래형 건축물로
 
 작성자 [@peter6759](https://x.com/peter6759/status/2097503664789430530) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-15#image-editing-15)** · [원본 게시물](https://x.com/peter6759/status/2097503664789430530)
 
@@ -295,7 +299,7 @@ turn it into a future building
 ```
 
 <a id="image-editing-16"></a>
-### 431. 사진 속 침대를 깔끔하게 정리
+### 475. 사진 속 침대를 깔끔하게 정리
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/03-making-bed-after.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-16#image-editing-16)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/03-making-bed-after.md)
 
@@ -320,7 +324,7 @@ Keep the result photorealistic and consistent with the original smartphone photo
 ```
 
 <a id="image-editing-17"></a>
-### 432. 아이 옷만 아이보리 턱시도로 교체
+### 476. 아이 옷만 아이보리 턱시도로 교체
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/05-baby-portrait-after.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-17#image-editing-17)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/05-baby-portrait-after.md)
 
@@ -339,7 +343,7 @@ Make the new clothing look naturally photographed in the original studio portrai
 ```
 
 <a id="image-editing-18"></a>
-### 433. 턴테이블을 반투명 유리 질감으로
+### 477. 턴테이블을 반투명 유리 질감으로
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/094-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-18#image-editing-18)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/094-imported-.md)
 
@@ -354,7 +358,7 @@ Make the new clothing look naturally photographed in the original studio portrai
 ```
 
 <a id="image-editing-19"></a>
-### 434. 후지산 사진에서 수채화로 전후 비교
+### 478. 후지산 사진에서 수채화로 전후 비교
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/109-imported-.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-19#image-editing-19)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/109-imported-.md)
 
@@ -369,7 +373,7 @@ Make the new clothing look naturally photographed in the original studio portrai
 ```
 
 <a id="image-editing-20"></a>
-### 435. 사진과 손그림 일러스트를 상하로 나눈 에디토리얼 포스터
+### 479. 사진과 손그림 일러스트를 상하로 나눈 에디토리얼 포스터
 
 작성자 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-20#image-editing-20)** · [원본 게시물](https://x.com/harboriis/status/2107346549542203400)
 
@@ -409,7 +413,7 @@ Maintain the exact 50/50 split. The top must remain a faithful photograph, while
 ```
 
 <a id="image-editing-21"></a>
-### 436. 참조 사진 기반의 플랫 기하학 에디토리얼 캐릭터 포스터
+### 480. 참조 사진 기반의 플랫 기하학 에디토리얼 캐릭터 포스터
 
 작성자 [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-21#image-editing-21)** · [원본 게시물](https://x.com/Ziha_ai/status/2108532094796533952)
 
@@ -450,7 +454,7 @@ No extra text, logos, outlined cartoon style, glossy 3D, realistic skin, photore
 ```
 
 <a id="image-editing-22"></a>
-### 437. 실경과 가을 수채화 여행 저널을 좌우로 나눈 아트워크
+### 481. 실경과 가을 수채화 여행 저널을 좌우로 나눈 아트워크
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-22#image-editing-22)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2108403968372306010)
 
@@ -516,7 +520,7 @@ OUTPUT:
 ```
 
 <a id="image-editing-23"></a>
-### 438. 1980년대 35mm 직광 플래시 레트로 화보
+### 482. 1980년대 35mm 직광 플래시 레트로 화보
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-23#image-editing-23)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2097954772586557873)
 
@@ -537,7 +541,7 @@ Keep the lighting cinematic yet believable, with soft shadows, realistic highlig
 ```
 
 <a id="image-editing-24"></a>
-### 439. 지중해 석조 아치의 2000년대 직광 디카 스냅
+### 483. 지중해 석조 아치의 2000년대 직광 디카 스냅
 
 작성자 [@abxxai](https://x.com/abxxai) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-24#image-editing-24)** · [원본 게시물](https://x.com/abxxai/status/2097698730564796683)
 
@@ -552,7 +556,7 @@ Two women framed by a sun-bleached stone archway — one in the near foreground 
 ```
 
 <a id="image-editing-25"></a>
-### 440. 거대한 주황빛 꽃 속 소녀의 초현실 애니 유화
+### 484. 거대한 주황빛 꽃 속 소녀의 초현실 애니 유화
 
 작성자 [@Just_Anika_Here](https://x.com/Just_Anika_Here) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-25#image-editing-25)** · [원본 게시물](https://x.com/Just_Anika_Here/status/2125779071837585465)
 
@@ -570,7 +574,7 @@ Two women framed by a sun-bleached stone archway — one in the near foreground 
 ```
 
 <a id="image-editing-26"></a>
-### 441. 고대 로마 신전 노을의 16:9 초미니멀 배경화면
+### 485. 고대 로마 신전 노을의 16:9 초미니멀 배경화면
 
 작성자 [@shushant_l](https://x.com/shushant_l) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-26#image-editing-26)** · [원본 게시물](https://x.com/shushant_l/status/2097988208357474530)
 
@@ -589,7 +593,7 @@ prompt used: Ultra-minimal wallpaper of the Ancient Roman Empire, featuring a so
 ```
 
 <a id="image-editing-27"></a>
-### 442. 지중해 건축과 레트로 퓨처리즘이 어우러진 외계 식민지
+### 486. 지중해 건축과 레트로 퓨처리즘이 어우러진 외계 식민지
 
 작성자 [@wonder_villas](https://x.com/wonder_villas) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-27#image-editing-27)** · [원본 게시물](https://x.com/wonder_villas/status/2097869977890017784)
 
@@ -606,7 +610,7 @@ Generated with Image 2.5
 ```
 
 <a id="image-editing-28"></a>
-### 443. 로우키 창문 그림자 가죽 화보
+### 487. 로우키 창문 그림자 가죽 화보
 
 작성자 [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-28#image-editing-28)** · [원본 게시물](https://x.com/iamsofiaijaz/status/2102590414570348924)
 
@@ -621,7 +625,7 @@ Ultra-realistic cinematic close-up portrait of a young man use image for face re
 ```
 
 <a id="image-editing-29"></a>
-### 444. 자카르타 야간 플래시 블러 스냅
+### 488. 자카르타 야간 플래시 블러 스냅
 
 작성자 [@sereinworld](https://x.com/sereinworld) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-29#image-editing-29)** · [원본 게시물](https://x.com/sereinworld/status/2101902908178776196)
 
@@ -638,7 +642,7 @@ Ultra-realistic cinematic close-up portrait of a young man use image for face re
 ```
 
 <a id="image-editing-30"></a>
-### 445. 딥 버건디 가죽 재킷 하이패션
+### 489. 딥 버건디 가죽 재킷 하이패션
 
 작성자 [@mehvishs25](https://x.com/mehvishs25) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-30#image-editing-30)** · [원본 게시물](https://x.com/mehvishs25/status/2102226465475658179)
 
@@ -657,7 +661,7 @@ High-fashion editorial, full-body shot, dramatic shadow and light, tone-on-tone 
 ```
 
 <a id="image-editing-31"></a>
-### 446. 스크랩북 구도 고정 얼굴 교체
+### 490. 스크랩북 구도 고정 얼굴 교체
 
 작성자 [@warraich_Ai2](https://x.com/warraich_Ai2) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-31#image-editing-31)** · [원본 게시물](https://x.com/warraich_Ai2/status/2100532000042140040)
 
@@ -706,7 +710,7 @@ The final result must look like the original TARGET IMAGE, with only the woman's
 ```
 
 <a id="image-editing-32"></a>
-### 447. 80년대 필름 초원 레드 로즈 컷
+### 491. 80년대 필름 초원 레드 로즈 컷
 
 작성자 [@mehvishs25](https://x.com/mehvishs25) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-32#image-editing-32)** · [원본 게시물](https://x.com/mehvishs25/status/2100474309764640921)
 
@@ -722,7 +726,7 @@ The scene evokes the nostalgic look of 1980s–1990s analog film photography, fe
 ```
 
 <a id="image-editing-33"></a>
-### 448. 에메랄드 바닷속 시스루 수중 화보
+### 492. 에메랄드 바닷속 시스루 수중 화보
 
 작성자 [@Techbyhani](https://x.com/Techbyhani) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-33#image-editing-33)** · [원본 게시물](https://x.com/Techbyhani/status/2102313364026454076)
 
@@ -747,7 +751,7 @@ Style: photorealistic, cinematic fantasy, ethereal underwater photography, dream
 ```
 
 <a id="image-editing-36"></a>
-### 449. 바닥 밀착 로우앵글 패션 화보
+### 493. 바닥 밀착 로우앵글 패션 화보
 
 작성자 [@Alyssa4aicreate](https://x.com/Alyssa4aicreate) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-36#image-editing-36)** · [원본 게시물](https://x.com/Alyssa4aicreate/status/2102231985301463502)
 
@@ -766,7 +770,7 @@ Inspired by Amira Zairi's Ground-Level Fashion Hero recipe
 ```
 
 <a id="image-editing-37"></a>
-### 450. 레드 드레스 실내 패션 에디토리얼
+### 494. 레드 드레스 실내 패션 에디토리얼
 
 작성자 [@MissDelulu9](https://x.com/MissDelulu9) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-37#image-editing-37)** · [원본 게시물](https://x.com/MissDelulu9/status/2118159343975825611)
 
@@ -783,7 +787,7 @@ Pair it with sheer black tights and a delicate gold necklace. Her makeup feature
 ```
 
 <a id="image-editing-38"></a>
-### 451. 오트 쿠튀르 잉크 패션 일러스트
+### 495. 오트 쿠튀르 잉크 패션 일러스트
 
 작성자 [@azed_ai](https://x.com/azed_ai) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-38#image-editing-38)** · [원본 게시물](https://x.com/azed_ai/status/2114310517619921351)
 
@@ -800,7 +804,7 @@ Try it and share yours ✨
 ```
 
 <a id="image-editing-39"></a>
-### 452. 따뜻한 실내 문가 시네마틱 인물
+### 496. 따뜻한 실내 문가 시네마틱 인물
 
 작성자 [@thepromptpulse](https://x.com/thepromptpulse) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-39#image-editing-39)** · [원본 게시물](https://x.com/thepromptpulse/status/2109545439452361017)
 
@@ -818,7 +822,7 @@ Negative prompt: altered identity, unnatural smile, artificial skin smoothing, d
 ```
 
 <a id="image-editing-40"></a>
-### 453. 산해경 신수 전시 공간 서예 포스터
+### 497. 산해경 신수 전시 공간 서예 포스터
 
 작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-40#image-editing-40)** · [원본 게시물](https://x.com/DeepBlueX0/status/2112419997125665147)
 
@@ -846,6 +850,93 @@ Negative prompt: altered identity, unnatural smile, artificial skin smoothing, d
 9:16竖版，n=10。十张独立单图，选择不同异兽，分别变化材质、姿态、主体位置、拍摄视角、书法气质与文字布局，不拼图。
 
 左下签名：深蓝色实心圆点在前，白色自然手写体“DeepBlue”在后。
+```
+
+<a id="image-editing-41"></a>
+### 498. 카페 탑뷰 푸드·음료 에디토리얼 촬영 템플릿
+
+작성자 [@azed_ai](https://x.com/azed_ai) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-41#image-editing-41)** · [원본 게시물](https://x.com/azed_ai/status/2107063271648100604)
+
+음식과 음료, 두 가지 컬러 팔레트를 자유롭게 바꿔가며 자연광 아래 아리 알렉사 질감의 카페 탑뷰 화보를 생성합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-41#image-editing-41"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/image-editing-41.webp" width="480" alt="카페 탑뷰 푸드·음료 에디토리얼 촬영 템플릿 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Photorealistic top-down shot of [food] with [drink] in a stylish café setting, cheerful fresh atmosphere, [color1] and [color2] palette, elegant food styling, natural textures, soft daylight, subtle shadows, premium editorial food photography, ARRI Alexa look, crisp details, 8K realism
+
+Try it and share yours ✨
+```
+
+<a id="image-editing-42"></a>
+### 499. 영화 명대사와 시각적 기억을 담은 미니멀 아트 카드
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-42#image-editing-42)** · [원본 게시물](https://x.com/DeepBlueX0/status/2104426540310409481)
+
+영화 제목과 명대사, 영화의 시각적 잔상을 에디토리얼 사진과 미니멀한 일일 아트 카드 구도로 압축해 표현합니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-42#image-editing-42"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/image-editing-42.webp" width="320" alt="영화 명대사와 시각적 기억을 담은 미니멀 아트 카드 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+【电影名称】× 经典台词 × 电影视觉记忆 × Editorial摄影 × 极简艺术日签
+```
+
+<a id="image-editing-43"></a>
+### 500. 창가 유리 속 기억이 비치는 아트하우스 인물 사진
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-43#image-editing-43)** · [원본 게시물](https://x.com/Naiknelofar788/status/2105563599527964741)
+
+오래된 책과 찻잔이 놓인 빈티지 방 창가에 선 인물의 곁으로 따스한 햇살과 먼지가 일렁이고 유리창에 희미한 산과 구름이 어른거립니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-43#image-editing-43"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/image-editing-43.webp" width="320" alt="창가 유리 속 기억이 비치는 아트하우스 인물 사진 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create an exceptionally artistic cinematic portrait of a person, designed as a visual representation of their quiet inner world.
+
+Show the person standing beside a large old window in a softly lit vintage room. Their face and identity remain natural, realistic, and highly detailed. They are not posing directly for the camera; instead, capture a subtle candid moment as they look slightly away, as if lost in thought.
+
+The room should feel like a collection of memories: an open old book, a half-filled teacup, handwritten notes, dried flowers, a small vintage clock, scattered photographs, and delicate curtains moving slightly in the breeze.
+
+Create a beautiful contrast between warm sunlight entering through the window and soft cool shadows surrounding the subject. Let tiny dust particles float through the light, creating a dreamy atmospheric glow.
+
+Use muted earthy tones, warm ivory, faded brown, dusty beige, soft sage, and subtle golden highlights. Natural skin texture, realistic eyes, delicate hair strands, soft fabric details, cinematic depth of field.
+
+Add subtle visual storytelling: reflections in the window should contain faint, almost imperceptible fragments of landscapes, clouds, trees, and distant mountains, as though the person's memories are quietly appearing in the glass.
+
+Composition should feel like a frame from an intimate arthouse film — elegant, peaceful, nostalgic, sophisticated, emotionally expressive without being dramatic.
+
+Editorial photography + cinematic realism + fine-art portraiture + nostalgic film grain + soft natural light + subtle analog texture.
+
+No excessive makeup, no artificial beauty retouching, no exaggerated pose, no fantasy costume, no plastic skin, no text, no watermark.
+```
+
+<a id="image-editing-44"></a>
+### 501. 실사 풍경과 어린이 크레용 그림의 상하 분할 아트워크
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-44#image-editing-44)** · [원본 게시물](https://x.com/Naiknelofar788/status/2105146737359024184)
+
+상단에는 시네마틱한 실제 명소를, 하단에는 같은 구도를 투박한 색연필·크레용 어린이 그림으로 재해석하고 가운데 손글씨 메모를 놓았습니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-44#image-editing-44"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/image-editing-44.webp" width="320" alt="실사 풍경과 어린이 크레용 그림의 상하 분할 아트워크 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a visually striking split-scene artwork showing [LANDMARK / CITY / COUNTRY] in two artistic worlds.
+
+Top half: a cinematic, photorealistic view of [LANDMARK], captured during a beautiful [morning/golden-hour/evening], with authentic architecture, local people, atmosphere, street details, natural lighting, realistic textures, and strong cinematic depth. Include recognizable cultural details that immediately establish the location.
+
+Bottom half: the exact same scene reimagined as a handmade child’s drawing, created with rough colored pencils, wax crayons, imperfect strokes, scribbled textures, uneven outlines, innocent proportions, visible paper grain, playful colors, and charming imperfections. Keep the important landmarks and visual elements recognizable but make them feel lovingly drawn from memory.
+
+Between the two worlds, place a small torn piece of cream paper with handwritten text: “[SHORT EMOTIONAL PHRASE]”.
+
+The transition should feel like reality turning into a childhood memory. Warm nostalgic atmosphere, tactile paper texture, subtle imperfections, editorial composition, emotionally charming, highly detailed, artistic but believable. No clean digital illustration, no glossy 3D render, no overly polished cartoon.
+The strongest visual hook is keeping the same composition in both halves so the viewer immediately recognizes that the crayon drawing is the child’s imaginative/memory version of the real place.
 ```
 
 [← README로 돌아가기](../README_ko.md)

@@ -27278,6 +27278,3174 @@
      ]
     }
    }
+  },
+  {
+   "id": "product-ads-42",
+   "category": "product-ads",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "product-ads-42.webp"
+    ],
+    "poster": "product-ads-42-sm.webp",
+    "width": 1344,
+    "height": 896
+   },
+   "ratio": "3:2",
+   "author": {
+    "name": "azed_ai",
+    "url": "https://x.com/azed_ai"
+   },
+   "sourceUrl": "https://x.com/azed_ai/status/2107788046167105839",
+   "needsReference": false,
+   "preview": "Exploding [food item] filled with [filling], split into two pieces as [filling action], [outer texture] exterior, exposed [internal layers], crumbs and particles frozen mid-air, clean [background], professional studio lighting, realistic food textures, sharp focus, high-end",
+   "complete": false,
+   "prompt": "Exploding [food item] filled with [filling], split into two pieces as [filling action], [outer texture] exterior, exposed [internal layers], crumbs and particles frozen mid-air, clean [background], professional studio lighting, realistic food textures, sharp focus, high-end commercial food photography, premium advertising aesthetic\n\nTry it and share yours ✨",
+   "text": {
+    "en": {
+     "title": "Exploding food commercial studio template",
+     "summary": "Modular commercial food-photography template depicting any filled food item split mid-air with frozen crumbs, exposed layers, and crisp studio lighting.",
+     "tags": [
+      "Food",
+      "Commercial",
+      "Photography",
+      "Studio lighting"
+     ]
+    },
+    "zh": {
+     "title": "悬空爆裂夹心美食商业摄影模板",
+     "summary": "变量化高端美食广告提示词模板，表现任意夹心食物一分为二、馅料与碎屑凌空定格的商业棚拍视觉。",
+     "tags": [
+      "美食",
+      "商业广告",
+      "摄影",
+      "影棚光影"
+     ]
+    },
+    "zh-TW": {
+     "title": "懸空爆裂夾心美食商業攝影模板",
+     "summary": "變數化頂級美食廣告提示詞範本，表現任意夾心食物一分為二、餡料與碎屑凌空定格的商業攝影棚視覺。",
+     "tags": [
+      "美食",
+      "商業廣告",
+      "攝影",
+      "攝影棚光影"
+     ]
+    },
+    "ko": {
+     "title": "공중 폭발 필링 푸드 상업 광고 템플릿",
+     "summary": "속이 찬 음식이 반으로 갈라지며 필링과 부스러기가 공중에 멈춘 장면을 정교한 스튜디오 조명으로 담아내는 푸드 광고 템플릿입니다.",
+     "tags": [
+      "음식",
+      "상업 광고",
+      "사진",
+      "스튜디오 조명"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-41",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-41.webp"
+    ],
+    "poster": "image-editing-41-sm.webp",
+    "width": 1344,
+    "height": 896
+   },
+   "ratio": "3:2",
+   "author": {
+    "name": "azed_ai",
+    "url": "https://x.com/azed_ai"
+   },
+   "sourceUrl": "https://x.com/azed_ai/status/2107063271648100604",
+   "needsReference": false,
+   "preview": "Photorealistic top-down shot of [food] with [drink] in a stylish café setting, cheerful fresh atmosphere, [color1] and [color2] palette, elegant food styling, natural textures, soft daylight, subtle shadows, premium editorial food photography, ARRI Alexa look, crisp details, 8K",
+   "complete": false,
+   "prompt": "Photorealistic top-down shot of [food] with [drink] in a stylish café setting, cheerful fresh atmosphere, [color1] and [color2] palette, elegant food styling, natural textures, soft daylight, subtle shadows, premium editorial food photography, ARRI Alexa look, crisp details, 8K realism\n\nTry it and share yours ✨",
+   "text": {
+    "en": {
+     "title": "Top-down café food and drink editorial template",
+     "summary": "Photorealistic overhead café photography template pairing customizable dishes, drinks, and two-tone color palettes with soft daylight and ARRI Alexa look.",
+     "tags": [
+      "Food",
+      "Photography",
+      "Editorial",
+      "Café"
+     ]
+    },
+    "zh": {
+     "title": "俯拍咖啡馆美食饮品杂志风摄影模板",
+     "summary": "可替换菜品、饮品与双色配色的俯拍美食模板，呈现自然柔和日光与电影级 ARRI Alexa 质感。",
+     "tags": [
+      "美食",
+      "摄影",
+      "杂志大片",
+      "咖啡馆"
+     ]
+    },
+    "zh-TW": {
+     "title": "俯拍咖啡館美食飲品雜誌風攝影模板",
+     "summary": "可替換餐點、飲品與雙色配色的俯拍美食範本，呈現自然柔和日光與電影級 ARRI Alexa 質感。",
+     "tags": [
+      "美食",
+      "攝影",
+      "雜誌大片",
+      "咖啡館"
+     ]
+    },
+    "ko": {
+     "title": "카페 탑뷰 푸드·음료 에디토리얼 촬영 템플릿",
+     "summary": "음식과 음료, 두 가지 컬러 팔레트를 자유롭게 바꿔가며 자연광 아래 아리 알렉사 질감의 카페 탑뷰 화보를 생성합니다.",
+     "tags": [
+      "음식",
+      "사진",
+      "에디토리얼",
+      "카페"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-ads-43",
+   "category": "product-ads",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "product-ads-43.webp"
+    ],
+    "poster": "product-ads-43-sm.webp",
+    "width": 1344,
+    "height": 896
+   },
+   "ratio": "3:2",
+   "author": {
+    "name": "azed_ai",
+    "url": "https://x.com/azed_ai"
+   },
+   "sourceUrl": "https://x.com/azed_ai/status/2105251333037342846",
+   "needsReference": false,
+   "preview": "Premium commercial food advertising photograph of [main dish] resting naturally on a rustic wooden table, hero dish fully visible and sharply focused, [floating ingredients] suspended above and around the dish, individual pieces clearly separated, a controlled arc of",
+   "complete": false,
+   "prompt": "Premium commercial food advertising photograph of [main dish] resting naturally on a rustic wooden table, hero dish fully visible and sharply focused, [floating ingredients] suspended above and around the dish, individual pieces clearly separated, a controlled arc of [sauce/liquid] splashing through the air behind the food, droplets frozen in motion, realistic appetizing textures, directional studio lighting, shallow depth of field, uncluttered composition, generous empty space for advertising copy, high-speed food photography, photorealistic\n\nTry it and share yours ✨",
+   "text": {
+    "en": {
+     "title": "High-speed floating-ingredients food ad template",
+     "summary": "Commercial food-ad template placing a hero dish on a rustic wood table with suspended ingredients, a frozen sauce splash arc, and copy space.",
+     "tags": [
+      "Food",
+      "Advertising",
+      "High-speed",
+      "Photography"
+     ]
+    },
+    "zh": {
+     "title": "高速定格悬浮食材与酱汁飞溅美食广告模板",
+     "summary": "商业级美食广告摄影模板，以质朴木桌上的主菜为核心，搭配半空悬浮配料、飞溅酱汁弧线与充裕文案留白。",
+     "tags": [
+      "美食",
+      "广告",
+      "高速摄影",
+      "摄影"
+     ]
+    },
+    "zh-TW": {
+     "title": "高速定格懸浮食材與醬汁飛濺美食廣告模板",
+     "summary": "商業級美食廣告攝影範本，以質樸木桌上的主菜為核心，搭配半空懸浮配料、飛濺醬汁弧線與充裕文案留白。",
+     "tags": [
+      "美食",
+      "廣告",
+      "高速攝影",
+      "攝影"
+     ]
+    },
+    "ko": {
+     "title": "공중 부양 재료와 소스 스플래시 푸드 광고 템플릿",
+     "summary": "원목 테이블 위의 메인 요리와 공중에 뜬 식재료, 소스 물방울의 역동적인 호를 카피 여백과 함께 담아내는 상업 푸드 템플릿입니다.",
+     "tags": [
+      "음식",
+      "광고",
+      "고속 촬영",
+      "사진"
+     ]
+    }
+   }
+  },
+  {
+   "id": "infographics-32",
+   "category": "infographics",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "infographics-32.webp"
+    ],
+    "poster": "infographics-32-sm.webp",
+    "width": 1122,
+    "height": 1402
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "Naiknelofar788",
+    "url": "https://x.com/Naiknelofar788"
+   },
+   "sourceUrl": "https://x.com/Naiknelofar788/status/2105486629586796891",
+   "needsReference": false,
+   "preview": "Create a highly detailed “Architectural Passport” travel poster for [CITY / LANDMARK], designed to look like a premium collectible art print that blends colored-pencil illustration, fine ink drawing, vintage architectural documentation, and subtle watercolor texture. Place the",
+   "complete": false,
+   "prompt": "Create a highly detailed “Architectural Passport” travel poster for [CITY / LANDMARK], designed to look like a premium collectible art print that blends colored-pencil illustration, fine ink drawing, vintage architectural documentation, and subtle watercolor texture.\n\nPlace the landmark as the dramatic hero, drawn with intricate hand-rendered details, realistic perspective, delicate pencil hatching, visible paper grain, and carefully controlled pops of natural color. Surround it with a faint city map, street names, architectural measurements, tiny elevation sketches, construction lines, botanical details, directional arrows, and miniature diagrammatic studies.\n\nUse an elegant warm ivory paper background with mostly muted graphite, charcoal, terracotta, olive green, dusty blue, and warm beige tones. Keep the background extremely clean and editorial, allowing the landmark to visually emerge from the page.\n\nAdd sophisticated typography:\n[CITY]\n[LANDMARK NAME]\nsmall coordinates, founding/construction date, architectural style, neighborhood name, and tiny archival annotations.\n\nInclude one or two miniature architectural detail drawings beside the main structure, as if taken from an architect’s sketchbook. Add subtle imperfections: pencil smudges, uneven ink pressure, erased construction marks, paper fibers, faint halftone texture, and hand-drawn annotation marks.\n\nThe composition should feel like a cross between a vintage travel poster, an architectural magazine cover, a museum exhibition print, and a designer’s sketchbook.\n\nVisual hook: make the landmark extremely detailed and colorful while the surrounding city information remains almost ghost-like, creating a striking contrast between “the place” and “the blueprint of the place.”\n\nVertical 4:5 composition, premium editorial design, sophisticated negative space, ultra-detailed hand illustration, realistic architectural perspective, tactile paper texture, collectible poster aesthetic, visually striking at thumbnail size, no photorealistic rendering, no 3D CGI look.",
+   "text": {
+    "en": {
+     "title": "Architectural Passport travel poster in pencil and ink",
+     "summary": "4:5 collectible travel poster pairing a finely hatched colored-pencil landmark with faint blueprint city maps, coordinates, and architectural notes on ivory paper.",
+     "tags": [
+      "Travel poster",
+      "Architecture",
+      "Illustration",
+      "Sketch"
+     ]
+    },
+    "zh": {
+     "title": "彩铅钢笔手绘“建筑护照”旅行收藏海报",
+     "summary": "4:5 竖版旅行海报，在暖象牙白纸面上以精细彩铅和墨线勾勒地标建筑，四周环绕淡雅地图、尺寸线与建筑档案注记。",
+     "tags": [
+      "旅行海报",
+      "建筑",
+      "插画",
+      "手绘"
+     ]
+    },
+    "zh-TW": {
+     "title": "色鉛筆鋼筆手繪「建築護照」旅行收藏海報",
+     "summary": "4:5 直式旅行海報，在暖象牙白紙面上以精細色鉛筆和墨線勾勒地標建築，四周環繞淡雅地圖、尺寸線與建築檔案註記。",
+     "tags": [
+      "旅行海報",
+      "建築",
+      "插畫",
+      "手繪"
+     ]
+    },
+    "ko": {
+     "title": "색연필·펜화 ‘건축 여권’ 빈티지 여행 포스터",
+     "summary": "4:5 세로 포스터로 아이보리 종이 위에 세밀한 색연필·잉크 랜드마크를 그리고 희미한 도시 지도와 좌표, 건축 도면 주석을 곁들입니다.",
+     "tags": [
+      "여행 포스터",
+      "건축",
+      "일러스트",
+      "스케치"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-ads-44",
+   "category": "product-ads",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "product-ads-44.webp"
+    ],
+    "poster": "product-ads-44-sm.webp",
+    "width": 1122,
+    "height": 1402
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "Naiknelofar788",
+    "url": "https://x.com/Naiknelofar788"
+   },
+   "sourceUrl": "https://x.com/Naiknelofar788/status/2108768765316092053",
+   "needsReference": false,
+   "preview": "Create a beautiful, highly detailed, handmade travel sketchbook spread inspired by an artist’s personal travel journal. Show an open sketchbook with warm ivory paper, slightly imperfect edges, and visible paper texture, filled with intricate hand-drawn illustrations of [COUNTRY",
+   "complete": false,
+   "prompt": "Create a beautiful, highly detailed, handmade travel sketchbook spread inspired by an artist’s personal travel journal. Show an open sketchbook with warm ivory paper, slightly imperfect edges, and visible paper texture, filled with intricate hand-drawn illustrations of [COUNTRY / CITY].\nThe two-page spread should feel like a collection of little memories gathered during a journey, with famous landmarks, traditional architecture, charming streets, cultural symbols, local food, nature, and tiny everyday details arranged organically across both pages.\nUse fine black ink linework, delicate cross-hatching, loose pencil strokes, architectural doodles, handwritten labels, tiny arrows, and small notes pointing toward the illustrated places. Let the drawings feel authentic and handmade, like a real artist sketched them while travelling.\n🌈 The Special Touch — Selective Beautiful Colors\nKeep most of the artwork in elegant black-and-white ink, but bring selected elements to life with beautiful, carefully placed splashes of color.\n🗻 Mountains and landscapes with soft watercolor blues, sage greens, and snowy whites.\n🏯 Famous landmarks with subtle terracotta, warm beige, and muted golden tones.\n🌸 Flowers and leaves with delicate pinks, coral, and fresh greens.\n🍜 Local food illustrated in appetizing, vibrant colors.\n🏮 Traditional lanterns, cultural objects, or street signs highlighted with rich reds and warm amber.\n🌊 Rivers, lakes, or ocean views accented with dreamy turquoise and soft blue.\n🚌 Tiny travel details featuring unexpected pops of mustard yellow, dusty orange, and pastel colors.\nImportant: The colors should appear selectively, as if the artist used watercolor and colored pencils to highlight their favorite memories. Some illustrations should remain completely monochrome, while others should be partially or beautifully colored. The contrast between black ink and colorful details should make the artwork visually captivating without overwhelming the page.\n✍️ Composition & Atmosphere\nInclude the country name in large, artistic handwritten lettering, accompanied by a tiny national flag. Add a mixture of large landmark sketches and smaller doodles, creating a rich yet balanced composition.\nAllow some drawings to overlap slightly or extend toward the edges of the pages. Include spontaneous pencil marks, unfinished outlines, tiny stars, handwritten location names, and subtle artistic imperfections.\nShow the sketchbook as a real physical object, opened in someone's hand against a simple, softly lit background. Use a close-up perspective, natural daylight, realistic paper texture, and gentle shadows.\nArt style: Travel journal meets architectural ink illustration meets selective watercolor sketching. Sophisticated, cozy, artistic, nostalgic, and irresistibly beautiful.\nAspect ratio: 4:5 vertical composition.\nFinal result: A stunning, realistic travel sketchbook that looks handmade rather than digitally designed, with intricate black ink drawings and strategically placed bursts of beautiful color that make every page feel like a treasured travel memory.",
+   "text": {
+    "en": {
+     "title": "Selective-color handmade travel sketchbook spread",
+     "summary": "4:5 close-up of an open ivory travel journal filled with fine black ink destination sketches, handwritten notes, and selective watercolor pops.",
+     "tags": [
+      "Sketch",
+      "Travel",
+      "Watercolor",
+      "Illustration"
+     ]
+    },
+    "zh": {
+     "title": "局部水彩点缀的手工旅行手账跨页速写",
+     "summary": "4:5 竖版近景展示翻开的旅行素描本跨页，以精细黑墨线与手写地名串联地标、美食与街景，并选择性点染水彩亮色。",
+     "tags": [
+      "手绘",
+      "旅行",
+      "水彩",
+      "插画"
+     ]
+    },
+    "zh-TW": {
+     "title": "局部水彩點綴的手工旅行手帳跨頁速寫",
+     "summary": "4:5 直式近景展示翻開的旅行素描本跨頁，以精細黑墨線與手寫地名串聯地標、美食與街景，並選擇性點染水彩亮色。",
+     "tags": [
+      "手繪",
+      "旅行",
+      "水彩",
+      "插畫"
+     ]
+    },
+    "ko": {
+     "title": "포인트 수채화가 더해진 수제 여행 스케치북 펼침면",
+     "summary": "4:5 세로 구도로 펼친 아이보리 여행 스케치북 위에 흑백 펜 선화와 손글씨 메모를 채우고 명소·음식·등불에만 선별적으로 수채 색감을 입힙니다.",
+     "tags": [
+      "스케치",
+      "여행",
+      "수채화",
+      "일러스트"
+     ]
+    }
+   }
+  },
+  {
+   "id": "infographics-33",
+   "category": "infographics",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "infographics-33.webp"
+    ],
+    "poster": "infographics-33-sm.webp",
+    "width": 1024,
+    "height": 1536
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+   },
+   "sourceUrl": "https://x.com/Goodmanprotocol/status/2104813775610384490",
+   "needsReference": false,
+   "preview": "DESTINATION: [DESTINATION] Create a sophisticated vertical 2:3 architectural travel postcard featuring [DESTINATION]. STYLE Premium contemporary editorial postcard with subtle vintage influence. Combine precise architectural pen-and-ink illustration, restrained travel graphics",
+   "complete": false,
+   "prompt": "DESTINATION: [DESTINATION]\n\nCreate a sophisticated vertical 2:3 architectural travel postcard featuring [DESTINATION].\n\nSTYLE\n\nPremium contemporary editorial postcard with subtle vintage influence. Combine precise architectural pen-and-ink illustration, restrained travel graphics, archival details, and modern graphic design. The result should feel cultured, timeless, architectural, and collectible—not like a tourist souvenir.\n\nMAIN SUBJECT\n\nFeature ONE iconic building, monument, structure, street façade, or architectural landmark strongly associated with [DESTINATION]. Make it the clear visual hero, shown from a believable three-quarter or slightly dramatic architectural perspective. No landmark collage.\n\nILLUSTRATION\n\nUse exceptionally fine black or dark graphite linework, detailed architectural hatching, accurate proportions, and subtle hand-drawn imperfections. Include recognizable structural details such as windows, façades, roofs, columns, or ornaments where appropriate.\n\nCOLOR\n\nKeep much of the architecture as line art with selective flat color using only 2–4 destination-specific tones. Colors should be sophisticated and slightly muted. Avoid gradients, glossy rendering, photorealism, excessive beige, and muddy sepia.\n\nBACKGROUND\n\nUse a clean pure white background with subtle archival elements such as faint maps, street plans, coordinates, contour lines, architectural diagrams, or minimal local-language annotations. Keep these elements secondary and lightly faded.\n\nCOMPOSITION\n\nVertical 2:3 format, with the landmark occupying roughly 60–75% of the artwork. Use generous negative space and an asymmetric editorial layout. Allow tasteful cropping when it improves the composition.\n\nTYPOGRAPHY\n\nAdd restrained typography:\n\n[LOCAL NAME]\n[DESTINATION]\n\nUse elegant architectural or museum-catalogue-inspired typography. Add a tiny bottom information strip with relevant details such as CITY / COUNTRY · ARCHITECTURE · EST. YEAR · COORDINATES.\n\nDETAILS & MOOD\n\nAdd only a few tiny contextual elements—people, bicycles, trees, lamps, vehicles, or street details—when appropriate, mainly to establish scale.\n\nMood: quiet urban sophistication, cultural authenticity, history, and refined design.\n\nAVOID\n\nTourist clichés, cartoon styling, fake architecture, landmark collages, giant typography, excessive decoration, heavy vintage filters, fake stamps, clutter, 3D rendering, and unnecessary text.\n\nFINAL GOAL: A timeless, highly detailed, premium architectural postcard that feels like a museum-shop collectible or contemporary design print.",
+   "text": {
+    "en": {
+     "title": "2:3 architectural pen-and-ink destination postcard",
+     "summary": "Museum-shop-grade 2:3 editorial postcard depicting one iconic landmark in crisp ink hatching with 2–4 muted flat accent colors on pure white.",
+     "tags": [
+      "Travel poster",
+      "Architecture",
+      "Illustration",
+      "Minimal"
+     ]
+    },
+    "zh": {
+     "title": "2:3 纯白留白建筑钢笔线稿旅行明信片",
+     "summary": "博物馆文创水准的 2:3 竖版旅行明信片，以精细黑墨排线刻画单一核心地标，搭配 2 至 4 种克制平涂色与淡雅档案底图。",
+     "tags": [
+      "旅行海报",
+      "建筑",
+      "插画",
+      "极简"
+     ]
+    },
+    "zh-TW": {
+     "title": "2:3 純白留白建築鋼筆線稿旅行明信片",
+     "summary": "博物館文創水準的 2:3 直式旅行明信片，以精細黑墨排線刻畫單一核心地標，搭配 2 至 4 種克制平塗色與淡雅檔案底圖。",
+     "tags": [
+      "旅行海報",
+      "建築",
+      "插畫",
+      "極簡"
+     ]
+    },
+    "ko": {
+     "title": "2:3 건축 펜화 에디토리얼 여행 엽서",
+     "summary": "순백 배경 위에 정교한 흑백 펜 해칭으로 대표 건축물 하나를 부각하고 2~4가지 절제된 플랫 컬러와 지도·좌표 아카이브를 더한 2:3 엽서입니다.",
+     "tags": [
+      "여행 포스터",
+      "건축",
+      "일러스트",
+      "미니멀"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-42",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-42.webp"
+    ],
+    "poster": "image-editing-42-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "sourceUrl": "https://x.com/DeepBlueX0/status/2104426540310409481",
+   "needsReference": false,
+   "preview": "【电影名称】× 经典台词 × 电影视觉记忆 × Editorial摄影 × 极简艺术日签",
+   "complete": true,
+   "prompt": "【电影名称】× 经典台词 × 电影视觉记忆 × Editorial摄影 × 极简艺术日签",
+   "text": {
+    "en": {
+     "title": "Minimalist movie quote editorial daily card",
+     "summary": "Concise conceptual prompt combining a chosen film title, iconic line, visual memory, editorial photography, and minimalist daily art-card layout.",
+     "tags": [
+      "Editorial",
+      "Minimal",
+      "Typography",
+      "Photography"
+     ]
+    },
+    "zh": {
+     "title": "电影名与经典台词极简艺术日签摄影",
+     "summary": "极简概念组合提示词，将指定电影名称、经典台词与电影视觉记忆融合为富有高级杂志摄影感的艺术日签。",
+     "tags": [
+      "杂志大片",
+      "极简",
+      "文字排版",
+      "摄影"
+     ]
+    },
+    "zh-TW": {
+     "title": "電影名與經典台詞極簡藝術日籤攝影",
+     "summary": "極簡概念組合提示詞，將指定電影名稱、經典台詞與電影視覺記憶融合為富有高級雜誌攝影感的藝術日籤。",
+     "tags": [
+      "雜誌大片",
+      "極簡",
+      "文字排版",
+      "攝影"
+     ]
+    },
+    "ko": {
+     "title": "영화 명대사와 시각적 기억을 담은 미니멀 아트 카드",
+     "summary": "영화 제목과 명대사, 영화의 시각적 잔상을 에디토리얼 사진과 미니멀한 일일 아트 카드 구도로 압축해 표현합니다.",
+     "tags": [
+      "에디토리얼",
+      "미니멀",
+      "타이포그래피",
+      "사진"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-118",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-118.webp"
+    ],
+    "poster": "poster-branding-118-sm.webp",
+    "width": 1122,
+    "height": 1402
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "Naiknelofar788",
+    "url": "https://x.com/Naiknelofar788"
+   },
+   "sourceUrl": "https://x.com/Naiknelofar788/status/2106626094011228655",
+   "needsReference": false,
+   "preview": "Create a highly aesthetic, cinematic poster of [LANDMARK] transformed into an unmistakable October atmosphere — rich burnt orange, deep rust, muted amber, and warm brown tones, crisp autumn air, swirling maple leaves naturally framing the landmark, soft golden-hour sunlight",
+   "complete": false,
+   "prompt": "Create a highly aesthetic, cinematic poster of [LANDMARK] transformed into an unmistakable October atmosphere — rich burnt orange, deep rust, muted amber, and warm brown tones, crisp autumn air, swirling maple leaves naturally framing the landmark, soft golden-hour sunlight, subtle mist, cozy street lamps glowing, wet stone streets reflecting warm light, a few scattered pumpkins and autumn details integrated tastefully into the environment.\n\nKeep the landmark instantly recognizable and visually dominant, while making the entire scene feel like a frame from a premium autumn movie. Add subtle film grain, realistic paper texture, atmospheric depth, dramatic shadows, sophisticated editorial composition, and a slightly nostalgic 35mm photography feel.\n\nNo Halloween clichés, no cartoon look, no excessive decorations. Make it elegant, cinematic, mysterious, and highly shareable — the kind of October visual that feels like “the landmark entered its autumn era.”\n\nMinimal refined typography: “OCTOBER” with a small location name underneath. Vertical 4:5 poster composition, premium travel-editorial aesthetic, viral Pinterest/Instagram visuals",
+   "text": {
+    "en": {
+     "title": "October autumn-era cinematic landmark travel poster",
+     "summary": "4:5 35mm-film-inspired travel poster bathing an iconic landmark in burnt-orange maple leaves, warm street lamps, mist, and minimal 'OCTOBER' typography.",
+     "tags": [
+      "Travel poster",
+      "Autumn",
+      "Cinematic",
+      "Typography"
+     ]
+    },
+    "zh": {
+     "title": "十月秋意电影感地标旅行海报（35mm 质感）",
+     "summary": "4:5 竖版旅行海报，将著名地标融入焦糖橙枫叶、湿润石板路与暖黄街灯的深秋电影氛围，搭配克制的“OCTOBER”字样。",
+     "tags": [
+      "旅行海报",
+      "秋日",
+      "电影感",
+      "文字排版"
+     ]
+    },
+    "zh-TW": {
+     "title": "十月秋意電影感地標旅行海報（35mm 質感）",
+     "summary": "4:5 直式旅行海報，將著名地標融入焦糖橙楓葉、濕潤石板路與暖黃街燈的深秋電影氛圍，搭配克制的「OCTOBER」字樣。",
+     "tags": [
+      "旅行海報",
+      "秋日",
+      "電影感",
+      "文字排版"
+     ]
+    },
+    "ko": {
+     "title": "10월 가을 무드의 시네마틱 랜드마크 여행 포스터",
+     "summary": "4:5 35mm 필름 감성 포스터로 붉은 단풍과 안개, 젖은 돌길 위 가로등 불빛으로 물든 랜드마크와 미니멀한 'OCTOBER' 타이포를 담았습니다.",
+     "tags": [
+      "여행 포스터",
+      "가을",
+      "시네마틱",
+      "타이포그래피"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-119",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-119.webp"
+    ],
+    "poster": "poster-branding-119-sm.webp",
+    "width": 1024,
+    "height": 1536
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "VoxcatAI",
+    "url": "https://x.com/VoxcatAI"
+   },
+   "sourceUrl": "https://x.com/VoxcatAI/status/2106432340633235956",
+   "needsReference": false,
+   "preview": "【角色】，转译为当代绘本角色插画 / editorial character design / naïve expressionist animal illustration。 高优先级保留【角色】最核心的身份识别：外轮廓特征、主色、发型或耳朵角冠等头部识别、眼睛主色、标志性服装或配饰、最具代表性的气质与身份符号。将角色重构为一只具有强烈作者感的动物化 / 拟兽化角色形象，整体造型极简、清晰、好辨认，第一眼仍然能看出是【角色】。 整体风格为： contemporary picture-book illustration × editorial",
+   "complete": false,
+   "prompt": "【角色】，转译为当代绘本角色插画 / editorial character design / naïve expressionist animal illustration。\n\n高优先级保留【角色】最核心的身份识别：外轮廓特征、主色、发型或耳朵角冠等头部识别、眼睛主色、标志性服装或配饰、最具代表性的气质与身份符号。将角色重构为一只具有强烈作者感的动物化 / 拟兽化角色形象，整体造型极简、清晰、好辨认，第一眼仍然能看出是【角色】。\n\n整体风格为：\ncontemporary picture-book illustration × editorial animal character design × naïve expressionism × collage-like painterly illustration。\n\n人物 / 角色结构采用强烈概括化设计：\n大而醒目的头部或主体躯干，\n极简身体比例，\n短小或细长的四肢，\n略带笨拙感、怪诞感、冷幽默感的站姿，\n正面站立或轻微转向，\n单体角色居中展示，\n完整全身，\n轮廓清楚，\n造型像一本当代高端绘本里的主角设定图。\n\n面部系统使用高度图形化表达：\nexaggerated circular eyes、\ntiny pupils、\niconic nose shape、\nminimal mouth mark、\ngraphic facial simplification。\n\n眼睛允许夸张放大，表情呈现呆滞、警觉、困惑、冷静、古怪、迟疑、木讷、无辜或轻微神经质的绘本式幽默感。\n\n绘画介质表现为：\ngouache-like opaque paint、\ndry acrylic texture、\ncharcoal-like dark accents、\nwax-crayon feel、\nmatte handmade surface。\n\n笔触与造型方式重点使用：\nbroken dry-brush edges、\nscumbling、\nscrubbed pigment texture、\ncollage-like color blocking、\ncut-paper silhouette feeling、\ngraphic mark-making。\n\n毛发、身体边缘、尾巴、耳朵外轮廓允许带有干刷炸开感、擦刷感、断裂边缘与局部飞白；身体内部保留少量粗粝叠色、擦痕与手工痕迹，但整体轮廓稳定可读。\n\n上色方式：\nopaque matte color blocking、\nflat to semi-flat color structure、\nlimited palette、\nhard and soft mixed edge control。\n\n使用 4–6 个核心颜色：\n角色主色、\n辅助色、\n浅色主体色、\n深色结构色、\n少量强调色。\n\n光影采用：\nshadowless flat illumination、\nnon-illusionistic lighting、\nlocal color dominates over light。\n\n背景极简，大量留白或纯净浅色背景，只保留极少量地面落点、轻微底部笔触或一条 grounding stroke。\n\n成像保持全新、干净：\npristine contemporary illustration finish、\nclean high-resolution surface、\ncrisp readable silhouette、\nfresh paint feel、\nmuseum-clean reproduction、\neditorial publishing quality。\n\n竖版单体角色海报感，完整站立居中，角色略微缩小，四周留白充足。\n\n除右下角极小“voxcat”签名外，不出现任何文字。",
+   "text": {
+    "en": {
+     "title": "Naïve expressionist animalized picture-book character sheet",
+     "summary": "Vertical character poster translating a subject's silhouette, palette, and traits into a flat gouache and dry-brush animalized picture-book character.",
+     "tags": [
+      "Character design",
+      "Illustration",
+      "Picture book",
+      "Minimal"
+     ]
+    },
+    "zh": {
+     "title": "当代稚拙表现主义拟兽化绘本角色设定海报",
+     "summary": "竖版极简留白角色海报，保留原角色配色与标志轮廓，以不透明水粉、干刷飞白与圆睁大眼重塑为冷幽默动物拟人插画。",
+     "tags": [
+      "角色设计",
+      "插画",
+      "绘本风",
+      "极简"
+     ]
+    },
+    "zh-TW": {
+     "title": "當代稚拙表現主義擬獸化繪本角色設定海報",
+     "summary": "直式極簡留白角色海報，保留原角色配色與標誌輪廓，以不透明水粉、乾刷飛白與圓睜大眼重塑為冷幽默動物擬人插畫。",
+     "tags": [
+      "角色設計",
+      "插畫",
+      "繪本風",
+      "極簡"
+     ]
+    },
+    "ko": {
+     "title": "소박파 표현주의 동물화 그림책 캐릭터 설정 포스터",
+     "summary": "원본 캐릭터의 핵심 실루엣과 배색을 유지하면서 과슈·드라이브러시 질감과 과장된 원형 눈매의 그림책풍 동물 캐릭터로 재탄생시킵니다.",
+     "tags": [
+      "캐릭터 디자인",
+      "일러스트",
+      "그림책",
+      "미니멀"
+     ]
+    }
+   }
+  },
+  {
+   "id": "scenes-illustration-66",
+   "category": "scenes-illustration",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "scenes-illustration-66.webp"
+    ],
+    "poster": "scenes-illustration-66-sm.webp",
+    "width": 1122,
+    "height": 1402
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "Naiknelofar788",
+    "url": "https://x.com/Naiknelofar788"
+   },
+   "sourceUrl": "https://x.com/Naiknelofar788/status/2108165803338277063",
+   "needsReference": false,
+   "preview": "Create a charming children’s storybook-style illustration of [LANDMARK], inspired by vintage activity-book artwork. Place the landmark in a bright, dreamy countryside or natural setting with soft hand-drawn black outlines, rounded illustrated elements, gentle watercolor textures",
+   "complete": false,
+   "prompt": "Create a charming children’s storybook-style illustration of [LANDMARK], inspired by vintage activity-book artwork. Place the landmark in a bright, dreamy countryside or natural setting with soft hand-drawn black outlines, rounded illustrated elements, gentle watercolor textures, and cheerful pastel colors.\n\nThe landmark itself must be highly accurate and realistically depicted, closely matching its real-world architecture, proportions, shape, colors, windows, towers, rooftops, and distinctive details. Do not cartoonize, distort, simplify, or redesign the landmark. It should look like a faithful miniature representation of the actual landmark, while the surrounding environment remains whimsical and illustrated.\n\nAdd a cute little child exploring or looking toward the landmark. Include green rolling grass, a large leafy tree, tiny wildflowers, soft clouds, warm sunlight, and a simple blue sky. No sheep, lambs, or other oversized animals.\n\nKeep the contrast intentional: realistic, instantly recognizable landmark + charming hand-drawn children’s-book surroundings. The child should have expressive innocent features and slightly exaggerated storybook proportions.\n\nVisual style: vintage preschool activity book, soft hand-drawn outlines, watercolor + subtle crayon textures, slightly imperfect printed texture, nostalgic children’s illustration, cheerful and wholesome, detailed environmental elements, realistic landmark architecture, natural lighting, no photorealistic background.\n\nComposition: portrait 4:5, full-page storybook illustration, landmark as the central visual element, child in the foreground, lots of colorful negative space, clean composition, no modern text, no sheep or lambs, no distorted architecture.",
+   "text": {
+    "en": {
+     "title": "Vintage storybook illustration with realistic landmark",
+     "summary": "4:5 nostalgic children's activity-book illustration contrasting an architecturally faithful miniature landmark with a whimsical pastel countryside and child.",
+     "tags": [
+      "Storybook",
+      "Illustration",
+      "Watercolor",
+      "Landmark"
+     ]
+    },
+    "zh": {
+     "title": "复古童书水彩蜡笔风写实比例地标插画",
+     "summary": "4:5 竖版怀旧儿童活动书插画，保留地标真实建筑比例与细节，周围以柔和手绘黑线、蜡笔水彩草地与仰望孩童营造童话反差。",
+     "tags": [
+      "绘本风",
+      "插画",
+      "水彩",
+      "地标"
+     ]
+    },
+    "zh-TW": {
+     "title": "復古童書水彩蠟筆風寫實比例地標插畫",
+     "summary": "4:5 直式懷舊兒童活動書插畫，保留地標真實建築比例與細節，周圍以柔和手繪黑線、蠟筆水彩草地與仰望孩童營造童話反差。",
+     "tags": [
+      "繪本風",
+      "插畫",
+      "水彩",
+      "地標"
+     ]
+    },
+    "ko": {
+     "title": "사실적 랜드마크가 담긴 빈티지 동화책 수채 일러스트",
+     "summary": "4:5 비율의 빈티지 아동 도서풍 일러스트로 실제 건축 비례를 살린 랜드마크 주변에 수채화·크레용 질감의 목가적 풍경과 어린이를 배치합니다.",
+     "tags": [
+      "동화풍",
+      "일러스트",
+      "수채화",
+      "랜드마크"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-43",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-43.webp"
+    ],
+    "poster": "image-editing-43-sm.webp",
+    "width": 1122,
+    "height": 1402
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "Naiknelofar788",
+    "url": "https://x.com/Naiknelofar788"
+   },
+   "sourceUrl": "https://x.com/Naiknelofar788/status/2105563599527964741",
+   "needsReference": false,
+   "preview": "Create an exceptionally artistic cinematic portrait of a person, designed as a visual representation of their quiet inner world. Show the person standing beside a large old window in a softly lit vintage room. Their face and identity remain natural, realistic, and highly",
+   "complete": false,
+   "prompt": "Create an exceptionally artistic cinematic portrait of a person, designed as a visual representation of their quiet inner world.\n\nShow the person standing beside a large old window in a softly lit vintage room. Their face and identity remain natural, realistic, and highly detailed. They are not posing directly for the camera; instead, capture a subtle candid moment as they look slightly away, as if lost in thought.\n\nThe room should feel like a collection of memories: an open old book, a half-filled teacup, handwritten notes, dried flowers, a small vintage clock, scattered photographs, and delicate curtains moving slightly in the breeze.\n\nCreate a beautiful contrast between warm sunlight entering through the window and soft cool shadows surrounding the subject. Let tiny dust particles float through the light, creating a dreamy atmospheric glow.\n\nUse muted earthy tones, warm ivory, faded brown, dusty beige, soft sage, and subtle golden highlights. Natural skin texture, realistic eyes, delicate hair strands, soft fabric details, cinematic depth of field.\n\nAdd subtle visual storytelling: reflections in the window should contain faint, almost imperceptible fragments of landscapes, clouds, trees, and distant mountains, as though the person's memories are quietly appearing in the glass.\n\nComposition should feel like a frame from an intimate arthouse film — elegant, peaceful, nostalgic, sophisticated, emotionally expressive without being dramatic.\n\nEditorial photography + cinematic realism + fine-art portraiture + nostalgic film grain + soft natural light + subtle analog texture.\n\nNo excessive makeup, no artificial beauty retouching, no exaggerated pose, no fantasy costume, no plastic skin, no text, no watermark.",
+   "text": {
+    "en": {
+     "title": "Arthouse window portrait with memory reflections",
+     "summary": "Intimate cinematic portrait of a person standing by a vintage room window where warm sunlight, floating dust, and faint landscape glass reflections evoke inner memories.",
+     "tags": [
+      "Portrait",
+      "Cinematic",
+      "Film look",
+      "Editorial"
+     ]
+    },
+    "zh": {
+     "title": "复古窗畔光影与玻璃记忆倒影文艺电影人像",
+     "summary": "文艺片定格感人像，人物站在陈列旧书、手写便签与干花的复古房间窗边，暖阳尘埃与窗玻璃上若隐若现的山川倒影交织。",
+     "tags": [
+      "人像",
+      "电影感",
+      "胶片感",
+      "杂志大片"
+     ]
+    },
+    "zh-TW": {
+     "title": "復古窗畔光影與玻璃記憶倒影文藝電影人像",
+     "summary": "文藝片定格感人像，人物站在陳列舊書、手寫便箋與乾燥花的復古房間窗邊，暖陽塵埃與窗玻璃上若隱若現的山川倒影交織。",
+     "tags": [
+      "人像",
+      "電影感",
+      "底片感",
+      "雜誌大片"
+     ]
+    },
+    "ko": {
+     "title": "창가 유리 속 기억이 비치는 아트하우스 인물 사진",
+     "summary": "오래된 책과 찻잔이 놓인 빈티지 방 창가에 선 인물의 곁으로 따스한 햇살과 먼지가 일렁이고 유리창에 희미한 산과 구름이 어른거립니다.",
+     "tags": [
+      "인물",
+      "시네마틱",
+      "필름 감성",
+      "에디토리얼"
+     ]
+    }
+   }
+  },
+  {
+   "id": "image-editing-44",
+   "category": "image-editing",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "image-editing-44.webp"
+    ],
+    "poster": "image-editing-44-sm.webp",
+    "width": 1145,
+    "height": 1374
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "Naiknelofar788",
+    "url": "https://x.com/Naiknelofar788"
+   },
+   "sourceUrl": "https://x.com/Naiknelofar788/status/2105146737359024184",
+   "needsReference": false,
+   "preview": "Create a visually striking split-scene artwork showing [LANDMARK / CITY / COUNTRY] in two artistic worlds. Top half: a cinematic, photorealistic view of [LANDMARK], captured during a beautiful [morning/golden-hour/evening], with authentic architecture, local people, atmosphere",
+   "complete": false,
+   "prompt": "Create a visually striking split-scene artwork showing [LANDMARK / CITY / COUNTRY] in two artistic worlds.\n\nTop half: a cinematic, photorealistic view of [LANDMARK], captured during a beautiful [morning/golden-hour/evening], with authentic architecture, local people, atmosphere, street details, natural lighting, realistic textures, and strong cinematic depth. Include recognizable cultural details that immediately establish the location.\n\nBottom half: the exact same scene reimagined as a handmade child’s drawing, created with rough colored pencils, wax crayons, imperfect strokes, scribbled textures, uneven outlines, innocent proportions, visible paper grain, playful colors, and charming imperfections. Keep the important landmarks and visual elements recognizable but make them feel lovingly drawn from memory.\n\nBetween the two worlds, place a small torn piece of cream paper with handwritten text: “[SHORT EMOTIONAL PHRASE]”.\n\nThe transition should feel like reality turning into a childhood memory. Warm nostalgic atmosphere, tactile paper texture, subtle imperfections, editorial composition, emotionally charming, highly detailed, artistic but believable. No clean digital illustration, no glossy 3D render, no overly polished cartoon.\nThe strongest visual hook is keeping the same composition in both halves so the viewer immediately recognizes that the crayon drawing is the child’s imaginative/memory version of the real place.",
+   "text": {
+    "en": {
+     "title": "Photorealistic vs child crayon drawing split-scene art",
+     "summary": "Split-screen destination artwork contrasting a cinematic real-world upper half against the exact same scene drawn in childlike wax crayons below.",
+     "tags": [
+      "Split layout",
+      "Illustration",
+      "Photography",
+      "Travel"
+     ]
+    },
+    "zh": {
+     "title": "上半实景大片与下半儿童蜡笔画对分构图",
+     "summary": "同景别上下对分艺术画作，上半呈现电影级真实城市风光，下半化作粗糙彩铅蜡笔手绘记忆，中间以撕边手写纸条衔接。",
+     "tags": [
+      "分屏构图",
+      "插画",
+      "摄影",
+      "旅行"
+     ]
+    },
+    "zh-TW": {
+     "title": "上半實景大片與下半兒童蠟筆畫對分構圖",
+     "summary": "同景別上下對分藝術畫作，上半呈現電影級真實城市風光，下半化作粗糙色鉛筆蠟筆手繪記憶，中間以撕邊手寫紙條銜接。",
+     "tags": [
+      "分割構圖",
+      "插畫",
+      "攝影",
+      "旅行"
+     ]
+    },
+    "ko": {
+     "title": "실사 풍경과 어린이 크레용 그림의 상하 분할 아트워크",
+     "summary": "상단에는 시네마틱한 실제 명소를, 하단에는 같은 구도를 투박한 색연필·크레용 어린이 그림으로 재해석하고 가운데 손글씨 메모를 놓았습니다.",
+     "tags": [
+      "분할 레이아웃",
+      "일러스트",
+      "사진",
+      "여행"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-120",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-120.webp"
+    ],
+    "poster": "poster-branding-120-sm.webp",
+    "width": 1122,
+    "height": 1402
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+   },
+   "sourceUrl": "https://x.com/Goodmanprotocol/status/2104518835076551144",
+   "needsReference": true,
+   "preview": "Create a premium 4:5 vertical editorial travel artwork for [COUNTRY / CITY / LOCATION / SUBJECT]. TEXT-TO-IMAGE ONLY — generate the entire composition creatively from [COUNTRY / CITY / LOCATION / SUBJECT] alone. No reference image required. CORE CONCEPT Create a realistic upper",
+   "complete": false,
+   "prompt": "Create a premium 4:5 vertical editorial travel artwork for [COUNTRY / CITY / LOCATION / SUBJECT].\n\nTEXT-TO-IMAGE ONLY — generate the entire composition creatively from [COUNTRY / CITY / LOCATION / SUBJECT] alone. No reference image required.\n\nCORE CONCEPT\nCreate a realistic upper scene representing [COUNTRY / CITY / LOCATION / SUBJECT], paired with a small Minimal Geometric Graphic Vignette in the lower section. The lower artwork should visually echo the main scene without literally reproducing it.\n\nGRAPHIC VIGNETTE\nAutomatically identify the 2–5 strongest visual memory points of [COUNTRY / CITY / LOCATION / SUBJECT]—its most recognizable silhouette, movement, posture, structure, object, or narrative relationship. Remove everything unnecessary and reconstruct these elements using simple geometric forms, clean silhouettes, solid color blocks, and a few carefully layered shapes.\n\nThe vignette should remain small and refined, never attempting to recreate the entire scene. It may be slightly off-center, edge-aligned, floating, partially cropped, or asymmetrically positioned according to the visual weight of the subject.\n\nNEGATIVE SPACE\nGive the geometric artwork generous surrounding whitespace. Treat negative space as an essential design element, using scale contrast, positive/negative shapes, spacing, clustering, and asymmetrical balance to create a sophisticated editorial rhythm.\n\nCOLOR\nDerive a restrained 2–4 color palette from the visual identity of [COUNTRY / CITY / LOCATION / SUBJECT]. Extract meaningful colors associated with the subject, environment, materials, season, atmosphere, clothing, architecture, vegetation, water, or food, then simplify and slightly brighten them into clean graphic colors.\n\nUse a very pale, soft background close to white. Avoid muddy neutrals, unnecessary muted palettes, fluorescent colors, or decorative colors unrelated to the subject.\n\nSTYLE\nKeep the vignette small, simple, precise, and highly recognizable. Use professional graphic-design language rather than realistic volume, complex textures, or cartoon styling.\n\nWhether the subject is a person, building, animal, plant, object, vehicle, or landscape, transform it into an elegant spot illustration with strong visual identity and minimal geometry.\n\nTYPOGRAPHY\nAdd only a very small amount of restrained editorial text if appropriate. Derive a short word or phrase from the destination, subject, action, mood, or visual metaphor. Keep it subtle and integrated into the surrounding negative space.\n\nFINAL AESTHETIC\nMinimal geometric graphic design × editorial spot illustration × contemporary travel art × intelligent negative space × semantic color palette.\n\nThe result should feel refined, modern, playful, highly intentional, and collectible—not like a photo tracing or ordinary cartoon.\n\nAvoid photorealistic lower artwork, literal photo recreation, excessive detail, complex shading, gradients, 3D rendering, oversized graphics, clutter, decorative colors, generic icons, excessive typography, logos, watermarks, or filled-in backgrounds.\n\nFORMAT: 4:5 vertical, premium editorial composition, small geometric vignette with generous negative space.",
+   "text": {
+    "en": {
+     "title": "Editorial travel art with minimal geometric vignette",
+     "summary": "4:5 vertical travel artwork pairing a realistic upper scene with a small, clean geometric spot-illustration vignette and generous whitespace below.",
+     "tags": [
+      "Travel poster",
+      "Geometric",
+      "Minimal",
+      "Editorial"
+     ]
+    },
+    "zh": {
+     "title": "4:5 上实景下极简几何图标留白旅行海报",
+     "summary": "4:5 竖版现代设计旅行海报，上半呈现真实目的地风貌，下半以克制纯色几何块提炼 2–5 个视觉记忆点并留出大面积呼吸空间。",
+     "tags": [
+      "旅行海报",
+      "几何",
+      "极简",
+      "杂志大片"
+     ]
+    },
+    "zh-TW": {
+     "title": "4:5 上實景下極簡幾何圖示留白旅行海報",
+     "summary": "4:5 直式現代設計旅行海報，上半呈現真實目的地風貌，下半以克制純色幾何塊提煉 2–5 個視覺記憶點並留出大面積呼吸空間。",
+     "tags": [
+      "旅行海報",
+      "幾何",
+      "極簡",
+      "雜誌大片"
+     ]
+    },
+    "ko": {
+     "title": "상단 실경과 하단 미니멀 기하학 비네트 여행 포스터",
+     "summary": "4:5 세로 구도로 상단에는 사실적인 여행 장면을, 하단 넓은 여백에는 2~4색의 단정한 기하학적 도형 비네트를 배치한 에디토리얼 포스터입니다.",
+     "tags": [
+      "여행 포스터",
+      "기하학",
+      "미니멀",
+      "에디토리얼"
+     ]
+    }
+   }
+  },
+  {
+   "id": "scenes-illustration-67",
+   "category": "scenes-illustration",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "scenes-illustration-67.webp"
+    ],
+    "poster": "scenes-illustration-67-sm.webp",
+    "width": 1087,
+    "height": 1447
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "Adam38363368936",
+    "url": "https://x.com/Adam38363368936"
+   },
+   "sourceUrl": "https://x.com/Adam38363368936/status/2105535672081957342",
+   "needsReference": false,
+   "preview": "画面呈现出一种随性的简笔插画风，一张充满密密麻麻计算的草稿纸占据了大部分画面，计算的字迹凌乱且潦草。在这片凌乱之中，照片中的人以黑色签字笔画出，线条凌乱无序，它似乎迷失在这复杂的计算世界里，像是书写者写累后一时兴起的随手涂鸦。整体画面构图随意，光影上着重突出线条的对比，让图片中人物和草稿纸的凌乱感更加明显",
+   "complete": true,
+   "prompt": "画面呈现出一种随性的简笔插画风，一张充满密密麻麻计算的草稿纸占据了大部分画面，计算的字迹凌乱且潦草。在这片凌乱之中，照片中的人以黑色签字笔画出，线条凌乱无序，它似乎迷失在这复杂的计算世界里，像是书写者写累后一时兴起的随手涂鸦。整体画面构图随意，光影上着重突出线条的对比，让图片中人物和草稿纸的凌乱感更加明显",
+   "text": {
+    "en": {
+     "title": "Black pen doodle lost on messy calculation paper",
+     "summary": "Casual ballpoint-pen sketch illustration depicting the photo's subject drawn in loose lines amid dense, scribbled math calculations on draft paper.",
+     "tags": [
+      "Sketch",
+      "Hand-drawn",
+      "Illustration",
+      "Minimal"
+     ]
+    },
+    "zh": {
+     "title": "凌乱计算草稿纸上的黑色签字笔涂鸦人物",
+     "summary": "随性简笔涂鸦插画风，让照片人物以黑色签字笔凌乱线条融入手写密密麻麻的草稿纸算式之中，突出手写线条对比。",
+     "tags": [
+      "草图",
+      "手绘",
+      "插画",
+      "极简"
+     ]
+    },
+    "zh-TW": {
+     "title": "凌亂計算草稿紙上的黑色簽字筆塗鴉人物",
+     "summary": "隨性簡筆塗鴉插畫風，讓照片人物以黑色簽字筆凌亂線條融入手寫密密麻麻的草稿紙算式之中，突出手寫線條對比。",
+     "tags": [
+      "草圖",
+      "手繪",
+      "插畫",
+      "極簡"
+     ]
+    },
+    "ko": {
+     "title": "빽빽한 계산 연습장 위 검은 펜 낙서 인물 일러스트",
+     "summary": "어지러운 필기 계산식으로 가득한 연습장 한가운데 사진 속 인물을 자유분방한 검은 사인펜 드로잉으로 녹여낸 스케치 일러스트입니다.",
+     "tags": [
+      "스케치",
+      "손그림",
+      "일러스트",
+      "미니멀"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-121",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-121.webp"
+    ],
+    "poster": "poster-branding-121-sm.webp",
+    "width": 1122,
+    "height": 1402
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "Naiknelofar788",
+    "url": "https://x.com/Naiknelofar788"
+   },
+   "sourceUrl": "https://x.com/Naiknelofar788/status/2104795155782148399",
+   "needsReference": false,
+   "preview": "Create a sophisticated handcrafted travel-art poster of [LANDMARK / CITY / COUNTRY], illustrated entirely with colored pencils and wax crayons on warm ivory paper. Depict [LANDMARK / CITY / COUNTRY] as if it has been drawn from memory by an exceptionally talented artist —",
+   "complete": false,
+   "prompt": "Create a sophisticated handcrafted travel-art poster of [LANDMARK / CITY / COUNTRY], illustrated entirely with colored pencils and wax crayons on warm ivory paper.\n\nDepict [LANDMARK / CITY / COUNTRY] as if it has been drawn from memory by an exceptionally talented artist — recognizable architecture and proportions, but expressed through energetic imperfect pencil strokes, layered wax-crayon marks, loose cross-hatching, scribbled shading, overlapping colors, and visible hand pressure.\n\nInstead of filling the landmark with flat color, let hundreds of expressive pencil strokes build its form. Allow certain strokes to extend beyond the architectural edges, creating a sense of movement and imagination. Add tiny hand-drawn visual memories around and within the composition: local patterns, plants, birds, windows, streets, clouds, cultural motifs, landscape elements and subtle symbols associated with the place.\n\nUse a limited but vibrant destination-inspired palette: [COLORS]. Keep some areas intentionally unfinished, allowing the ivory paper to remain visible.\n\nAdd small imperfect handwritten-style typography:\n[COUNTRY / CITY]\n[LANDMARK NAME]\n[COORDINATES OR SHORT PHRASE]\n\nThe result should feel like a rare artist’s sketchbook page transformed into a premium contemporary travel poster — playful, tactile, nostalgic, artistic and highly detailed.\n\nVisible colored-pencil grain, wax-crayon texture, imperfect outlines, layered strokes, subtle paper fibers, hand-drawn imperfections, sophisticated composition, strong negative space, no photorealism, no 3D rendering, no glossy digital effects, no people, 4:5 vertical.\n\nAn even more unique variation: “Pencil Explosion”\n\nThe landmark stays recognizable in the center, but its colors and pencil strokes progressively break apart into tiny illustrated memories of the city — almost like the drawing is coming alive.\n\nThat would preserve the exact crayon/pencil aesthetic of your reference while giving it a much more original concept.",
+   "text": {
+    "en": {
+     "title": "Colored-pencil and wax-crayon travel poster",
+     "summary": "4:5 handcrafted travel poster built from energetic colored-pencil strokes, wax-crayon layers, and tiny local doodles on unfinished ivory paper.",
+     "tags": [
+      "Travel poster",
+      "Sketch",
+      "Hand-drawn",
+      "Illustration"
+     ]
+    },
+    "zh": {
+     "title": "彩铅与蜡笔飞白肌理手绘旅行艺术海报",
+     "summary": "4:5 竖版手绘旅行海报，在暖象牙白纸面上以充满张力的彩铅排线与蜡笔叠色塑造地标，局部留白并点缀当地风物小涂鸦。",
+     "tags": [
+      "旅行海报",
+      "手绘",
+      "草图",
+      "插画"
+     ]
+    },
+    "zh-TW": {
+     "title": "色鉛筆與蠟筆飛白肌理手繪旅行藝術海報",
+     "summary": "4:5 直式手繪旅行海報，在暖象牙白紙面上以充滿張力的色鉛筆排線與蠟筆疊色塑造地標，局部留白並點綴當地風物小塗鴉。",
+     "tags": [
+      "旅行海報",
+      "手繪",
+      "草圖",
+      "插畫"
+     ]
+    },
+    "ko": {
+     "title": "색연필·크레용 결이 살아 있는 수제 여행 아트 포스터",
+     "summary": "4:5 아이보리 종이 위에 힘 있는 색연필 터치와 크레용 질감, 미완성 여백과 아기자기한 현지 모티프 낙서를 담은 여행 포스터입니다.",
+     "tags": [
+      "여행 포스터",
+      "스케치",
+      "손그림",
+      "일러스트"
+     ]
+    }
+   }
+  },
+  {
+   "id": "portrait-photography-90",
+   "category": "portrait-photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "portrait-photography-90.webp"
+    ],
+    "poster": "portrait-photography-90-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "DeepBlueX0",
+    "url": "https://x.com/DeepBlueX0"
+   },
+   "sourceUrl": "https://x.com/DeepBlueX0/status/2105120341731520891",
+   "needsReference": false,
+   "preview": "Tiny Planet 360°全景× 唯一真实地球实景环绕 × 行星尺度放大真实【城市地标】",
+   "complete": true,
+   "prompt": "Tiny Planet 360°全景× 唯一真实地球实景环绕 × 行星尺度放大真实【城市地标】",
+   "text": {
+    "en": {
+     "title": "Tiny Planet 360-degree planetary landmark panorama",
+     "summary": "Short conceptual prompt wrapping an authentic Earth panorama and planet-scale magnified city landmark into a 360-degree Tiny Planet perspective.",
+     "tags": [
+      "Panorama",
+      "Landmark",
+      "Photography",
+      "Surreal"
+     ]
+    },
+    "zh": {
+     "title": "Tiny Planet 360° 小行星尺度放大城市地标全景",
+     "summary": "精炼小行星全景提示词，将真实地球实景环绕与行星尺度放大的标志性城市地标融为奇幻 360° 全景画面。",
+     "tags": [
+      "全景摄影",
+      "地标",
+      "摄影",
+      "超现实"
+     ]
+    },
+    "zh-TW": {
+     "title": "Tiny Planet 360° 小行星尺度放大城市地標全景",
+     "summary": "精煉小行星全景提示詞，將真實地球實景環繞與行星尺度放大的指標性城市地標融為奇幻 360° 全景畫面。",
+     "tags": [
+      "全景攝影",
+      "地標",
+      "攝影",
+      "超現實"
+     ]
+    },
+    "ko": {
+     "title": "타이니 플래닛 360도 행성 스케일 도시 랜드마크 파노라마",
+     "summary": "실제 지구 전경을 360도 타이니 플래닛 구도로 감싸고 도시의 상징적 랜드마크를 행성 크기로 극대화해 담아내는 파노라마 프롬프트입니다.",
+     "tags": [
+      "파노라마",
+      "랜드마크",
+      "사진",
+      "초현실"
+     ]
+    }
+   }
+  },
+  {
+   "id": "characters-stickers-54",
+   "category": "characters-stickers",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "characters-stickers-54.webp"
+    ],
+    "poster": "characters-stickers-54-sm.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "Mrpinecone888",
+    "url": "https://x.com/Mrpinecone888"
+   },
+   "sourceUrl": "https://x.com/Mrpinecone888/status/2104462248072843409",
+   "needsReference": false,
+   "preview": "16:9横版仙侠服装工业设计图，成年东方女性角色，黑色长发束成高髻，佩戴简洁银冠，正面全身自然站姿，头部轻微转向右侧，表情雅致平静。服装为青黛与烟紫配色的仙侠风古装，由窄袖织锦内衬、深色束腰、半透明长外袍、双层披肩、侧开式长裙片、轻纱披帛和金属流苏组成。裙摆开合仅用于清晰展示下层结构，内搭完整安全；腿部搭配哑光黑色连裤袜，细腻编织纹理、低光泽、真实张力和自然褶皱，配黑色软底长靴。右侧安排服装爆炸拆解图，以箭头标明穿着顺序；下方展示袖口刺绣、腰封搭扣、披帛固定方式、丝袜织物样本、鞋底结构与配饰尺寸。写实3D",
+   "complete": false,
+   "prompt": "16:9横版仙侠服装工业设计图，成年东方女性角色，黑色长发束成高髻，佩戴简洁银冠，正面全身自然站姿，头部轻微转向右侧，表情雅致平静。服装为青黛与烟紫配色的仙侠风古装，由窄袖织锦内衬、深色束腰、半透明长外袍、双层披肩、侧开式长裙片、轻纱披帛和金属流苏组成。裙摆开合仅用于清晰展示下层结构，内搭完整安全；腿部搭配哑光黑色连裤袜，细腻编织纹理、低光泽、真实张力和自然褶皱，配黑色软底长靴。右侧安排服装爆炸拆解图，以箭头标明穿着顺序；下方展示袖口刺绣、腰封搭扣、披帛固定方式、丝袜织物样本、鞋底结构与配饰尺寸。写实3D CG、游戏级建模质感、影棚级渲染、PBR丝绸和金属，高分辨率，清晰留白，非情色、非恋物、无塑料皮肤、无结构错误。",
+   "text": {
+    "en": {
+     "title": "16:9 xianxia costume industrial design and exploded sheet",
+     "summary": "Game-grade PBR 3D CG character costume sheet featuring an East Asian xianxia heroine on the left and an exploded garment-layering and material breakdown on the right.",
+     "tags": [
+      "Character sheet",
+      "Chinese style",
+      "3D render",
+      "Fashion"
+     ]
+    },
+    "zh": {
+     "title": "16:9 仙侠古装工业设计图与服装爆炸拆解图",
+     "summary": "16:9 横版游戏级 PBR 3D 渲染设定图，左侧展示青黛烟紫仙侠女角色全身站姿，右侧与下方拆解穿戴顺序、刺绣袖口与织物鞋底结构。",
+     "tags": [
+      "角色设定页",
+      "国风",
+      "3D 渲染",
+      "时尚"
+     ]
+    },
+    "zh-TW": {
+     "title": "16:9 仙俠古裝工業設計圖與服裝爆炸拆解圖",
+     "summary": "16:9 橫式遊戲級 PBR 3D 算繪設定圖，左側展示青黛煙紫仙俠女角色全身站姿，右側與下方拆解穿戴順序、刺繡袖口與織物鞋底結構。",
+     "tags": [
+      "角色設定頁",
+      "國風",
+      "3D 渲染",
+      "時尚"
+     ]
+    },
+    "ko": {
+     "title": "16:9 선협풍 고전 의상 산업 디자인·분해 시트",
+     "summary": "16:9 게임급 3D CG 시트로, 청자·연보라빛 선협 복식을 입은 동양 여성 캐릭터 전신과 우측·하단의 의상 분해·착용 순서·소재 디테일을 정리했습니다.",
+     "tags": [
+      "캐릭터 시트",
+      "중국풍",
+      "3D 렌더",
+      "패션"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-122",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-122.webp"
+    ],
+    "poster": "poster-branding-122-sm.webp",
+    "width": 1086,
+    "height": 1448
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "abs_crea8or",
+    "url": "https://x.com/abs_crea8or"
+   },
+   "sourceUrl": "https://x.com/abs_crea8or/status/2106432140455911768",
+   "needsReference": false,
+   "preview": "Design a professional charity bingo event flyer for “[EVENT NAME].” Create a polished community-event design with bingo balls, bingo cards, subtle celebratory elements, and a strong visual hierarchy. Make the headline immediately noticeable while keeping the flyer clean and easy",
+   "complete": false,
+   "prompt": "Design a professional charity bingo event flyer for “[EVENT NAME].”\n\nCreate a polished community-event design with bingo balls, bingo cards, subtle celebratory elements, and a strong visual hierarchy. Make the headline immediately noticeable while keeping the flyer clean and easy to read.\n\nInclude:\nEvent: [EVENT NAME]\nDate: [DATE]\nTime: [TIME]\nVenue: [LOCATION]\nEntry Fee: [PRICE]\nPrize: [PRIZE DETAILS]\nPurpose: [CHARITY/CAUSE]\nContact: [PHONE/EMAIL]\nCall to action: “[BOOK YOUR PLACE / JOIN US / SUPPORT THE CAUSE]”\n\nUse [COLOR PALETTE] with modern typography, balanced spacing, realistic event graphics, and clearly separated information sections. Make it suitable for social media and professional printing. Avoid clutter, distorted objects, random text, spelling mistakes, and unnecessary decorative elements.",
+   "text": {
+    "en": {
+     "title": "Customizable charity bingo community flyer template",
+     "summary": "Clean, print-ready event flyer template featuring bingo balls, cards, clear typography hierarchy, and editable placeholders for date, venue, entry fee, and CTA.",
+     "tags": [
+      "Poster",
+      "Typography",
+      "Layout",
+      "Commercial"
+     ]
+    },
+    "zh": {
+     "title": "慈善宾果活动宣传单排版设计模板",
+     "summary": "带日期、场地、票价与行动号召占位符的社区活动传单模板，融合宾果球、宾果卡元素与清晰醒目的现代版式层级。",
+     "tags": [
+      "海报",
+      "文字排版",
+      "版式",
+      "商业设计"
+     ]
+    },
+    "zh-TW": {
+     "title": "慈善賓果活動宣傳單排版設計模板",
+     "summary": "含日期、場地、票價與行動呼籲預留欄位的社區活動傳單範本，融合賓果球、賓果卡元素與清晰醒目的現代版式層級。",
+     "tags": [
+      "海報",
+      "文字排版",
+      "版式",
+      "商業設計"
+     ]
+    },
+    "ko": {
+     "title": "자선 빙고 이벤트 홍보 전단지 레이아웃 템플릿",
+     "summary": "일정, 장소, 참가비, 경품, CTA 문구 플레이스홀더와 빙고 공·카드 그래픽을 깔끔한 타이포 위계로 정리한 인쇄용 전단지 템플릿입니다.",
+     "tags": [
+      "포스터",
+      "타이포그래피",
+      "레이아웃",
+      "상업 디자인"
+     ]
+    }
+   }
+  },
+  {
+   "id": "scenes-illustration-68",
+   "category": "scenes-illustration",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "scenes-illustration-68.webp"
+    ],
+    "poster": "scenes-illustration-68-sm.webp",
+    "width": 1370,
+    "height": 1148
+   },
+   "ratio": "5:4",
+   "author": {
+    "name": "Adam38363368936",
+    "url": "https://x.com/Adam38363368936"
+   },
+   "sourceUrl": "https://x.com/Adam38363368936/status/2108212906596941864",
+   "needsReference": false,
+   "preview": "超写实露营地日落画面，年轻女子坐在折叠露营椅上侧身凝视夕阳，黑色长波浪发被微风轻轻吹动，黑色无袖上衣简洁休闲，白色短裤，神态安静放松，中景视角，背景是白色帐篷、草地、远处低矮树影和橙红色天空，夕阳贴近地平线，暖金色逆光勾勒人物轮廓，光线轻柔笼罩整个场景，草地和帐篷边缘有柔和光晕，皮肤在暖光下呈现柔和质感，衣物纹理清晰，画面充满治愈、浪漫和闲适情绪，HDR写实质感，电影级色彩分级，细节丰富",
+   "complete": true,
+   "prompt": "超写实露营地日落画面，年轻女子坐在折叠露营椅上侧身凝视夕阳，黑色长波浪发被微风轻轻吹动，黑色无袖上衣简洁休闲，白色短裤，神态安静放松，中景视角，背景是白色帐篷、草地、远处低矮树影和橙红色天空，夕阳贴近地平线，暖金色逆光勾勒人物轮廓，光线轻柔笼罩整个场景，草地和帐篷边缘有柔和光晕，皮肤在暖光下呈现柔和质感，衣物纹理清晰，画面充满治愈、浪漫和闲适情绪，HDR写实质感，电影级色彩分级，细节丰富",
+   "text": {
+    "en": {
+     "title": "Hyper-realistic golden-hour campsite sunset scene",
+     "summary": "Cinematic HDR medium shot of a young woman relaxing in a folding camp chair watching an orange sunset behind white tents and meadow silhouettes.",
+     "tags": [
+      "Photography",
+      "Sunset",
+      "Camping",
+      "Cinematic"
+     ]
+    },
+    "zh": {
+     "title": "超写实露营地橙红日落暖金逆光人像",
+     "summary": "中景 HDR 电影级色调写实画面，黑发女子坐在白色帐篷前的折叠露营椅上静望夕阳，暖金逆光勾勒发丝与草地光晕。",
+     "tags": [
+      "摄影",
+      "日落",
+      "露营",
+      "电影感"
+     ]
+    },
+    "zh-TW": {
+     "title": "超寫實露營地橙紅日落暖金逆光人像",
+     "summary": "中景 HDR 電影級色調寫實畫面，黑髮女子坐在白色帳篷前的折疊露營椅上靜望夕陽，暖金逆光勾勒髮絲與草地光暈。",
+     "tags": [
+      "攝影",
+      "日落",
+      "露營",
+      "電影感"
+     ]
+    },
+    "ko": {
+     "title": "초실사 캠핑장 노을 역광 힐링 인물 스냅",
+     "summary": "하얀 텐트와 초원 앞 접이식 캠핑 의자에 앉아 지평선 너머 붉은 석양을 바라보는 여성의 실루엣을 따뜻한 골든아워 역광과 영화적 색감으로 담았습니다.",
+     "tags": [
+      "사진",
+      "노을",
+      "캠핑",
+      "시네마틱"
+     ]
+    }
+   }
+  },
+  {
+   "id": "portrait-photography-92",
+   "category": "portrait-photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "portrait-photography-92.webp"
+    ],
+    "poster": "portrait-photography-92-sm.webp",
+    "width": 1067,
+    "height": 1600
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "RealLeeForest",
+    "url": "https://x.com/RealLeeForest"
+   },
+   "sourceUrl": "https://x.com/RealLeeForest/status/2115564272398831700",
+   "needsReference": false,
+   "preview": "Photorealistic cinematic view of a vast brass canyon formed by the horn of a single enormous 1920s gramophone, a black record lake below with the needle locked mid-groove and warm light pooling inside the metal.",
+   "complete": true,
+   "prompt": "Photorealistic cinematic view of a vast brass canyon formed by the horn of a single enormous 1920s gramophone, a black record lake below with the needle locked mid-groove and warm light pooling inside the metal.",
+   "text": {
+    "en": {
+     "title": "Vast brass canyon inside a 1920s gramophone horn",
+     "summary": "Photorealistic surreal vista where a colossal 1920s gramophone horn forms a glowing brass canyon above a black vinyl-record lake with a locked needle.",
+     "tags": [
+      "Surreal",
+      "Cinematic",
+      "Photorealistic",
+      "Music"
+     ]
+    },
+    "zh": {
+     "title": "1920 年代巨型留声机喇叭化作黄铜峡谷与黑胶湖",
+     "summary": "超现实电影感写实景观，巨大的复古留声机金属喇叭延伸成宏阔黄铜峡谷，下方黑色唱片湖面上唱针正定格在音槽之中。",
+     "tags": [
+      "超现实",
+      "电影感",
+      "写实",
+      "音乐"
+     ]
+    },
+    "zh-TW": {
+     "title": "1920 年代巨型留聲機喇叭化作黃銅峽谷與黑膠湖",
+     "summary": "超現實電影感寫實景觀，巨大的復古留聲機金屬喇叭延伸成宏闊黃銅峽谷，下方黑色唱片湖面上唱針正定格在音槽之中。",
+     "tags": [
+      "超現實",
+      "電影感",
+      "寫實",
+      "音樂"
+     ]
+    },
+    "ko": {
+     "title": "거대한 1920년대 축음기 나팔이 만든 황동 협곡과 바이닐 호수",
+     "summary": "거대한 1920년대 축음기 혼이 장엄한 황동 협곡을 이루고 그 아래 검은 레코드판 호수 위 홈에 바늘이 멈춰 선 초현실 시네마틱 장면입니다.",
+     "tags": [
+      "초현실",
+      "시네마틱",
+      "실사",
+      "음악"
+     ]
+    }
+   }
+  },
+  {
+   "id": "portrait-photography-93",
+   "category": "portrait-photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "portrait-photography-93.webp"
+    ],
+    "poster": "portrait-photography-93-sm.webp",
+    "width": 1067,
+    "height": 1600
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "RealLeeForest",
+    "url": "https://x.com/RealLeeForest"
+   },
+   "sourceUrl": "https://x.com/RealLeeForest/status/2117028917513187710",
+   "needsReference": false,
+   "preview": "Cinematic film still of a figure in a long coat frozen mid-step, the lower half of the fabric already solid rain while the shoulders remain cloth, each droplet locked in place as the coat itself becomes the weather.",
+   "complete": true,
+   "prompt": "Cinematic film still of a figure in a long coat frozen mid-step, the lower half of the fabric already solid rain while the shoulders remain cloth, each droplet locked in place as the coat itself becomes the weather.",
+   "text": {
+    "en": {
+     "title": "Long coat transforming into frozen rain mid-step",
+     "summary": "Cinematic film still of a walking figure whose long coat turns from woven cloth at the shoulders into solid, droplet-locked rain at the hem.",
+     "tags": [
+      "Surreal",
+      "Cinematic",
+      "Film still",
+      "Lighting"
+     ]
+    },
+    "zh": {
+     "title": "衣摆凝结为固态雨幕的行走风衣电影定格",
+     "summary": "电影剧照质感超现实画面，长款大衣人物迈步定格瞬间，双肩仍是织物面料，下半截却化作颗颗凝滞的固态雨滴。",
+     "tags": [
+      "超现实",
+      "电影感",
+      "剧照",
+      "光影"
+     ]
+    },
+    "zh-TW": {
+     "title": "衣襬凝結為固態雨幕的行走風衣電影定格",
+     "summary": "電影劇照質感超現實畫面，長款大衣人物邁步定格瞬間，雙肩仍是織物布料，下半截卻化作顆顆凝滯的固態雨滴。",
+     "tags": [
+      "超現實",
+      "電影感",
+      "劇照",
+      "光影"
+     ]
+    },
+    "ko": {
+     "title": "걸음 도중 코트 자락이 빗방울로 굳어지는 시네마틱 스틸",
+     "summary": "긴 코트를 입고 걷다 멈춘 인물의 어깨는 천 그대로인 반면 코트 아랫자락은 공중에 정지한 단단한 빗줄기로 변하는 초현실 영화 스틸입니다.",
+     "tags": [
+      "초현실",
+      "시네마틱",
+      "영화 스틸",
+      "조명"
+     ]
+    }
+   }
+  },
+  {
+   "id": "scenes-illustration-69",
+   "category": "scenes-illustration",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "scenes-illustration-69.webp"
+    ],
+    "poster": "scenes-illustration-69-sm.webp",
+    "width": 1067,
+    "height": 1600
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "RealLeeForest",
+    "url": "https://x.com/RealLeeForest"
+   },
+   "sourceUrl": "https://x.com/RealLeeForest/status/2116289045357875589",
+   "needsReference": false,
+   "preview": "Cinematic matte painting of a vast open umbrella whose canopy has become a sky of fabric, holding a suspended city of crystallized raindrops that glow from within while the handle rises as a single central tower under soft overcast light.",
+   "complete": true,
+   "prompt": "Cinematic matte painting of a vast open umbrella whose canopy has become a sky of fabric, holding a suspended city of crystallized raindrops that glow from within while the handle rises as a single central tower under soft overcast light.",
+   "text": {
+    "en": {
+     "title": "Giant open umbrella holding a glowing raindrop city",
+     "summary": "Cinematic matte painting where a vast fabric umbrella canopy becomes the sky over a glowing city of crystallized raindrops around a central handle tower.",
+     "tags": [
+      "Matte painting",
+      "Surreal",
+      "Fantasy",
+      "Cinematic"
+     ]
+    },
+    "zh": {
+     "title": "巨伞穹顶下发光雨滴结晶浮城概念绘景",
+     "summary": "电影级数字绘景，张开的巨伞布面化作阴天穹顶，伞柄矗立为中央高塔，下方悬浮着由内部透光的晶化雨滴微光之城。",
+     "tags": [
+      "数字绘景",
+      "超现实",
+      "奇幻",
+      "电影感"
+     ]
+    },
+    "zh-TW": {
+     "title": "巨傘穹頂下發光雨滴結晶浮城概念繪景",
+     "summary": "電影級數位繪景，張開的巨傘布面化作陰天穹頂，傘柄矗立為中央高塔，下方懸浮著由內部透光的晶化雨滴微光之城。",
+     "tags": [
+      "數位繪景",
+      "超現實",
+      "奇幻",
+      "電影感"
+     ]
+    },
+    "ko": {
+     "title": "거대한 우산 천장 아래 빛나는 빗방울 결정 도시 매트 페인팅",
+     "summary": "커다란 우산의 천 덮개가 하늘이 되고 손잡이가 중앙 탑으로 솟은 가운데 내부에서 빛나는 빗방울 결정 도시가 떠 있는 시네마틱 매트 페인팅입니다.",
+     "tags": [
+      "매트 페인팅",
+      "초현실",
+      "판타지",
+      "시네마틱"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-123",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-123.webp"
+    ],
+    "poster": "poster-branding-123-sm.webp",
+    "width": 1122,
+    "height": 1402
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+   },
+   "sourceUrl": "https://x.com/Goodmanprotocol/status/2108039007376724135",
+   "needsReference": true,
+   "preview": "Create a premium 4:5 vertical architectural travel artwork for [COUNTRY / CITY / LOCATION / LANDMARK]. TEXT-TO-IMAGE ONLY — generate the entire scene creatively from [COUNTRY / CITY / LOCATION / LANDMARK] alone. No reference image required. CORE CONCEPT Transform the destination",
+   "complete": false,
+   "prompt": "Create a premium 4:5 vertical architectural travel artwork for [COUNTRY / CITY / LOCATION / LANDMARK].\n\nTEXT-TO-IMAGE ONLY — generate the entire scene creatively from [COUNTRY / CITY / LOCATION / LANDMARK] alone. No reference image required.\n\nCORE CONCEPT\n\nTransform the destination into a charming handcrafted miniature world made entirely from knitted yarn, soft felt, embroidery, and plush textile materials. Reimagine its architecture, streets, nature, transportation, and local atmosphere as a sophisticated collectible textile diorama.\n\nLANDMARK & COMPOSITION\n\nAutomatically select ONE unmistakable landmark representing [COUNTRY / CITY / LOCATION / LANDMARK] and make it the central hero.\n\nBuild a complete miniature environment around it using authentic local architecture, streets, gardens, trees, shops, landscape, and a few tiny generic yarn characters. Keep the landmark’s recognizable silhouette and defining architectural features while translating everything into rounded handmade textile forms.\n\nMATERIAL LANGUAGE\n\nEvery element should visibly feel handmade:\n- chunky knitted yarn\n- soft felt\n- embroidered details\n- woven fabric\n- stitched edges\n- wool fibers\n- plush textile surfaces\n- tiny handcrafted imperfections\n\nArchitecture should look carefully constructed from layered fabric and yarn rather than plastic, clay, or CGI.\n\nATMOSPHERE\n\nCreate a warm, playful, cozy travel atmosphere with soft natural lighting, gentle shadows, tactile fibers, rounded forms, and subtle depth. Add small destination-specific details such as local food, transportation, plants, signs, or cultural objects where they naturally enhance the scene.\n\nKeep the background simple and softly colored so the miniature world remains the focus.\n\nSTYLE\n\nArchitectural travel poster × knitted miniature diorama × handmade textile art × plush yarn world × sophisticated editorial illustration.\n\nThe result should feel like an elaborate handcrafted collectible discovered in a miniature museum — whimsical but visually refined and architecturally recognizable.\n\nCOLOR\n\nUse a harmonious palette inspired by the destination itself, combining warm neutrals with a few distinctive local accent colors. Keep the colors soft, rich, and tactile rather than overly bright.\n\nAvoid photorealism, plastic materials, smooth CGI, generic architecture, unrelated landmarks, hard geometric edges, excessive clutter, realistic humans, logos, watermarks, and flat vector illustration.\n\nFORMAT\n\n4:5 vertical, one cohesive miniature world, central landmark, rich textile detail, soft depth of field, premium handcrafted finish, highly detailed yarn and felt textures.",
+   "text": {
+    "en": {
+     "title": "Knitted yarn and felt miniature destination diorama",
+     "summary": "4:5 handcrafted travel poster reimagining an iconic landmark and surrounding town entirely out of chunky knitted yarn, soft felt, and stitched textiles.",
+     "tags": [
+      "Miniature",
+      "Textile art",
+      "Travel poster",
+      "Diorama"
+     ]
+    },
+    "zh": {
+     "title": "4:5 粗毛线针织与软毛毡微缩地标旅行立体场景",
+     "summary": "4:5 竖版手作旅行海报，将城市地标、街道与局部交通全部转译为充满绒毛质感与针脚细节的针织毛线及毛毡微缩世界。",
+     "tags": [
+      "微缩",
+      "织物手作",
+      "旅行海报",
+      "立体景观"
+     ]
+    },
+    "zh-TW": {
+     "title": "4:5 粗毛線針織與軟毛氈微縮地標旅行立體場景",
+     "summary": "4:5 直式手作旅行海報，將城市地標、街道與局部交通全部轉譯為充滿絨毛質感與針腳細節的針織毛線及毛氈微縮世界。",
+     "tags": [
+      "微縮",
+      "織物手作",
+      "旅行海報",
+      "立體景觀"
+     ]
+    },
+    "ko": {
+     "title": "4:5 뜨개 실과 펠트로 빚은 미니어처 여행 디오라마 포스터",
+     "summary": "4:5 세로 여행 아트워크로 대표 랜드마크와 거리, 자연 풍경을 두툼한 뜨개 실·부드러운 펠트·자수 직물로 만든 수공예 미니어처로 표현합니다.",
+     "tags": [
+      "미니어처",
+      "텍스타일 아트",
+      "여행 포스터",
+      "디오라마"
+     ]
+    }
+   }
+  },
+  {
+   "id": "portrait-photography-94",
+   "category": "portrait-photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "portrait-photography-94.webp"
+    ],
+    "poster": "portrait-photography-94-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "Mrpinecone888",
+    "url": "https://x.com/Mrpinecone888"
+   },
+   "sourceUrl": "https://x.com/Mrpinecone888/status/2104463222548099112",
+   "needsReference": true,
+   "preview": "生成一张9:16竖版真人练琴生活手账，以“练习一首虚构旋律”为创意主题，参考图1为唯一成年主体，锁定其脸型、发型、肤色和体型；4张人物照片沿手绘五线谱上下错落排列，分别表现坐在立式钢琴前准备、专注弹奏、停下来铅笔标记、合上琴盖轻笑，第二张最大，人物照片占页面约七成，统一穿炭灰针织上衣。以黑色照片角贴固定微黄白框，插入虚构练习便签、节拍器小快照、标签机文字“TAKE 04”和一小段原创装饰性音符；象牙白、墨黑与暗红配色，旧乐谱纸叠贴半透明描图纸，留白写“今天比昨天顺了一点”，日期“20XX.XX.XX”。高清俯拍扫描",
+   "complete": false,
+   "prompt": "生成一张9:16竖版真人练琴生活手账，以“练习一首虚构旋律”为创意主题，参考图1为唯一成年主体，锁定其脸型、发型、肤色和体型；4张人物照片沿手绘五线谱上下错落排列，分别表现坐在立式钢琴前准备、专注弹奏、停下来铅笔标记、合上琴盖轻笑，第二张最大，人物照片占页面约七成，统一穿炭灰针织上衣。以黑色照片角贴固定微黄白框，插入虚构练习便签、节拍器小快照、标签机文字“TAKE 04”和一小段原创装饰性音符；象牙白、墨黑与暗红配色，旧乐谱纸叠贴半透明描图纸，留白写“今天比昨天顺了一点”，日期“20XX.XX.XX”。高清俯拍扫描，展示铅笔擦痕、纸边翘曲、胶痕与自然层次；禁止复制完整真实乐谱、手指数量错误、键盘结构扭曲、不同照片换脸、误切身体、乱码、私人编号和悬浮纸片。",
+   "text": {
+    "en": {
+     "title": "9:16 vertical piano-practice life journal photo collage",
+     "summary": "Reference-locked overhead scan of a 9:16 scrapbook page arranging four piano-practice photos along a hand-drawn music staff with sheet-paper layers and notes.",
+     "tags": [
+      "Journal",
+      "Collage",
+      "Reference photo",
+      "Portrait"
+     ]
+    },
+    "zh": {
+     "title": "9:16 真人练琴生活手账与五线谱照片拼贴扫描",
+     "summary": "9:16 竖版俯拍手账拼贴，锁定参考人物身穿炭灰针织衫，沿手绘五线谱错落粘贴四张练琴照片，搭配旧乐谱纸、描图纸与练习便签。",
+     "tags": [
+      "手账",
+      "拼贴",
+      "参考图",
+      "人像"
+     ]
+    },
+    "zh-TW": {
+     "title": "9:16 真人練琴生活手帳與五線譜照片拼貼掃描",
+     "summary": "9:16 直式俯拍手帳拼貼，鎖定參考人物身穿炭灰針織衫，沿手繪五線譜錯落黏貼四張練琴照片，搭配舊樂譜紙、描圖紙與練習便箋。",
+     "tags": [
+      "手帳",
+      "拼貼",
+      "參考圖",
+      "人像"
+     ]
+    },
+    "ko": {
+     "title": "9:16 피아노 연습 일상 스크랩북·오선지 사진 콜라주",
+     "summary": "참조 인물의 얼굴과 체형을 고정해 손그림 오선지 위에 피아노 연습 4컷 사진과 메트로놈 메모, 악보지, 트레싱지 질감을 정밀하게 스캔한 9:16 저널입니다.",
+     "tags": [
+      "다이어리",
+      "콜라주",
+      "참조 이미지",
+      "인물"
+     ]
+    }
+   }
+  },
+  {
+   "id": "portrait-photography-95",
+   "category": "portrait-photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "portrait-photography-95.webp"
+    ],
+    "poster": "portrait-photography-95-sm.webp",
+    "width": 1067,
+    "height": 1600
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "RealLeeForest",
+    "url": "https://x.com/RealLeeForest"
+   },
+   "sourceUrl": "https://x.com/RealLeeForest/status/2115790762784997536",
+   "needsReference": false,
+   "preview": "3D render of a colossal ape-like creature whose hide is the skyscraper itself, frozen mid-climb, windows serving as scales, interior light leaking through the joints of the living facade, strong material and lighting control.",
+   "complete": true,
+   "prompt": "3D render of a colossal ape-like creature whose hide is the skyscraper itself, frozen mid-climb, windows serving as scales, interior light leaking through the joints of the living facade, strong material and lighting control.",
+   "text": {
+    "en": {
+     "title": "Colossal skyscraper-facade ape creature 3D render",
+     "summary": "Dramatic 3D render of a giant ape-like creature mid-climb whose body is built from illuminated skyscraper windows and living architectural facade.",
+     "tags": [
+      "3D render",
+      "Surreal",
+      "Architecture",
+      "Fantasy"
+     ]
+    },
+    "zh": {
+     "title": "摩天大楼立面化作巨猿鳞甲的 3D 超现实渲染",
+     "summary": "极具材质与光影张力的 3D 渲染画面，一头攀爬中的巨型类猿生物躯体由发光摩天大楼玻璃幕墙构成，室内灯光自建筑接缝透出。",
+     "tags": [
+      "3D 渲染",
+      "超现实",
+      "建筑",
+      "奇幻"
+     ]
+    },
+    "zh-TW": {
+     "title": "摩天大樓立面化作巨猿鱗甲的 3D 超現實算繪",
+     "summary": "極具材質與光影張力的 3D 算繪畫面，一頭攀爬中的巨型類猿生物軀體由發光摩天大樓玻璃帷幕構成，室內燈光自建築接縫透出。",
+     "tags": [
+      "3D 渲染",
+      "超現實",
+      "建築",
+      "奇幻"
+     ]
+    },
+    "ko": {
+     "title": "마천루 외벽이 몸체가 된 거대 유인원 3D 렌더",
+     "summary": "고층 빌딩의 창문과 외벽이 거대한 유인원 괴수의 비늘처럼 몸을 이루고, 살아 움직이는 파사드 틈새로 실내 불빛이 새어 나오는 3D 렌더입니다.",
+     "tags": [
+      "3D 렌더",
+      "초현실",
+      "건축",
+      "판타지"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-124",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-124.webp"
+    ],
+    "poster": "poster-branding-124-sm.webp",
+    "width": 1086,
+    "height": 1448
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "mehvishs25",
+    "url": "https://x.com/mehvishs25"
+   },
+   "sourceUrl": "https://x.com/mehvishs25/status/2104927737014329524",
+   "needsReference": false,
+   "preview": "Create a photorealistic high-fashion street photograph set on a charming European café street, styled like a surreal yet believable 1960s Italian fashion editorial. A young adult woman is seated gracefully along the edge of a vintage powder-blue Vespa-inspired scooter. Attached",
+   "complete": false,
+   "prompt": "Create a photorealistic high-fashion street photograph set on a charming European café street, styled like a surreal yet believable 1960s Italian fashion editorial.\n\nA young adult woman is seated gracefully along the edge of a vintage powder-blue Vespa-inspired scooter. Attached to the scooter is an unusually large, highly polished canary-yellow sidecar, creating a bold pop of color and an eccentric fashion-editorial focal point.\n\nShe wears an extravagant icy-blue couture midi dress constructed from layers of sculptural 3D ruffles, delicate shredded tulle, feather-like fabric petals, translucent organza strips, and subtle dark decorative accents. The silhouette is intentionally oversized and cloud-like, with a dramatic neckline and exaggerated architectural shoulders. The outfit should feel luxurious, theatrical, and unmistakably haute couture rather than costume-like.\n\nHer styling is distinctly retro-glamorous: sleek jet-black hair pulled into a perfectly smooth low bun with a precise center part, porcelain-toned skin, sharply defined brows, dramatic black winged eyeliner, and intensely vivid matte-red lipstick. Oversized white cat-eye sunglasses with deep black lenses complete the look.\n\nAccessories include a structured emerald-green handbag and striking yellow pointed-toe stiletto pumps featuring refined black detailing.\n\nHer pose is elegant and controlled, with a sophisticated, slightly aloof expression. Capture her entire figure naturally within the frame, emphasizing the dramatic proportions of the couture silhouette and the unusual scooter-sidecar combination.\n\nThe setting is an authentic old European café with dark wooden window frames, weathered beige plaster walls, gingham-covered outdoor tables, and a vintage red “CAFE” sign. Warm amber illumination spills from inside the café, contrasting beautifully with the cooler blue dress and scooter.\n\nPhotograph the scene with direct on-camera flash combined with the existing warm environmental lighting. Use saturated but natural colors, crisp flash highlights, subtle shadows, realistic skin texture, authentic fabric detail, and fine 35mm film grain. The final image should resemble a rare vintage Italian fashion editorial photographed for a contemporary luxury magazine.\n\nVertical 3:4 composition, full-body framing, realistic perspective, high-resolution photography, sophisticated color grading, tactile materials, natural anatomy, believable reflections, cinematic depth, premium editorial photography.\n\nAvoid: generic or minimalist café interiors, ordinary casual clothing, understated fashion, simple dresses, soft beauty lighting, artificial-looking skin, CGI appearance, illustration, anime, cartoon styling, distorted anatomy, malformed hands or feet, warped scooter geometry, unrealistic sidecar proportions, excessive blur, plastic textures, or an obviously AI-generated appearance.",
+   "text": {
+    "en": {
+     "title": "1960s Italian haute-couture scooter café street editorial",
+     "summary": "3:4 direct-flash luxury fashion photograph of a woman in an oversized icy-blue ruffled couture dress seated on a powder-blue scooter with yellow sidecar.",
+     "tags": [
+      "Fashion",
+      "Retro",
+      "Photography",
+      "Editorial"
+     ]
+    },
+    "zh": {
+     "title": "60 年代意大利街头高定长裙与粉蓝边三轮时尚大片",
+     "summary": "3:4 竖版机顶直闪复古奢华时尚摄影，穿着冰蓝立体荷叶边高定长裙的女性优雅坐在老欧洲咖啡馆街头的粉蓝小绵羊与亮黄边斗车旁。",
+     "tags": [
+      "时尚",
+      "复古",
+      "摄影",
+      "杂志大片"
+     ]
+    },
+    "zh-TW": {
+     "title": "60 年代義大利街頭高訂長裙與粉藍邊車時尚大片",
+     "summary": "3:4 直式機頂直閃復古奢華時尚攝影，穿著冰藍立體荷葉邊高訂長裙的女性優雅坐在老歐洲咖啡館街頭的粉藍偉士牌與亮黃邊車旁。",
+     "tags": [
+      "時尚",
+      "復古",
+      "攝影",
+      "雜誌大片"
+     ]
+    },
+    "ko": {
+     "title": "1960년대 이탈리아 오트쿠튀르 스쿠터·카페 거리 화보",
+     "summary": "3:4 직광 플래시 35mm 필름 화보로, 파우더 블루 스쿠터와 노란 사이드카에 앉아 아이시 블루 러플 쿠튀르 드레스를 입은 여성의 우아한 모습을 담았습니다.",
+     "tags": [
+      "패션",
+      "레트로",
+      "사진",
+      "에디토리얼"
+     ]
+    }
+   }
+  },
+  {
+   "id": "portrait-photography-96",
+   "category": "portrait-photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "portrait-photography-96.webp"
+    ],
+    "poster": "portrait-photography-96-sm.webp",
+    "width": 1067,
+    "height": 1600
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "RealLeeForest",
+    "url": "https://x.com/RealLeeForest"
+   },
+   "sourceUrl": "https://x.com/RealLeeForest/status/2115971954976997876",
+   "needsReference": false,
+   "preview": "Photorealistic cinematic view of a vast canyon of curved brass formed by a single enormous saxophone, solid ripples of sound locked in the air above the bell while warm light pools along the metal interior.",
+   "complete": true,
+   "prompt": "Photorealistic cinematic view of a vast canyon of curved brass formed by a single enormous saxophone, solid ripples of sound locked in the air above the bell while warm light pools along the metal interior.",
+   "text": {
+    "en": {
+     "title": "Vast brass canyon carved from an enormous saxophone",
+     "summary": "Photorealistic cinematic scene transforming a giant curved brass saxophone into a towering canyon with solid sound ripples hovering above the bell.",
+     "tags": [
+      "Surreal",
+      "Cinematic",
+      "Photorealistic",
+      "Music"
+     ]
+    },
+    "zh": {
+     "title": "巨型弯曲黄铜萨克斯风化作峡谷与固态声波涟漪",
+     "summary": "超现实电影感写实构图，一支硕大无比的萨克斯风弯管形成深邃黄铜峡谷，喇叭口上方凝固着实体化的金色声波涟漪。",
+     "tags": [
+      "超现实",
+      "电影感",
+      "写实",
+      "音乐"
+     ]
+    },
+    "zh-TW": {
+     "title": "巨型彎曲黃銅薩克斯風化作峽谷與固態聲波漣漪",
+     "summary": "超現實電影感寫實構圖，一支碩大無比的薩克斯風彎管形成深邃黃銅峽谷，喇叭口上方凝固著實體化的金色聲波漣漪。",
+     "tags": [
+      "超現實",
+      "電影感",
+      "寫實",
+      "音樂"
+     ]
+    },
+    "ko": {
+     "title": "거대한 색소폰이 만든 황동 협곡과 음파 물결 풍경",
+     "summary": "거대한 색소폰의 곡선 관이 광활한 황동 협곡을 이루고, 벨 위로 단단히 굳은 음파의 파동과 따뜻한 내부 반사광이 감도는 실사 시네마틱 컷입니다.",
+     "tags": [
+      "초현실",
+      "시네마틱",
+      "실사",
+      "음악"
+     ]
+    }
+   }
+  },
+  {
+   "id": "scenes-illustration-70",
+   "category": "scenes-illustration",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "scenes-illustration-70.webp"
+    ],
+    "poster": "scenes-illustration-70-sm.webp",
+    "width": 1067,
+    "height": 1600
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "RealLeeForest",
+    "url": "https://x.com/RealLeeForest"
+   },
+   "sourceUrl": "https://x.com/RealLeeForest/status/2116153153016025390",
+   "needsReference": false,
+   "preview": "Cinematic matte painting of a pale lunar plain where regolith has risen into crystalline towers around a single planted flag, the fabric frozen into permanent sails of light while fine dust hangs as suspended crystals in the low sun.",
+   "complete": true,
+   "prompt": "Cinematic matte painting of a pale lunar plain where regolith has risen into crystalline towers around a single planted flag, the fabric frozen into permanent sails of light while fine dust hangs as suspended crystals in the low sun.",
+   "text": {
+    "en": {
+     "title": "Crystalline lunar plain with frozen flag sails of light",
+     "summary": "Cinematic matte painting of a pale lunar landscape where regolith forms crystal towers around a planted flag with suspended dust crystals in low sunlight.",
+     "tags": [
+      "Sci-fi",
+      "Matte painting",
+      "Cinematic",
+      "Surreal"
+     ]
+    },
+    "zh": {
+     "title": "结晶月壤高塔与凝固光帆旗帜的月球旷野绘景",
+     "summary": "电影级科幻数字绘景，苍白月球平原的月壤围绕孤立旗帜升起为晶体高塔，旗布化作凝固光帆，微尘如晶粒般悬浮于低角度日光中。",
+     "tags": [
+      "科幻",
+      "数字绘景",
+      "电影感",
+      "超现实"
+     ]
+    },
+    "zh-TW": {
+     "title": "結晶月壤高塔與凝固光帆旗幟的月球曠野繪景",
+     "summary": "電影級科幻數位繪景，蒼白月球平原的月壤圍繞孤立旗幟升起為晶體高塔，旗布化作凝固光帆，微塵如晶粒般懸浮於低角度日光中。",
+     "tags": [
+      "科幻",
+      "數位繪景",
+      "電影感",
+      "超現實"
+     ]
+    },
+    "ko": {
+     "title": "월면 결정 탑과 빛의 돛처럼 굳은 깃발 매트 페인팅",
+     "summary": "창백한 달 평원 위 표토가 깃발 주위로 수정 탑처럼 솟아오르고 깃발 천이 빛의 돛처럼 얼어붙은 가운데 미세 먼지가 부유하는 SF 매트 페인팅입니다.",
+     "tags": [
+      "SF",
+      "매트 페인팅",
+      "시네마틱",
+      "초현실"
+     ]
+    }
+   }
+  },
+  {
+   "id": "scenes-illustration-71",
+   "category": "scenes-illustration",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "scenes-illustration-71.webp"
+    ],
+    "poster": "scenes-illustration-71-sm.webp",
+    "width": 1067,
+    "height": 1600
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "RealLeeForest",
+    "url": "https://x.com/RealLeeForest"
+   },
+   "sourceUrl": "https://x.com/RealLeeForest/status/2116938323159580866",
+   "needsReference": false,
+   "preview": "Cinematic matte painting of a floating city of solid parade balloons frozen mid-ascent, each orb a rigid tower of color while ribbons harden into bridges between them under bright festival light.",
+   "complete": true,
+   "prompt": "Cinematic matte painting of a floating city of solid parade balloons frozen mid-ascent, each orb a rigid tower of color while ribbons harden into bridges between them under bright festival light.",
+   "text": {
+    "en": {
+     "title": "Floating sky city of solid parade balloons and ribbons",
+     "summary": "Cinematic matte painting depicting giant parade balloons frozen mid-ascent as colorful towers linked by hardened ribbon bridges under bright festival light.",
+     "tags": [
+      "Fantasy",
+      "Matte painting",
+      "Surreal",
+      "Cinematic"
+     ]
+    },
+    "zh": {
+     "title": "巡游气球化作彩色高塔与缎带桥梁的空中浮城",
+     "summary": "电影级奇幻绘景，升空途中的巨型庆典气球凝固为色彩斑斓的空中高塔，飘飞的缎带硬化成彼此相连的悬空桥梁。",
+     "tags": [
+      "奇幻",
+      "数字绘景",
+      "超现实",
+      "电影感"
+     ]
+    },
+    "zh-TW": {
+     "title": "遊行氣球化作彩色高塔與緞帶橋樑的空中浮城",
+     "summary": "電影級奇幻繪景，升空途中的巨型慶典氣球凝固為色彩斑斕的空中高塔，飄飛的緞帶硬化成彼此相連的懸空橋樑。",
+     "tags": [
+      "奇幻",
+      "數位繪景",
+      "超現實",
+      "電影感"
+     ]
+    },
+    "ko": {
+     "title": "고정된 퍼레이드 풍선과 리본 다리로 엮인 공중 도시",
+     "summary": "상승 도중 굳어 버린 형형색색 퍼레이드 풍선들이 거대한 탑을 이루고 리본이 다리로 변해 하늘에 떠 있는 환상적인 매트 페인팅입니다.",
+     "tags": [
+      "판타지",
+      "매트 페인팅",
+      "초현실",
+      "시네마틱"
+     ]
+    }
+   }
+  },
+  {
+   "id": "scenes-illustration-72",
+   "category": "scenes-illustration",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "scenes-illustration-72.webp"
+    ],
+    "poster": "scenes-illustration-72-sm.webp",
+    "width": 1087,
+    "height": 1447
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "Adam38363368936",
+    "url": "https://x.com/Adam38363368936"
+   },
+   "sourceUrl": "https://x.com/Adam38363368936/status/2105537948431290407",
+   "needsReference": false,
+   "preview": "参考上传人物的面部衣着特征不发生变化。具有ins风的画面，胶片质感明显，有着轻微的噪点，同时带有运动模糊效果，给人一种平凡无奇、随手拍摄的快照既视感。画面中的主角双手抱胸，歪着头，头发随着风轻轻飘动，显得格外随性。背景是夜晚的场景，背后的车流穿梭不停，整体没有刻意的主体和构图。",
+   "complete": true,
+   "prompt": "参考上传人物的面部衣着特征不发生变化。具有ins风的画面，胶片质感明显，有着轻微的噪点，同时带有运动模糊效果，给人一种平凡无奇、随手拍摄的快照既视感。画面中的主角双手抱胸，歪着头，头发随着风轻轻飘动，显得格外随性。背景是夜晚的场景，背后的车流穿梭不停，整体没有刻意的主体和构图。",
+   "text": {
+    "en": {
+     "title": "Candid night street snapshot with film grain and blur",
+     "summary": "Instagram-style offhand night photo preserving the uploaded subject's face and outfit with folded arms, windswept hair, mild grain, motion blur, and passing traffic.",
+     "tags": [
+      "Photography",
+      "Film look",
+      "Reference photo",
+      "UGC"
+     ]
+    },
+    "zh": {
+     "title": "夜色车流背景 ins 风随手胶片感动态模糊抓拍",
+     "summary": "锁定参考人物面貌与穿着，在夜晚穿梭车流前呈现抱胸歪头、微风拂发、带轻微胶片噪点与运动模糊的随性街拍质感。",
+     "tags": [
+      "摄影",
+      "胶片感",
+      "参考图",
+      "UGC"
+     ]
+    },
+    "zh-TW": {
+     "title": "夜色車流背景 IG 風隨手底片感動態模糊抓拍",
+     "summary": "鎖定參考人物面貌與穿著，在夜晚穿梭車流前呈現抱胸歪頭、微風拂髮、帶輕微底片雜訊與動態模糊的隨性街拍質感。",
+     "tags": [
+      "攝影",
+      "底片感",
+      "參考圖",
+      "UGC"
+     ]
+    },
+    "ko": {
+     "title": "밤거리 차량 불빛 속 필름 그레인·모션 블러 스냅샷",
+     "summary": "참조 인물의 얼굴과 의상을 유지한 채 차들이 스치는 밤거리에서 팔짱을 끼고 고개를 기울인 모습을 자연스러운 모션 블러와 필름 입자로 포착합니다.",
+     "tags": [
+      "사진",
+      "필름 감성",
+      "참조 이미지",
+      "UGC"
+     ]
+    }
+   }
+  },
+  {
+   "id": "portrait-photography-98",
+   "category": "portrait-photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "portrait-photography-98.webp"
+    ],
+    "poster": "portrait-photography-98-sm.webp",
+    "width": 1067,
+    "height": 1600
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "RealLeeForest",
+    "url": "https://x.com/RealLeeForest"
+   },
+   "sourceUrl": "https://x.com/RealLeeForest/status/2116243747818377419",
+   "needsReference": false,
+   "preview": "Photorealistic cinematic view of an enormous golf ball frozen mid-flight as cratered terrain, dimples hardened into valleys and ridges, a thin arc of solid trajectory light still trailing from its surface under clear side illumination.",
+   "complete": true,
+   "prompt": "Photorealistic cinematic view of an enormous golf ball frozen mid-flight as cratered terrain, dimples hardened into valleys and ridges, a thin arc of solid trajectory light still trailing from its surface under clear side illumination.",
+   "text": {
+    "en": {
+     "title": "Enormous mid-flight golf ball as cratered terrain",
+     "summary": "Photorealistic surreal view of a giant golf ball frozen mid-flight whose dimples become dramatic valleys and ridges trailed by a solid arc of trajectory light.",
+     "tags": [
+      "Surreal",
+      "Cinematic",
+      "Photorealistic",
+      "Lighting"
+     ]
+    },
+    "zh": {
+     "title": "飞行巨型高尔夫球化作陨石坑地形的超现实景观",
+     "summary": "电影感写实超现实视角，半空定格的庞大高尔夫球表面凹坑化为深谷山脊，清晰侧光下一道固态轨迹光弧紧随其后。",
+     "tags": [
+      "超现实",
+      "电影感",
+      "写实",
+      "光影"
+     ]
+    },
+    "zh-TW": {
+     "title": "飛行巨型高爾夫球化作隕石坑地形的超現實景觀",
+     "summary": "電影感寫實超現實視角，半空定格的龐大高爾夫球表面凹坑化為深谷山脊，清晰側光下一道固態軌跡光弧緊隨其後。",
+     "tags": [
+      "超現實",
+      "電影感",
+      "寫實",
+      "光影"
+     ]
+    },
+    "ko": {
+     "title": "거대한 분화구 지형으로 변한 비행 중 골프공 초현실 뷰",
+     "summary": "공중에서 멈춘 거대한 골프공의 딤플이 계곡과 능선처럼 거친 지형을 이루고 선명한 측면광 아래 궤적의 빛이 고체처럼 뒤따르는 실사 풍경입니다.",
+     "tags": [
+      "초현실",
+      "시네마틱",
+      "실사",
+      "조명"
+     ]
+    }
+   }
+  },
+  {
+   "id": "characters-stickers-55",
+   "category": "characters-stickers",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "characters-stickers-55.webp"
+    ],
+    "poster": "characters-stickers-55-sm.webp",
+    "width": 784,
+    "height": 1168
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "StormriderStory",
+    "url": "https://x.com/StormriderStory"
+   },
+   "sourceUrl": "https://x.com/StormriderStory/status/2107902068459790479",
+   "needsReference": false,
+   "preview": "A painterly Halloween portrait of [WHO] standing on a moonlit porch, wearing an elegant costume that is clearly their own idea, not a famous character. Warm jack-o’-lantern light on the face, cool blue moonlight behind. Autumn leaves on the steps, a black cat at their feet",
+   "complete": false,
+   "prompt": "A painterly Halloween portrait of [WHO] standing on a moonlit porch, wearing an elegant costume that is clearly their own idea, not a famous character. Warm jack-o’-lantern light on the face, cool blue moonlight behind. Autumn leaves on the steps, a black cat at their feet, faint fog, one carved pumpkin glowing in the foreground. Rich oil-painting texture, cinematic but kind, no text, no watermark.",
+   "text": {
+    "en": {
+     "title": "Painterly Halloween porch portrait with black cat",
+     "summary": "Rich oil-painting Halloween portrait of a subject in an original costume on a moonlit porch lit warmly by a carved jack-o'-lantern with a black cat nearby.",
+     "tags": [
+      "Halloween",
+      "Oil painting",
+      "Portrait",
+      "Warm lighting"
+     ]
+    },
+    "zh": {
+     "title": "月夜门廊南瓜灯与黑猫油画感万圣节肖像",
+     "summary": "厚涂油画质感万圣节人像，人物身穿原创优雅装扮立于落叶门廊，暖黄南瓜灯映照面庞，脚边伏着黑猫与冷蓝月色形成对比。",
+     "tags": [
+      "万圣节",
+      "油画",
+      "人像",
+      "暖光"
+     ]
+    },
+    "zh-TW": {
+     "title": "月夜門廊南瓜燈與黑貓油畫感萬聖節肖像",
+     "summary": "厚塗油畫質感萬聖節人像，人物身穿原創優雅裝扮立於落葉門廊，暖黃南瓜燈映照面龐，腳邊伏著黑貓與冷藍月色形成對比。",
+     "tags": [
+      "萬聖節",
+      "油畫",
+      "人像",
+      "暖光"
+     ]
+    },
+    "ko": {
+     "title": "달빛 현관의 호박등·검은 고양이 유화풍 할로윈 인물화",
+     "summary": "달빛 비치는 현관에 독창적인 코스튬을 입고 선 인물을 잭오랜턴의 따뜻한 불빛과 검은 고양이, 두터운 유화 질감으로 그려낸 할로윈 초상화입니다.",
+     "tags": [
+      "할로윈",
+      "유화",
+      "인물",
+      "따뜻한 조명"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-125",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-125.webp"
+    ],
+    "poster": "poster-branding-125-sm.webp",
+    "width": 1024,
+    "height": 1536
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+   },
+   "sourceUrl": "https://x.com/Goodmanprotocol/status/2112410576509087808",
+   "needsReference": false,
+   "preview": "DESTINATION: [DESTINATION] Create a sophisticated Halloween-edition geometric travel art poster of [DESTINATION]. Vertical 2:3, high-resolution, museum-quality editorial illustration. CORE PRINCIPLE 70% recognizable landmark and authentic cityscape, 30% geometric abstraction.",
+   "complete": false,
+   "prompt": "DESTINATION: [DESTINATION]\n\nCreate a sophisticated Halloween-edition geometric travel art poster of [DESTINATION]. Vertical 2:3, high-resolution, museum-quality editorial illustration.\n\nCORE PRINCIPLE\n70% recognizable landmark and authentic cityscape, 30% geometric abstraction. Select one or two iconic landmarks as the unmistakable focal points, preserving their real silhouettes, architectural proportions and distinctive details. Simplify surrounding rooftops, streets, bridges, hills and foliage into elegant geometric color fields.\n\nCOMPOSITION\nReserve the upper 40–50% for an expansive, atmospheric twilight sky. Place only “[DESTINATION]” in small, widely spaced uppercase sans-serif lettering near the upper center. Arrange the authentic cityscape across the lower half with graceful architectural layering, compelling depth and a clear focal landmark.\n\nHALLOWEEN ATMOSPHERE\nTransform the city into an enchanting, subtly haunted autumn evening, not a horror scene. Use a dusky lavender-blue sky, a softly glowing harvest moon, a few tiny flying bats, delicate drifting clouds, copper-orange autumn leaves and warm amber lights shining through historic windows. Introduce gentle mystery, romantic twilight and understated cinematic magic. Adapt the seasonal details to the destination's actual architecture and geography. Halloween elements must remain secondary to the recognizable city.\n\nGEOMETRIC ART DIRECTION\nBlend Scandinavian editorial illustration, mid-century geometric design and refined architectural gouache painting. Use restrained arches, semicircles, rectangular planes and layered silhouettes as supporting compositional accents, never overwhelming the landmarks. Preserve an elegant balance of detailed architecture and simplified geometry.\n\nCOLOR & TEXTURE\nLimit the palette to 6–10 harmonious colors: dusty periwinkle, muted violet, midnight navy, terracotta, burnt orange, pale peach, soft ivory and warm amber. Add subtle handmade gouache, dry-brush, colored-pencil and fine paper-fiber textures. Crisp, refined museum-print quality, not glossy vector art.\n\nMOOD\nPoetic, atmospheric, quietly magical, mysterious, romantic, sophisticated, collectible Halloween travel art.\n\nAVOID\nGeneric fantasy architecture, distorted landmarks, oversized pumpkins, cartoon ghosts, witches, skeletons, horror imagery, excessive bats, neon orange, heavy black shadows, giant geometric circles, photorealism, 3D rendering, childish illustration, sepia filters, yellowed paper, decorative borders, logos, slogans and extra text.\n\nFINAL TEST\nThe viewer should recognize [DESTINATION] immediately, then discover the subtle Halloween magic. The result must feel like a contemporary fine-art travel poster rather than a Halloween party advertisement.",
+   "text": {
+    "en": {
+     "title": "Halloween-edition geometric travel art poster",
+     "summary": "2:3 Scandinavian-meets-mid-century travel poster blending 70% authentic cityscape and 30% geometric abstraction under a dusky harvest moon and subtle autumn magic.",
+     "tags": [
+      "Travel poster",
+      "Halloween",
+      "Geometric",
+      "Illustration"
+     ]
+    },
+    "zh": {
+     "title": "2:3 几何极简美学万圣节限定城市旅行海报",
+     "summary": "2:3 竖版博物馆级旅行插画海报，以 70% 写实地标结合 30% 几何色块，将城市化入紫暮丰收月、细小蝙蝠与铜橙秋叶的温柔奇幻夜色。",
+     "tags": [
+      "旅行海报",
+      "万圣节",
+      "几何",
+      "插画"
+     ]
+    },
+    "zh-TW": {
+     "title": "2:3 幾何極簡美學萬聖節限定城市旅行海報",
+     "summary": "2:3 直式博物館級旅行插畫海報，以 70% 寫實地標結合 30% 幾何色塊，將城市化入紫暮豐收月、細小蝙蝠與銅橙秋葉的溫柔奇幻夜色。",
+     "tags": [
+      "旅行海報",
+      "萬聖節",
+      "幾何",
+      "插畫"
+     ]
+    },
+    "ko": {
+     "title": "2:3 할로윈 에디션 기하학 도시 여행 아트 포스터",
+     "summary": "70%의 사실적 랜드마크와 30%의 미드센추리 기하학 면 분할을 결합해 연보라빛 황혼과 보름달, 가을 낙엽의 낭만적인 할로윈 밤을 그린 2:3 포스터입니다.",
+     "tags": [
+      "여행 포스터",
+      "할로윈",
+      "기하학",
+      "일러스트"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-126",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-126.webp"
+    ],
+    "poster": "poster-branding-126-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+   },
+   "sourceUrl": "https://x.com/Goodmanprotocol/status/2114946920372466002",
+   "needsReference": false,
+   "preview": "UNIVERSAL PROMPT - PREMIUM FOOD × TYPOGRAPHY EDITORIAL POSTER | 9:16 Create a premium, photorealistic food editorial poster featuring [FOOD / DISH NAME], combining luxury commercial food photography with oversized, elegant editorial typography. FOOD PRESENTATION: Showcase the",
+   "complete": false,
+   "prompt": "UNIVERSAL PROMPT - PREMIUM FOOD × TYPOGRAPHY EDITORIAL POSTER | 9:16\n\nCreate a premium, photorealistic food editorial poster featuring [FOOD / DISH NAME], combining luxury commercial food photography with oversized, elegant editorial typography.\n\nFOOD PRESENTATION: Showcase the dish as the hero subject, emphasizing its authentic ingredients, signature textures, natural colors, preparation details, and irresistible visual appeal. Style it with refined plating, realistic proportions, appetizing highlights, and meticulous attention to culinary authenticity.\n\nTYPOGRAPHY & COMPOSITION: Feature [DISH NAME] in enormous, sophisticated, high-contrast serif typography inspired by Bodoni or Didone typefaces. Use a carefully selected color that complements the food and background. Integrate the dish with the headline, allowing it to overlap selected letterforms naturally, moving between foreground and background to create convincing three-dimensional depth. Maintain clear readability and strong visual hierarchy.\n\nINGREDIENT DETAILS: Incorporate authentic ingredients associated with the dish through subtle visual elements, carefully placed garnishes, or refined editorial annotations. Include a concise ingredient line: [KEY INGREDIENTS]. Add a delicate culinary interaction where appropriate, such as a spoon lifting a bite, a fork cutting through the dish, a sauce drizzle, or fine ingredient particles falling through the composition.\n\nCOLOR PALETTE: Use a cohesive palette inspired by the dish, combining a sophisticated background tone, rich food-inspired colors, subtle highlights, and restrained metallic accents where appropriate. Maintain tonal harmony, luxurious contrast, and a premium editorial finish.\n\nEDITORIAL DETAILS: Include an elegant italic subtitle, [SUBTITLE / CULINARY TAGLINE], alongside small, purposeful labels such as “CRAFTED WITH CARE,” “[COUNTRY / REGION OF ORIGIN],” and “[DISH CATEGORY].” Adapt all wording to the subject. Keep supporting text minimal, meaningful, correctly spelled, and professionally aligned.\n\nLIGHTING & TEXTURE: Use refined studio lighting, realistic shadows, natural reflections, subtle depth of field, and hyperrealistic surface details. Capture the authentic textures of every ingredient, from delicate crumbs and creamy layers to glossy sauces, crisp edges, or fresh garnishes, as appropriate to the dish.\n\nART DIRECTION: Luxury culinary magazine meets premium restaurant advertising. Sophisticated, contemporary, visually striking, meticulously art-directed, and commercially polished. Balance oversized typography, realistic food photography, and generous negative space without overcrowding the composition.\n\nOUTPUT REQUIREMENTS: Vertical 9:16 aspect ratio, ultra-detailed, high-resolution, print-quality aesthetic, photorealistic food styling, refined typography, physically believable depth, and a clean, cohesive layout.\n\nAVOID: Watermarks, random logos, gibberish text, misspellings, excessive decorative elements, artificial food textures, unrealistic proportions, impossible object placement, distorted typography, cartoonish rendering, and cluttered composition.",
+   "text": {
+    "en": {
+     "title": "9:16 luxury food and oversized Bodoni typography poster",
+     "summary": "Vertical culinary poster weaving hyper-realistic plated food through monumental Bodoni/Didone display type with layered ingredients and concise editorial notes.",
+     "tags": [
+      "Food",
+      "Typography",
+      "Poster",
+      "Advertising"
+     ]
+    },
+    "zh": {
+     "title": "9:16 高级美食摄影与巨型衬线体叠压排版海报",
+     "summary": "9:16 竖版餐厅广告大片，让精致摆盘菜肴与 Bodoni 风格的超大高对比衬线标题前后交错穿插，营造立体空间层次与高级食材注记。",
+     "tags": [
+      "美食",
+      "文字排版",
+      "海报",
+      "广告"
+     ]
+    },
+    "zh-TW": {
+     "title": "9:16 高級美食攝影與巨型襯線體疊壓排版海報",
+     "summary": "9:16 直式餐廳廣告大片，讓精緻擺盤菜餚與 Bodoni 風格的超大高對比襯線標題前後交錯穿插，營造立體空間層次與高級食材註記。",
+     "tags": [
+      "美食",
+      "文字排版",
+      "海報",
+      "廣告"
+     ]
+    },
+    "ko": {
+     "title": "9:16 럭셔리 푸드 사진·초대형 세리프 타이포 포스터",
+     "summary": "9:16 세로형 미식 에디토리얼 포스터로, 요리와 거대한 보도니 계열 세리프 타이포가 앞뒤로 자연스럽게 겹치며 입체감과 고급스러운 위계를 만듭니다.",
+     "tags": [
+      "음식",
+      "타이포그래피",
+      "포스터",
+      "광고"
+     ]
+    }
+   }
+  },
+  {
+   "id": "scenes-illustration-74",
+   "category": "scenes-illustration",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "scenes-illustration-74.webp"
+    ],
+    "poster": "scenes-illustration-74-sm.webp",
+    "width": 1600,
+    "height": 1200
+   },
+   "ratio": "4:3",
+   "author": {
+    "name": "heathergreen",
+    "url": "https://x.com/heathergreen"
+   },
+   "sourceUrl": "https://x.com/heathergreen/status/2116334340942819341",
+   "needsReference": false,
+   "preview": "A charming colored-pencil illustration of a ceramic coffee mug shaped like Santa Claus, with Santa’s floppy red hat curving around to form the mug’s handle. The mug is filled with rich coffee and a generous swirl of whipped cream, with cinnamon sticks peeking out; use loose",
+   "complete": false,
+   "prompt": "A charming colored-pencil illustration of a ceramic coffee mug shaped like Santa Claus, with Santa’s floppy red hat curving around to form the mug’s handle. The mug is filled with rich coffee and a generous swirl of whipped cream, with cinnamon sticks peeking out; use loose, hastily drawn yet artful strokes, visible pencil texture, warm festive colors, and a softly textured off-white paper background.",
+   "text": {
+    "en": {
+     "title": "Colored-pencil Santa-shaped ceramic coffee mug illustration",
+     "summary": "Loose, artful colored-pencil illustration on off-white paper depicting a Santa Claus mug whose floppy red hat forms the handle, topped with whipped cream and cinnamon.",
+     "tags": [
+      "Illustration",
+      "Christmas",
+      "Hand-drawn",
+      "Food"
+     ]
+    },
+    "zh": {
+     "title": "彩铅手绘圣诞老人造型陶瓷咖啡杯插画",
+     "summary": "柔和米白纸面上的松弛感彩铅插画，以垂落红帽作手柄的圣诞老人马克杯盛满浓郁咖啡、奶油旋涡与肉桂棒，节日暖意十足。",
+     "tags": [
+      "插画",
+      "圣诞",
+      "手绘",
+      "美食"
+     ]
+    },
+    "zh-TW": {
+     "title": "色鉛筆手繪聖誕老人造型陶瓷咖啡杯插畫",
+     "summary": "柔和米白紙面上的鬆弛感色鉛筆插畫，以垂落紅帽作手柄的聖誕老人馬克杯盛滿濃鬱咖啡、鮮奶油旋渦與肉桂棒，節日暖意十足。",
+     "tags": [
+      "插畫",
+      "聖誕節",
+      "手繪",
+      "美食"
+     ]
+    },
+    "ko": {
+     "title": "산타 모양 도자기 커피 머그 색연필 손그림 일러스트",
+     "summary": "늘어진 빨간 모자가 손잡이가 된 산타 머그컵에 진한 커피와 휘핑크림, 시나몬 스틱을 담아 포근한 색연필 터치로 그린 일러스트입니다.",
+     "tags": [
+      "일러스트",
+      "크리스마스",
+      "손그림",
+      "음식"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-127",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-127.webp"
+    ],
+    "poster": "poster-branding-127-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "prernaverse",
+    "url": "https://x.com/prernaverse"
+   },
+   "sourceUrl": "https://x.com/prernaverse/status/2105939234485903694",
+   "needsReference": false,
+   "preview": "[ A vertical hand-drawn illustration in watercolor and ink, whimsical spooky-cute Halloween storybook style. Heavy black ink outlines, loose watercolor washes, soft grey shading, textured paper feel. Cosy and calm, not scary. A friendly skeleton sits on the ground, leaning back",
+   "complete": false,
+   "prompt": "[ A vertical hand-drawn illustration in watercolor and ink, whimsical spooky-cute Halloween storybook style. Heavy black ink outlines, loose watercolor washes, soft grey shading, textured paper feel. Cosy and calm, not scary.\n\nA friendly skeleton sits on the ground, leaning back against a huge gnarled tree. Big rounded skull, oversized solid black eye sockets, small triangular nose hole, jaw slightly open with a row of teeth. Thick black outlines on the ribcage, spine and limbs, bones shaded white to grey. Both hands hold an open dark book, reading. Knees bent, legs resting on a thick bed of fallen leaves.\n\nMassive tree trunk fills the left and top, deep dark vertical bark lines. Thick branches reach right, heavy with orange and reddish-brown autumn leaves, a few falling. A black vintage metal lantern hangs from a branch, a lit candle inside casting a warm golden glow over the skeleton, the book and the ground. Glowing sparks float around it.\n\nFive carved pumpkins: one big jack-o'-lantern lower-left foreground, one big lower-right, three small ones clustered mid-right. Glowing yellow-orange eyes and toothy grins. A second open book lies face-down lower-left, pages fanned. Ground covered in orange, rust and brown leaves.\n\nDark moody blue-grey night background, faint bare tree silhouettes in the distance right. High contrast chiaroscuro, lantern as the main light source, warm circular glow, deep shadows.\n\nPalette: warm autumn oranges, reds and yellows against cool dark blue-grey and stark white bone. Vertical 9:16. ]",
+   "text": {
+    "en": {
+     "title": "9:16 watercolor-and-ink cozy skeleton reading by lantern",
+     "summary": "Whimsical spooky-cute 9:16 storybook illustration of a friendly skeleton reading under a gnarled autumn tree lit by a warm candle lantern and glowing pumpkins.",
+     "tags": [
+      "Halloween",
+      "Watercolor",
+      "Illustration",
+      "Storybook"
+     ]
+    },
+    "zh": {
+     "title": "9:16 树下提灯夜读的萌趣骷髅水彩墨线万圣节插画",
+     "summary": "9:16 竖版治愈暗黑童书插画，粗黑墨线与柔和蓝灰水彩晕染出老树、红叶与发光南瓜，一只温和的小骷髅在暖黄灯笼下静静翻书。",
+     "tags": [
+      "万圣节",
+      "水彩",
+      "插画",
+      "绘本风"
+     ]
+    },
+    "zh-TW": {
+     "title": "9:16 樹下提燈夜讀的萌趣骷髏水彩墨線萬聖節插畫",
+     "summary": "9:16 直式療癒暗黑童書插畫，粗黑墨線與柔和藍灰水彩暈染出老樹、紅葉與發光南瓜，一隻溫和的小骷髏在暖黃燈籠下靜靜翻書。",
+     "tags": [
+      "萬聖節",
+      "水彩",
+      "插畫",
+      "繪本風"
+     ]
+    },
+    "ko": {
+     "title": "9:16 등불 아래 책 읽는 아기자기한 해골 수채·펜화 일러스트",
+     "summary": "9:16 세로형 동화풍 할로윈 일러스트로, 굵은 잉크 외곽선과 수채 번짐 속에 늙은 나무 아래서 랜턴 불빛에 기대어 독서하는 다정한 해골을 그렸습니다.",
+     "tags": [
+      "할로윈",
+      "수채화",
+      "일러스트",
+      "동화풍"
+     ]
+    }
+   }
+  },
+  {
+   "id": "portrait-photography-102",
+   "category": "portrait-photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "portrait-photography-102.webp"
+    ],
+    "poster": "portrait-photography-102-sm.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "promptdig",
+    "url": "https://x.com/promptdig"
+   },
+   "sourceUrl": "https://x.com/promptdig/status/2111517544938962982",
+   "needsReference": false,
+   "preview": "Photorealistic misty mountain lake at dawn. Soft blue water, lavender mist, peach light on the peaks. Small wooden rowboat near shore, left of center. Low-detail sky, calm dark water. Film grain. No text, no people, no birds.",
+   "complete": true,
+   "prompt": "Photorealistic misty mountain lake at dawn. Soft blue water, lavender mist, peach light on the peaks. Small wooden rowboat near shore, left of center. Low-detail sky, calm dark water. Film grain. No text, no people, no birds.",
+   "text": {
+    "en": {
+     "title": "Misty mountain lake at dawn with wooden rowboat",
+     "summary": "Quiet, film-grained dawn landscape photograph showing soft blue water, lavender mist, peach-lit mountain peaks, and a small wooden rowboat near shore.",
+     "tags": [
+      "Landscape",
+      "Photography",
+      "Film look",
+      "Minimal"
+     ]
+    },
+    "zh": {
+     "title": "黎明薄雾山湖与岸边小木船胶片风光摄影",
+     "summary": "极简静谧自然风光提示词，淡蓝湖水、薰衣草色晨雾与蜜桃色山巅辉光相互映衬，岸边偏左停泊一叶小木舟并带细腻胶片颗粒。",
+     "tags": [
+      "风光",
+      "摄影",
+      "胶片感",
+      "极简"
+     ]
+    },
+    "zh-TW": {
+     "title": "黎明薄霧山湖與岸邊小木船底片風光攝影",
+     "summary": "極簡靜謐自然風光提示詞，淡藍湖水、薰衣草色晨霧與蜜桃色山巔輝光相互映襯，岸邊偏左停泊一葉小木舟並帶細膩底片顆粒。",
+     "tags": [
+      "風景",
+      "攝影",
+      "底片感",
+      "極簡"
+     ]
+    },
+    "ko": {
+     "title": "새벽 안개 낀 산정 호수와 나룻배 필름 풍경 사진",
+     "summary": "라벤더빛 물안개와 복숭아빛 봉우리 여명이 비치는 고요한 호수, 왼편 물가의 작은 나무 배를 차분한 필름 그레인으로 담은 풍경 사진입니다.",
+     "tags": [
+      "풍경",
+      "사진",
+      "필름 감성",
+      "미니멀"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-129",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-129.webp"
+    ],
+    "poster": "poster-branding-129-sm.webp",
+    "width": 1080,
+    "height": 1094
+   },
+   "ratio": "1:1",
+   "author": {
+    "name": "abs_crea8or",
+    "url": "https://x.com/abs_crea8or"
+   },
+   "sourceUrl": "https://x.com/abs_crea8or/status/2104946492305756454",
+   "needsReference": true,
+   "preview": "Add a small premium gold crown-and-shield monogram emblem in the lower-right corner featuring elegant initials such as “ABS”, designed like a luxury personal-brand crest. Use the uploaded image as the visual composition, posing, lighting, and styling reference. Create an",
+   "complete": false,
+   "prompt": "Add a small premium gold crown-and-shield monogram emblem in the lower-right corner featuring elegant initials such as “ABS”, designed like a luxury personal-brand crest.\n\nUse the uploaded image as the visual composition, posing, lighting, and styling reference.\n\nCreate an ultra-realistic 3×3 professional studio portrait grid featuring the same stylish adult man across all nine frames. Maintain consistent facial identity, skin tone, hairstyle, outfit, lighting, and background throughout the entire grid.\n\nThe man has a clean short low-cut haircut with a neat natural hairline. He is completely clean-shaven — absolutely no beard, no mustache, no stubble, and no visible facial hair.\n\nDress him in a sophisticated all-black formal outfit: a perfectly tailored black suit jacket over a clean black button-up shirt, paired with black trousers. Add a refined silver or black luxury wristwatch and a subtle white pocket square. No necklace, no earrings, and no unnecessary accessories.\n\nShow nine different natural expressions and poses:\n\n1. Warm close-up portrait with a confident genuine smile.\n\n2. Formal waist-up portrait with arms folded across the chest.\n\n3. Playful confident pose pointing toward the camera with one eye slightly closed.\n\n4. Thoughtful portrait with one hand resting gently beneath the chin.\n\n5. Candid laughing pose with an energetic, natural smile and relaxed hands.\n\n6. Relaxed seated pose in an armchair, body slightly turned while looking off-camera.\n\n7. Conversational seated pose with both hands gesturing naturally as if speaking.\n\n8. Elegant side-profile portrait showing the clean haircut and sharp jawline.\n\n9. Friendly seated portrait leaning slightly forward with hands clasped and a soft confident smile.\n\nUse a smooth neutral charcoal-gray studio background in every frame, soft diffused key lighting, subtle fill light, natural skin texture, realistic facial details, soft shadows, crisp suit fabric, and professional corporate-editorial photography.\n\nKeep the framing balanced and sophisticated with thin clean white dividers separating all nine portraits.\n\nPhotography style: premium executive headshot, luxury personal branding campaign, editorial studio photography, 85mm portrait lens look, shallow depth of field, photorealistic skin, natural proportions, sharp facial focus, high dynamic range, cinematic but professional lighting, 8K detail.\n\nImportant: same person in every frame, consistent hairstyle and wardrobe, completely clean-shaven face with zero beard or mustache, no distorted hands, no duplicated fingers, no facial inconsistencies, no warped clothing, no text, no logos.",
+   "text": {
+    "en": {
+     "title": "3x3 executive black-suit studio portrait grid with crest",
+     "summary": "Reference-guided 3x3 headshot grid of a clean-shaven man in an all-black tailored suit across nine distinct natural poses, finished with a subtle gold monogram crest.",
+     "tags": [
+      "Portrait",
+      "3x3 grid",
+      "Reference photo",
+      "Branding"
+     ]
+    },
+    "zh": {
+     "title": "3×3 全黑西装商务男士棚拍九宫格与金标徽章",
+     "summary": "依据参考图呈现 3×3 商务精英影棚肖像九宫格，统一全黑裁剪西装与干净面庞，九种自然神态动作搭配右下角金色盾徽水印。",
+     "tags": [
+      "人像",
+      "九宫格",
+      "参考图",
+      "品牌"
+     ]
+    },
+    "zh-TW": {
+     "title": "3×3 全黑西裝商務男士攝影棚九宮格與金標徽章",
+     "summary": "依據參考圖呈現 3×3 商務菁英攝影棚肖像九宮格，統一全黑剪裁西裝與乾淨面龐，九種自然神態動作搭配右下角金色盾徽水印。",
+     "tags": [
+      "人像",
+      "九宮格",
+      "參考圖",
+      "品牌"
+     ]
+    },
+    "ko": {
+     "title": "골드 문장 엠블럼이 들어간 3x3 블랙 슈트 스튜디오 인물 그리드",
+     "summary": "참조 구도를 바탕으로 올블랙 맞춤 정장을 입은 남성의 9가지 자연스러운 표정과 포즈를 3x3 스튜디오 헤드샷 그리드와 골드 크레스트로 구성합니다.",
+     "tags": [
+      "인물",
+      "3x3 그리드",
+      "참조 이미지",
+      "브랜딩"
+     ]
+    }
+   }
+  },
+  {
+   "id": "infographics-35",
+   "category": "infographics",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "infographics-35.webp"
+    ],
+    "poster": "infographics-35-sm.webp",
+    "width": 1417,
+    "height": 1110
+   },
+   "ratio": "5:4",
+   "author": {
+    "name": "Gdgtify",
+    "url": "https://x.com/Gdgtify"
+   },
+   "sourceUrl": "https://x.com/Gdgtify/status/2115289705851879927",
+   "needsReference": false,
+   "preview": "4 images: 4:5, stunning art movements of different decades: INPUT: $ SUBJECT Create ONE tall vertical illustrated poster about $ SUBJECT. The image must automatically reinterpret $ SUBJECT as a playful, dense, symbolic character-collage. ──────────────────────────────── SEMANTIC",
+   "complete": false,
+   "prompt": "4 images: 4:5, stunning art movements of different decades: INPUT: $ SUBJECT\n\nCreate ONE tall vertical illustrated poster about $ SUBJECT.\n\nThe image must automatically reinterpret $ SUBJECT as a playful,\ndense, symbolic character-collage.\n\n────────────────────────────────\n\nSEMANTIC RESEARCH\n\nAnalyze $ SUBJECT and infer:\n\nSUBJECT_TYPE =\n    city\n    place\n    historical event\n    decade / era\n    cultural movement\n    invention\n    scientific event\n    person\n    sport\n    country\n    institution\n    technology\n    franchise\n    abstract topic\n    other\n\nTITLE = shortest instantly recognizable name for $ SUBJECT\n\nHERO =\nchoose the strongest central character or personification.\n\nHERO may be:\n    a person\n    explorer\n    historical figure\n    citizen\n    mascot\n    profession\n    archetype\n    invented representative character\n\nDo NOT force a person if the subject is better represented by\nan object, machine, animal, landmark, or symbolic figure.\n\nICON_SET = select 8–16 highly recognizable subject-specific elements.\n\nPossible classes:\n\n    landmarks\n    buildings\n    transportation\n    foods\n    tools\n    inventions\n    animals\n    clothing\n    products\n    documents\n    symbols\n    flags\n    signs\n    machines\n    technologies\n    landscapes\n    historical artifacts\n    cultural objects\n    entertainment objects\n\nSCENE_SET = infer 2–5 important environments or moments.\n\nTEXT_SNIPPETS = infer only a few short useful labels such as:\n\n    dates\n    locations\n    transit names\n    famous phrases\n    event names\n    eras\n    institutions\n\nNever turn the poster into an infographic.\n\n────────────────────────────────\n\nCENTRAL CHARACTER SYSTEM\n\nCreate one oversized friendly central character.\n\nVisual anatomy:\n\n            SYMBOL / OBJECT\n       icon      icon      icon\n\n              ◉   ◉\n             CENTRAL\n             CHARACTER\n          ┌─────────────┐\n          │ SUBJECT     │\n          │ WORLD       │\n          │ EMBEDDED    │\n          │ INSIDE BODY │\n          └─────────────┘\n\n     object   landmark   object\n\n             SHOES / BASE\n\n          HUGE TITLE BELOW\n\nThe HERO occupies roughly 55–70% of the poster height.\n\nTreat the body as a CONTAINER FOR THE SUBJECT.\n\nExamples:\n\ncity →\ncityscape forms torso or clothing\n\nhistorical event →\nevent scene spreads across suit/body\n\ndecade →\nfashion, technology and entertainment occupy clothing and surroundings\n\nscience →\nequipment, diagrams and discoveries populate body\n\ncountry →\nlandmarks, foods, wildlife and culture become costume\n\ninvention →\ncomponents and consequences become surrounding characters\n\n────────────────────────────────\n\nANTHROPOMORPHIC PROP RULE\n\nGive selected secondary objects:\n\n    oversized googly eyes\n    tiny curved smiles\n    simplified limbs only when useful\n\nExamples:\n\ntaxi\npizza\nplanet\nflag\ncamera\ncassette\nrobot\nrocket\nbuilding\nfood\ntool\n\nmay become friendly miniature characters.\n\nDo NOT anthropomorphize everything.\n\nApproximately 30–50% of important props may have faces.\n\nThis creates the playful children's-editorial feeling.\n\n────────────────────────────────\n\nCOMPOSITION\n\nUse a dense vertical pyramid composition.\n\nTOP:\nsmall floating icons / symbols\n\nUPPER CENTER:\nlarge hero face\n\nMIDSECTION:\nlargest concentration of landmarks,\nobjects and subject-specific scenes\n\nLOWER SECTION:\ntransportation / food / secondary objects /\nground-level details\n\nBOTTOM:\nmassive subject title\n\nUse overlapping scale changes aggressively.\n\nObjects may float beside the hero.\n\nBuildings may emerge directly from clothing.\n\nVehicles may drive across the torso.\n\nLandmarks may sit behind the head.\n\nObjects may extend beyond the body silhouette.\n\nThe composition should feel like one enormous\nillustrated sticker collage, NOT separate panels.\n\n────────────────────────────────\n\nSTYLE\n\nplayful mid-century children's editorial illustration\n× contemporary paper-cut collage\n× 1960s educational poster\n× kawaii object character design\n× bold retro souvenir graphics\n\nUse:\n\nflat vector-like shapes\ncut-paper construction\nslightly imperfect handmade geometry\nsimple rounded characters\nlarge circular eyes\ntiny smiling mouths\nminimal noses\nprimitive geometric anatomy\nfriendly disproportion\nthick simplified silhouettes\nsubtle printed-paper grain\nsoft screenprint texture\nvery restrained shading\nclean crisp edges\noccasional paper overlap\nslight tactile depth\n\nAvoid:\n\nphotorealism\n3D CGI\nglossy plastic\nanime rendering\nrealistic anatomy\ntiny inaccessible detail\ncomplex gradients\nheavy shadows\n\n────────────────────────────────\n\nCOLOR\n\nInfer a vivid palette from $ SUBJECT.\n\nPrefer:\n\nsunny yellow\nvermillion red\nbright cobalt blue\nleaf green\nturquoise\nwarm coral\nblack\ncream\n\nUse approximately 5–8 dominant colors.\n\nColors should feel screenprinted rather than digitally luminous.\n\nBackground:\n\nwarm ivory / aged cream paper\nwith very subtle fibers and speckling.\n\n────────────────────────────────\n\nTYPOGRAPHY\n\nTITLE must be huge.\n\nUse chunky retro display lettering:\n\nbold condensed block letters\nirregular handmade proportions\nslight extrusion or black offset shadow\nhigh-contrast alternating colors\n\nTITLE should occupy approximately 15–22% of the poster.\n\nExamples of hierarchy:\n\nNEW YORK\n\nTHE\n1980s\n\nMOON\nLANDING\n\nUse line breaks based on the semantic rhythm of $ SUBJECT.\n\nOptional tiny decorative motifs around title:\n\nburst rays\nwaves\nmini skyline\nsun\nstars\nheart\nsimple emblem\n\nDo NOT overload the poster with text.\n\n────────────────────────────────\n\nSUBJECT ADAPTATION\n\nIf $ SUBJECT is a CITY:\n\nchoose a representative resident or traveler\n+\nlandmarks\ntransit\nfood\nstreet signs\narchitecture\nlocal wildlife\ncultural objects.\n\nIf $ SUBJECT is an ERA / DECADE:\n\nchoose a person wearing era-specific fashion\n+\ntechnology\nmusic\nmedia\ntoys\narchitecture\ntransportation\nconsumer objects\nvisual motifs.\n\nIf $ SUBJECT is a HISTORICAL EVENT:\n\nmake the central participant or archetype the hero\n+\ndate\nkey machinery\nsymbols\nlocations\nparticipants\nartifacts\nscientific or political context.\n\nIf $ SUBJECT is SCIENCE:\n\nchoose scientist / explorer / symbolic figure\n+\nequipment\ndiscoveries\nmodels\nobjects\ndiagrams\nrelevant environments.\n\nIf $ SUBJECT is abstract:\n\ninvent a visual metaphor first,\nthen populate it with concrete symbolic objects.\n\n────────────────────────────────\n\nVISUAL DENSITY\n\nHero = dominant.\n\nMajor subject icons = 6–10.\n\nMinor decorative icons = 4–10.\n\nEvery major area of the poster should contain meaningful subject information,\nbut retain small breathing spaces between clusters.\n\nThe viewer should understand $ SUBJECT\nbefore reading the title.\n\n────────────────────────────────\n\nFINAL IMAGE\n\none single vertical poster\napproximately 2:3 aspect ratio\n\nwarm cream background\n\ncentral oversized friendly character\n\ndense subject-specific object collage\n\nseveral selectively anthropomorphized props\n\nbright retro colors\n\npaper-cut / screenprint texture\n\nmassive chunky title at bottom\n\njoyful, educational, collectible,\ninstantly readable,\nhighly specific to $ SUBJECT.\n\nNO grid.\nNO panels.\nNO generic stock icons.\nNO style-description text inside artwork.",
+   "text": {
+    "en": {
+     "title": "Mid-century paper-cut symbolic character-collage poster",
+     "summary": "Structured semantic prompt that turns any subject into a dense 2:3 retro paper-cut collage poster with an oversized central hero container, googly-eyed props, and chunky display title.",
+     "tags": [
+      "Poster",
+      "Papercraft",
+      "Collage",
+      "Retro"
+     ]
+    },
+    "zh": {
+     "title": "中世纪复古剪纸拼贴风符号化主题大海报系统",
+     "summary": "深度语义结构化提示词，将任意城市、年代或科学主题转译为以巨大友好主体作容器、搭配拟人小物件与粗厚复古标题的 2:3 丝网剪纸海报。",
+     "tags": [
+      "海报",
+      "纸艺",
+      "拼贴",
+      "复古"
+     ]
+    },
+    "zh-TW": {
+     "title": "中世紀復古剪紙拼貼風符號化主題大海報系統",
+     "summary": "深度語意結構化提示詞，將任意城市、年代或科學主題轉譯為以巨大友好主體作容器、搭配擬人小物件與粗厚復古標題的 2:3 絹印剪紙海報。",
+     "tags": [
+      "海報",
+      "紙藝",
+      "拼貼",
+      "復古"
+     ]
+    },
+    "ko": {
+     "title": "미드센추리 페이퍼컷 상징 캐릭터 콜라주 포스터",
+     "summary": "입력 주제를 분석해 주제 세계관을 몸 안에 품은 거대한 중앙 캐릭터와 눈이 달린 귀여운 소품, 굵은 레트로 제목을 2:3 스크린프린트 질감으로 엮습니다.",
+     "tags": [
+      "포스터",
+      "페이퍼 크래프트",
+      "콜라주",
+      "레트로"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-130",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-130.webp"
+    ],
+    "poster": "poster-branding-130-sm.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "Gdgtify",
+    "url": "https://x.com/Gdgtify"
+   },
+   "sourceUrl": "https://x.com/Gdgtify/status/2108491912168567167",
+   "needsReference": false,
+   "preview": "16:9, 2x2 grid, Do this for 4 most important decades in history: INPUT_TOPIC ::= \"<insert movie / game / manga / franchise here>\" [TOPIC_ANALYSIS] From INPUT_TOPIC, infer and assign: - STRUCTURE: the most iconic multi-space location (base, ship, tower, household, HQ). - ROOMS",
+   "complete": false,
+   "prompt": "16:9, 2x2 grid, Do this for 4 most important decades in history: INPUT_TOPIC ::= \"<insert movie / game / manga / franchise here>\" [TOPIC_ANALYSIS] From INPUT_TOPIC, infer and assign: - STRUCTURE: the most iconic multi-space location (base, ship, tower, household, HQ). - ROOMS: 3–4 distinct zones inside, each with its own function and palette. - RESIDENTS: 5–7 characters distributed across rooms, each mid-action and appropriate to its zone. - EASTER_EGGS: 10+ recognizable props, signage, and a DEEP_CUT detail hidden in one room. - LIGHT_LOGIC: how each zone is lit differently (screen glow, warm lamp, daylight slot). <scene> ::= <shell> \"+\" <room_grid> \"+\" <residents> \"+\" <dense_dressing> \"+\" <render_env> <shell> ::= \"a single isometric building-block of STRUCTURE with two adjoining walls and the roof cut away on a clean section line, floating in a plain neutral void, true architecture and materials\" <room_grid> ::= \"ROOMS stacked and adjacent inside the shell — each a fully realized tiny space with its own [LIGHT_LOGIC], floor, and furniture, separated by visible interior walls and stairs\" <residents> ::= \"RESIDENTS placed one-to-two per room, each genuinely doing something tied to that zone (cooking, repairing, monitoring, resting), correctly scaled to the furniture; two of them interacting across a doorway\" <dense_dressing> ::= \"EASTER_EGGS distributed by room — props, posters, gear, clutter that is full but readable — with the DEEP_CUT detail tucked into one corner for fans to find\" <render_env> ::= \"clean 3D render, soft global illumination plus the per-room practical lights, gentle ambient occlusion in the corners, true isometric 45° camera, neutral seamless backdrop, crisp throughout\" [INSTRUCTION] Render one image of <scene>, deriving STRUCTURE, ROOMS, RESIDENTS, and EASTER_EGGS from INPUT_TOPIC. Density is zoned: each room reads on its own, residents act, lighting differs per space. Miniature isometric cutaway.",
+   "text": {
+    "en": {
+     "title": "16:9 2x2 miniature isometric cutaway diorama grid",
+     "summary": "Grammar-structured prompt building a 2x2 grid of four isometric cutaway architectural blocks populated with zone-lit rooms, acting residents, and fan Easter eggs.",
+     "tags": [
+      "Miniature",
+      "3D render",
+      "2x2 grid",
+      "Isometric"
+     ]
+    },
+    "zh": {
+     "title": "16:9 四宫格微缩等轴测剖面建筑生态箱",
+     "summary": "语法规则驱动的 16:9 2×2 四宫格提示词，将主题拆解为双面剖开的等轴测微缩建筑块，内设独立照明房间、互动角色与隐藏彩蛋。",
+     "tags": [
+      "微缩",
+      "3D 渲染",
+      "四宫格",
+      "等轴测"
+     ]
+    },
+    "zh-TW": {
+     "title": "16:9 四宮格微縮等軸測剖面建築生態箱",
+     "summary": "語法規則驅動的 16:9 2×2 四宮格提示詞，將主題拆解為雙面剖開的等軸測微縮建築塊，內設獨立照明房間、互動角色與隱藏彩蛋。",
+     "tags": [
+      "微縮",
+      "3D 渲染",
+      "四宮格",
+      "等軸測"
+     ]
+    },
+    "ko": {
+     "title": "16:9 2x2 미니어처 아이소메트릭 단면 디오라마 그리드",
+     "summary": "형식 문법으로 주제를 분석해 방마다 조명이 다른 3~4개 구역과 활동 중인 인물, 이스터에그를 담은 45도 아이소메트릭 절단 모형 2x2 그리드를 만듭니다.",
+     "tags": [
+      "미니어처",
+      "3D 렌더",
+      "2x2 그리드",
+      "아이소메트릭"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-ads-46",
+   "category": "product-ads",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "product-ads-46.webp"
+    ],
+    "poster": "product-ads-46-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "thepromptpulse",
+    "url": "https://x.com/thepromptpulse"
+   },
+   "sourceUrl": "https://x.com/thepromptpulse/status/2105563629454348547",
+   "needsReference": true,
+   "preview": "Hyper-realistic IMAX-level Netflix-style watercolor fashion illustration, 9:16 vertical. Use the uploaded image as the primary visual reference and preserve the exact facial identity, proportions, and defining features. Create a woman wearing a dusty-pink cropped jacket over a",
+   "complete": false,
+   "prompt": "Hyper-realistic IMAX-level Netflix-style watercolor fashion illustration, 9:16 vertical. Use the uploaded image as the primary visual reference and preserve the exact facial identity, proportions, and defining features. Create a woman wearing a dusty-pink cropped jacket over a ribbed pink fitted top with a dark inner layer at the neckline, distressed blue short jeans and layered bracelets, standing upright with a relaxed slight lean, her torso facing mostly toward the viewer, left arm hanging naturally beside her thigh while her right arm bends forward and her right hand grips the neck of a guitar-like instrument crossing horizontally in front of her waist; her shoulders stay relaxed and her stance feels casual and confident. Her face tilts slightly upward and toward the camera with a bright gentle smile, softly raised cheeks, relaxed eyes looking directly forward, naturally lifted brows, relaxed jaw and softly closed lips, giving her a cheerful, warm and carefree expression. Her medium-length dark-brown hair is worn loose with a slightly messy natural texture, soft waves and uneven flowing strands around the shoulders, a loose center-to-slight-side part, wispy strands crossing the forehead and several fine flyaways extending outward to create an airy hand-painted movement. Fair luminous porcelain skin with a bright ivory to light beige tone and a neutral-cool undertone, rendered with delicate watercolor texture and soft translucent blush on the cheeks. Keep the background mostly white textured watercolor paper with a large irregular pale peach-pink watercolor wash behind the figure, with softly feathered edges and a few scattered paint splashes. Use gentle diffuse illustrated lighting with soft highlights along the face, hair and jacket and very subtle shadow washes beneath the chin, hair and clothing folds. Colour grade with a soft pastel palette of blush pink, dusty rose, muted blue, warm beige and clean ivory, low contrast, delicate saturation, creamy highlights and very light grey shadows. Apply a refined watercolor-and-fine-ink filter with visible paper grain, translucent layered pigment, soft pigment bleeding, delicate brush edges, subtle ink outlines and natural colour variation while keeping the face and important details clean and expressive.  \nNegative prompt: changed identity, distorted anatomy, extra fingers, malformed hands, broken instrument, harsh digital rendering, photorealistic skin, 3D CGI, muddy colours, text, watermark.",
+   "text": {
+    "en": {
+     "title": "9:16 watercolor fashion portrait with guitar from reference",
+     "summary": "Reference-locked 9:16 watercolor-and-ink fashion illustration of a woman in a dusty-pink cropped jacket and denim shorts holding a guitar against a soft peach wash.",
+     "tags": [
+      "Watercolor",
+      "Fashion",
+      "Reference photo",
+      "Illustration"
+     ]
+    },
+    "zh": {
+     "title": "9:16 手绘水彩细墨线怀抱吉他少女时尚插画",
+     "summary": "锁定参考人物面貌的 9:16 竖版水彩时尚插画，描摹身穿灰粉短外套与牛仔短裤、手握琴颈浅笑的少女，背后以淡桃粉水彩晕染留白。",
+     "tags": [
+      "水彩",
+      "时尚",
+      "参考图",
+      "插画"
+     ]
+    },
+    "zh-TW": {
+     "title": "9:16 手繪水彩細墨線懷抱吉他少女時尚插畫",
+     "summary": "鎖定參考人物面貌的 9:16 直式水彩時尚插畫，描摹身穿灰粉短外套與牛仔短褲、手握琴頸淺笑的少女，背後以淡桃粉水彩暈染留白。",
+     "tags": [
+      "水彩",
+      "時尚",
+      "參考圖",
+      "插畫"
+     ]
+    },
+    "ko": {
+     "title": "9:16 참조 기반 기타를 든 수채화 패션 일러스트",
+     "summary": "참조 사진의 얼굴 정체성을 유지한 채 더스티 핑크 크롭 재킷과 데님 반바지를 입고 기타를 든 여성을 부드러운 복숭아빛 수채 번짐 위에 그려냅니다.",
+     "tags": [
+      "수채화",
+      "패션",
+      "참조 이미지",
+      "일러스트"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-131",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-131.webp"
+    ],
+    "poster": "poster-branding-131-sm.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "Gdgtify",
+    "url": "https://x.com/Gdgtify"
+   },
+   "sourceUrl": "https://x.com/Gdgtify/status/2116874397294453180",
+   "needsReference": false,
+   "preview": "2x2 grid, 16:9, do this for 4 favorite international snacks of different decades: INPUT: $ SUBJECT // ======================================================== // EXPERIMENTAL VISUAL EQUATION // ======================================================== ($ SUBJECT) + (oversized",
+   "complete": false,
+   "prompt": "2x2 grid, 16:9, do this for 4 favorite international snacks of different decades: INPUT: $ SUBJECT\n\n// ========================================================\n// EXPERIMENTAL VISUAL EQUATION\n// ========================================================\n\n($ SUBJECT)\n\n+ (oversized cheerful paper-cut hero)\n\n+ (vintage graphic poster color)\n\n+ (bold black minimalist pictograms)\n\n+ (custom symbolic letterform engineering)\n\n+ (physically constructed material typography)\n\n+ (premium editorial micro-labels)\n\n+ (strong negative space and iconic simplicity)\n\n- (generic clip-art collage)\n\n- (unrelated decorative objects)\n\n- (random literal food textures)\n\n- (flat generic font)\n\n- (photorealistic character rendering)\n\n- (fixed panel arrangement)\n\n= [SEMANTIC TYPOGRAPHIC WORLD]\n\n// ========================================================\n// 1. DEFINE THE SUBJECT\n// ========================================================\n\nS = analyze($ SUBJECT)\n\nNODES = {\n    identity: core_identity(S),\n    label: shortest_title(S),\n    concept: primary_meaning(S),\n    metaphors: rank(visual_metaphors(S), 3..6),\n    symbols: rank(iconic_symbols(S), 5..10),\n    materials: infer_materials(S),\n    palette: infer_colors(S),\n    emotional_tone: infer_mood(S)\n}\n\n// ========================================================\n// 2. CREATE THREE VISUAL SCALES\n// ========================================================\n\nMACRO = {\n    giant_subject_or_title,\n    immediate_recognition,\n    bold_composition\n}\n\nMESO = {\n    illustrative_character,\n    symbolic_typography,\n    physical_material_detail\n}\n\nMICRO = {\n    minimalist_pictograms,\n    tiny_narrative_objects,\n    small_editorial_annotations\n}\n\nRENDERING RULE:\n\nMACRO establishes identity.\n\nMESO communicates personality.\n\nMICRO explains meaning.\n\n// ========================================================\n// 3. MATERIALIZE THE WORD\n// ========================================================\n\nWORD = NODES.label\n\nFor each letter L:\n\n    G = preserve_glyph_geometry(L)\n\n    M = choose_relevant_material(\n        L,\n        NODES.materials\n    )\n\n    O = infer_symbolic_object(\n        L,\n        NODES.symbols\n    )\n\n    L_final = construct(\n        G,\n        material=M,\n        integrated_symbol=O,\n        readability=\"high\"\n    )\n\nEnsure the lettering appears\nmanufactured, grown, sculpted,\nassembled, or naturally formed.\n\nUse whichever process is\nsemantically meaningful.\n\n// ========================================================\n// 4. GENERATE GRAPHIC CHARACTER ENERGY\n// ========================================================\n\nCHARACTER = stylize(\n    NODES.identity,\n    mode=\"playful cut-paper illustration\"\n)\n\nCharacter properties:\n\n- highly simplified shapes\n- expressive, recognizable identity\n- thick graphic outlines\n- rich flat colors\n- handmade paper texture\n- confident central gesture\n- meaningful interaction with the title\n\nFor an abstract subject,\ncreate an inventive symbolic figure.\n\nFor an object or brand,\npreserve its core silhouette.\n\n// ========================================================\n// 5. CONSTRUCT THE ICON SYSTEM\n// ========================================================\n\nICONS = map(\n    NODES.symbols,\n    to=\"minimal black pictograms\"\n)\n\nICON_RULES:\n\nStroke = bold\nDetail = low\nRecognition = high\nNegative_space = generous\nStyle = consistent\n\nRepresent relationships with:\n\nsmall arrows,\nsymbolic object groupings,\ncompact silhouettes,\nsimple environmental sketches,\nor meaningful spatial sequences.\n\n// ========================================================\n// 6. TRANSFORM THE VISUAL DIMENSIONS\n// ========================================================\n\nDefine a dimensional field D:\n\nD = 0 for negative space\nD = 1 for line-based iconography\nD = 2 for paper-cut illustration\nD = 3 for material typography\n\nTRANSITION LOGIC:\n\nAt important semantic intersections:\n\n    black_line_icon\n        -> flat_color_shape\n        -> dimensional_material_object\n\nThe transitions are driven\nby the subject's meaning.\n\nA symbolic icon may emerge\nfrom within the word.\n\nAn illustrative object\nmay become a physical fragment.\n\nA letter stroke may turn\ninto a miniature environment.\n\nAvoid separating the visual\nsystems into unrelated blocks.\n\n// ========================================================\n// 7. COMPOSITION SOLVER\n// ========================================================\n\nOptimize:\n\nIMPACT =\n    subject_recognition\n    + typography_readability\n    + conceptual_relevance\n    + character_expression\n    + material_authenticity\n    + icon_clarity\n\nMinimize:\n\nNOISE =\n    redundant_symbols\n    + unnecessary_text\n    + decorative_clutter\n    + generic_materials\n    + disconnected_visual_layers\n\nCOMPOSITION = maximize(IMPACT - NOISE)\n\n// ========================================================\n// 8. COLOR ENGINE\n// ========================================================\n\nSelect the palette from the subject.\n\nDefault aesthetic:\n\n- warm ivory paper\n- confident black outlines\n- three or four vivid accent colors\n- realistically colored materials\n- subtle vintage texture\n\nFor serious, dramatic, or technical\nsubjects, reduce playful saturation.\n\nFor cheerful or cultural subjects,\nincrease graphic color energy.\n\n// ========================================================\n// 9. FINAL RENDERING\n// ========================================================\n\nCreate a single image.\n\nThe giant material typography\nforms the main compositional anchor.\n\nThe playful illustrated subject\ninteracts with the title.\n\nBlack-and-white pictograms\ncreate a secondary knowledge world.\n\nMeaningful typographic transformations\nconnect all elements.\n\nUse a clean background and\nstrong visual hierarchy.\n\nAllow the subject to determine\nthe final balance.\n\nOUTPUT:\n\nA radical graphic-design hybrid\nwhere typography becomes a physical\nobject, illustration becomes a\ncharacter-driven narrative, and\nminimalist symbols become a visual\nlanguage explaining $ SUBJECT.\n\nThe result should feel like an\niconic collectible cultural poster\ncreated from paper-cut illustration,\nclever typographic design,\nand premium sculptural art.",
+   "text": {
+    "en": {
+     "title": "16:9 2x2 semantic material typography & paper-cut poster",
+     "summary": "Algorithmic visual-equation prompt creating a 2x2 grid of 16:9 cultural posters combining sculpted material lettering, cut-paper heroes, and minimalist black pictograms.",
+     "tags": [
+      "Typography",
+      "Papercraft",
+      "Poster",
+      "2x2 grid"
+     ]
+    },
+    "zh": {
+     "title": "16:9 材质化立体字效与剪纸视觉方程四宫格海报",
+     "summary": "代码方程风格的实验排版提示词，在 16:9 四宫格中将主题构造成由相关物理材质塑造的巨型标题字母、剪纸主角与黑白极简象形图解。",
+     "tags": [
+      "文字排版",
+      "纸艺",
+      "海报",
+      "四宫格"
+     ]
+    },
+    "zh-TW": {
+     "title": "16:9 材質化立體字效與剪紙視覺方程四宮格海報",
+     "summary": "程式碼方程風格的實驗排版提示詞，在 16:9 四宮格中將主題建構成由相關物理材質塑造的巨型標題字母、剪紙主角與黑白極簡象形圖解。",
+     "tags": [
+      "文字排版",
+      "紙藝",
+      "海報",
+      "四宮格"
+     ]
+    },
+    "ko": {
+     "title": "16:9 2x2 시맨틱 머티리얼 타이포·페이퍼컷 포스터",
+     "summary": "주제에 맞는 물리적 재질로 빚은 거대 타이포그래피와 종이 오리기 캐릭터, 미니멀한 검은 픽토그램을 결합한 16:9 2x2 실험 포스터 시스템입니다.",
+     "tags": [
+      "타이포그래피",
+      "페이퍼 크래프트",
+      "포스터",
+      "2x2 그리드"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-132",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-132.webp"
+    ],
+    "poster": "poster-branding-132-sm.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "Gdgtify",
+    "url": "https://x.com/Gdgtify"
+   },
+   "sourceUrl": "https://x.com/Gdgtify/status/2111750383185867204",
+   "needsReference": false,
+   "preview": "2x2 gird, 16:9, effects that has never been tried before CLASSIFY(input) → { domain: op_art × psychophysical_design × vector_geometry × perceptual_attack intent: induce + fatigue + disorient (controlled retinal vibration, tunnel vision) audience: gallery curators, album-art",
+   "complete": false,
+   "prompt": "2x2 gird, 16:9, effects that has never been tried before CLASSIFY(input) → {\n  domain:      op_art × psychophysical_design × vector_geometry × perceptual_attack\n  intent:      induce + fatigue + disorient (controlled retinal vibration, tunnel vision)\n  audience:    gallery curators, album-art directors, editorial designers, rave poster market\n  platform:    1:1 vector print, screen-native square, large-format poster\n  complexity:  extreme (angular quantization, ring-meshing constraints, luminance-sawtooth\n                        color sequencing, hard-edge purity, single-origin radial symmetry)\n}\n\nCORE DESIGN LAWS (IMMUTABLE):\n  ⚠ ONE ORIGIN. HARD EDGES. THE CYCLE IS THE ENGINE.\n  • Symmetry: strict radial from a SINGLE infinite point at exact frame center.\n  • Rings: 20–30 dense concentric bands; {{SHAPE_MODULE}} interlocks ring-to-ring (zipper).\n  • Contrast: maximum; brightest adjacent to darkest; colors cycle in a repeating 4-period.\n  • Purity: 2D vector ONLY. ¬3D ¬shadows ¬texture ¬smooth gradients (vignette excepted).\n  • Atmosphere: corner vignette → tunnel vision; vibe = psychedelic, mathematical.\n\nSEMANTIC_VARIABLES (AI infers from {{CONCEPT}}):\n  {{CONCEPT}}        → [e.g., Vertigo, Hypnosis, Panic, Euphoria]\n  {{SHAPE_MODULE}}   → repeating unit [sawtooth, sine, dots, chevrons, stairs]\n  {{PALETTE[4]}}     → 4-color high-contrast scheme\n  {{MOTION_VECTOR}}  → implied motion [spiral inward, radiate outward, vibrating static]\n  {{RING_COUNT}}     → integer ∈ [20, 30]\n  {{COLOR_CYCLE}}    → repeating 4-period order (its luminance order = drift direction)\n  {{PHASE_DRIFT}}    → per-ring angular phase increment (encodes the motion vector)\n\nINFERENCE_EXAMPLE ({{CONCEPT}} = \"VERTIGO\"):\n  {{SHAPE_MODULE}} = \"inward-pointing sawtooth teeth (descending stair profile)\"\n  {{PALETTE}}      = [signal_yellow # FFD400, jet_black # 0A0A0A,\n                      ultramarine # 002FA3, paper_white # F8F6F0]\n  {{MOTION_VECTOR}}= \"spiral inward (descent)\"\n  {{RING_COUNT}}   = 26\n  {{COLOR_CYCLE}}  = yellow → black → white → ultramarine → repeat",
+   "text": {
+    "en": {
+     "title": "16:9 2x2 radial op-art psychophysical vector grid",
+     "summary": "Spec-style 16:9 2x2 prompt generating four hard-edged 2D radial optical-illusion posters with 20–30 interlocking concentric rings and 4-color luminance cycles.",
+     "tags": [
+      "Op art",
+      "Vector",
+      "Geometric",
+      "2x2 grid"
+     ]
+    },
+    "zh": {
+     "title": "16:9 四宫格径向视错觉欧普艺术纯矢量海报",
+     "summary": "参数化 16:9 四宫格提示词，仅用纯硬边 2D 矢量与 20–30 圈咬合同心环带及四色循环序列，构建令人目眩的心理物理视错觉几何海报。",
+     "tags": [
+      "视错觉",
+      "矢量",
+      "几何",
+      "四宫格"
+     ]
+    },
+    "zh-TW": {
+     "title": "16:9 四宮格徑向視錯覺歐普藝術純向量海報",
+     "summary": "參數化 16:9 四宮格提示詞，僅用純硬邊 2D 向量與 20–30 圈咬合同心環帶及四色循環序列，建構令人目眩的心理物理視錯覺幾何海報。",
+     "tags": [
+      "視錯覺",
+      "向量",
+      "幾何",
+      "四宮格"
+     ]
+    },
+    "ko": {
+     "title": "16:9 2x2 방사형 옵아트 착시 벡터 포스터 그리드",
+     "summary": "중심 한 점에서 뻗어 나오는 20~30겹의 맞물린 동심원과 4색 고대비 순환을 순수 2D 하드엣지 벡터로 구현하는 16:9 2x2 옵아트 포스터입니다.",
+     "tags": [
+      "옵아트",
+      "벡터",
+      "기하학",
+      "2x2 그리드"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-133",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-133.webp"
+    ],
+    "poster": "poster-branding-133-sm.webp",
+    "width": 1200,
+    "height": 1600
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "ou_zhen599",
+    "url": "https://x.com/ou_zhen599"
+   },
+   "sourceUrl": "https://x.com/ou_zhen599/status/2108255531567898645",
+   "needsReference": false,
+   "preview": "Create a Cannes-grade vertical poster ad for an original premium pasta brand, VELLORA, merging the warmth of a plated dish, the tactile authority of luxury food photography, and the restraint of a curator-led graphic poster. The core idea is a single continuous ribbon of",
+   "complete": false,
+   "prompt": "Create a Cannes-grade vertical poster ad for an original premium pasta brand, VELLORA, merging the warmth of a plated dish, the tactile authority of luxury food photography, and the restraint of a curator-led graphic poster. The core idea is a single continuous ribbon of lemon-butter tagliatelle physically twisting around typography, making pasta and letters structurally inseparable. The pasta remains the true visual hero, while the letter interaction delivers the conceptual impact.\n\nUse a tall minimalist composition on a warm ivory paper-plaster background with subtle tactile grain and generous negative space. From the upper-left, a polished vintage-gold fork enters diagonally, holding a compact nest of glossy tagliatelle near the top center. From this lifted forkful, one continuous strand descends vertically through the poster, tightening, looping, crossing, and relaxing with believable weight and gravity. At the center, place one monumental ultra-bold black serif display word: \"COIL\". The pasta wraps around the letter stems, passes behind counters, crosses in front of key edges, and re-emerges with precise occlusion, natural contact shadows, and elegant tension. The strand continues below and resolves near the lower-right with a fresh lemon wedge accent, keeping the movement vertically unified.\n\nRender the pasta with exceptional realism: silky ribbons with slight width variation, rich butter emulsion, subtle lemon zest, cracked black pepper, delicate grated aged cheese, and restrained parsley flecks. The noodles should feel freshly tossed, elastic, heavy, and luxurious, with visible drag, torsion, overlap, and sauce cling. Add only a few curated crumbs, pepper granules, zest curls, and tiny herb leaves close to the strand so the image feels alive without clutter. The fork must feel premium and tactile, with brushed metallic highlights, slight edge wear, and refined reflection control.\n\nTypography must be entirely original and treated as graphic architecture. At the top center, place a small premium brand lockup reading \"VELLORA\" with the micro-line \"pasta atelier\". Top-right: \"CITRUS ZEST / CULTURED BUTTER / AGED CHEESE / CRACKED PEPPER\", with a small italic line beneath: \"Simple elements. Lasting craving.\" The main central word is \"COIL\". In the lower-left, place \"Lemon Velvet Tagliatelle\", with the line \"fresh ribbons in a butter-bright sauce with a lifted citrus finish\". Mid-right: \"Tangled into flavor.\" Bottom-right: a restrained numeric marker \"128\" with the tiny line \"single serve\". All lettering must feel custom-designed, beautifully kerned, spatially embedded, and tonally harmonized with the food, never crude, generic, or blocking the key pasta interaction.\n\nUse soft directional daylight from the upper-left with refined studio discipline. The forkful catches creamy highlights, the black display word feels dense and premium without dead flat black, and the pasta carries luminous buttery reflections with layered shadows where it crosses the letters. Build a strong tonal step between the pale background, the dark central word, and the golden pasta so the concept reads instantly from a distance. Color hierarchy: 60% warm ivory and cream paper tones, 25% golden pasta and butter hues, 10% deep black typography, 5% lemon yellow and herb green accents. The overall mood is bright, tactile, elegant, modern, and quietly indulgent.\n\nMaterials must feel physically coherent and expensive: matte-ink or painted letter surface with subtle paper response, glossy butter-coated pasta with fine semolina texture, irregular grated cheese, crisp pepper granules, moist lemon flesh, and softly reflective metal. Hyper-real food photography merged with high-end editorial poster design, luxury print-ad finish, crisp readable text, believable gravity, clean background, strong product-first hierarchy, no clutter.\n\nAvoid floating noodles without support logic, broken or melted strands, warped fork structure, unreadable text, generic menu-board styling, garnish overload, muddy shadows, dirty paper stains, dead black slabs, plastic-looking sauce, stiff pasta geometry, cheap glow, random particles, compositing artifacts, distorted letters, style drift, accidental resemblance to any real brand, or extra props that weaken the central noodle-and-typography interaction.",
+   "text": {
+    "en": {
+     "title": "Cannes-grade pasta poster with tagliatelle coiled around type",
+     "summary": "Vertical luxury food-ad poster for fictional brand VELLORA where a single ribbon of lemon-butter tagliatelle physically wraps through bold 'COIL' serif lettering.",
+     "tags": [
+      "Advertising",
+      "Food",
+      "Typography",
+      "Poster"
+     ]
+    },
+    "zh": {
+     "title": "柠檬黄油宽面缠绕立体字母“COIL”戛纳级海报广告",
+     "summary": "为虚构意面品牌 VELLORA 打造的垂直商业海报，暖象牙底色上镀金餐叉挑起的宽面顺滑穿梭缠绕黑色巨幅“COIL”衬线字母。",
+     "tags": [
+      "广告",
+      "美食",
+      "文字排版",
+      "海报"
+     ]
+    },
+    "zh-TW": {
+     "title": "檸檬奶油寬麵纏繞立體字母「COIL」坎城級海報廣告",
+     "summary": "為虛構義大利麵品牌 VELLORA 打造的垂直商業海報，暖象牙底色上鍍金餐叉挑起的寬麵順滑穿梭纏繞黑色巨幅「COIL」襯線字母。",
+     "tags": [
+      "廣告",
+      "美食",
+      "文字排版",
+      "海報"
+     ]
+    },
+    "ko": {
+     "title": "‘COIL’ 타이포를 휘감는 레몬 버터 탈리아텔레 광고 포스터",
+     "summary": "가상 파스타 브랜드 VELLORA를 위한 세로형 광고 포스터로, 금빛 포크에서 이어진 면발이 거대한 'COIL' 세리프 글자 앞뒤를 입체적으로 감싸며 내려옵니다.",
+     "tags": [
+      "광고",
+      "음식",
+      "타이포그래피",
+      "포스터"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-134",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-134.webp"
+    ],
+    "poster": "poster-branding-134-sm.webp",
+    "width": 1200,
+    "height": 1600
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "ou_zhen599",
+    "url": "https://x.com/ou_zhen599"
+   },
+   "sourceUrl": "https://x.com/ou_zhen599/status/2108252496737292631",
+   "needsReference": false,
+   "preview": "Create a Cannes-level vertical poster ad for an original overseas beer brand, SHORELINE STANDARD: a premium coastal lager campaign where a hyper-real chilled can and a sunlit shoreline merge into one physically believable, graphically commanding image. The can is the absolute",
+   "complete": false,
+   "prompt": "Create a Cannes-level vertical poster ad for an original overseas beer brand, SHORELINE STANDARD: a premium coastal lager campaign where a hyper-real chilled can and a sunlit shoreline merge into one physically believable, graphically commanding image. The can is the absolute visual leader; the beach, sea, boats, underwater seal, and typography function as one unified brand system.\n\nUse a high-angle near-top-down view with a slight diagonal tilt. A giant emerald-green aluminum can lies diagonally across the border between pale sand and shallow turquoise water, occupying the central-left field and dominating the poster. The shoreline creates a clean diagonal split. The can feels oversized but grounded, with its lower body pressing slightly into the sand and its upper side nearing the waterline. In the upper beach zone, add tiny sunbathers, towels, footprints, and sparse miniature leisure activity as scale rhythm only, never portrait subjects. In the upper-right water area, place two elegant leisure boats near shore. On the right half beneath the water, embed a huge semi-transparent circular brand seal. Along the far-right edge, place a bold vertical brand wordmark as a clean graphic column.\n\nThe hero can must feel premium and hyper-real: cold aluminum realism, dense micro-condensation, varied droplet size, fine embossed texture, crisp print registration, realistic pull-tab, silver rim detail, subtle natural scuffs, and believable wet metallic sheen. Brand design is original and iconic: deep emerald base, off-white lettering, restrained coral-red emblem, refined silver details. Primary can text: \"SHORELINE STANDARD\", \"COASTAL LAGER\", \"BREWED FOR OPEN WATER\". Any other can text should stay minimal, premium, and art-directed.\n\nBuild a tropical shoreline with creamy warm sand, translucent mint-to-turquoise shallows, delicate foam traces, visible shallow seabed gradients, and clean coastal clarity. Keep the beach real but edited toward a design-led ad aesthetic: airy spacing, elegant negative space, simplified micro-activity, no clutter. The giant can, underwater seal, and right-edge typography must feel like one integrated poster logic.\n\nUse bright coastal afternoon sunlight from the upper-left. Light cuts crisply across the can, emphasizing condensation, casting a soft shadow over the sand, adding luminous sparkle on the water, and creating clear tonal separation between lit metal, shaded undercurve, pale shoreline, and translucent sea. Color system: 60% luminous aqua, sea-glass green, pale coastal light; 30% warm sand, soft ivory, muted mineral beige; 10% saturated emerald product tones with restrained coral-red accents. The feeling is fresh, premium, expansive, and sharply art-directed, with stronger contrast than a flat lifestyle image while staying clean and elegant.\n\nMaterials must be highly convincing: cold tactile aluminum, realistic droplet adhesion and highlight response, fine granular sand with slight compression under the can, shallow refractive water with subtle distortion over the embedded seal so it feels submerged yet readable. Boats are realistic and crisp but secondary. The whole poster should carry luxury FMCG finish, museum-clean composition, and international ad-award polish.\n\nTypography must be fully original and treated as graphic architecture. Top-left: a small premium circular badge reading \"SHORELINE STANDARD\" with \"coastal brewed lager\". Right edge: a large vertical wordmark \"SHORELINE\" in a bold custom rounded sans-serif, functioning as a green graphic pillar. Underwater circular seal on the right half: \"SHORELINE STANDARD\", \"COASTAL LAGER\", and \"OPEN TO HORIZONS\" as a translucent emblem. Bottom-left: a compact logo lockup using the coral-red emblem beside \"SHORELINE STANDARD\". All text must feel polished, spatially embedded, tonally unified, never crude, flat black, or blocking the can.\n\nLuxury commercial poster, product-first hierarchy, precise scale contrast, crisp readable typography, unified brand system, clean negative space, realistic boats, realistic miniature beach figures, grounded can placement, hyper-detailed condensation, elegant diagonal structure, premium print-poster finish. No clutter, warped can geometry, broken pull-tab, unreadable text, accidental resemblance to any real beer brand, muddy shadows, dead black patches, floating objects, malformed people, distorted boats, cheap glow, over-saturated water, random decorative debris, compositing artifacts, or weak product emphasis.",
+   "text": {
+    "en": {
+     "title": "Coastal beer ad with giant condensation can on shoreline",
+     "summary": "High-angle vertical ad poster for fictional lager SHORELINE STANDARD placing an oversized frosted emerald aluminum can diagonally across sand and turquoise shallows.",
+     "tags": [
+      "Advertising",
+      "Product",
+      "Poster",
+      "Typography"
+     ]
+    },
+    "zh": {
+     "title": "海岸线巨型冰镇啤酒罐与水下徽印商业海报广告",
+     "summary": "高角度斜俯拍商业海报，虚构品牌 SHORELINE STANDARD 的巨型祖母绿冷凝水珠铝罐斜卧沙滩与碧绿浅海交界，配合水下圆印与右侧竖排字标。",
+     "tags": [
+      "广告",
+      "产品",
+      "海报",
+      "文字排版"
+     ]
+    },
+    "zh-TW": {
+     "title": "海岸線巨型冰鎮啤酒罐與水下徽印商業海報廣告",
+     "summary": "高角度斜俯拍商業海報，虛構品牌 SHORELINE STANDARD 的巨型祖母綠冷凝水珠鋁罐斜臥沙灘與碧綠淺海交界，配合水下圓印與右側直排字標。",
+     "tags": [
+      "廣告",
+      "產品",
+      "海報",
+      "文字排版"
+     ]
+    },
+    "ko": {
+     "title": "해변과 바닷물 경계에 놓인 초대형 맥주 캔 광고 포스터",
+     "summary": "가상 라거 브랜드 SHORELINE STANDARD의 물방울 맺힌 거대 에메랄드빛 알루미늄 캔이 모래사장과 에메랄드 해수면을 가로지르는 하이앵글 광고 포스터입니다.",
+     "tags": [
+      "광고",
+      "제품",
+      "포스터",
+      "타이포그래피"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-135",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-135.webp"
+    ],
+    "poster": "poster-branding-135-sm.webp",
+    "width": 1200,
+    "height": 1600
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "ou_zhen599",
+    "url": "https://x.com/ou_zhen599"
+   },
+   "sourceUrl": "https://x.com/ou_zhen599/status/2108178899305955696",
+   "needsReference": false,
+   "preview": "Create a Cannes-grade vertical poster ad for an original overseas biscuit brand, HOURMARK, with Butter Dip Rounds as the absolute hero. Preserve the exact logic of a high-overhead ultra-wide lifestyle poster: a large round dark walnut table fills the lower two-thirds as the main",
+   "complete": false,
+   "prompt": "Create a Cannes-grade vertical poster ad for an original overseas biscuit brand, HOURMARK, with Butter Dip Rounds as the absolute hero. Preserve the exact logic of a high-overhead ultra-wide lifestyle poster: a large round dark walnut table fills the lower two-thirds as the main stage; at its center, a white ceramic teacup fused with a minimal analog clock face forms the conceptual core. In the upper frame, a smiling young woman stands beyond the table, secondary in scale, reaching from the upper-left toward the camera, delicately holding one biscuit very close to the lens directly above the cup-clock, freezing the instant before dipping. On the right side of the table, place the premium biscuit pack diagonally, fully readable. On the lower-left, place a small tray with three extra biscuits. Preserve the circular composition, the foreground-to-center-to-product visual loop, generous negative space, and elegant tabletop typography rhythm.\n\nSet this in a refined domestic interior edited into a premium lifestyle set: blush clay and muted butter-cream walls, warm walnut furniture, pale stone floor, sparse indoor greenery, framed wall art, and one open doorway with soft depth. Keep the environment realistic but gallery-clean so nothing competes with the product. The woman should feel authentic, warm, and approachable, with natural dark hair, an understated ivory floral dress, and a relaxed smile toward the biscuit and cup. She is emotional context only, never stronger than the product.\n\nThe hero biscuit must look hyper-real and edible: crisp baked pores, scalloped edge, golden toasted gradient, dry buttery surface, believable thickness, subtle crumbs. The packaging must feel premium and physically convincing, in amber gold, deep cobalt, and brushed copper, with realistic laminated reflections, precise crimped edges, clean print registration, and premium FMCG proportions. The walnut tabletop shows rich grain and soft specular rolloff. The cup-clock is smooth white ceramic with a matte dial and slim dark hands; the tea surface shows controlled amber reflection and a gentle meniscus.\n\nUse late-afternoon four-o’clock light as the narrative anchor. Main light enters from the right-back side, soft but directional, wrapping across the fingers, biscuit texture, cup rim, and pack edges. Build refined contrast so the product gains volume and authority. Add subtle floor bounce and environmental fill to avoid dead blacks. Keep shadows warm, transparent, and clean. Color system: 60% warm cream, blush clay, pale stone; 30% walnut brown, toasted biscuit gold, amber tea; 10% cobalt and copper accents on the pack and selected graphic details. The overall image should feel premium, tactile, calm, and sharply art-directed.\n\nTypography must be original, not copied, and integrated as graphic composition within the scene. In the top-right, place a small premium logo badge reading \"HOURMARK\" with the micro-line \"crafted for the pause\". Around the cup-clock and tabletop arc, integrate custom rounded display lettering in warm cream and apricot tones: \"PAUSE, PERFECTED\" and \"THE FOUR O'CLOCK RITUAL\". Near the pack, place a small elegant product note: \"butter tea biscuits\". Typography should feel polished, sculpted, and spatially embedded, sharing the same light and color logic, never flat black text, and never blocking the biscuit, hand, or packaging.\n\nCommercial poster finish, hyper-real product rendering, product-first hierarchy, elegant perspective, believable anatomy, unified light logic, clean negative space, coherent object contact, subtle luxury print sensibility, refined advertising concept, museum-clean composition, high material readability. No clutter, random particles, decorative crystals, floating objects, duplicated products, broken fingers, warped biscuit geometry, malformed hands, unreadable or gibberish text, pack distortion, perspective collapse, muddy haze, dirty shadows, dead black patches, overdone CGI gloss, style drift, irrelevant props, extra branding, human name, or cheap poster effects.",
+   "text": {
+    "en": {
+     "title": "Overhead tea-biscuit ad with clock-teacup centerpiece",
+     "summary": "Vertical lifestyle poster ad for fictional biscuit brand HOURMARK showing a high-overhead walnut table, a ceramic teacup fused with a clock face, and a close-up dipping biscuit.",
+     "tags": [
+      "Advertising",
+      "Food",
+      "Product",
+      "Poster"
+     ]
+    },
+    "zh": {
+     "title": "午后四点时钟茶杯与黄油饼干俯拍商业广告海报",
+     "summary": "虚构饼干品牌 HOURMARK 垂直广告大片，广角高俯拍深胡桃木圆桌中央的时钟融合白瓷茶杯，前景近镜手举金黄饼干定格蘸茶前一瞬。",
+     "tags": [
+      "广告",
+      "美食",
+      "产品",
+      "海报"
+     ]
+    },
+    "zh-TW": {
+     "title": "午後四點時鐘茶杯與奶油餅乾俯拍商業廣告海報",
+     "summary": "虛構餅乾品牌 HOURMARK 垂直廣告大片，廣角高俯拍深胡桃木圓桌中央的時鐘融合白瓷茶杯，前景近鏡手舉金黃餅乾定格沾茶前一瞬。",
+     "tags": [
+      "廣告",
+      "美食",
+      "產品",
+      "海報"
+     ]
+    },
+    "ko": {
+     "title": "시계 찻잔과 비스킷 디핑 순간을 담은 하이오버헤드 광고 포스터",
+     "summary": "가상 브랜드 HOURMARK의 세로형 광고로, 짙은 호두나무 테이블 위의 시계 결합 찻잔과 렌즈 바로 앞에서 차에 찍기 직전의 비스킷을 담았습니다.",
+     "tags": [
+      "광고",
+      "음식",
+      "제품",
+      "포스터"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-136",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-136.webp"
+    ],
+    "poster": "poster-branding-136-sm.webp",
+    "width": 1200,
+    "height": 1600
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "ou_zhen599",
+    "url": "https://x.com/ou_zhen599"
+   },
+   "sourceUrl": "https://x.com/ou_zhen599/status/2105221406929953154",
+   "needsReference": false,
+   "preview": "A premium vertical travel poster for fictional business-travel brand CAPYVOYAGE, promoting Brazil through a bold destination campaign led by a charismatic Brazilian capybara ambassador. Preserve the exact commercial layout: small brand block with minimal airplane trail in the",
+   "complete": false,
+   "prompt": "A premium vertical travel poster for fictional business-travel brand CAPYVOYAGE, promoting Brazil through a bold destination campaign led by a charismatic Brazilian capybara ambassador. Preserve the exact commercial layout: small brand block with minimal airplane trail in the upper left, one large concise headline dominating the left half, dramatic Brazil skyline in back, a large capybara in the right foreground as the main anchor, layered Brazil landmarks in the lower landscape, and one strong bottom CTA button.\n\nUse a medium-wide promotional composition with strong hierarchy, deep foreground-background separation, and generous negative space. The hero capybara is photoreal, polished, and non-cartoonish, wearing aviator sunglasses, a dark travel jacket with a small CAPYVOYAGE patch, and a travel backpack, giving a confident thumbs-up to the viewer. It must feel warm, intelligent, trustworthy, and aspirational, with realistic dense fur, subtle whiskers, glossy nose, believable paws, and correct anatomy. The character dominates the right side.\n\nCelebrate Brazil in the background: golden sunrise or sunset over Rio de Janeiro, Christ the Redeemer in the distance, Sugarloaf Mountain, a refined modern skyline with Sao Paulo energy, and one or two macaws or toucans crossing the upper sky as discreet accents. In the lower landscape, integrate warm tropical foliage, stone pathways, and lush Brazilian terrain. The world should feel expansive, prosperous, emotionally magnetic, and clean enough for poster design.\n\nTypography is reduced, sharp, and international. Upper-left brand line: “CAPYVOYAGE” with one short support line such as “Business Travel, Reframed.” Main headline on the left: “Brazil, Open.” with “Brazil” larger and more expressive, “Open.” clean and modern. Remove long copy blocks. Keep only three small icon labels beneath: “TRADE”, “PARTNERS”, “ACCESS”. Add one concise golden promo strip above the CTA, such as “New routes, real reach”. Place a large rounded red CTA button at the bottom center reading “http://capyvoyage.com”. If needed, add one very small lower-right side line: “Ideas move here.” All text must be elegant, globally legible, minimal, integrated into the visual flow, and never cover the capybara face or key landmarks.\n\nLighting is cinematic and commercial: warm golden key light from the horizon, soft frontal fill on the capybara face and jacket, reflective highlights on the sunglasses, subtle rim light on fur edges, glowing skyline atmosphere, and rich contrast without muddy blacks. Color hierarchy: 60% golden sunrise and warm tropical neutrals, 30% deep reds and terracotta brand accents, 10% cool reflective blues in skyline glass and sunglass reflections. Materials must feel hyperreal and premium: glossy lenses, textured travel fabric, dense fur, humid glowing atmosphere, crisp architectural silhouettes, polished button surfaces, and clean brand graphics.\n\nThe final image should feel like a Cannes-level global destination campaign: bold, optimistic, premium, persuasive, internationally styled, visually clean, and commercially precise, presenting Brazil as both emotional adventure and strategic opportunity. No copied source wording, no real company names, no broken text, no malformed animal anatomy, no distorted sunglasses, no chaotic landmarks, no muddy skyline, no cluttered layout, no weak CTA, no generic stock-travel look.",
+   "text": {
+    "en": {
+     "title": "Capybara ambassador Brazil business-travel campaign poster",
+     "summary": "Vertical destination poster for fictional travel brand CAPYVOYAGE featuring a photorealistic capybara in aviator sunglasses giving a thumbs-up before Rio's skyline.",
+     "tags": [
+      "Travel poster",
+      "Advertising",
+      "Animal",
+      "Typography"
+     ]
+    },
+    "zh": {
+     "title": "戴墨镜水豚大使出镜巴西商务旅行商业海报",
+     "summary": "虚构商旅品牌 CAPYVOYAGE 竖版目的地广告，前景戴飞行员墨镜与旅行夹克的写实水豚竖起大拇指，背景为里约晨曦与圣保罗天际线。",
+     "tags": [
+      "旅行海报",
+      "广告",
+      "动物",
+      "文字排版"
+     ]
+    },
+    "zh-TW": {
+     "title": "戴墨鏡水豚大使出鏡巴西商務旅行商業海報",
+     "summary": "虛構商旅品牌 CAPYVOYAGE 直式目的地廣告，前景戴飛行員墨鏡與旅行夾克的寫實水豚豎起大拇指，背景為里約晨曦與聖保羅天際線。",
+     "tags": [
+      "旅行海報",
+      "廣告",
+      "動物",
+      "文字排版"
+     ]
+    },
+    "ko": {
+     "title": "카피바라 앰배서더와 브라질 비즈니스 여행 캠페인 포스터",
+     "summary": "가상 브랜드 CAPYVOYAGE의 포스터로, 보잉 선글라스와 여행 재킷을 입고 엄지를 치켜든 실사 카피바라 뒤에 리우의 일출과 스카이라인이 펼쳐집니다.",
+     "tags": [
+      "여행 포스터",
+      "광고",
+      "동물",
+      "타이포그래피"
+     ]
+    }
+   }
+  },
+  {
+   "id": "poster-branding-137",
+   "category": "poster-branding",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "poster-branding-137.webp"
+    ],
+    "poster": "poster-branding-137-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "listudio",
+    "url": "https://x.com/listudio"
+   },
+   "sourceUrl": "https://x.com/listudio/status/2108184319995047999",
+   "needsReference": false,
+   "preview": "Create a single 9:16 vertical fine-art fashion portrait, 1080x1920 composition. Clearly adult East Asian woman around 28 with refined natural East Asian facial proportions, real skin texture, subtle dusty-rose lips, long silver-white hair with faint pale lilac and icy-blue",
+   "complete": false,
+   "prompt": "Create a single 9:16 vertical fine-art fashion portrait, 1080x1920 composition. Clearly adult East Asian woman around 28 with refined natural East Asian facial proportions, real skin texture, subtle dusty-rose lips, long silver-white hair with faint pale lilac and icy-blue strands. Dramatic asymmetric low-angle upper-body portrait: her face occupies LOWER RIGHT, centered at x=79%, y=47%, chin lifted and eyes looking toward upper-left, shoulders turned obliquely; luminous face and visible upper shoulder surrounded by clothing, no exposed chest. Large uninterrupted midnight navy negative space in the UPPER LEFT, about upper 36 percent and left 48 percent. Floral framework rises along the right edge above her head, while fine hair and airy leaf-skeleton textile sweep diagonally toward the bottom left as if a gentle breeze carries them. Small cobalt, ultramarine and pale blue five-petal flowers with tiny bright centers, fine branching stems, bead-sized white buds woven into the hair and garments. Sculptural couture wraps shoulders and chest in intricate ivory and cobalt skeletonized-leaf mesh, translucent fibrous lace with irregular ragged edges, silver threads and blue botanical ribbons; open delicate vein networks, not solid paper or generic tulle. Thin silver hair streams left across foreground. Directional warm-white sunlight from upper left projects crisp tiny botanical silhouettes onto the right cheek, neck and upper shoulder, producing warm lifelike skin against cool navy. Sharp face, eyelashes, individual hairs and delicate leaf veins, layered depth and restrained highlights, painterly photographic finish. Eastern dreamlike elegance, quiet upward longing, nocturnal blue atmosphere with sunlit skin. Preserve lower-right face and upper-left void; do not center subject or clutter empty area. No text, signature, logo, watermark. Clean master image.\n\n----\nMade by ➡️",
+   "text": {
+    "en": {
+     "title": "9:16 asymmetric leaf-mesh couture fine-art portrait",
+     "summary": "1080x1920 low-angle portrait placing a silver-haired East Asian woman in the lower right with cobalt botanical leaf-skeleton couture and vast midnight-navy negative space.",
+     "tags": [
+      "Fashion",
+      "Portrait",
+      "Fine art",
+      "Lighting"
+     ]
+    },
+    "zh": {
+     "title": "9:16 午夜蓝大留白叶脉蕾丝银发东方美人肖像",
+     "summary": "1080×1920 竖版不对称低机位高定肖像，银白长发东方女性面容居于右下角，肩裹钴蓝叶脉镂空织物，左上大片午夜蓝留白映衬暖光花影。",
+     "tags": [
+      "时尚",
+      "人像",
+      "艺术摄影",
+      "光影"
+     ]
+    },
+    "zh-TW": {
+     "title": "9:16 午夜藍大留白葉脈蕾絲銀髮東方美人肖像",
+     "summary": "1080×1920 直式不對稱低機位高訂肖像，銀白長髮東方女性面容居於右下角，肩裹鈷藍葉脈鏤空織物，左上大片午夜藍留白映襯暖光花影。",
+     "tags": [
+      "時尚",
+      "人像",
+      "藝術攝影",
+      "光影"
+     ]
+    },
+    "ko": {
+     "title": "9:16 미드나잇 네이비 여백과 잎맥 쿠튀르 파인아트 인물",
+     "summary": "1080x1920 비대칭 로우앵글 화보로, 은백색 머리의 동아시아 여성을 우측 하단에 배치하고 코발트 잎맥 레이스 의상과 좌측 상단 네이비 여백을 대조합니다.",
+     "tags": [
+      "패션",
+      "인물",
+      "파인아트",
+      "조명"
+     ]
+    }
+   }
   }
  ]
 }

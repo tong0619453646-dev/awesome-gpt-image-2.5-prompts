@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-501_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🏞️ 场景与插画 · Awesome GPT Image 2.5 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 63 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 71 条。提示词保持原文，未翻译。
 
 > 城市、微缩模型、绘画和超现实画面，都指定了具体媒介或年代。
 
@@ -83,9 +83,17 @@
 - [暮光装饰艺术水晶摩天城](#scenes-illustration-62)
 - [万圣节南瓜与骷髅手拿铁静物插画](#scenes-illustration-64)
 - [双层木屋厨房阁楼等轴测剖面图](#scenes-illustration-65)
+- [复古童书水彩蜡笔风写实比例地标插画](#scenes-illustration-66)
+- [凌乱计算草稿纸上的黑色签字笔涂鸦人物](#scenes-illustration-67)
+- [超写实露营地橙红日落暖金逆光人像](#scenes-illustration-68)
+- [巨伞穹顶下发光雨滴结晶浮城概念绘景](#scenes-illustration-69)
+- [结晶月壤高塔与凝固光帆旗帜的月球旷野绘景](#scenes-illustration-70)
+- [巡游气球化作彩色高塔与缎带桥梁的空中浮城](#scenes-illustration-71)
+- [夜色车流背景 ins 风随手胶片感动态模糊抓拍](#scenes-illustration-72)
+- [彩铅手绘圣诞老人造型陶瓷咖啡杯插画](#scenes-illustration-74)
 
 <a id="scenes-illustration-01"></a>
-### 135. 宠物独自在家的四格漫画
+### 145. 宠物独自在家的四格漫画
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-story-into-a-comic-strip) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-01#scenes-illustration-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-story-into-a-comic-strip)
 
@@ -102,7 +110,7 @@ Panel 4: The door opens. The pet is seated perfectly by the entrance, alert and 
 ```
 
 <a id="scenes-illustration-02"></a>
-### 136. 无人物的黑暗史诗巨构奇观
+### 146. 无人物的黑暗史诗巨构奇观
 
 作者 [@VoxcatAI](https://x.com/VoxcatAI/status/2097421155292660066) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-02#scenes-illustration-02)** · [原帖](https://x.com/VoxcatAI/status/2097421155292660066)
 
@@ -127,7 +135,7 @@ Panel 4: The door opens. The pet is seated perfectly by the entrance, alert and 
 ```
 
 <a id="scenes-illustration-03"></a>
-### 137. 高密度画面：90 年代赛璐璐对决
+### 147. 高密度画面：90 年代赛璐璐对决
 
 作者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-03#scenes-illustration-03)** · [原帖](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -140,7 +148,7 @@ a still from a hand drawn Japanese animated film, late 1990s cel style, painted 
 ```
 
 <a id="scenes-illustration-04"></a>
-### 138. 印象派水粉厚涂城市风景
+### 148. 印象派水粉厚涂城市风景
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-04#scenes-illustration-04)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md)
 
@@ -157,7 +165,7 @@ Mid-century California plein-air painting feeling. 3:4. No text. No photographic
 ```
 
 <a id="scenes-illustration-05"></a>
-### 139. 克制配色的赛博朋克夜城
+### 149. 克制配色的赛博朋克夜城
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/12-cyberpunk.md) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-05#scenes-illustration-05)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/12-cyberpunk.md)
 
@@ -172,7 +180,7 @@ Restrained cyberpunk rather than colorful neon overload. 16:9. No text. No rainb
 ```
 
 <a id="scenes-illustration-06"></a>
-### 140. 1950 年代轨道殖民地复古未来风
+### 150. 1950 年代轨道殖民地复古未来风
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/13-retrofuturism.md) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-06#scenes-illustration-06)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/13-retrofuturism.md)
 
@@ -187,7 +195,7 @@ No modern clothing, no dystopia, no cyberpunk.
 ```
 
 <a id="scenes-illustration-07"></a>
-### 141. 太空中倒悬的城市
+### 151. 太空中倒悬的城市
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/14-sci-fi-surrealism.md) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-07#scenes-illustration-07)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/14-sci-fi-surrealism.md)
 
@@ -208,7 +216,7 @@ The surreal geometry should feel physically convincing despite being impossible.
 ```
 
 <a id="scenes-illustration-08"></a>
-### 142. 手工陶瓷马赛克拼成的地球
+### 152. 手工陶瓷马赛克拼成的地球
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/16-mosaic.md) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-08#scenes-illustration-08)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/16-mosaic.md)
 
@@ -228,7 +236,7 @@ Straight-on photograph of the finished mosaic wall, even museum lighting, extrem
 ```
 
 <a id="scenes-illustration-09"></a>
-### 143. 沙漠天文台电影关键帧
+### 153. 沙漠天文台电影关键帧
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/18-desert-observatory-keyframe.md) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-09#scenes-illustration-09)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/18-desert-observatory-keyframe.md)
 
@@ -241,7 +249,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-10"></a>
-### 144. 磨砂玻璃后的柯基剪影
+### 154. 磨砂玻璃后的柯基剪影
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/021-imported-.md) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-10#scenes-illustration-10)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/021-imported-.md)
 
@@ -254,7 +262,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-11"></a>
-### 145. 可直接打印的儿童涂色页
+### 155. 可直接打印的儿童涂色页
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/025-imported-.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-11#scenes-illustration-11)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/025-imported-.md)
 
@@ -267,7 +275,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-12"></a>
-### 146. 铅笔狮子与全彩金鱼对视
+### 156. 铅笔狮子与全彩金鱼对视
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/028-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-12#scenes-illustration-12)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/028-imported-.md)
 
@@ -280,7 +288,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-13"></a>
-### 147. 乐高积木版上海外滩
+### 157. 乐高积木版上海外滩
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-13#scenes-illustration-13)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md)
 
@@ -293,7 +301,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-14"></a>
-### 148. 水晶球里的雪景故事场景
+### 158. 水晶球里的雪景故事场景
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/034-imported-.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-14#scenes-illustration-14)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/034-imported-.md)
 
@@ -306,7 +314,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-15"></a>
-### 149. 移轴微缩赛博朋克城市
+### 159. 移轴微缩赛博朋克城市
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/037-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-15#scenes-illustration-15)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/037-imported-.md)
 
@@ -319,7 +327,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-16"></a>
-### 150. 黄底黄铜望远镜剪影
+### 160. 黄底黄铜望远镜剪影
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/038-imported-.md) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-16#scenes-illustration-16)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/038-imported-.md)
 
@@ -332,7 +340,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-17"></a>
-### 151. 雪花 emoji 变成柔软丝绸物体
+### 161. 雪花 emoji 变成柔软丝绸物体
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/041-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-17#scenes-illustration-17)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/041-imported-.md)
 
@@ -345,7 +353,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-18"></a>
-### 152. 黄铜齿轮蒸汽朋克机械鱼
+### 162. 黄铜齿轮蒸汽朋克机械鱼
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/043-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-18#scenes-illustration-18)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/043-imported-.md)
 
@@ -358,7 +366,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-19"></a>
-### 153. 青海湖上空的鲸鱼云
+### 163. 青海湖上空的鲸鱼云
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/048-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-19#scenes-illustration-19)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/048-imported-.md)
 
@@ -371,7 +379,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-20"></a>
-### 154. 外卖咖啡杯造型的迷你咖啡店
+### 164. 外卖咖啡杯造型的迷你咖啡店
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-20#scenes-illustration-20)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md)
 
@@ -384,7 +392,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-21"></a>
-### 155. Q 版西游记移轴微缩场景
+### 165. Q 版西游记移轴微缩场景
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/063-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-21#scenes-illustration-21)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/063-imported-.md)
 
@@ -397,7 +405,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-22"></a>
-### 156. CRT 显示器脑袋的卡通角色
+### 166. CRT 显示器脑袋的卡通角色
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/064-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-22#scenes-illustration-22)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/064-imported-.md)
 
@@ -410,7 +418,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-23"></a>
-### 157. 按 Markdown 规范画的极简 3D 马桶
+### 167. 按 Markdown 规范画的极简 3D 马桶
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/067-imported-3d-markdown.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-23#scenes-illustration-23)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/067-imported-3d-markdown.md)
 
@@ -423,7 +431,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-24"></a>
-### 158. 折叠纸雕立体书：哪吒闹海
+### 168. 折叠纸雕立体书：哪吒闹海
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/070-imported-.md) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-24#scenes-illustration-24)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/070-imported-.md)
 
@@ -436,7 +444,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-25"></a>
-### 159. 35mm 胶片风里斯本空中岛
+### 169. 35mm 胶片风里斯本空中岛
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/072-imported-35mm.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-25#scenes-illustration-25)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/072-imported-35mm.md)
 
@@ -449,7 +457,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-27"></a>
-### 160. 带城市夜景的可爱 3D 梦想房间
+### 170. 带城市夜景的可爱 3D 梦想房间
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/083-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-27#scenes-illustration-27)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/083-imported-.md)
 
@@ -462,7 +470,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-28"></a>
-### 161. 吉卜力风夏日花田里的女孩与白猫
+### 171. 吉卜力风夏日花田里的女孩与白猫
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/086-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-28#scenes-illustration-28)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/086-imported-.md)
 
@@ -475,7 +483,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-29"></a>
-### 162. 羊皮纸虚构海岛藏宝图
+### 172. 羊皮纸虚构海岛藏宝图
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/096-imported-.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-29#scenes-illustration-29)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/096-imported-.md)
 
@@ -488,7 +496,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-30"></a>
-### 163. 烹饪场景的手绘分格叙事
+### 173. 烹饪场景的手绘分格叙事
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-30#scenes-illustration-30)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md)
 
@@ -507,7 +515,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-31"></a>
-### 164. 晨光耀斑中的动漫城市
+### 174. 晨光耀斑中的动漫城市
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/123-imported-.md) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-31#scenes-illustration-31)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/123-imported-.md)
 
@@ -520,7 +528,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-32"></a>
-### 165. 反向彩绘玻璃风雨晨仓鼠
+### 175. 反向彩绘玻璃风雨晨仓鼠
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/124-imported-.md) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-32#scenes-illustration-32)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/124-imported-.md)
 
@@ -533,7 +541,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-33"></a>
-### 166. 黑白双头地狱犬冲锋
+### 176. 黑白双头地狱犬冲锋
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/125-imported-.md) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-33#scenes-illustration-33)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/125-imported-.md)
 
@@ -546,7 +554,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-34"></a>
-### 167. 巨大牡丹花里的茶会
+### 177. 巨大牡丹花里的茶会
 
 作者 [@johnAGI168](https://x.com/johnAGI168/status/2097523873059147957) · 21:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-34#scenes-illustration-34)** · [原帖](https://x.com/johnAGI168/status/2097523873059147957)
 
@@ -567,7 +575,7 @@ Captured with a wide-latitude cinema look and a vintage 2x anamorphic character 
 ```
 
 <a id="scenes-illustration-35"></a>
-### 168. 等距国家微缩场景海报
+### 178. 等距国家微缩场景海报
 
 作者 [@abxxai](https://x.com/abxxai/status/2097651231569399814) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-35#scenes-illustration-35)** · [原帖](https://x.com/abxxai/status/2097651231569399814)
 
@@ -590,7 +598,7 @@ Minimalist editorial poster aesthetic, premium print quality, 4:5 aspect ratio.�
 ```
 
 <a id="scenes-illustration-36"></a>
-### 169. 复印机印刷风的巨龙对武士
+### 179. 复印机印刷风的巨龙对武士
 
 作者 [@higgsfield](https://x.com/higgsfield/status/2097520952242524190) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-36#scenes-illustration-36)** · [原帖](https://x.com/higgsfield/status/2097520952242524190)
 
@@ -622,7 +630,7 @@ No smooth gradients, glossy CGI, clean anime shading, soft lighting, orange-red 
 ```
 
 <a id="scenes-illustration-37"></a>
-### 170. 1:24博物馆级老房子实体微缩模型
+### 180. 1:24博物馆级老房子实体微缩模型
 
 作者 [@MrGafish](https://x.com/MrGafish) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-37#scenes-illustration-37)** · [原帖](https://x.com/MrGafish/status/2108382775191757286)
 
@@ -635,7 +643,7 @@ No smooth gradients, glossy CGI, clean anime shading, soft lighting, orange-red 
 ```
 
 <a id="scenes-illustration-38"></a>
-### 171. 厚涂笔触风格的复古欧洲咖啡馆人物油画
+### 181. 厚涂笔触风格的复古欧洲咖啡馆人物油画
 
 作者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-38#scenes-illustration-38)** · [原帖](https://x.com/hey_am_cherry/status/2106245541508382774)
 
@@ -695,7 +703,7 @@ No smooth gradients, glossy CGI, clean anime shading, soft lighting, orange-red 
 ```
 
 <a id="scenes-illustration-39"></a>
-### 172. 手绘墨线时尚插画风的眼镜女孩自拍场景
+### 182. 手绘墨线时尚插画风的眼镜女孩自拍场景
 
 作者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-39#scenes-illustration-39)** · [原帖](https://x.com/hey_am_cherry/status/2107687505248256083)
 
@@ -807,7 +815,7 @@ No smooth gradients, glossy CGI, clean anime shading, soft lighting, orange-red 
 ```
 
 <a id="scenes-illustration-40"></a>
-### 173. 黑卡纸镂空剪纸与炫彩箔夕阳湖景
+### 183. 黑卡纸镂空剪纸与炫彩箔夕阳湖景
 
 作者 [@churvikv](https://x.com/churvikv) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-40#scenes-illustration-40)** · [原帖](https://x.com/churvikv/status/2107542566191419650)
 
@@ -830,7 +838,7 @@ TEXTURE: visible cut-paper edges, slight drop shadows under each layer for real 
 ```
 
 <a id="scenes-illustration-41"></a>
-### 174. 杂志速写手稿风女孩偷吃西瓜的俏皮插画
+### 184. 杂志速写手稿风女孩偷吃西瓜的俏皮插画
 
 作者 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-41#scenes-illustration-41)** · [原帖](https://x.com/hey_am_cherry/status/2108424213132697763)
 
@@ -849,7 +857,7 @@ IMPORTANT STYLE: semi-realistic human illustration, NOT cartoon, NOT anime, NOT 
 ```
 
 <a id="scenes-illustration-42"></a>
-### 175. 粘土毛毡质感童话风微缩国家景观
+### 185. 粘土毛毡质感童话风微缩国家景观
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-42#scenes-illustration-42)** · [原帖](https://x.com/Naiknelofar788/status/2106233142994481153)
 
@@ -872,7 +880,7 @@ Ultra-detailed, tactile textures, miniature photography aesthetic, whimsical fan
 ```
 
 <a id="scenes-illustration-43"></a>
-### 176. 实景旅行照与白色手绘涂鸦小人互动
+### 186. 实景旅行照与白色手绘涂鸦小人互动
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-43#scenes-illustration-43)** · [原帖](https://x.com/Goodmanprotocol/status/2108112844239892599)
 
@@ -918,7 +926,7 @@ OUTPUT:
 ```
 
 <a id="scenes-illustration-44"></a>
-### 177. 巨型金属拉链拉开真实地标的超现实照
+### 187. 巨型金属拉链拉开真实地标的超现实照
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-44#scenes-illustration-44)** · [原帖](https://x.com/Naiknelofar788/status/2108558447663071286)
 
@@ -967,7 +975,7 @@ Final result: A visually extraordinary yet convincing photorealistic image in wh
 ```
 
 <a id="scenes-illustration-45"></a>
-### 178. 暖白纹理纸上的手作微缩地标旅行场景
+### 188. 暖白纹理纸上的手作微缩地标旅行场景
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-45#scenes-illustration-45)** · [原帖](https://x.com/Naiknelofar788/status/2097646788258021837)
 
@@ -991,7 +999,7 @@ Use soft natural lighting, gentle shadows, pastel yet realistic colors, miniatur
 ```
 
 <a id="scenes-illustration-46"></a>
-### 179. 热带海滨咖啡馆度假男士 9:16 写实旅拍
+### 189. 热带海滨咖啡馆度假男士 9:16 写实旅拍
 
 作者 [@abs_crea8or](https://x.com/abs_crea8or) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-46#scenes-illustration-46)** · [原帖](https://x.com/abs_crea8or/status/2097491929990844513)
 
@@ -1018,7 +1026,7 @@ Pose him looking calmly toward the ocean with a relaxed, peaceful expression. Us
 ```
 
 <a id="scenes-illustration-47"></a>
-### 180. 早春日式樱花庭园柯达 Portra 400 无损调色
+### 190. 早春日式樱花庭园柯达 Portra 400 无损调色
 
 作者 [@HoodyLiu](https://x.com/HoodyLiu) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-47#scenes-illustration-47)** · [原帖](https://x.com/HoodyLiu/status/2099115784417251690)
 
@@ -1033,7 +1041,7 @@ Pose him looking calmly toward the ocean with a relaxed, peaceful expression. Us
 ```
 
 <a id="scenes-illustration-48"></a>
-### 181. 薄暮浅滩水面映出巨构异界的电影定格
+### 191. 薄暮浅滩水面映出巨构异界的电影定格
 
 作者 [@JohnnyWang8802](https://x.com/JohnnyWang8802) · 21:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-48#scenes-illustration-48)** · [原帖](https://x.com/JohnnyWang8802/status/2097458513702515165)
 
@@ -1048,7 +1056,7 @@ A film still, 2.39:1. A flooded plain at civil twilight, water 20 cm deep and mi
 ```
 
 <a id="scenes-illustration-49"></a>
-### 182. 持光剑勇者对峙熔岩巨石像塞尔达风游戏画面
+### 192. 持光剑勇者对峙熔岩巨石像塞尔达风游戏画面
 
 作者 [@superpromptspro](https://x.com/superpromptspro) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-49#scenes-illustration-49)** · [原帖](https://x.com/superpromptspro/status/2129516454672277631)
 
@@ -1063,7 +1071,7 @@ Cel-shaded action game key moment: a small hero with a glowing sword faces a col
 ```
 
 <a id="scenes-illustration-50"></a>
-### 183. 不存在的动画电影：雨夜站台与城市上空的锦鲤
+### 193. 不存在的动画电影：雨夜站台与城市上空的锦鲤
 
 作者 [@morphedai](https://x.com/morphedai) · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-50#scenes-illustration-50)** · [原帖](https://x.com/morphedai/status/2097912956189048939)
 
@@ -1082,7 +1090,7 @@ A frame from an anime that doesn't exist. Rain on the platform, a train pulling 
 ```
 
 <a id="scenes-illustration-51"></a>
-### 184. 红楼梦群芳夜宴十三人长桌工笔画
+### 194. 红楼梦群芳夜宴十三人长桌工笔画
 
 作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 1:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-51#scenes-illustration-51)** · [原帖](https://x.com/DeepBlueX0/status/2102218694873248214)
 
@@ -1100,7 +1108,7 @@ A frame from an anime that doesn't exist. Rain on the platform, a train pulling 
 ```
 
 <a id="scenes-illustration-52"></a>
-### 185. 盛唐玫瑰粉织金礼服国风CG特写
+### 195. 盛唐玫瑰粉织金礼服国风CG特写
 
 作者 [@Mrpinecone888](https://x.com/Mrpinecone888) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-52#scenes-illustration-52)** · [原帖](https://x.com/Mrpinecone888/status/2102221542465880158)
 
@@ -1115,7 +1123,7 @@ A frame from an anime that doesn't exist. Rain on the platform, a train pulling 
 ```
 
 <a id="scenes-illustration-53"></a>
-### 186. 莲池晓雾水袖舟舞十六宫格分镜
+### 196. 莲池晓雾水袖舟舞十六宫格分镜
 
 作者 [@Mrpinecone888](https://x.com/Mrpinecone888) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-53#scenes-illustration-53)** · [原帖](https://x.com/Mrpinecone888/status/2101651915407085704)
 
@@ -1130,7 +1138,7 @@ A frame from an anime that doesn't exist. Rain on the platform, a train pulling 
 ```
 
 <a id="scenes-illustration-54"></a>
-### 187. 借鉴参考影调的街头采访大笑抓拍
+### 197. 借鉴参考影调的街头采访大笑抓拍
 
 作者 [@spect3ral](https://x.com/spect3ral) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-54#scenes-illustration-54)** · [原帖](https://x.com/spect3ral/status/2102096417388937684)
 
@@ -1147,7 +1155,7 @@ Use the reference only for lighting, color, grain and camera feel. New scene: a 
 ```
 
 <a id="scenes-illustration-55"></a>
-### 188. 雕塑感厚涂刮刀油画
+### 198. 雕塑感厚涂刮刀油画
 
 作者 [@azed_ai](https://x.com/azed_ai) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-55#scenes-illustration-55)** · [原帖](https://x.com/azed_ai/status/2110324004523515947)
 
@@ -1164,7 +1172,7 @@ Try it and share yours ✨
 ```
 
 <a id="scenes-illustration-56"></a>
-### 189. 虹彩晴空厚涂金枫白桦风景
+### 199. 虹彩晴空厚涂金枫白桦风景
 
 作者 [@churvikv](https://x.com/churvikv) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-56#scenes-illustration-56)** · [原帖](https://x.com/churvikv/status/2111082882315755584)
 
@@ -1193,7 +1201,7 @@ PALETTE: golden amber, burnt orange, ivory cream, pale mint, turquoise, blush pi
 ```
 
 <a id="scenes-illustration-57"></a>
-### 190. 古董书房里的微缩大都会
+### 200. 古董书房里的微缩大都会
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-57#scenes-illustration-57)** · [原帖](https://x.com/Goodmanprotocol/status/2114363628715663450)
 
@@ -1208,7 +1216,7 @@ ASPECT RATIO: 4:5 VERTICAL PORTRAIT. Create an ultra-detailed, photorealistic mi
 ```
 
 <a id="scenes-illustration-58"></a>
-### 191. 发光纸板折成的天空浮城
+### 201. 发光纸板折成的天空浮城
 
 作者 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-58#scenes-illustration-58)** · [原帖](https://x.com/RealLeeForest/status/2115609568474800448)
 
@@ -1223,7 +1231,7 @@ Cinematic matte painting of a floating city of rigid cardboard panels unfolded i
 ```
 
 <a id="scenes-illustration-59"></a>
-### 192. 等轴测黏土科普手绘标注图
+### 202. 等轴测黏土科普手绘标注图
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-59#scenes-illustration-59)** · [原帖](https://x.com/Gdgtify/status/2111223411112353853)
 
@@ -1251,7 +1259,7 @@ Cinematic matte painting of a floating city of rigid cardboard panels unfolded i
 ```
 
 <a id="scenes-illustration-60"></a>
-### 193. 凝固丝绒帷幕与光柱峡谷绘景
+### 203. 凝固丝绒帷幕与光柱峡谷绘景
 
 作者 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-60#scenes-illustration-60)** · [原帖](https://x.com/RealLeeForest/status/2116515531461099936)
 
@@ -1266,7 +1274,7 @@ Cinematic matte painting of a vast theater canyon whose walls are frozen stage c
 ```
 
 <a id="scenes-illustration-61"></a>
-### 194. 流金砖道与水晶罂粟花原
+### 204. 流金砖道与水晶罂粟花原
 
 作者 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-61#scenes-illustration-61)** · [原帖](https://x.com/RealLeeForest/status/2115881353753530550)
 
@@ -1281,7 +1289,7 @@ Cinematic matte painting of a winding path of solid gold bricks frozen mid-flow 
 ```
 
 <a id="scenes-illustration-62"></a>
-### 195. 暮光装饰艺术水晶摩天城
+### 205. 暮光装饰艺术水晶摩天城
 
 作者 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-62#scenes-illustration-62)** · [原帖](https://x.com/RealLeeForest/status/2115247181447975072)
 
@@ -1296,7 +1304,7 @@ Cinematic matte painting of a crystalline city at twilight whose Art Deco geomet
 ```
 
 <a id="scenes-illustration-64"></a>
-### 196. 万圣节南瓜与骷髅手拿铁静物插画
+### 206. 万圣节南瓜与骷髅手拿铁静物插画
 
 作者 [@heathergreen](https://x.com/heathergreen) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-64#scenes-illustration-64)** · [原帖](https://x.com/heathergreen/status/2114009025851658392)
 
@@ -1311,7 +1319,7 @@ An illustration features a Halloween-themed still life composition with a blend 
 ```
 
 <a id="scenes-illustration-65"></a>
-### 197. 双层木屋厨房阁楼等轴测剖面图
+### 207. 双层木屋厨房阁楼等轴测剖面图
 
 作者 [@SparkianAI](https://x.com/SparkianAI) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-65#scenes-illustration-65)** · [原帖](https://x.com/SparkianAI/status/2131433838685425989)
 
@@ -1323,6 +1331,136 @@ An illustration features a Halloween-themed still life composition with a blend 
 
 ```text
 A clean cutaway illustration of a two-story timber cabin showing the kitchen, the loft and a wood stove. Isometric view, soft shadows, white background, no text.
+```
+
+<a id="scenes-illustration-66"></a>
+### 208. 复古童书水彩蜡笔风写实比例地标插画
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-66#scenes-illustration-66)** · [原帖](https://x.com/Naiknelofar788/status/2108165803338277063)
+
+4:5 竖版怀旧儿童活动书插画，保留地标真实建筑比例与细节，周围以柔和手绘黑线、蜡笔水彩草地与仰望孩童营造童话反差。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-66#scenes-illustration-66"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-66.webp" width="320" alt="复古童书水彩蜡笔风写实比例地标插画 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Create a charming children’s storybook-style illustration of [LANDMARK], inspired by vintage activity-book artwork. Place the landmark in a bright, dreamy countryside or natural setting with soft hand-drawn black outlines, rounded illustrated elements, gentle watercolor textures, and cheerful pastel colors.
+
+The landmark itself must be highly accurate and realistically depicted, closely matching its real-world architecture, proportions, shape, colors, windows, towers, rooftops, and distinctive details. Do not cartoonize, distort, simplify, or redesign the landmark. It should look like a faithful miniature representation of the actual landmark, while the surrounding environment remains whimsical and illustrated.
+
+Add a cute little child exploring or looking toward the landmark. Include green rolling grass, a large leafy tree, tiny wildflowers, soft clouds, warm sunlight, and a simple blue sky. No sheep, lambs, or other oversized animals.
+
+Keep the contrast intentional: realistic, instantly recognizable landmark + charming hand-drawn children’s-book surroundings. The child should have expressive innocent features and slightly exaggerated storybook proportions.
+
+Visual style: vintage preschool activity book, soft hand-drawn outlines, watercolor + subtle crayon textures, slightly imperfect printed texture, nostalgic children’s illustration, cheerful and wholesome, detailed environmental elements, realistic landmark architecture, natural lighting, no photorealistic background.
+
+Composition: portrait 4:5, full-page storybook illustration, landmark as the central visual element, child in the foreground, lots of colorful negative space, clean composition, no modern text, no sheep or lambs, no distorted architecture.
+```
+
+<a id="scenes-illustration-67"></a>
+### 209. 凌乱计算草稿纸上的黑色签字笔涂鸦人物
+
+作者 [@Adam38363368936](https://x.com/Adam38363368936) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-67#scenes-illustration-67)** · [原帖](https://x.com/Adam38363368936/status/2105535672081957342)
+
+随性简笔涂鸦插画风，让照片人物以黑色签字笔凌乱线条融入手写密密麻麻的草稿纸算式之中，突出手写线条对比。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-67#scenes-illustration-67"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-67.webp" width="320" alt="凌乱计算草稿纸上的黑色签字笔涂鸦人物 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+画面呈现出一种随性的简笔插画风，一张充满密密麻麻计算的草稿纸占据了大部分画面，计算的字迹凌乱且潦草。在这片凌乱之中，照片中的人以黑色签字笔画出，线条凌乱无序，它似乎迷失在这复杂的计算世界里，像是书写者写累后一时兴起的随手涂鸦。整体画面构图随意，光影上着重突出线条的对比，让图片中人物和草稿纸的凌乱感更加明显
+```
+
+<a id="scenes-illustration-68"></a>
+### 210. 超写实露营地橙红日落暖金逆光人像
+
+作者 [@Adam38363368936](https://x.com/Adam38363368936) · 5:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-68#scenes-illustration-68)** · [原帖](https://x.com/Adam38363368936/status/2108212906596941864)
+
+中景 HDR 电影级色调写实画面，黑发女子坐在白色帐篷前的折叠露营椅上静望夕阳，暖金逆光勾勒发丝与草地光晕。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-68#scenes-illustration-68"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-68.webp" width="480" alt="超写实露营地橙红日落暖金逆光人像 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+超写实露营地日落画面，年轻女子坐在折叠露营椅上侧身凝视夕阳，黑色长波浪发被微风轻轻吹动，黑色无袖上衣简洁休闲，白色短裤，神态安静放松，中景视角，背景是白色帐篷、草地、远处低矮树影和橙红色天空，夕阳贴近地平线，暖金色逆光勾勒人物轮廓，光线轻柔笼罩整个场景，草地和帐篷边缘有柔和光晕，皮肤在暖光下呈现柔和质感，衣物纹理清晰，画面充满治愈、浪漫和闲适情绪，HDR写实质感，电影级色彩分级，细节丰富
+```
+
+<a id="scenes-illustration-69"></a>
+### 211. 巨伞穹顶下发光雨滴结晶浮城概念绘景
+
+作者 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-69#scenes-illustration-69)** · [原帖](https://x.com/RealLeeForest/status/2116289045357875589)
+
+电影级数字绘景，张开的巨伞布面化作阴天穹顶，伞柄矗立为中央高塔，下方悬浮着由内部透光的晶化雨滴微光之城。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-69#scenes-illustration-69"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-69.webp" width="320" alt="巨伞穹顶下发光雨滴结晶浮城概念绘景 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Cinematic matte painting of a vast open umbrella whose canopy has become a sky of fabric, holding a suspended city of crystallized raindrops that glow from within while the handle rises as a single central tower under soft overcast light.
+```
+
+<a id="scenes-illustration-70"></a>
+### 212. 结晶月壤高塔与凝固光帆旗帜的月球旷野绘景
+
+作者 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-70#scenes-illustration-70)** · [原帖](https://x.com/RealLeeForest/status/2116153153016025390)
+
+电影级科幻数字绘景，苍白月球平原的月壤围绕孤立旗帜升起为晶体高塔，旗布化作凝固光帆，微尘如晶粒般悬浮于低角度日光中。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-70#scenes-illustration-70"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-70.webp" width="320" alt="结晶月壤高塔与凝固光帆旗帜的月球旷野绘景 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Cinematic matte painting of a pale lunar plain where regolith has risen into crystalline towers around a single planted flag, the fabric frozen into permanent sails of light while fine dust hangs as suspended crystals in the low sun.
+```
+
+<a id="scenes-illustration-71"></a>
+### 213. 巡游气球化作彩色高塔与缎带桥梁的空中浮城
+
+作者 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-71#scenes-illustration-71)** · [原帖](https://x.com/RealLeeForest/status/2116938323159580866)
+
+电影级奇幻绘景，升空途中的巨型庆典气球凝固为色彩斑斓的空中高塔，飘飞的缎带硬化成彼此相连的悬空桥梁。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-71#scenes-illustration-71"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-71.webp" width="320" alt="巡游气球化作彩色高塔与缎带桥梁的空中浮城 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+Cinematic matte painting of a floating city of solid parade balloons frozen mid-ascent, each orb a rigid tower of color while ribbons harden into bridges between them under bright festival light.
+```
+
+<a id="scenes-illustration-72"></a>
+### 214. 夜色车流背景 ins 风随手胶片感动态模糊抓拍
+
+作者 [@Adam38363368936](https://x.com/Adam38363368936) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-72#scenes-illustration-72)** · [原帖](https://x.com/Adam38363368936/status/2105537948431290407)
+
+锁定参考人物面貌与穿着，在夜晚穿梭车流前呈现抱胸歪头、微风拂发、带轻微胶片噪点与运动模糊的随性街拍质感。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-72#scenes-illustration-72"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-72.webp" width="320" alt="夜色车流背景 ins 风随手胶片感动态模糊抓拍 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+参考上传人物的面部衣着特征不发生变化。具有ins风的画面，胶片质感明显，有着轻微的噪点，同时带有运动模糊效果，给人一种平凡无奇、随手拍摄的快照既视感。画面中的主角双手抱胸，歪着头，头发随着风轻轻飘动，显得格外随性。背景是夜晚的场景，背后的车流穿梭不停，整体没有刻意的主体和构图。
+```
+
+<a id="scenes-illustration-74"></a>
+### 215. 彩铅手绘圣诞老人造型陶瓷咖啡杯插画
+
+作者 [@heathergreen](https://x.com/heathergreen) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-74#scenes-illustration-74)** · [原帖](https://x.com/heathergreen/status/2116334340942819341)
+
+柔和米白纸面上的松弛感彩铅插画，以垂落红帽作手柄的圣诞老人马克杯盛满浓郁咖啡、奶油旋涡与肉桂棒，节日暖意十足。
+
+<a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-74#scenes-illustration-74"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-74.webp" width="480" alt="彩铅手绘圣诞老人造型陶瓷咖啡杯插画 – GPT Image 2.5"></a>
+
+**提示词:**
+
+```text
+A charming colored-pencil illustration of a ceramic coffee mug shaped like Santa Claus, with Santa’s floppy red hat curving around to form the mug’s handle. The mug is filled with rich coffee and a generous swirl of whipped cream, with cinnamon sticks peeking out; use loose, hastily drawn yet artful strokes, visible pencil texture, warm festive colors, and a softly textured off-white paper background.
 ```
 
 [← 返回 README](../README_zh-CN.md)

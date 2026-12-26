@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-501_cases-111111)](../README_zh-TW.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 📷 人像攝影 · Awesome GPT Image 2.5 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 82 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 90 則。提示詞保持原文，未翻譯。
 
 > 像攝影師的拍攝需求一樣寫：鏡頭、光線、皮膚質感與情緒。
 
@@ -102,6 +102,14 @@
 - [2x2 日常數碼小物變身地標建築](#portrait-photography-85)
 - [巨型單車輪化作環形地貌奇觀](#portrait-photography-87)
 - [巨型高頂禮帽異獸 3D 渲染](#portrait-photography-88)
+- [Tiny Planet 360° 小行星尺度放大城市地標全景](#portrait-photography-90)
+- [1920 年代巨型留聲機喇叭化作黃銅峽谷與黑膠湖](#portrait-photography-92)
+- [衣襬凝結為固態雨幕的行走風衣電影定格](#portrait-photography-93)
+- [9:16 真人練琴生活手帳與五線譜照片拼貼掃描](#portrait-photography-94)
+- [摩天大樓立面化作巨猿鱗甲的 3D 超現實算繪](#portrait-photography-95)
+- [巨型彎曲黃銅薩克斯風化作峽谷與固態聲波漣漪](#portrait-photography-96)
+- [飛行巨型高爾夫球化作隕石坑地形的超現實景觀](#portrait-photography-98)
+- [黎明薄霧山湖與岸邊小木船底片風光攝影](#portrait-photography-102)
 
 <a id="portrait-photography-01"></a>
 ### 1. 漁船上補網的飽經風霜老水手
@@ -1537,6 +1545,128 @@ Photorealistic cinematic view of an enormous bicycle wheel standing as circular 
 
 ```text
 3D render of a colossal top hat grown into a living creature, felt body as armored hide and ribbon as a trailing spine, frozen mid-tilt across a plain of scattered confetti under low side light, strong material and lighting control.
+```
+
+<a id="portrait-photography-90"></a>
+### 83. Tiny Planet 360° 小行星尺度放大城市地標全景
+
+作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-90#portrait-photography-90)** · [原帖](https://x.com/DeepBlueX0/status/2105120341731520891)
+
+精煉小行星全景提示詞，將真實地球實景環繞與行星尺度放大的指標性城市地標融為奇幻 360° 全景畫面。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-90#portrait-photography-90"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-90.webp" width="320" alt="Tiny Planet 360° 小行星尺度放大城市地標全景 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Tiny Planet 360°全景× 唯一真实地球实景环绕 × 行星尺度放大真实【城市地标】
+```
+
+<a id="portrait-photography-92"></a>
+### 84. 1920 年代巨型留聲機喇叭化作黃銅峽谷與黑膠湖
+
+作者 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-92#portrait-photography-92)** · [原帖](https://x.com/RealLeeForest/status/2115564272398831700)
+
+超現實電影感寫實景觀，巨大的復古留聲機金屬喇叭延伸成宏闊黃銅峽谷，下方黑色唱片湖面上唱針正定格在音槽之中。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-92#portrait-photography-92"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-92.webp" width="320" alt="1920 年代巨型留聲機喇叭化作黃銅峽谷與黑膠湖 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Photorealistic cinematic view of a vast brass canyon formed by the horn of a single enormous 1920s gramophone, a black record lake below with the needle locked mid-groove and warm light pooling inside the metal.
+```
+
+<a id="portrait-photography-93"></a>
+### 85. 衣襬凝結為固態雨幕的行走風衣電影定格
+
+作者 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-93#portrait-photography-93)** · [原帖](https://x.com/RealLeeForest/status/2117028917513187710)
+
+電影劇照質感超現實畫面，長款大衣人物邁步定格瞬間，雙肩仍是織物布料，下半截卻化作顆顆凝滯的固態雨滴。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-93#portrait-photography-93"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-93.webp" width="320" alt="衣襬凝結為固態雨幕的行走風衣電影定格 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Cinematic film still of a figure in a long coat frozen mid-step, the lower half of the fabric already solid rain while the shoulders remain cloth, each droplet locked in place as the coat itself becomes the weather.
+```
+
+<a id="portrait-photography-94"></a>
+### 86. 9:16 真人練琴生活手帳與五線譜照片拼貼掃描
+
+作者 [@Mrpinecone888](https://x.com/Mrpinecone888) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-94#portrait-photography-94)** · [原帖](https://x.com/Mrpinecone888/status/2104463222548099112)
+
+9:16 直式俯拍手帳拼貼，鎖定參考人物身穿炭灰針織衫，沿手繪五線譜錯落黏貼四張練琴照片，搭配舊樂譜紙、描圖紙與練習便箋。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-94#portrait-photography-94"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-94.webp" width="320" alt="9:16 真人練琴生活手帳與五線譜照片拼貼掃描 – GPT Image 2.5"></a>
+
+> 📎 這則需要你自己上傳參考圖。
+
+**提示詞:**
+
+```text
+生成一张9:16竖版真人练琴生活手账，以“练习一首虚构旋律”为创意主题，参考图1为唯一成年主体，锁定其脸型、发型、肤色和体型；4张人物照片沿手绘五线谱上下错落排列，分别表现坐在立式钢琴前准备、专注弹奏、停下来铅笔标记、合上琴盖轻笑，第二张最大，人物照片占页面约七成，统一穿炭灰针织上衣。以黑色照片角贴固定微黄白框，插入虚构练习便签、节拍器小快照、标签机文字“TAKE 04”和一小段原创装饰性音符；象牙白、墨黑与暗红配色，旧乐谱纸叠贴半透明描图纸，留白写“今天比昨天顺了一点”，日期“20XX.XX.XX”。高清俯拍扫描，展示铅笔擦痕、纸边翘曲、胶痕与自然层次；禁止复制完整真实乐谱、手指数量错误、键盘结构扭曲、不同照片换脸、误切身体、乱码、私人编号和悬浮纸片。
+```
+
+<a id="portrait-photography-95"></a>
+### 87. 摩天大樓立面化作巨猿鱗甲的 3D 超現實算繪
+
+作者 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-95#portrait-photography-95)** · [原帖](https://x.com/RealLeeForest/status/2115790762784997536)
+
+極具材質與光影張力的 3D 算繪畫面，一頭攀爬中的巨型類猿生物軀體由發光摩天大樓玻璃帷幕構成，室內燈光自建築接縫透出。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-95#portrait-photography-95"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-95.webp" width="320" alt="摩天大樓立面化作巨猿鱗甲的 3D 超現實算繪 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+3D render of a colossal ape-like creature whose hide is the skyscraper itself, frozen mid-climb, windows serving as scales, interior light leaking through the joints of the living facade, strong material and lighting control.
+```
+
+<a id="portrait-photography-96"></a>
+### 88. 巨型彎曲黃銅薩克斯風化作峽谷與固態聲波漣漪
+
+作者 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-96#portrait-photography-96)** · [原帖](https://x.com/RealLeeForest/status/2115971954976997876)
+
+超現實電影感寫實構圖，一支碩大無比的薩克斯風彎管形成深邃黃銅峽谷，喇叭口上方凝固著實體化的金色聲波漣漪。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-96#portrait-photography-96"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-96.webp" width="320" alt="巨型彎曲黃銅薩克斯風化作峽谷與固態聲波漣漪 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Photorealistic cinematic view of a vast canyon of curved brass formed by a single enormous saxophone, solid ripples of sound locked in the air above the bell while warm light pools along the metal interior.
+```
+
+<a id="portrait-photography-98"></a>
+### 89. 飛行巨型高爾夫球化作隕石坑地形的超現實景觀
+
+作者 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-98#portrait-photography-98)** · [原帖](https://x.com/RealLeeForest/status/2116243747818377419)
+
+電影感寫實超現實視角，半空定格的龐大高爾夫球表面凹坑化為深谷山脊，清晰側光下一道固態軌跡光弧緊隨其後。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-98#portrait-photography-98"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-98.webp" width="320" alt="飛行巨型高爾夫球化作隕石坑地形的超現實景觀 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Photorealistic cinematic view of an enormous golf ball frozen mid-flight as cratered terrain, dimples hardened into valleys and ridges, a thin arc of solid trajectory light still trailing from its surface under clear side illumination.
+```
+
+<a id="portrait-photography-102"></a>
+### 90. 黎明薄霧山湖與岸邊小木船底片風光攝影
+
+作者 [@promptdig](https://x.com/promptdig) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-102#portrait-photography-102)** · [原帖](https://x.com/promptdig/status/2111517544938962982)
+
+極簡靜謐自然風光提示詞，淡藍湖水、薰衣草色晨霧與蜜桃色山巔輝光相互映襯，岸邊偏左停泊一葉小木舟並帶細膩底片顆粒。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-102#portrait-photography-102"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-102.webp" width="480" alt="黎明薄霧山湖與岸邊小木船底片風光攝影 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Photorealistic misty mountain lake at dawn. Soft blue water, lavender mist, peach light on the peaks. Small wooden rowboat near shore, left of center. Low-detail sky, calm dark water. Film grain. No text, no people, no birds.
 ```
 
 [← 回到 README](../README_zh-TW.md)

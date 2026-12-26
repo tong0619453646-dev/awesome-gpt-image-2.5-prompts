@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-501_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 📷 인물 사진 · Awesome GPT Image 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 82개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 90개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 사진가의 촬영 지시서처럼 렌즈, 조명, 피부 질감, 분위기를 적습니다.
 
@@ -102,6 +102,14 @@
 - [2x2 일상 가젯 변신 개념 건축물](#portrait-photography-85)
 - [거대 자전거 바퀴 다리 초현실 지형](#portrait-photography-87)
 - [살아 움직이는 거대 실크햇 크리처 3D](#portrait-photography-88)
+- [타이니 플래닛 360도 행성 스케일 도시 랜드마크 파노라마](#portrait-photography-90)
+- [거대한 1920년대 축음기 나팔이 만든 황동 협곡과 바이닐 호수](#portrait-photography-92)
+- [걸음 도중 코트 자락이 빗방울로 굳어지는 시네마틱 스틸](#portrait-photography-93)
+- [9:16 피아노 연습 일상 스크랩북·오선지 사진 콜라주](#portrait-photography-94)
+- [마천루 외벽이 몸체가 된 거대 유인원 3D 렌더](#portrait-photography-95)
+- [거대한 색소폰이 만든 황동 협곡과 음파 물결 풍경](#portrait-photography-96)
+- [거대한 분화구 지형으로 변한 비행 중 골프공 초현실 뷰](#portrait-photography-98)
+- [새벽 안개 낀 산정 호수와 나룻배 필름 풍경 사진](#portrait-photography-102)
 
 <a id="portrait-photography-01"></a>
 ### 1. 어선에서 그물을 손보는 늙은 선원
@@ -1537,6 +1545,128 @@ Photorealistic cinematic view of an enormous bicycle wheel standing as circular 
 
 ```text
 3D render of a colossal top hat grown into a living creature, felt body as armored hide and ribbon as a trailing spine, frozen mid-tilt across a plain of scattered confetti under low side light, strong material and lighting control.
+```
+
+<a id="portrait-photography-90"></a>
+### 83. 타이니 플래닛 360도 행성 스케일 도시 랜드마크 파노라마
+
+작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-90#portrait-photography-90)** · [원본 게시물](https://x.com/DeepBlueX0/status/2105120341731520891)
+
+실제 지구 전경을 360도 타이니 플래닛 구도로 감싸고 도시의 상징적 랜드마크를 행성 크기로 극대화해 담아내는 파노라마 프롬프트입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-90#portrait-photography-90"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-90.webp" width="320" alt="타이니 플래닛 360도 행성 스케일 도시 랜드마크 파노라마 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Tiny Planet 360°全景× 唯一真实地球实景环绕 × 行星尺度放大真实【城市地标】
+```
+
+<a id="portrait-photography-92"></a>
+### 84. 거대한 1920년대 축음기 나팔이 만든 황동 협곡과 바이닐 호수
+
+작성자 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-92#portrait-photography-92)** · [원본 게시물](https://x.com/RealLeeForest/status/2115564272398831700)
+
+거대한 1920년대 축음기 혼이 장엄한 황동 협곡을 이루고 그 아래 검은 레코드판 호수 위 홈에 바늘이 멈춰 선 초현실 시네마틱 장면입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-92#portrait-photography-92"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-92.webp" width="320" alt="거대한 1920년대 축음기 나팔이 만든 황동 협곡과 바이닐 호수 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Photorealistic cinematic view of a vast brass canyon formed by the horn of a single enormous 1920s gramophone, a black record lake below with the needle locked mid-groove and warm light pooling inside the metal.
+```
+
+<a id="portrait-photography-93"></a>
+### 85. 걸음 도중 코트 자락이 빗방울로 굳어지는 시네마틱 스틸
+
+작성자 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-93#portrait-photography-93)** · [원본 게시물](https://x.com/RealLeeForest/status/2117028917513187710)
+
+긴 코트를 입고 걷다 멈춘 인물의 어깨는 천 그대로인 반면 코트 아랫자락은 공중에 정지한 단단한 빗줄기로 변하는 초현실 영화 스틸입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-93#portrait-photography-93"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-93.webp" width="320" alt="걸음 도중 코트 자락이 빗방울로 굳어지는 시네마틱 스틸 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Cinematic film still of a figure in a long coat frozen mid-step, the lower half of the fabric already solid rain while the shoulders remain cloth, each droplet locked in place as the coat itself becomes the weather.
+```
+
+<a id="portrait-photography-94"></a>
+### 86. 9:16 피아노 연습 일상 스크랩북·오선지 사진 콜라주
+
+작성자 [@Mrpinecone888](https://x.com/Mrpinecone888) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-94#portrait-photography-94)** · [원본 게시물](https://x.com/Mrpinecone888/status/2104463222548099112)
+
+참조 인물의 얼굴과 체형을 고정해 손그림 오선지 위에 피아노 연습 4컷 사진과 메트로놈 메모, 악보지, 트레싱지 질감을 정밀하게 스캔한 9:16 저널입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-94#portrait-photography-94"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-94.webp" width="320" alt="9:16 피아노 연습 일상 스크랩북·오선지 사진 콜라주 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+生成一张9:16竖版真人练琴生活手账，以“练习一首虚构旋律”为创意主题，参考图1为唯一成年主体，锁定其脸型、发型、肤色和体型；4张人物照片沿手绘五线谱上下错落排列，分别表现坐在立式钢琴前准备、专注弹奏、停下来铅笔标记、合上琴盖轻笑，第二张最大，人物照片占页面约七成，统一穿炭灰针织上衣。以黑色照片角贴固定微黄白框，插入虚构练习便签、节拍器小快照、标签机文字“TAKE 04”和一小段原创装饰性音符；象牙白、墨黑与暗红配色，旧乐谱纸叠贴半透明描图纸，留白写“今天比昨天顺了一点”，日期“20XX.XX.XX”。高清俯拍扫描，展示铅笔擦痕、纸边翘曲、胶痕与自然层次；禁止复制完整真实乐谱、手指数量错误、键盘结构扭曲、不同照片换脸、误切身体、乱码、私人编号和悬浮纸片。
+```
+
+<a id="portrait-photography-95"></a>
+### 87. 마천루 외벽이 몸체가 된 거대 유인원 3D 렌더
+
+작성자 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-95#portrait-photography-95)** · [원본 게시물](https://x.com/RealLeeForest/status/2115790762784997536)
+
+고층 빌딩의 창문과 외벽이 거대한 유인원 괴수의 비늘처럼 몸을 이루고, 살아 움직이는 파사드 틈새로 실내 불빛이 새어 나오는 3D 렌더입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-95#portrait-photography-95"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-95.webp" width="320" alt="마천루 외벽이 몸체가 된 거대 유인원 3D 렌더 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+3D render of a colossal ape-like creature whose hide is the skyscraper itself, frozen mid-climb, windows serving as scales, interior light leaking through the joints of the living facade, strong material and lighting control.
+```
+
+<a id="portrait-photography-96"></a>
+### 88. 거대한 색소폰이 만든 황동 협곡과 음파 물결 풍경
+
+작성자 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-96#portrait-photography-96)** · [원본 게시물](https://x.com/RealLeeForest/status/2115971954976997876)
+
+거대한 색소폰의 곡선 관이 광활한 황동 협곡을 이루고, 벨 위로 단단히 굳은 음파의 파동과 따뜻한 내부 반사광이 감도는 실사 시네마틱 컷입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-96#portrait-photography-96"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-96.webp" width="320" alt="거대한 색소폰이 만든 황동 협곡과 음파 물결 풍경 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Photorealistic cinematic view of a vast canyon of curved brass formed by a single enormous saxophone, solid ripples of sound locked in the air above the bell while warm light pools along the metal interior.
+```
+
+<a id="portrait-photography-98"></a>
+### 89. 거대한 분화구 지형으로 변한 비행 중 골프공 초현실 뷰
+
+작성자 [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-98#portrait-photography-98)** · [원본 게시물](https://x.com/RealLeeForest/status/2116243747818377419)
+
+공중에서 멈춘 거대한 골프공의 딤플이 계곡과 능선처럼 거친 지형을 이루고 선명한 측면광 아래 궤적의 빛이 고체처럼 뒤따르는 실사 풍경입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-98#portrait-photography-98"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-98.webp" width="320" alt="거대한 분화구 지형으로 변한 비행 중 골프공 초현실 뷰 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Photorealistic cinematic view of an enormous golf ball frozen mid-flight as cratered terrain, dimples hardened into valleys and ridges, a thin arc of solid trajectory light still trailing from its surface under clear side illumination.
+```
+
+<a id="portrait-photography-102"></a>
+### 90. 새벽 안개 낀 산정 호수와 나룻배 필름 풍경 사진
+
+작성자 [@promptdig](https://x.com/promptdig) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-102#portrait-photography-102)** · [원본 게시물](https://x.com/promptdig/status/2111517544938962982)
+
+라벤더빛 물안개와 복숭아빛 봉우리 여명이 비치는 고요한 호수, 왼편 물가의 작은 나무 배를 차분한 필름 그레인으로 담은 풍경 사진입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=portrait-photography-102#portrait-photography-102"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/portrait-photography-102.webp" width="480" alt="새벽 안개 낀 산정 호수와 나룻배 필름 풍경 사진 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Photorealistic misty mountain lake at dawn. Soft blue water, lavender mist, peach light on the peaks. Small wooden rowboat near shore, left of center. Low-detail sky, calm dark water. Film grain. No text, no people, no birds.
 ```
 
 [← README로 돌아가기](../README_ko.md)

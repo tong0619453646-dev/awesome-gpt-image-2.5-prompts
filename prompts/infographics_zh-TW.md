@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-501_cases-111111)](../README_zh-TW.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 📊 資訊圖 · Awesome GPT Image 2.5 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 30 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 33 則。提示詞保持原文，未翻譯。
 
 > 圖解、教學圖、食譜與簡報，標籤與版面都寫明。
 
@@ -50,9 +50,12 @@
 - [理性醫療級 3D 線框資訊海報](#infographics-29)
 - [2x2 數學符號微縮基建概念海報](#infographics-30)
 - [2x2 經典童話躍出古籍桌面微縮](#infographics-31)
+- [色鉛筆鋼筆手繪「建築護照」旅行收藏海報](#infographics-32)
+- [2:3 純白留白建築鋼筆線稿旅行明信片](#infographics-33)
+- [中世紀復古剪紙拼貼風符號化主題大海報系統](#infographics-35)
 
 <a id="infographics-01"></a>
-### 386. 咖啡機運作流程資訊圖
+### 427. 咖啡機運作流程資訊圖
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-01#infographics-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually)
 
@@ -67,7 +70,7 @@ I'd like to understand technically and visually the flow.
 ```
 
 <a id="infographics-02"></a>
-### 387. 細胞呼吸教學圖解
+### 428. 細胞呼吸教學圖解
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-02#infographics-02)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals)
 
@@ -86,7 +89,7 @@ Avoid tiny text, extra decoration, or anything that makes the diagram hard to un
 ```
 
 <a id="infographics-03"></a>
-### 388. 市場機會募資簡報頁
+### 429. 市場機會募資簡報頁
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-03#infographics-03)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#build-slides-diagrams-and-charts)
 
@@ -115,7 +118,7 @@ Avoid clip art, stock photography, gradients, shadows, decorative elements, or a
 ```
 
 <a id="infographics-04"></a>
-### 389. 高密度畫面：咖啡機剖面維修手冊
+### 430. 高密度畫面：咖啡機剖面維修手冊
 
 作者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-04#infographics-04)** · [原帖](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -128,7 +131,7 @@ a domestic espresso machine drawn in section, 1960s service manual style, fine b
 ```
 
 <a id="infographics-05"></a>
-### 390. 高密度畫面：六格週日報紙漫畫
+### 431. 高密度畫面：六格週日報紙漫畫
 
 作者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-05#infographics-05)** · [原帖](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -141,7 +144,7 @@ a 1960s Sunday newspaper comic strip on yellowed newsprint, six panels in two ro
 ```
 
 <a id="infographics-06"></a>
-### 391. 高密度畫面：威爾斯郵局布告欄
+### 432. 高密度畫面：威爾斯郵局布告欄
 
 作者 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-06#infographics-06)** · [原帖](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -154,7 +157,7 @@ a cork notice board outside a Welsh village post office, overcast light, seven p
 ```
 
 <a id="infographics-07"></a>
-### 392. 科學主題簡報軟體截圖
+### 433. 科學主題簡報軟體截圖
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-07#infographics-07)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/09-presentation-image.md)
 
@@ -169,7 +172,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-08"></a>
-### 393. 發光藍線勾勒的信天翁解剖
+### 434. 發光藍線勾勒的信天翁解剖
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-08#infographics-08)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/030-imported-.md)
 
@@ -182,7 +185,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-09"></a>
-### 394. 會顯示天氣的上海微縮模型
+### 435. 會顯示天氣的上海微縮模型
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-09#infographics-09)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/031-imported-.md)
 
@@ -195,7 +198,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-10"></a>
-### 395. 做成 JSON 程式碼樣式的名片
+### 436. 做成 JSON 程式碼樣式的名片
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md) · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-10#infographics-10)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/032-imported-.md)
 
@@ -208,7 +211,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-11"></a>
-### 396. 手繪風 9:16 深度工作資訊卡
+### 437. 手繪風 9:16 深度工作資訊卡
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-11#infographics-11)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/065-imported-.md)
 
@@ -221,7 +224,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-12"></a>
-### 397. 黑白英文社論版式排版
+### 438. 黑白英文社論版式排版
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-12#infographics-12)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/112-imported-.md)
 
@@ -248,7 +251,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-13"></a>
-### 398. 四格香蕉奶昔製作食譜
+### 439. 四格香蕉奶昔製作食譜
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-13#infographics-13)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/114-imported-.md)
 
@@ -271,7 +274,7 @@ Show chrome, sidebar continuity, and the current slide layout with four process 
 ```
 
 <a id="infographics-15"></a>
-### 399. 45° 等角拆解資訊圖
+### 440. 45° 等角拆解資訊圖
 
 作者 [@TechieBySA](https://x.com/TechieBySA/status/2097692061554118999) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-15#infographics-15)** · [原帖](https://x.com/TechieBySA/status/2097692061554118999)
 
@@ -297,7 +300,7 @@ Output: 1080×1080, ultra-crisp, social-feed optimized.”
 ```
 
 <a id="infographics-16"></a>
-### 400. 色鉛筆蠟筆一筆畫全景城市插畫海報
+### 441. 色鉛筆蠟筆一筆畫全景城市插畫海報
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-16#infographics-16)** · [原帖](https://x.com/Naiknelofar788/status/2108048878234673467)
 
@@ -310,7 +313,7 @@ Create a visually stunning minimalist colored-pencil and wax-crayon artwork of [
 ```
 
 <a id="infographics-17"></a>
-### 401. 實拍美食與手繪食材圖鑑雜誌海報
+### 442. 實拍美食與手繪食材圖鑑雜誌海報
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-17#infographics-17)** · [原帖](https://x.com/Goodmanprotocol/status/2108555814604812483)
 
@@ -362,7 +365,7 @@ FORMAT:
 ```
 
 <a id="infographics-18"></a>
-### 402. 手機地圖彈窗與摺疊紙雕微縮旅行海報
+### 443. 手機地圖彈窗與摺疊紙雕微縮旅行海報
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-18#infographics-18)** · [原帖](https://x.com/Goodmanprotocol/status/2097890291860865291)
 
@@ -418,7 +421,7 @@ The final image should feel like a world-class handcrafted travel campaign-insta
 ```
 
 <a id="infographics-19"></a>
-### 403. 顱骨刺客破門突襲地下掩體的暗黑科幻瞬間
+### 444. 顱骨刺客破門突襲地下掩體的暗黑科幻瞬間
 
 作者 [@HairnetNation](https://x.com/HairnetNation) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-19#infographics-19)** · [原帖](https://x.com/HairnetNation/status/2130444912575590770)
 
@@ -436,7 +439,7 @@ Made with GPT Image 2.5 Sunburst Extra High Detail
 ```
 
 <a id="infographics-20"></a>
-### 404. 傳奇人物與傳奇棋手英雄紀念拼貼海報範本
+### 445. 傳奇人物與傳奇棋手英雄紀念拼貼海報範本
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-20#infographics-20)** · [原帖](https://x.com/Gdgtify/status/2098095155576246642)
 
@@ -451,7 +454,7 @@ Made with GPT Image 2.5 Sunburst Extra High Detail
 ```
 
 <a id="infographics-21"></a>
-### 405. 經典超跑復古原廠工程圖紙海報
+### 446. 經典超跑復古原廠工程圖紙海報
 
 作者 [@iamrealsnow](https://x.com/iamrealsnow) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-21#infographics-21)** · [原帖](https://x.com/iamrealsnow/status/2100892897638019274)
 
@@ -476,7 +479,7 @@ Highly detailed, realistic automotive rendering blended with hand-drawn technica
 ```
 
 <a id="infographics-22"></a>
-### 406. 世界美食手稿與食材溯源地圖
+### 447. 世界美食手稿與食材溯源地圖
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-22#infographics-22)** · [原帖](https://x.com/Gdgtify/status/2101941248022249841)
 
@@ -493,7 +496,7 @@ A new food prompt I am testing with GPT Image 2.5. I am going to work on it a bi
 ```
 
 <a id="infographics-23"></a>
-### 407. 黑白雙拼Nike羽絨衣藍圖廣告海報
+### 448. 黑白雙拼Nike羽絨衣藍圖廣告海報
 
 作者 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-23#infographics-23)** · [原帖](https://x.com/harboriis/status/2102012943433167168)
 
@@ -569,7 +572,7 @@ Style: Nike premium design editorial campaign, technical blueprint aesthetic wit
 ```
 
 <a id="infographics-24"></a>
-### 408. 一筆畫色鉛筆蠟筆旅行海報
+### 449. 一筆畫色鉛筆蠟筆旅行海報
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-24#infographics-24)** · [原帖](https://x.com/Naiknelofar788/status/2109504680875446295)
 
@@ -598,7 +601,7 @@ Portrait 4:5 composition, print-ready appearance, no photorealism, no 3D renderi
 ```
 
 <a id="infographics-25"></a>
-### 409. 復古地圖破紙而出的微縮城市
+### 450. 復古地圖破紙而出的微縮城市
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-25#infographics-25)** · [原帖](https://x.com/Naiknelofar788/status/2109226850203619656)
 
@@ -627,7 +630,7 @@ Ultra-high detail, realistic materials, exceptional composition, premium art-pos
 ```
 
 <a id="infographics-26"></a>
-### 410. 粉彩手工甜甜圈資訊圖海報
+### 451. 粉彩手工甜甜圈資訊圖海報
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-26#infographics-26)** · [原帖](https://x.com/Goodmanprotocol/status/2116856596928303163)
 
@@ -677,7 +680,7 @@ IMPORTANT: Automatically adapt the ingredients, icing colour, toppings, annotati
 ```
 
 <a id="infographics-27"></a>
-### 411. 2x2 生酮美食 AR 解構資訊圖
+### 452. 2x2 生酮美食 AR 解構資訊圖
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-27#infographics-27)** · [原帖](https://x.com/Gdgtify/status/2114406635397591336)
 
@@ -692,7 +695,7 @@ IMPORTANT: Automatically adapt the ingredients, icing colour, toppings, annotati
 ```
 
 <a id="infographics-28"></a>
-### 412. 2x2 國際香辣美食 AR 雷達圖
+### 453. 2x2 國際香辣美食 AR 雷達圖
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-28#infographics-28)** · [原帖](https://x.com/Gdgtify/status/2115479957828702510)
 
@@ -727,7 +730,7 @@ Negative: messy presentation, dark and moody lighting, plastic-looking food, clu
 ```
 
 <a id="infographics-29"></a>
-### 413. 理性醫療級 3D 線框資訊海報
+### 454. 理性醫療級 3D 線框資訊海報
 
 作者 [@LeoZuo_AI](https://x.com/LeoZuo_AI) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-29#infographics-29)** · [原帖](https://x.com/LeoZuo_AI/status/2116736472233427001)
 
@@ -742,7 +745,7 @@ poster. A large three-dimensional core form expands outward, a fine geometric wi
 ```
 
 <a id="infographics-30"></a>
-### 414. 2x2 數學符號微縮基建概念海報
+### 455. 2x2 數學符號微縮基建概念海報
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-30#infographics-30)** · [原帖](https://x.com/Gdgtify/status/2116454379242877378)
 
@@ -828,7 +831,7 @@ Keep typography outside the main symbol unless physically integrated into the ar
 ```
 
 <a id="infographics-31"></a>
-### 415. 2x2 經典童話躍出古籍桌面微縮
+### 456. 2x2 經典童話躍出古籍桌面微縮
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-31#infographics-31)** · [原帖](https://x.com/Gdgtify/status/2116431478729159101)
 
@@ -1029,6 +1032,528 @@ unrelated vintage props,
 random typewriter decoration,
 flat collage,
 four disconnected scenes.
+```
+
+<a id="infographics-32"></a>
+### 457. 色鉛筆鋼筆手繪「建築護照」旅行收藏海報
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-32#infographics-32)** · [原帖](https://x.com/Naiknelofar788/status/2105486629586796891)
+
+4:5 直式旅行海報，在暖象牙白紙面上以精細色鉛筆和墨線勾勒地標建築，四周環繞淡雅地圖、尺寸線與建築檔案註記。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-32#infographics-32"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-32.webp" width="320" alt="色鉛筆鋼筆手繪「建築護照」旅行收藏海報 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+Create a highly detailed “Architectural Passport” travel poster for [CITY / LANDMARK], designed to look like a premium collectible art print that blends colored-pencil illustration, fine ink drawing, vintage architectural documentation, and subtle watercolor texture.
+
+Place the landmark as the dramatic hero, drawn with intricate hand-rendered details, realistic perspective, delicate pencil hatching, visible paper grain, and carefully controlled pops of natural color. Surround it with a faint city map, street names, architectural measurements, tiny elevation sketches, construction lines, botanical details, directional arrows, and miniature diagrammatic studies.
+
+Use an elegant warm ivory paper background with mostly muted graphite, charcoal, terracotta, olive green, dusty blue, and warm beige tones. Keep the background extremely clean and editorial, allowing the landmark to visually emerge from the page.
+
+Add sophisticated typography:
+[CITY]
+[LANDMARK NAME]
+small coordinates, founding/construction date, architectural style, neighborhood name, and tiny archival annotations.
+
+Include one or two miniature architectural detail drawings beside the main structure, as if taken from an architect’s sketchbook. Add subtle imperfections: pencil smudges, uneven ink pressure, erased construction marks, paper fibers, faint halftone texture, and hand-drawn annotation marks.
+
+The composition should feel like a cross between a vintage travel poster, an architectural magazine cover, a museum exhibition print, and a designer’s sketchbook.
+
+Visual hook: make the landmark extremely detailed and colorful while the surrounding city information remains almost ghost-like, creating a striking contrast between “the place” and “the blueprint of the place.”
+
+Vertical 4:5 composition, premium editorial design, sophisticated negative space, ultra-detailed hand illustration, realistic architectural perspective, tactile paper texture, collectible poster aesthetic, visually striking at thumbnail size, no photorealistic rendering, no 3D CGI look.
+```
+
+<a id="infographics-33"></a>
+### 458. 2:3 純白留白建築鋼筆線稿旅行明信片
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-33#infographics-33)** · [原帖](https://x.com/Goodmanprotocol/status/2104813775610384490)
+
+博物館文創水準的 2:3 直式旅行明信片，以精細黑墨排線刻畫單一核心地標，搭配 2 至 4 種克制平塗色與淡雅檔案底圖。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-33#infographics-33"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-33.webp" width="320" alt="2:3 純白留白建築鋼筆線稿旅行明信片 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+DESTINATION: [DESTINATION]
+
+Create a sophisticated vertical 2:3 architectural travel postcard featuring [DESTINATION].
+
+STYLE
+
+Premium contemporary editorial postcard with subtle vintage influence. Combine precise architectural pen-and-ink illustration, restrained travel graphics, archival details, and modern graphic design. The result should feel cultured, timeless, architectural, and collectible—not like a tourist souvenir.
+
+MAIN SUBJECT
+
+Feature ONE iconic building, monument, structure, street façade, or architectural landmark strongly associated with [DESTINATION]. Make it the clear visual hero, shown from a believable three-quarter or slightly dramatic architectural perspective. No landmark collage.
+
+ILLUSTRATION
+
+Use exceptionally fine black or dark graphite linework, detailed architectural hatching, accurate proportions, and subtle hand-drawn imperfections. Include recognizable structural details such as windows, façades, roofs, columns, or ornaments where appropriate.
+
+COLOR
+
+Keep much of the architecture as line art with selective flat color using only 2–4 destination-specific tones. Colors should be sophisticated and slightly muted. Avoid gradients, glossy rendering, photorealism, excessive beige, and muddy sepia.
+
+BACKGROUND
+
+Use a clean pure white background with subtle archival elements such as faint maps, street plans, coordinates, contour lines, architectural diagrams, or minimal local-language annotations. Keep these elements secondary and lightly faded.
+
+COMPOSITION
+
+Vertical 2:3 format, with the landmark occupying roughly 60–75% of the artwork. Use generous negative space and an asymmetric editorial layout. Allow tasteful cropping when it improves the composition.
+
+TYPOGRAPHY
+
+Add restrained typography:
+
+[LOCAL NAME]
+[DESTINATION]
+
+Use elegant architectural or museum-catalogue-inspired typography. Add a tiny bottom information strip with relevant details such as CITY / COUNTRY · ARCHITECTURE · EST. YEAR · COORDINATES.
+
+DETAILS & MOOD
+
+Add only a few tiny contextual elements—people, bicycles, trees, lamps, vehicles, or street details—when appropriate, mainly to establish scale.
+
+Mood: quiet urban sophistication, cultural authenticity, history, and refined design.
+
+AVOID
+
+Tourist clichés, cartoon styling, fake architecture, landmark collages, giant typography, excessive decoration, heavy vintage filters, fake stamps, clutter, 3D rendering, and unnecessary text.
+
+FINAL GOAL: A timeless, highly detailed, premium architectural postcard that feels like a museum-shop collectible or contemporary design print.
+```
+
+<a id="infographics-35"></a>
+### 459. 中世紀復古剪紙拼貼風符號化主題大海報系統
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 5:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-35#infographics-35)** · [原帖](https://x.com/Gdgtify/status/2115289705851879927)
+
+深度語意結構化提示詞，將任意城市、年代或科學主題轉譯為以巨大友好主體作容器、搭配擬人小物件與粗厚復古標題的 2:3 絹印剪紙海報。
+
+<a href="https://apiko.app/zh-tw/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=infographics-35#infographics-35"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/infographics-35.webp" width="480" alt="中世紀復古剪紙拼貼風符號化主題大海報系統 – GPT Image 2.5"></a>
+
+**提示詞:**
+
+```text
+4 images: 4:5, stunning art movements of different decades: INPUT: $ SUBJECT
+
+Create ONE tall vertical illustrated poster about $ SUBJECT.
+
+The image must automatically reinterpret $ SUBJECT as a playful,
+dense, symbolic character-collage.
+
+────────────────────────────────
+
+SEMANTIC RESEARCH
+
+Analyze $ SUBJECT and infer:
+
+SUBJECT_TYPE =
+    city
+    place
+    historical event
+    decade / era
+    cultural movement
+    invention
+    scientific event
+    person
+    sport
+    country
+    institution
+    technology
+    franchise
+    abstract topic
+    other
+
+TITLE = shortest instantly recognizable name for $ SUBJECT
+
+HERO =
+choose the strongest central character or personification.
+
+HERO may be:
+    a person
+    explorer
+    historical figure
+    citizen
+    mascot
+    profession
+    archetype
+    invented representative character
+
+Do NOT force a person if the subject is better represented by
+an object, machine, animal, landmark, or symbolic figure.
+
+ICON_SET = select 8–16 highly recognizable subject-specific elements.
+
+Possible classes:
+
+    landmarks
+    buildings
+    transportation
+    foods
+    tools
+    inventions
+    animals
+    clothing
+    products
+    documents
+    symbols
+    flags
+    signs
+    machines
+    technologies
+    landscapes
+    historical artifacts
+    cultural objects
+    entertainment objects
+
+SCENE_SET = infer 2–5 important environments or moments.
+
+TEXT_SNIPPETS = infer only a few short useful labels such as:
+
+    dates
+    locations
+    transit names
+    famous phrases
+    event names
+    eras
+    institutions
+
+Never turn the poster into an infographic.
+
+────────────────────────────────
+
+CENTRAL CHARACTER SYSTEM
+
+Create one oversized friendly central character.
+
+Visual anatomy:
+
+            SYMBOL / OBJECT
+       icon      icon      icon
+
+              ◉   ◉
+             CENTRAL
+             CHARACTER
+          ┌─────────────┐
+          │ SUBJECT     │
+          │ WORLD       │
+          │ EMBEDDED    │
+          │ INSIDE BODY │
+          └─────────────┘
+
+     object   landmark   object
+
+             SHOES / BASE
+
+          HUGE TITLE BELOW
+
+The HERO occupies roughly 55–70% of the poster height.
+
+Treat the body as a CONTAINER FOR THE SUBJECT.
+
+Examples:
+
+city →
+cityscape forms torso or clothing
+
+historical event →
+event scene spreads across suit/body
+
+decade →
+fashion, technology and entertainment occupy clothing and surroundings
+
+science →
+equipment, diagrams and discoveries populate body
+
+country →
+landmarks, foods, wildlife and culture become costume
+
+invention →
+components and consequences become surrounding characters
+
+────────────────────────────────
+
+ANTHROPOMORPHIC PROP RULE
+
+Give selected secondary objects:
+
+    oversized googly eyes
+    tiny curved smiles
+    simplified limbs only when useful
+
+Examples:
+
+taxi
+pizza
+planet
+flag
+camera
+cassette
+robot
+rocket
+building
+food
+tool
+
+may become friendly miniature characters.
+
+Do NOT anthropomorphize everything.
+
+Approximately 30–50% of important props may have faces.
+
+This creates the playful children's-editorial feeling.
+
+────────────────────────────────
+
+COMPOSITION
+
+Use a dense vertical pyramid composition.
+
+TOP:
+small floating icons / symbols
+
+UPPER CENTER:
+large hero face
+
+MIDSECTION:
+largest concentration of landmarks,
+objects and subject-specific scenes
+
+LOWER SECTION:
+transportation / food / secondary objects /
+ground-level details
+
+BOTTOM:
+massive subject title
+
+Use overlapping scale changes aggressively.
+
+Objects may float beside the hero.
+
+Buildings may emerge directly from clothing.
+
+Vehicles may drive across the torso.
+
+Landmarks may sit behind the head.
+
+Objects may extend beyond the body silhouette.
+
+The composition should feel like one enormous
+illustrated sticker collage, NOT separate panels.
+
+────────────────────────────────
+
+STYLE
+
+playful mid-century children's editorial illustration
+× contemporary paper-cut collage
+× 1960s educational poster
+× kawaii object character design
+× bold retro souvenir graphics
+
+Use:
+
+flat vector-like shapes
+cut-paper construction
+slightly imperfect handmade geometry
+simple rounded characters
+large circular eyes
+tiny smiling mouths
+minimal noses
+primitive geometric anatomy
+friendly disproportion
+thick simplified silhouettes
+subtle printed-paper grain
+soft screenprint texture
+very restrained shading
+clean crisp edges
+occasional paper overlap
+slight tactile depth
+
+Avoid:
+
+photorealism
+3D CGI
+glossy plastic
+anime rendering
+realistic anatomy
+tiny inaccessible detail
+complex gradients
+heavy shadows
+
+────────────────────────────────
+
+COLOR
+
+Infer a vivid palette from $ SUBJECT.
+
+Prefer:
+
+sunny yellow
+vermillion red
+bright cobalt blue
+leaf green
+turquoise
+warm coral
+black
+cream
+
+Use approximately 5–8 dominant colors.
+
+Colors should feel screenprinted rather than digitally luminous.
+
+Background:
+
+warm ivory / aged cream paper
+with very subtle fibers and speckling.
+
+────────────────────────────────
+
+TYPOGRAPHY
+
+TITLE must be huge.
+
+Use chunky retro display lettering:
+
+bold condensed block letters
+irregular handmade proportions
+slight extrusion or black offset shadow
+high-contrast alternating colors
+
+TITLE should occupy approximately 15–22% of the poster.
+
+Examples of hierarchy:
+
+NEW YORK
+
+THE
+1980s
+
+MOON
+LANDING
+
+Use line breaks based on the semantic rhythm of $ SUBJECT.
+
+Optional tiny decorative motifs around title:
+
+burst rays
+waves
+mini skyline
+sun
+stars
+heart
+simple emblem
+
+Do NOT overload the poster with text.
+
+────────────────────────────────
+
+SUBJECT ADAPTATION
+
+If $ SUBJECT is a CITY:
+
+choose a representative resident or traveler
++
+landmarks
+transit
+food
+street signs
+architecture
+local wildlife
+cultural objects.
+
+If $ SUBJECT is an ERA / DECADE:
+
+choose a person wearing era-specific fashion
++
+technology
+music
+media
+toys
+architecture
+transportation
+consumer objects
+visual motifs.
+
+If $ SUBJECT is a HISTORICAL EVENT:
+
+make the central participant or archetype the hero
++
+date
+key machinery
+symbols
+locations
+participants
+artifacts
+scientific or political context.
+
+If $ SUBJECT is SCIENCE:
+
+choose scientist / explorer / symbolic figure
++
+equipment
+discoveries
+models
+objects
+diagrams
+relevant environments.
+
+If $ SUBJECT is abstract:
+
+invent a visual metaphor first,
+then populate it with concrete symbolic objects.
+
+────────────────────────────────
+
+VISUAL DENSITY
+
+Hero = dominant.
+
+Major subject icons = 6–10.
+
+Minor decorative icons = 4–10.
+
+Every major area of the poster should contain meaningful subject information,
+but retain small breathing spaces between clusters.
+
+The viewer should understand $ SUBJECT
+before reading the title.
+
+────────────────────────────────
+
+FINAL IMAGE
+
+one single vertical poster
+approximately 2:3 aspect ratio
+
+warm cream background
+
+central oversized friendly character
+
+dense subject-specific object collage
+
+several selectively anthropomorphized props
+
+bright retro colors
+
+paper-cut / screenprint texture
+
+massive chunky title at bottom
+
+joyful, educational, collectible,
+instantly readable,
+highly specific to $ SUBJECT.
+
+NO grid.
+NO panels.
+NO generic stock icons.
+NO style-description text inside artwork.
 ```
 
 [← 回到 README](../README_zh-TW.md)

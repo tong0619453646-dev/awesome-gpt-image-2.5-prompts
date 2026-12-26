@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-501_cases-111111)](../README.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # ✏️ Image editing · Awesome GPT Image 2.5 Prompts
 
-[← Back to the README](../README.md) · 38 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 42 cases on this page. The prompts are not translated.
 
 > Prompts that change one thing in an uploaded photo and leave the rest alone.
 
@@ -58,9 +58,13 @@
 - [Haute Couture Ink Fashion Sketch](#image-editing-38)
 - [Warm Indoor Doorway Lifestyle Portrait](#image-editing-39)
 - [Shan Hai Jing Gallery Exhibition Poster](#image-editing-40)
+- [Top-down café food and drink editorial template](#image-editing-41)
+- [Minimalist movie quote editorial daily card](#image-editing-42)
+- [Arthouse window portrait with memory reflections](#image-editing-43)
+- [Photorealistic vs child crayon drawing split-scene art](#image-editing-44)
 
 <a id="image-editing-01"></a>
-### 416. Translate an infographic into Spanish, layout intact
+### 460. Translate an infographic into Spanish, layout intact
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#translate-while-preserving-layout) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-01#image-editing-01)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#translate-while-preserving-layout)
 
@@ -75,7 +79,7 @@ Translate the text in the infographic to Spanish. Do not change any other aspect
 ```
 
 <a id="image-editing-02"></a>
-### 417. Copy a reference style onto a motorcyclist
+### 461. Copy a reference style onto a motorcyclist
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#transfer-a-visual-style) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-02#image-editing-02)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#transfer-a-visual-style)
 
@@ -90,7 +94,7 @@ Use the same style from the input image and generate a man riding a motorcycle o
 ```
 
 <a id="image-editing-03"></a>
-### 418. Swap the outfit and keep the face
+### 462. Swap the outfit and keep the face
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#preserve-identity-and-change-clothing) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-03#image-editing-03)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#preserve-identity-and-change-clothing)
 
@@ -105,7 +109,7 @@ Edit the image to dress the woman using the provided clothing images. Do not cha
 ```
 
 <a id="image-editing-04"></a>
-### 419. Place a dog from one photo into another street scene
+### 463. Place a dog from one photo into another street scene
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#combine-references) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-04#image-editing-04)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#combine-references)
 
@@ -120,7 +124,7 @@ Place the dog from the second image into the setting of image 1, right next to t
 ```
 
 <a id="image-editing-05"></a>
-### 420. Cut out a product onto a transparent background
+### 464. Cut out a product onto a transparent background
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-a-transparent-product-cutout) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-05#image-editing-05)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#create-a-transparent-product-cutout)
 
@@ -139,7 +143,7 @@ Do not restyle the product; remove the background and preserve clean alpha trans
 ```
 
 <a id="image-editing-06"></a>
-### 421. Turn a drawing into a photorealistic scene
+### 465. Turn a drawing into a photorealistic scene
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-drawing-into-a-realistic-image) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-06#image-editing-06)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-drawing-into-a-realistic-image)
 
@@ -157,7 +161,7 @@ Do not add new elements or text.
 ```
 
 <a id="image-editing-07"></a>
-### 422. Remove the flowers from a man's hand
+### 466. Remove the flowers from a man's hand
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#remove-an-object) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-07#image-editing-07)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#remove-an-object)
 
@@ -172,7 +176,7 @@ Remove the flower from man's hand. Do not change anything else.
 ```
 
 <a id="image-editing-08"></a>
-### 423. Make a billboard scene a snowy winter night
+### 467. Make a billboard scene a snowy winter night
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#change-one-condition) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-08#image-editing-08)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#change-one-condition)
 
@@ -187,7 +191,7 @@ Make it look like a winter evening with snowfall.
 ```
 
 <a id="image-editing-09"></a>
-### 424. Replace only the white chairs with wooden ones
+### 468. Replace only the white chairs with wooden ones
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#change-furniture-in-a-room) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-09#image-editing-09)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#change-furniture-in-a-room)
 
@@ -205,7 +209,7 @@ Photorealistic contact shadows and fabric texture.
 ```
 
 <a id="image-editing-10"></a>
-### 425. Restore a low-resolution image, same style
+### 469. Restore a low-resolution image, same style
 
 by [@k_matsumaru](https://x.com/k_matsumaru/status/2097506834659893340) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-10#image-editing-10)** · [Original post](https://x.com/k_matsumaru/status/2097506834659893340)
 
@@ -220,7 +224,7 @@ Upscale this low-resolution image. Do not introduce any new artifacts. Preserve 
 ```
 
 <a id="image-editing-11"></a>
-### 426. Move the desk lamp and update the lighting
+### 470. Move the desk lamp and update the lighting
 
 by [@higgsfield_ai](https://x.com/higgsfield_ai/status/2097515081802379736) · 21:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-11#image-editing-11)** · [Original post](https://x.com/higgsfield_ai/status/2097515081802379736)
 
@@ -235,7 +239,7 @@ Move the lamp to the right
 ```
 
 <a id="image-editing-12"></a>
-### 427. Strip obvious AI artifacts from an image
+### 471. Strip obvious AI artifacts from an image
 
 by [@higgsfield_ai](https://x.com/higgsfield_ai/status/2097556101155955113) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-12#image-editing-12)** · [Original post](https://x.com/higgsfield_ai/status/2097556101155955113)
 
@@ -250,7 +254,7 @@ remove slop
 ```
 
 <a id="image-editing-13"></a>
-### 428. Re-shoot a poster from a new angle
+### 472. Re-shoot a poster from a new angle
 
 by [@ponzponz15](https://x.com/ponzponz15/status/2097513870969688188) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-13#image-editing-13)** · [Original post](https://x.com/ponzponz15/status/2097513870969688188)
 
@@ -265,7 +269,7 @@ Keep the composition and world of the original design on the right, but remake i
 ```
 
 <a id="image-editing-14"></a>
-### 429. Rework a composition from a sketch
+### 473. Rework a composition from a sketch
 
 by [@Synthetic_Copy](https://x.com/Synthetic_Copy/status/2097461076866560320) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-14#image-editing-14)** · [Original post](https://x.com/Synthetic_Copy/status/2097461076866560320)
 
@@ -280,7 +284,7 @@ change the composition to this
 ```
 
 <a id="image-editing-15"></a>
-### 430. Turn a sketch into futuristic architecture
+### 474. Turn a sketch into futuristic architecture
 
 by [@peter6759](https://x.com/peter6759/status/2097503664789430530) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-15#image-editing-15)** · [Original post](https://x.com/peter6759/status/2097503664789430530)
 
@@ -295,7 +299,7 @@ turn it into a future building
 ```
 
 <a id="image-editing-16"></a>
-### 431. Neatly make the bed in a photo
+### 475. Neatly make the bed in a photo
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/03-making-bed-after.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-16#image-editing-16)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/03-making-bed-after.md)
 
@@ -320,7 +324,7 @@ Keep the result photorealistic and consistent with the original smartphone photo
 ```
 
 <a id="image-editing-17"></a>
-### 432. Change a child's outfit to an ivory tuxedo
+### 476. Change a child's outfit to an ivory tuxedo
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/05-baby-portrait-after.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-17#image-editing-17)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/05-baby-portrait-after.md)
 
@@ -339,7 +343,7 @@ Make the new clothing look naturally photographed in the original studio portrai
 ```
 
 <a id="image-editing-18"></a>
-### 433. Turn a turntable into translucent soft glass
+### 477. Turn a turntable into translucent soft glass
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/094-imported-.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-18#image-editing-18)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/094-imported-.md)
 
@@ -354,7 +358,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="image-editing-19"></a>
-### 434. Before-and-after: Mount Fuji to watercolour
+### 478. Before-and-after: Mount Fuji to watercolour
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/109-imported-.md) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-19#image-editing-19)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/109-imported-.md)
 
@@ -369,7 +373,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="image-editing-20"></a>
-### 435. Split-frame poster pairing a photo with handmade illustration
+### 479. Split-frame poster pairing a photo with handmade illustration
 
 by [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-20#image-editing-20)** · [Original post](https://x.com/harboriis/status/2107346549542203400)
 
@@ -409,7 +413,7 @@ Maintain the exact 50/50 split. The top must remain a faithful photograph, while
 ```
 
 <a id="image-editing-21"></a>
-### 436. Flat geometric editorial character poster from a reference photo
+### 480. Flat geometric editorial character poster from a reference photo
 
 by [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-21#image-editing-21)** · [Original post](https://x.com/Ziha_ai/status/2108532094796533952)
 
@@ -450,7 +454,7 @@ No extra text, logos, outlined cartoon style, glossy 3D, realistic skin, photore
 ```
 
 <a id="image-editing-22"></a>
-### 437. Split travel-journal layout pairing real scenery and autumn watercolor
+### 481. Split travel-journal layout pairing real scenery and autumn watercolor
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-22#image-editing-22)** · [Original post](https://x.com/Goodmanprotocol/status/2108403968372306010)
 
@@ -516,7 +520,7 @@ OUTPUT:
 ```
 
 <a id="image-editing-23"></a>
-### 438. 1980s 35mm flash editorial portrait from reference
+### 482. 1980s 35mm flash editorial portrait from reference
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-23#image-editing-23)** · [Original post](https://x.com/Goodmanprotocol/status/2097954772586557873)
 
@@ -537,7 +541,7 @@ Keep the lighting cinematic yet believable, with soft shadows, realistic highlig
 ```
 
 <a id="image-editing-24"></a>
-### 439. 2000s flash digicam shot at a Mediterranean archway
+### 483. 2000s flash digicam shot at a Mediterranean archway
 
 by [@abxxai](https://x.com/abxxai) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-24#image-editing-24)** · [Original post](https://x.com/abxxai/status/2097698730564796683)
 
@@ -552,7 +556,7 @@ Two women framed by a sun-bleached stone archway — one in the near foreground 
 ```
 
 <a id="image-editing-25"></a>
-### 440. Anime-inspired surreal oil painting in giant flower
+### 484. Anime-inspired surreal oil painting in giant flower
 
 by [@Just_Anika_Here](https://x.com/Just_Anika_Here) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-25#image-editing-25)** · [Original post](https://x.com/Just_Anika_Here/status/2125779071837585465)
 
@@ -570,7 +574,7 @@ Thick-textured 3:4 surreal oil painting of a lime-green-haired girl sitting insi
 ```
 
 <a id="image-editing-26"></a>
-### 441. Ultra-minimal 16:9 Ancient Roman sunset wallpaper
+### 485. Ultra-minimal 16:9 Ancient Roman sunset wallpaper
 
 by [@shushant_l](https://x.com/shushant_l) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-26#image-editing-26)** · [Original post](https://x.com/shushant_l/status/2097988208357474530)
 
@@ -589,7 +593,7 @@ prompt used: Ultra-minimal wallpaper of the Ancient Roman Empire, featuring a so
 ```
 
 <a id="image-editing-27"></a>
-### 442. Retro-futurist Mediterranean colony on an alien world
+### 486. Retro-futurist Mediterranean colony on an alien world
 
 by [@wonder_villas](https://x.com/wonder_villas) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-27#image-editing-27)** · [Original post](https://x.com/wonder_villas/status/2097869977890017784)
 
@@ -606,7 +610,7 @@ Generated with Image 2.5
 ```
 
 <a id="image-editing-28"></a>
-### 443. Moody Low-Key Leather Jacket Close-Up Portrait
+### 487. Moody Low-Key Leather Jacket Close-Up Portrait
 
 by [@iamsofiaijaz](https://x.com/iamsofiaijaz) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-28#image-editing-28)** · [Original post](https://x.com/iamsofiaijaz/status/2102590414570348924)
 
@@ -621,7 +625,7 @@ Ultra-realistic cinematic close-up portrait of a young man use image for face re
 ```
 
 <a id="image-editing-29"></a>
-### 444. Nocturnal Jakarta Flash Motion-Blur Street Snapshot
+### 488. Nocturnal Jakarta Flash Motion-Blur Street Snapshot
 
 by [@sereinworld](https://x.com/sereinworld) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-29#image-editing-29)** · [Original post](https://x.com/sereinworld/status/2101902908178776196)
 
@@ -638,7 +642,7 @@ Simulates an accidental 3:4 nighttime smartphone flash shot with heavy motion bl
 ```
 
 <a id="image-editing-30"></a>
-### 445. Monochrome Deep Burgundy Editorial Doorway Portrait
+### 489. Monochrome Deep Burgundy Editorial Doorway Portrait
 
 by [@mehvishs25](https://x.com/mehvishs25) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-30#image-editing-30)** · [Original post](https://x.com/mehvishs25/status/2102226465475658179)
 
@@ -657,7 +661,7 @@ High-fashion editorial, full-body shot, dramatic shadow and light, tone-on-tone 
 ```
 
 <a id="image-editing-31"></a>
-### 446. Scrapbook Collage Identity-Only Face Swap Prompt
+### 490. Scrapbook Collage Identity-Only Face Swap Prompt
 
 by [@warraich_Ai2](https://x.com/warraich_Ai2) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-31#image-editing-31)** · [Original post](https://x.com/warraich_Ai2/status/2100532000042140040)
 
@@ -706,7 +710,7 @@ The final result must look like the original TARGET IMAGE, with only the woman's
 ```
 
 <a id="image-editing-32"></a>
-### 447. 1980s Analog Film Meadow Fashion Run
+### 491. 1980s Analog Film Meadow Fashion Run
 
 by [@mehvishs25](https://x.com/mehvishs25) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-32#image-editing-32)** · [Original post](https://x.com/mehvishs25/status/2100474309764640921)
 
@@ -722,7 +726,7 @@ The scene evokes the nostalgic look of 1980s–1990s analog film photography, fe
 ```
 
 <a id="image-editing-33"></a>
-### 448. Ethereal Underwater Sheer Gown Caustic Portrait
+### 492. Ethereal Underwater Sheer Gown Caustic Portrait
 
 by [@Techbyhani](https://x.com/Techbyhani) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-33#image-editing-33)** · [Original post](https://x.com/Techbyhani/status/2102313364026454076)
 
@@ -747,7 +751,7 @@ Style: photorealistic, cinematic fantasy, ethereal underwater photography, dream
 ```
 
 <a id="image-editing-36"></a>
-### 449. Ground-Level Low-Angle Fashion Hero Studio Shot
+### 493. Ground-Level Low-Angle Fashion Hero Studio Shot
 
 by [@Alyssa4aicreate](https://x.com/Alyssa4aicreate) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-36#image-editing-36)** · [Original post](https://x.com/Alyssa4aicreate/status/2102231985301463502)
 
@@ -766,7 +770,7 @@ Inspired by Amira Zairi's Ground-Level Fashion Hero recipe
 ```
 
 <a id="image-editing-37"></a>
-### 450. Editorial Red Dress Indoor Portrait
+### 494. Editorial Red Dress Indoor Portrait
 
 by [@MissDelulu9](https://x.com/MissDelulu9) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-37#image-editing-37)** · [Original post](https://x.com/MissDelulu9/status/2118159343975825611)
 
@@ -783,7 +787,7 @@ Pair it with sheer black tights and a delicate gold necklace. Her makeup feature
 ```
 
 <a id="image-editing-38"></a>
-### 451. Haute Couture Ink Fashion Sketch
+### 495. Haute Couture Ink Fashion Sketch
 
 by [@azed_ai](https://x.com/azed_ai) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-38#image-editing-38)** · [Original post](https://x.com/azed_ai/status/2114310517619921351)
 
@@ -800,7 +804,7 @@ Try it and share yours ✨
 ```
 
 <a id="image-editing-39"></a>
-### 452. Warm Indoor Doorway Lifestyle Portrait
+### 496. Warm Indoor Doorway Lifestyle Portrait
 
 by [@thepromptpulse](https://x.com/thepromptpulse) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-39#image-editing-39)** · [Original post](https://x.com/thepromptpulse/status/2109545439452361017)
 
@@ -818,7 +822,7 @@ Negative prompt: altered identity, unnatural smile, artificial skin smoothing, d
 ```
 
 <a id="image-editing-40"></a>
-### 453. Shan Hai Jing Gallery Exhibition Poster
+### 497. Shan Hai Jing Gallery Exhibition Poster
 
 by [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-40#image-editing-40)** · [Original post](https://x.com/DeepBlueX0/status/2112419997125665147)
 
@@ -846,6 +850,93 @@ A 9:16 editorial gallery photograph of a sculptural mythical beast from Shan Hai
 9:16竖版，n=10。十张独立单图，选择不同异兽，分别变化材质、姿态、主体位置、拍摄视角、书法气质与文字布局，不拼图。
 
 左下签名：深蓝色实心圆点在前，白色自然手写体“DeepBlue”在后。
+```
+
+<a id="image-editing-41"></a>
+### 498. Top-down café food and drink editorial template
+
+by [@azed_ai](https://x.com/azed_ai) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-41#image-editing-41)** · [Original post](https://x.com/azed_ai/status/2107063271648100604)
+
+Photorealistic overhead café photography template pairing customizable dishes, drinks, and two-tone color palettes with soft daylight and ARRI Alexa look.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-41#image-editing-41"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/image-editing-41.webp" width="480" alt="Top-down café food and drink editorial template – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Photorealistic top-down shot of [food] with [drink] in a stylish café setting, cheerful fresh atmosphere, [color1] and [color2] palette, elegant food styling, natural textures, soft daylight, subtle shadows, premium editorial food photography, ARRI Alexa look, crisp details, 8K realism
+
+Try it and share yours ✨
+```
+
+<a id="image-editing-42"></a>
+### 499. Minimalist movie quote editorial daily card
+
+by [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-42#image-editing-42)** · [Original post](https://x.com/DeepBlueX0/status/2104426540310409481)
+
+Concise conceptual prompt combining a chosen film title, iconic line, visual memory, editorial photography, and minimalist daily art-card layout.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-42#image-editing-42"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/image-editing-42.webp" width="320" alt="Minimalist movie quote editorial daily card – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+【电影名称】× 经典台词 × 电影视觉记忆 × Editorial摄影 × 极简艺术日签
+```
+
+<a id="image-editing-43"></a>
+### 500. Arthouse window portrait with memory reflections
+
+by [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-43#image-editing-43)** · [Original post](https://x.com/Naiknelofar788/status/2105563599527964741)
+
+Intimate cinematic portrait of a person standing by a vintage room window where warm sunlight, floating dust, and faint landscape glass reflections evoke inner memories.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-43#image-editing-43"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/image-editing-43.webp" width="320" alt="Arthouse window portrait with memory reflections – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create an exceptionally artistic cinematic portrait of a person, designed as a visual representation of their quiet inner world.
+
+Show the person standing beside a large old window in a softly lit vintage room. Their face and identity remain natural, realistic, and highly detailed. They are not posing directly for the camera; instead, capture a subtle candid moment as they look slightly away, as if lost in thought.
+
+The room should feel like a collection of memories: an open old book, a half-filled teacup, handwritten notes, dried flowers, a small vintage clock, scattered photographs, and delicate curtains moving slightly in the breeze.
+
+Create a beautiful contrast between warm sunlight entering through the window and soft cool shadows surrounding the subject. Let tiny dust particles float through the light, creating a dreamy atmospheric glow.
+
+Use muted earthy tones, warm ivory, faded brown, dusty beige, soft sage, and subtle golden highlights. Natural skin texture, realistic eyes, delicate hair strands, soft fabric details, cinematic depth of field.
+
+Add subtle visual storytelling: reflections in the window should contain faint, almost imperceptible fragments of landscapes, clouds, trees, and distant mountains, as though the person's memories are quietly appearing in the glass.
+
+Composition should feel like a frame from an intimate arthouse film — elegant, peaceful, nostalgic, sophisticated, emotionally expressive without being dramatic.
+
+Editorial photography + cinematic realism + fine-art portraiture + nostalgic film grain + soft natural light + subtle analog texture.
+
+No excessive makeup, no artificial beauty retouching, no exaggerated pose, no fantasy costume, no plastic skin, no text, no watermark.
+```
+
+<a id="image-editing-44"></a>
+### 501. Photorealistic vs child crayon drawing split-scene art
+
+by [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-44#image-editing-44)** · [Original post](https://x.com/Naiknelofar788/status/2105146737359024184)
+
+Split-screen destination artwork contrasting a cinematic real-world upper half against the exact same scene drawn in childlike wax crayons below.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=image-editing-44#image-editing-44"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/image-editing-44.webp" width="320" alt="Photorealistic vs child crayon drawing split-scene art – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a visually striking split-scene artwork showing [LANDMARK / CITY / COUNTRY] in two artistic worlds.
+
+Top half: a cinematic, photorealistic view of [LANDMARK], captured during a beautiful [morning/golden-hour/evening], with authentic architecture, local people, atmosphere, street details, natural lighting, realistic textures, and strong cinematic depth. Include recognizable cultural details that immediately establish the location.
+
+Bottom half: the exact same scene reimagined as a handmade child’s drawing, created with rough colored pencils, wax crayons, imperfect strokes, scribbled textures, uneven outlines, innocent proportions, visible paper grain, playful colors, and charming imperfections. Keep the important landmarks and visual elements recognizable but make them feel lovingly drawn from memory.
+
+Between the two worlds, place a small torn piece of cream paper with handwritten text: “[SHORT EMOTIONAL PHRASE]”.
+
+The transition should feel like reality turning into a childhood memory. Warm nostalgic atmosphere, tactile paper texture, subtle imperfections, editorial composition, emotionally charming, highly detailed, artistic but believable. No clean digital illustration, no glossy 3D render, no overly polished cartoon.
+The strongest visual hook is keeping the same composition in both halves so the viewer immediately recognizes that the crayon drawing is the child’s imaginative/memory version of the real place.
 ```
 
 [← Back to the README](../README.md)

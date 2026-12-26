@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-501_cases-111111)](../README_zh-CN.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/zh/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/zh/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -56,7 +56,7 @@
 - [iOS液态玻璃恋爱纪念日相册截图](#ui-web-37)
 
 <a id="ui-web-01"></a>
-### 352. 农夫市集手机应用界面
+### 393. 农夫市集手机应用界面
 
 作者 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-an-interface-preview) · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-01#ui-web-01)** · [原帖](https://developers.openai.com/api/docs/guides/image-prompting#create-an-interface-preview)
 
@@ -73,7 +73,7 @@ Place the UI mockup in an iPhone frame.
 ```
 
 <a id="ui-web-02"></a>
-### 353. 带参考人物的 TikTok 直播画面
+### 394. 带参考人物的 TikTok 直播画面
 
 作者 [@sakisuta_](https://x.com/sakisuta_/status/2097558697174294896) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-02#ui-web-02)** · [原帖](https://x.com/sakisuta_/status/2097558697174294896)
 
@@ -86,7 +86,7 @@ Create a TikTok Live screen showing the woman in the image livestreaming with th
 ```
 
 <a id="ui-web-03"></a>
-### 354. Canvas Forge 桌面应用界面截图
+### 395. Canvas Forge 桌面应用界面截图
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/17-canvas-forge-ui.md) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-03#ui-web-03)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/17-canvas-forge-ui.md)
 
@@ -106,7 +106,7 @@ The screenshot should feel like a mature production creative tool with believabl
 ```
 
 <a id="ui-web-04"></a>
-### 355. 复古 CRT 开机屏打印出猫咪
+### 396. 复古 CRT 开机屏打印出猫咪
 
 作者 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/078-imported-crt.md) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-04#ui-web-04)** · [原帖](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/078-imported-crt.md)
 
@@ -119,7 +119,7 @@ The screenshot should feel like a mature production creative tool with believabl
 ```
 
 <a id="ui-web-07"></a>
-### 356. 网页：Azure Metrics SaaS 看板
+### 397. 网页：Azure Metrics SaaS 看板
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#1-azure-metrics-saas) · 1:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-07#ui-web-07)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#1-azure-metrics-saas)
 
@@ -177,7 +177,7 @@ Render as a clean, pixel-crisp UI design at roughly 1280:3840. Flat vector rende
 ```
 
 <a id="ui-web-08"></a>
-### 357. 手机界面：Soft Cloud Horizon
+### 398. 手机界面：Soft Cloud Horizon
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#589-soft-cloud-horizon) · 1:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-08#ui-web-08)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#589-soft-cloud-horizon)
 
@@ -234,7 +234,7 @@ Render as a clean, pixel-crisp UI design at roughly 2000:3840. Flat vector rende
 ```
 
 <a id="ui-web-09"></a>
-### 358. 首屏区块：Quantum Ledger
+### 399. 首屏区块：Quantum Ledger
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-sections-1.md#852-quantum-ledger) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-09#ui-web-09)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-sections-1.md#852-quantum-ledger)
 
@@ -288,7 +288,7 @@ Render as a clean, pixel-crisp UI design at roughly 1440:896. Flat vector render
 ```
 
 <a id="ui-web-10"></a>
-### 359. 页脚与行动号召：Biometric Astral
+### 400. 页脚与行动号召：Biometric Astral
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/footer-cta-1.md#1319-biometric-astral) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-10#ui-web-10)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/footer-cta-1.md#1319-biometric-astral)
 
@@ -344,7 +344,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-11"></a>
-### 360. 功能区块：Engineered Signal
+### 401. 功能区块：Engineered Signal
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/feature-sections-1.md#1781-engineered-signal) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-11#ui-web-11)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/feature-sections-1.md#1781-engineered-signal)
 
@@ -400,7 +400,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-12"></a>
-### 361. 首屏背景图：Astral Portal
+### 402. 首屏背景图：Astral Portal
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-backgrounds-1.md#1922-astral-portal) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-12#ui-web-12)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-backgrounds-1.md#1922-astral-portal)
 
@@ -455,7 +455,7 @@ Render as a clean, pixel-crisp UI design at roughly 3424:2416. Flat vector rende
 ```
 
 <a id="ui-web-13"></a>
-### 362. 价格对比区块：Subcritical Light
+### 403. 价格对比区块：Subcritical Light
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/pricing-comparison-1.md#2122-subcritical-light) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-13#ui-web-13)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/pricing-comparison-1.md#2122-subcritical-light)
 
@@ -512,7 +512,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-14"></a>
-### 363. 评价与 FAQ：Cyan Pulse Bar
+### 404. 评价与 FAQ：Cyan Pulse Bar
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/social-faq-bars-1.md#2222-cyan-pulse-bar) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-14#ui-web-14)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/social-faq-bars-1.md#2222-cyan-pulse-bar)
 
@@ -568,7 +568,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-15"></a>
-### 364. 卡片布局：Cognitive Pipeline
+### 405. 卡片布局：Cognitive Pipeline
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/bento-grids-1.md#2304-cognitive-pipeline) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-15#ui-web-15)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/bento-grids-1.md#2304-cognitive-pipeline)
 
@@ -626,7 +626,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-16"></a>
-### 365. 网页设计：Terracotta Perks
+### 406. 网页设计：Terracotta Perks
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#2-terracotta-perks) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-16#ui-web-16)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#2-terracotta-perks)
 
@@ -681,7 +681,7 @@ Render as a clean, pixel-crisp UI design at roughly 3520:2336. Flat vector rende
 ```
 
 <a id="ui-web-17"></a>
-### 366. 手机界面：Coral Studio Mobile
+### 407. 手机界面：Coral Studio Mobile
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#590-coral-studio-mobile) · 1:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-17#ui-web-17)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#590-coral-studio-mobile)
 
@@ -739,7 +739,7 @@ Render as a clean, pixel-crisp UI design at roughly 1280:3840. Flat vector rende
 ```
 
 <a id="ui-web-18"></a>
-### 367. 首屏区块：Quantum Synthesis
+### 408. 首屏区块：Quantum Synthesis
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-sections-1.md#853-quantum-synthesis) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-18#ui-web-18)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-sections-1.md#853-quantum-synthesis)
 
@@ -795,7 +795,7 @@ Render as a clean, pixel-crisp UI design at roughly 1440:896. Flat vector render
 ```
 
 <a id="ui-web-19"></a>
-### 368. 页脚与行动号召：Petrol Oceanic
+### 409. 页脚与行动号召：Petrol Oceanic
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/footer-cta-1.md#1320-petrol-oceanic-enterprise) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-19#ui-web-19)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/footer-cta-1.md#1320-petrol-oceanic-enterprise)
 
@@ -851,7 +851,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-20"></a>
-### 369. 功能区块：Research Ops Grid
+### 410. 功能区块：Research Ops Grid
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/feature-sections-1.md#1782-research-ops-grid) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-20#ui-web-20)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/feature-sections-1.md#1782-research-ops-grid)
 
@@ -909,7 +909,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-21"></a>
-### 370. 背景图：Orbital Luminescence
+### 411. 背景图：Orbital Luminescence
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-backgrounds-1.md#1923-orbital-luminescence) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-21#ui-web-21)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/hero-backgrounds-1.md#1923-orbital-luminescence)
 
@@ -965,7 +965,7 @@ Render as a clean, pixel-crisp UI design at roughly 3408:2416. Flat vector rende
 ```
 
 <a id="ui-web-22"></a>
-### 371. 价格对比区块：Synaptic Matrix
+### 412. 价格对比区块：Synaptic Matrix
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/pricing-comparison-1.md#2123-synaptic-clinical-matrix) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-22#ui-web-22)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/pricing-comparison-1.md#2123-synaptic-clinical-matrix)
 
@@ -1022,7 +1022,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-23"></a>
-### 372. 评价：Midnight Autonomous
+### 413. 评价：Midnight Autonomous
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/social-faq-bars-1.md#2223-midnight-autonomous) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-23#ui-web-23)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/social-faq-bars-1.md#2223-midnight-autonomous)
 
@@ -1079,7 +1079,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-24"></a>
-### 373. 模块卡片布局：Alpha Docket
+### 414. 模块卡片布局：Alpha Docket
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/bento-grids-1.md#2305-alpha-docket) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-24#ui-web-24)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/bento-grids-1.md#2305-alpha-docket)
 
@@ -1136,7 +1136,7 @@ Render as a clean, pixel-crisp UI design at roughly 1792:1024. Flat vector rende
 ```
 
 <a id="ui-web-25"></a>
-### 374. 网页设计：Rust Analytic
+### 415. 网页设计：Rust Analytic
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#3-rust-analytic) · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-25#ui-web-25)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-web-1.md#3-rust-analytic)
 
@@ -1192,7 +1192,7 @@ Render as a clean, pixel-crisp UI design at roughly 3520:2336. Flat vector rende
 ```
 
 <a id="ui-web-26"></a>
-### 375. 手机界面：Artisanal Pantry
+### 416. 手机界面：Artisanal Pantry
 
 作者 [@Devault](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#591-artisanal-pantry) · 1:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-26#ui-web-26)** · [原帖](https://github.com/stretchcloud/awesome-gpt-image-prompt-2.5/blob/main/docs/exclusive-mobile-1.md#591-artisanal-pantry)
 
@@ -1247,7 +1247,7 @@ Render as a clean, pixel-crisp UI design at roughly 1280:3840. Flat vector rende
 ```
 
 <a id="ui-web-27"></a>
-### 376. 极简建筑风巨型字体智能手机广告海报
+### 417. 极简建筑风巨型字体智能手机广告海报
 
 作者 [@Diplomeme](https://x.com/Diplomeme) · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-27#ui-web-27)** · [原帖](https://x.com/Diplomeme/status/2097978468642480487)
 
@@ -1530,7 +1530,7 @@ Behance-level visual design
 ```
 
 <a id="ui-web-28"></a>
-### 377. 第一人称次世代 3D 恋爱 RPG 海滩游戏截图
+### 418. 第一人称次世代 3D 恋爱 RPG 海滩游戏截图
 
 作者 [@underwoodxie96](https://x.com/underwoodxie96) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-28#ui-web-28)** · [原帖](https://x.com/underwoodxie96/status/2097587863139537262)
 
@@ -1545,7 +1545,7 @@ Please capture a realistic screenshot from a fictional next-generation 3D open-w
 ```
 
 <a id="ui-web-29"></a>
-### 378. 钴蓝撞色几何拼贴中文创意公司官网长截图
+### 419. 钴蓝撞色几何拼贴中文创意公司官网长截图
 
 作者 [@listudio](https://x.com/listudio) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-29#ui-web-29)** · [原帖](https://x.com/listudio/status/2097652659788619894)
 
@@ -1579,7 +1579,7 @@ More Prompt  ➡️
 ```
 
 <a id="ui-web-30"></a>
-### 379. 深色系 4K Image Ops 控制中心 SaaS 监控界面
+### 420. 深色系 4K Image Ops 控制中心 SaaS 监控界面
 
 作者 [@PoyoAPI](https://x.com/PoyoAPI) · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-30#ui-web-30)** · [原帖](https://x.com/PoyoAPI/status/2097666167238259048)
 
@@ -1596,7 +1596,7 @@ Generated for the flex. GPT Image 2.5 energy.
 ```
 
 <a id="ui-web-31"></a>
-### 380. 复古专利蓝图与悬浮爆炸零件及微缩发明家
+### 421. 复古专利蓝图与悬浮爆炸零件及微缩发明家
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-31#ui-web-31)** · [原帖](https://x.com/Gdgtify/status/2097953723968344551)
 
@@ -1611,7 +1611,7 @@ implied) Aged blue or sepia blueprint paper with white/cream lines Complete orth
 ```
 
 <a id="ui-web-33"></a>
-### 381. 高一致性人物厨房暖光自拍JSON
+### 422. 高一致性人物厨房暖光自拍JSON
 
 作者 [@demonugc](https://x.com/demonugc) · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-33#ui-web-33)** · [原帖](https://x.com/demonugc/status/2102527540879376433)
 
@@ -1716,7 +1716,7 @@ implied) Aged blue or sepia blueprint paper with white/cream lines Complete orth
 ```
 
 <a id="ui-web-34"></a>
-### 382. 上照片下稚拙手绘插画怀旧记忆卡
+### 423. 上照片下稚拙手绘插画怀旧记忆卡
 
 作者 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-34#ui-web-34)** · [原帖](https://x.com/harboriis/status/2104455859447501166)
 
@@ -1750,7 +1750,7 @@ Vertical 3:4 split card · photo top / naive illustration bottom · aged paper t
 ```
 
 <a id="ui-web-35"></a>
-### 383. 日文macOS桌面壁纸与界面截图
+### 424. 日文macOS桌面壁纸与界面截图
 
 作者 [@Mayz1169](https://x.com/Mayz1169) · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-35#ui-web-35)** · [原帖](https://x.com/Mayz1169/status/2100856797246500988)
 
@@ -1799,7 +1799,7 @@ No physical laptop, monitor frame, open application windows, extra characters, d
 ```
 
 <a id="ui-web-36"></a>
-### 384. 手工桑皮纸撕裂视窗韩系文艺海报
+### 425. 手工桑皮纸撕裂视窗韩系文艺海报
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-36#ui-web-36)** · [原帖](https://x.com/Goodmanprotocol/status/2101958048827027839)
 
@@ -1850,7 +1850,7 @@ FORMAT: 3:4 vertical, single unified composition.
 ```
 
 <a id="ui-web-37"></a>
-### 385. iOS液态玻璃恋爱纪念日相册截图
+### 426. iOS液态玻璃恋爱纪念日相册截图
 
 作者 [@Mrpinecone888](https://x.com/Mrpinecone888) · 1:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=ui-web-37#ui-web-37)** · [原帖](https://x.com/Mrpinecone888/status/2102743607258087610)
 

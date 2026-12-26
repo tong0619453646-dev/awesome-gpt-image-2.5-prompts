@@ -3,7 +3,7 @@
 <a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-501_cases-111111)](../README.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🏞️ Scenes and illustration · Awesome GPT Image 2.5 Prompts
 
-[← Back to the README](../README.md) · 63 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 71 cases on this page. The prompts are not translated.
 
 > Cityscapes, miniatures, paintings and surreal scenes in a named medium or era.
 
@@ -83,9 +83,17 @@
 - [Art Deco Crystal City at Twilight](#scenes-illustration-62)
 - [Halloween Pumpkin & Latte Still Life](#scenes-illustration-64)
 - [Isometric Two-Story Timber Cabin Cutaway](#scenes-illustration-65)
+- [Vintage storybook illustration with realistic landmark](#scenes-illustration-66)
+- [Black pen doodle lost on messy calculation paper](#scenes-illustration-67)
+- [Hyper-realistic golden-hour campsite sunset scene](#scenes-illustration-68)
+- [Giant open umbrella holding a glowing raindrop city](#scenes-illustration-69)
+- [Crystalline lunar plain with frozen flag sails of light](#scenes-illustration-70)
+- [Floating sky city of solid parade balloons and ribbons](#scenes-illustration-71)
+- [Candid night street snapshot with film grain and blur](#scenes-illustration-72)
+- [Colored-pencil Santa-shaped ceramic coffee mug illustration](#scenes-illustration-74)
 
 <a id="scenes-illustration-01"></a>
-### 135. Four-panel comic of pets home alone
+### 145. Four-panel comic of pets home alone
 
 by [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-story-into-a-comic-strip) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-01#scenes-illustration-01)** · [Original post](https://developers.openai.com/api/docs/guides/image-prompting#turn-a-story-into-a-comic-strip)
 
@@ -102,7 +110,7 @@ Panel 4: The door opens. The pet is seated perfectly by the entrance, alert and 
 ```
 
 <a id="scenes-illustration-02"></a>
-### 136. Dark epic megastructure with no people
+### 146. Dark epic megastructure with no people
 
 by [@VoxcatAI](https://x.com/VoxcatAI/status/2097421155292660066) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-02#scenes-illustration-02)** · [Original post](https://x.com/VoxcatAI/status/2097421155292660066)
 
@@ -127,7 +135,7 @@ by [@VoxcatAI](https://x.com/VoxcatAI/status/2097421155292660066) · 9:16 · **[
 ```
 
 <a id="scenes-illustration-03"></a>
-### 137. Dense frame: 1990s cel-animation duel
+### 147. Dense frame: 1990s cel-animation duel
 
 by [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-03#scenes-illustration-03)** · [Original post](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -140,7 +148,7 @@ a still from a hand drawn Japanese animated film, late 1990s cel style, painted 
 ```
 
 <a id="scenes-illustration-04"></a>
-### 138. Impressionist gouache cityscape
+### 148. Impressionist gouache cityscape
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-04#scenes-illustration-04)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md)
 
@@ -157,7 +165,7 @@ Mid-century California plein-air painting feeling. 3:4. No text. No photographic
 ```
 
 <a id="scenes-illustration-05"></a>
-### 139. Restrained cyberpunk megacity at night
+### 149. Restrained cyberpunk megacity at night
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/12-cyberpunk.md) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-05#scenes-illustration-05)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/12-cyberpunk.md)
 
@@ -172,7 +180,7 @@ Restrained cyberpunk rather than colorful neon overload. 16:9. No text. No rainb
 ```
 
 <a id="scenes-illustration-06"></a>
-### 140. 1950s orbital colony retrofuturism
+### 150. 1950s orbital colony retrofuturism
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/13-retrofuturism.md) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-06#scenes-illustration-06)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/13-retrofuturism.md)
 
@@ -187,7 +195,7 @@ No modern clothing, no dystopia, no cyberpunk.
 ```
 
 <a id="scenes-illustration-07"></a>
-### 141. Inverted city floating in space
+### 151. Inverted city floating in space
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/14-sci-fi-surrealism.md) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-07#scenes-illustration-07)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/14-sci-fi-surrealism.md)
 
@@ -208,7 +216,7 @@ The surreal geometry should feel physically convincing despite being impossible.
 ```
 
 <a id="scenes-illustration-08"></a>
-### 142. Earth as a handmade ceramic mosaic
+### 152. Earth as a handmade ceramic mosaic
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/16-mosaic.md) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-08#scenes-illustration-08)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/16-mosaic.md)
 
@@ -228,7 +236,7 @@ Straight-on photograph of the finished mosaic wall, even museum lighting, extrem
 ```
 
 <a id="scenes-illustration-09"></a>
-### 143. Desert observatory cinematic keyframe
+### 153. Desert observatory cinematic keyframe
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/18-desert-observatory-keyframe.md) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-09#scenes-illustration-09)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/18-desert-observatory-keyframe.md)
 
@@ -241,7 +249,7 @@ Create a polished cinematic 16:9 keyframe for an AI image showcase: a tiny handm
 ```
 
 <a id="scenes-illustration-10"></a>
-### 144. Corgi silhouette behind frosted glass
+### 154. Corgi silhouette behind frosted glass
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/021-imported-.md) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-10#scenes-illustration-10)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/021-imported-.md)
 
@@ -254,7 +262,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-11"></a>
-### 145. Printable children's colouring page
+### 155. Printable children's colouring page
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/025-imported-.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-11#scenes-illustration-11)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/025-imported-.md)
 
@@ -267,7 +275,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-12"></a>
-### 146. Pencil lion meets a full-colour goldfish
+### 156. Pencil lion meets a full-colour goldfish
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/028-imported-.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-12#scenes-illustration-12)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/028-imported-.md)
 
@@ -280,7 +288,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-13"></a>
-### 147. LEGO brick Shanghai Bund
+### 157. LEGO brick Shanghai Bund
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-13#scenes-illustration-13)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md)
 
@@ -293,7 +301,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-14"></a>
-### 148. Crystal ball snow-globe story scene
+### 158. Crystal ball snow-globe story scene
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/034-imported-.md) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-14#scenes-illustration-14)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/034-imported-.md)
 
@@ -306,7 +314,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-15"></a>
-### 149. Tilt-shift miniature cyberpunk city
+### 159. Tilt-shift miniature cyberpunk city
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/037-imported-.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-15#scenes-illustration-15)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/037-imported-.md)
 
@@ -319,7 +327,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-16"></a>
-### 150. Brass telescope silhouette on yellow
+### 160. Brass telescope silhouette on yellow
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/038-imported-.md) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-16#scenes-illustration-16)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/038-imported-.md)
 
@@ -332,7 +340,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-17"></a>
-### 151. Snowflake emoji turned into soft silk
+### 161. Snowflake emoji turned into soft silk
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/041-imported-.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-17#scenes-illustration-17)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/041-imported-.md)
 
@@ -345,7 +353,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-18"></a>
-### 152. Steampunk mechanical fish with brass gears
+### 162. Steampunk mechanical fish with brass gears
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/043-imported-.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-18#scenes-illustration-18)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/043-imported-.md)
 
@@ -358,7 +366,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-19"></a>
-### 153. Whale-shaped clouds over Qinghai Lake
+### 163. Whale-shaped clouds over Qinghai Lake
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/048-imported-.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-19#scenes-illustration-19)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/048-imported-.md)
 
@@ -371,7 +379,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-20"></a>
-### 154. Giant takeaway cup as a mini café
+### 164. Giant takeaway cup as a mini café
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-20#scenes-illustration-20)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/050-imported-3d.md)
 
@@ -384,7 +392,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-21"></a>
-### 155. Chibi Journey to the West tilt-shift diorama
+### 165. Chibi Journey to the West tilt-shift diorama
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/063-imported-.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-21#scenes-illustration-21)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/063-imported-.md)
 
@@ -397,7 +405,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-22"></a>
-### 156. CRT-monitor-headed cartoon character
+### 166. CRT-monitor-headed cartoon character
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/064-imported-.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-22#scenes-illustration-22)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/064-imported-.md)
 
@@ -410,7 +418,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-23"></a>
-### 157. Minimal 3D toilet illustration from a Markdown spec
+### 167. Minimal 3D toilet illustration from a Markdown spec
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/067-imported-3d-markdown.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-23#scenes-illustration-23)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/067-imported-3d-markdown.md)
 
@@ -423,7 +431,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-24"></a>
-### 158. Pop-up paper-cut book: Nezha Conquers the Sea
+### 168. Pop-up paper-cut book: Nezha Conquers the Sea
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/070-imported-.md) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-24#scenes-illustration-24)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/070-imported-.md)
 
@@ -436,7 +444,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-25"></a>
-### 159. 35mm film flying island over Lisbon
+### 169. 35mm film flying island over Lisbon
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/072-imported-35mm.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-25#scenes-illustration-25)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/072-imported-35mm.md)
 
@@ -449,7 +457,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-27"></a>
-### 160. Dream room in cute 3D with a city night view
+### 170. Dream room in cute 3D with a city night view
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/083-imported-.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-27#scenes-illustration-27)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/083-imported-.md)
 
@@ -462,7 +470,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-28"></a>
-### 161. Ghibli-style summer meadow with a girl and cat
+### 171. Ghibli-style summer meadow with a girl and cat
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/086-imported-.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-28#scenes-illustration-28)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/086-imported-.md)
 
@@ -475,7 +483,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-29"></a>
-### 162. Parchment treasure map of a fictional island
+### 172. Parchment treasure map of a fictional island
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/096-imported-.md) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-29#scenes-illustration-29)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/096-imported-.md)
 
@@ -488,7 +496,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-30"></a>
-### 163. Cooking scene as a hand-drawn sketch sequence
+### 173. Cooking scene as a hand-drawn sketch sequence
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-30#scenes-illustration-30)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/110-imported-.md)
 
@@ -507,7 +515,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-31"></a>
-### 164. Anime city in morning sun flare
+### 174. Anime city in morning sun flare
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/123-imported-.md) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-31#scenes-illustration-31)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/123-imported-.md)
 
@@ -520,7 +528,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-32"></a>
-### 165. Reverse-painted stained-glass hamster in rain
+### 175. Reverse-painted stained-glass hamster in rain
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/124-imported-.md) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-32#scenes-illustration-32)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/124-imported-.md)
 
@@ -533,7 +541,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-33"></a>
-### 166. Two-headed hellhound charging in black and white
+### 176. Two-headed hellhound charging in black and white
 
 by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/125-imported-.md) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-33#scenes-illustration-33)** · [Original post](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/125-imported-.md)
 
@@ -546,7 +554,7 @@ by [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ma
 ```
 
 <a id="scenes-illustration-34"></a>
-### 167. Tea party inside a giant peony
+### 177. Tea party inside a giant peony
 
 by [@johnAGI168](https://x.com/johnAGI168/status/2097523873059147957) · 21:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-34#scenes-illustration-34)** · [Original post](https://x.com/johnAGI168/status/2097523873059147957)
 
@@ -567,7 +575,7 @@ Captured with a wide-latitude cinema look and a vintage 2x anamorphic character 
 ```
 
 <a id="scenes-illustration-35"></a>
-### 168. Isometric country miniature poster
+### 178. Isometric country miniature poster
 
 by [@abxxai](https://x.com/abxxai/status/2097651231569399814) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-35#scenes-illustration-35)** · [Original post](https://x.com/abxxai/status/2097651231569399814)
 
@@ -590,7 +598,7 @@ Minimalist editorial poster aesthetic, premium print quality, 4:5 aspect ratio.�
 ```
 
 <a id="scenes-illustration-36"></a>
-### 169. Dragon versus samurai in xerox-print style
+### 179. Dragon versus samurai in xerox-print style
 
 by [@higgsfield](https://x.com/higgsfield/status/2097520952242524190) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-36#scenes-illustration-36)** · [Original post](https://x.com/higgsfield/status/2097520952242524190)
 
@@ -622,7 +630,7 @@ No smooth gradients, glossy CGI, clean anime shading, soft lighting, orange-red 
 ```
 
 <a id="scenes-illustration-37"></a>
-### 170. Museum-grade 1:24 scale miniature model of an old house
+### 180. Museum-grade 1:24 scale miniature model of an old house
 
 by [@MrGafish](https://x.com/MrGafish) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-37#scenes-illustration-37)** · [Original post](https://x.com/MrGafish/status/2108382775191757286)
 
@@ -635,7 +643,7 @@ by [@MrGafish](https://x.com/MrGafish) · 3:2 · **[▶ Run on APIKO](https://ap
 ```
 
 <a id="scenes-illustration-38"></a>
-### 171. Mid-century European cafe oil painting with bold brushwork
+### 181. Mid-century European cafe oil painting with bold brushwork
 
 by [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-38#scenes-illustration-38)** · [Original post](https://x.com/hey_am_cherry/status/2106245541508382774)
 
@@ -695,7 +703,7 @@ by [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ Run on APIKO]
 ```
 
 <a id="scenes-illustration-39"></a>
-### 172. Ink-outlined fashion illustration of a woman taking a selfie
+### 182. Ink-outlined fashion illustration of a woman taking a selfie
 
 by [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-39#scenes-illustration-39)** · [Original post](https://x.com/hey_am_cherry/status/2107687505248256083)
 
@@ -807,7 +815,7 @@ by [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ Run on APIKO]
 ```
 
 <a id="scenes-illustration-40"></a>
-### 173. Layered black paper-cut sunset scene over shimmering foil
+### 183. Layered black paper-cut sunset scene over shimmering foil
 
 by [@churvikv](https://x.com/churvikv) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-40#scenes-illustration-40)** · [Original post](https://x.com/churvikv/status/2107542566191419650)
 
@@ -830,7 +838,7 @@ TEXTURE: visible cut-paper edges, slight drop shadows under each layer for real 
 ```
 
 <a id="scenes-illustration-41"></a>
-### 174. Expressive sketchbook illustration of a woman eating watermelon
+### 184. Expressive sketchbook illustration of a woman eating watermelon
 
 by [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-41#scenes-illustration-41)** · [Original post](https://x.com/hey_am_cherry/status/2108424213132697763)
 
@@ -849,7 +857,7 @@ IMPORTANT STYLE: semi-realistic human illustration, NOT cartoon, NOT anime, NOT 
 ```
 
 <a id="scenes-illustration-42"></a>
-### 175. Handcrafted clay and felt miniature storybook country landscape
+### 185. Handcrafted clay and felt miniature storybook country landscape
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-42#scenes-illustration-42)** · [Original post](https://x.com/Naiknelofar788/status/2106233142994481153)
 
@@ -872,7 +880,7 @@ Ultra-detailed, tactile textures, miniature photography aesthetic, whimsical fan
 ```
 
 <a id="scenes-illustration-43"></a>
-### 176. Travel scene mixed with white chalk doodle figures
+### 186. Travel scene mixed with white chalk doodle figures
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-43#scenes-illustration-43)** · [Original post](https://x.com/Goodmanprotocol/status/2108112844239892599)
 
@@ -918,7 +926,7 @@ OUTPUT:
 ```
 
 <a id="scenes-illustration-44"></a>
-### 177. Surreal giant metallic zipper opening onto a real landmark
+### 187. Surreal giant metallic zipper opening onto a real landmark
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-44#scenes-illustration-44)** · [Original post](https://x.com/Naiknelofar788/status/2108558447663071286)
 
@@ -967,7 +975,7 @@ Final result: A visually extraordinary yet convincing photorealistic image in wh
 ```
 
 <a id="scenes-illustration-45"></a>
-### 178. Handcrafted clay miniature landmark on textured paper
+### 188. Handcrafted clay miniature landmark on textured paper
 
 by [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-45#scenes-illustration-45)** · [Original post](https://x.com/Naiknelofar788/status/2097646788258021837)
 
@@ -991,7 +999,7 @@ Use soft natural lighting, gentle shadows, pastel yet realistic colors, miniatur
 ```
 
 <a id="scenes-illustration-46"></a>
-### 179. 9:16 tropical beachfront café lifestyle portrait
+### 189. 9:16 tropical beachfront café lifestyle portrait
 
 by [@abs_crea8or](https://x.com/abs_crea8or) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-46#scenes-illustration-46)** · [Original post](https://x.com/abs_crea8or/status/2097491929990844513)
 
@@ -1018,7 +1026,7 @@ Pose him looking calmly toward the ocean with a relaxed, peaceful expression. Us
 ```
 
 <a id="scenes-illustration-47"></a>
-### 180. Portra 400 Japanese film grading for cherry garden
+### 190. Portra 400 Japanese film grading for cherry garden
 
 by [@HoodyLiu](https://x.com/HoodyLiu) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-47#scenes-illustration-47)** · [Original post](https://x.com/HoodyLiu/status/2099115784417251690)
 
@@ -1033,7 +1041,7 @@ Strict non-destructive color-grading prompt transforming an early-spring Japanes
 ```
 
 <a id="scenes-illustration-48"></a>
-### 181. Anamorphic twilight plain with impossible reflection
+### 191. Anamorphic twilight plain with impossible reflection
 
 by [@JohnnyWang8802](https://x.com/JohnnyWang8802) · 21:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-48#scenes-illustration-48)** · [Original post](https://x.com/JohnnyWang8802/status/2097458513702515165)
 
@@ -1048,7 +1056,7 @@ A film still, 2.39:1. A flooded plain at civil twilight, water 20 cm deep and mi
 ```
 
 <a id="scenes-illustration-49"></a>
-### 182. Cel-shaded hero facing colossal stone golem
+### 192. Cel-shaded hero facing colossal stone golem
 
 by [@superpromptspro](https://x.com/superpromptspro) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-49#scenes-illustration-49)** · [Original post](https://x.com/superpromptspro/status/2129516454672277631)
 
@@ -1063,7 +1071,7 @@ Cel-shaded action game key moment: a small hero with a glowing sword faces a col
 ```
 
 <a id="scenes-illustration-50"></a>
-### 183. Rainy train platform and sky-drifting koi anime still
+### 193. Rainy train platform and sky-drifting koi anime still
 
 by [@morphedai](https://x.com/morphedai) · 1:1 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-50#scenes-illustration-50)** · [Original post](https://x.com/morphedai/status/2097912956189048939)
 
@@ -1082,7 +1090,7 @@ A frame from an anime that doesn't exist. Rain on the platform, a train pulling 
 ```
 
 <a id="scenes-illustration-51"></a>
-### 184. Dream of the Red Chamber Last Supper Tableau
+### 194. Dream of the Red Chamber Last Supper Tableau
 
 by [@DeepBlueX0](https://x.com/DeepBlueX0) · 1:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-51#scenes-illustration-51)** · [Original post](https://x.com/DeepBlueX0/status/2102218694873248214)
 
@@ -1100,7 +1108,7 @@ Stages thirteen named Dream of the Red Chamber characters around a horizontal ba
 ```
 
 <a id="scenes-illustration-52"></a>
-### 185. Tang Palace Rose-Pink Gown CG Close-Up Portrait
+### 195. Tang Palace Rose-Pink Gown CG Close-Up Portrait
 
 by [@Mrpinecone888](https://x.com/Mrpinecone888) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-52#scenes-illustration-52)** · [Original post](https://x.com/Mrpinecone888/status/2102221542465880158)
 
@@ -1115,7 +1123,7 @@ Portrays a classical East Asian beauty in a gold-embroidered rose Tang gown and 
 ```
 
 <a id="scenes-illustration-53"></a>
-### 186. Misty Lotus Pond 16-Panel Water-Sleeve Dance Storyboard
+### 196. Misty Lotus Pond 16-Panel Water-Sleeve Dance Storyboard
 
 by [@Mrpinecone888](https://x.com/Mrpinecone888) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-53#scenes-illustration-53)** · [Original post](https://x.com/Mrpinecone888/status/2101651915407085704)
 
@@ -1130,7 +1138,7 @@ Choreographs 16 sequential numbered frames of one Chinese dancer performing with
 ```
 
 <a id="scenes-illustration-54"></a>
-### 187. Candid Street Interview Lighting-Matched Phone Shot
+### 197. Candid Street Interview Lighting-Matched Phone Shot
 
 by [@spect3ral](https://x.com/spect3ral) · 9:16 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-54#scenes-illustration-54)** · [Original post](https://x.com/spect3ral/status/2102096417388937684)
 
@@ -1147,7 +1155,7 @@ Use the reference only for lighting, color, grain and camera feel. New scene: a 
 ```
 
 <a id="scenes-illustration-55"></a>
-### 188. Sculptural Impasto Oil Painting
+### 198. Sculptural Impasto Oil Painting
 
 by [@azed_ai](https://x.com/azed_ai) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-55#scenes-illustration-55)** · [Original post](https://x.com/azed_ai/status/2110324004523515947)
 
@@ -1164,7 +1172,7 @@ Try it and share yours ✨
 ```
 
 <a id="scenes-illustration-56"></a>
-### 189. Iridescent Sky Impasto Maple Landscape
+### 199. Iridescent Sky Impasto Maple Landscape
 
 by [@churvikv](https://x.com/churvikv) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-56#scenes-illustration-56)** · [Original post](https://x.com/churvikv/status/2111082882315755584)
 
@@ -1193,7 +1201,7 @@ PALETTE: golden amber, burnt orange, ivory cream, pale mint, turquoise, blush pi
 ```
 
 <a id="scenes-illustration-57"></a>
-### 190. Miniature Metropolis Inside Antique Study
+### 200. Miniature Metropolis Inside Antique Study
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-57#scenes-illustration-57)** · [Original post](https://x.com/Goodmanprotocol/status/2114363628715663450)
 
@@ -1208,7 +1216,7 @@ ASPECT RATIO: 4:5 VERTICAL PORTRAIT. Create an ultra-detailed, photorealistic mi
 ```
 
 <a id="scenes-illustration-58"></a>
-### 191. Glowing Cardboard Floating City
+### 201. Glowing Cardboard Floating City
 
 by [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-58#scenes-illustration-58)** · [Original post](https://x.com/RealLeeForest/status/2115609568474800448)
 
@@ -1223,7 +1231,7 @@ Cinematic matte painting of a floating city of rigid cardboard panels unfolded i
 ```
 
 <a id="scenes-illustration-59"></a>
-### 192. Isometric Claymation Educational Diagram
+### 202. Isometric Claymation Educational Diagram
 
 by [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-59#scenes-illustration-59)** · [Original post](https://x.com/Gdgtify/status/2111223411112353853)
 
@@ -1251,7 +1259,7 @@ A mixed-media isometric clay diorama on a pastel backdrop overlaid with hand-dra
 ```
 
 <a id="scenes-illustration-60"></a>
-### 193. Frozen Velvet Curtain Theater Canyon
+### 203. Frozen Velvet Curtain Theater Canyon
 
 by [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-60#scenes-illustration-60)** · [Original post](https://x.com/RealLeeForest/status/2116515531461099936)
 
@@ -1266,7 +1274,7 @@ Cinematic matte painting of a vast theater canyon whose walls are frozen stage c
 ```
 
 <a id="scenes-illustration-61"></a>
-### 194. Liquid Gold Path & Crystal Poppies
+### 204. Liquid Gold Path & Crystal Poppies
 
 by [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-61#scenes-illustration-61)** · [Original post](https://x.com/RealLeeForest/status/2115881353753530550)
 
@@ -1281,7 +1289,7 @@ Cinematic matte painting of a winding path of solid gold bricks frozen mid-flow 
 ```
 
 <a id="scenes-illustration-62"></a>
-### 195. Art Deco Crystal City at Twilight
+### 205. Art Deco Crystal City at Twilight
 
 by [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-62#scenes-illustration-62)** · [Original post](https://x.com/RealLeeForest/status/2115247181447975072)
 
@@ -1296,7 +1304,7 @@ Cinematic matte painting of a crystalline city at twilight whose Art Deco geomet
 ```
 
 <a id="scenes-illustration-64"></a>
-### 196. Halloween Pumpkin & Latte Still Life
+### 206. Halloween Pumpkin & Latte Still Life
 
 by [@heathergreen](https://x.com/heathergreen) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-64#scenes-illustration-64)** · [Original post](https://x.com/heathergreen/status/2114009025851658392)
 
@@ -1311,7 +1319,7 @@ An illustration features a Halloween-themed still life composition with a blend 
 ```
 
 <a id="scenes-illustration-65"></a>
-### 197. Isometric Two-Story Timber Cabin Cutaway
+### 207. Isometric Two-Story Timber Cabin Cutaway
 
 by [@SparkianAI](https://x.com/SparkianAI) · 3:2 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-65#scenes-illustration-65)** · [Original post](https://x.com/SparkianAI/status/2131433838685425989)
 
@@ -1323,6 +1331,136 @@ A clean isometric cutaway illustration on white revealing a cozy two-story woode
 
 ```text
 A clean cutaway illustration of a two-story timber cabin showing the kitchen, the loft and a wood stove. Isometric view, soft shadows, white background, no text.
+```
+
+<a id="scenes-illustration-66"></a>
+### 208. Vintage storybook illustration with realistic landmark
+
+by [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-66#scenes-illustration-66)** · [Original post](https://x.com/Naiknelofar788/status/2108165803338277063)
+
+4:5 nostalgic children's activity-book illustration contrasting an architecturally faithful miniature landmark with a whimsical pastel countryside and child.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-66#scenes-illustration-66"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-66.webp" width="320" alt="Vintage storybook illustration with realistic landmark – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Create a charming children’s storybook-style illustration of [LANDMARK], inspired by vintage activity-book artwork. Place the landmark in a bright, dreamy countryside or natural setting with soft hand-drawn black outlines, rounded illustrated elements, gentle watercolor textures, and cheerful pastel colors.
+
+The landmark itself must be highly accurate and realistically depicted, closely matching its real-world architecture, proportions, shape, colors, windows, towers, rooftops, and distinctive details. Do not cartoonize, distort, simplify, or redesign the landmark. It should look like a faithful miniature representation of the actual landmark, while the surrounding environment remains whimsical and illustrated.
+
+Add a cute little child exploring or looking toward the landmark. Include green rolling grass, a large leafy tree, tiny wildflowers, soft clouds, warm sunlight, and a simple blue sky. No sheep, lambs, or other oversized animals.
+
+Keep the contrast intentional: realistic, instantly recognizable landmark + charming hand-drawn children’s-book surroundings. The child should have expressive innocent features and slightly exaggerated storybook proportions.
+
+Visual style: vintage preschool activity book, soft hand-drawn outlines, watercolor + subtle crayon textures, slightly imperfect printed texture, nostalgic children’s illustration, cheerful and wholesome, detailed environmental elements, realistic landmark architecture, natural lighting, no photorealistic background.
+
+Composition: portrait 4:5, full-page storybook illustration, landmark as the central visual element, child in the foreground, lots of colorful negative space, clean composition, no modern text, no sheep or lambs, no distorted architecture.
+```
+
+<a id="scenes-illustration-67"></a>
+### 209. Black pen doodle lost on messy calculation paper
+
+by [@Adam38363368936](https://x.com/Adam38363368936) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-67#scenes-illustration-67)** · [Original post](https://x.com/Adam38363368936/status/2105535672081957342)
+
+Casual ballpoint-pen sketch illustration depicting the photo's subject drawn in loose lines amid dense, scribbled math calculations on draft paper.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-67#scenes-illustration-67"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-67.webp" width="320" alt="Black pen doodle lost on messy calculation paper – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+画面呈现出一种随性的简笔插画风，一张充满密密麻麻计算的草稿纸占据了大部分画面，计算的字迹凌乱且潦草。在这片凌乱之中，照片中的人以黑色签字笔画出，线条凌乱无序，它似乎迷失在这复杂的计算世界里，像是书写者写累后一时兴起的随手涂鸦。整体画面构图随意，光影上着重突出线条的对比，让图片中人物和草稿纸的凌乱感更加明显
+```
+
+<a id="scenes-illustration-68"></a>
+### 210. Hyper-realistic golden-hour campsite sunset scene
+
+by [@Adam38363368936](https://x.com/Adam38363368936) · 5:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-68#scenes-illustration-68)** · [Original post](https://x.com/Adam38363368936/status/2108212906596941864)
+
+Cinematic HDR medium shot of a young woman relaxing in a folding camp chair watching an orange sunset behind white tents and meadow silhouettes.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-68#scenes-illustration-68"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-68.webp" width="480" alt="Hyper-realistic golden-hour campsite sunset scene – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+超写实露营地日落画面，年轻女子坐在折叠露营椅上侧身凝视夕阳，黑色长波浪发被微风轻轻吹动，黑色无袖上衣简洁休闲，白色短裤，神态安静放松，中景视角，背景是白色帐篷、草地、远处低矮树影和橙红色天空，夕阳贴近地平线，暖金色逆光勾勒人物轮廓，光线轻柔笼罩整个场景，草地和帐篷边缘有柔和光晕，皮肤在暖光下呈现柔和质感，衣物纹理清晰，画面充满治愈、浪漫和闲适情绪，HDR写实质感，电影级色彩分级，细节丰富
+```
+
+<a id="scenes-illustration-69"></a>
+### 211. Giant open umbrella holding a glowing raindrop city
+
+by [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-69#scenes-illustration-69)** · [Original post](https://x.com/RealLeeForest/status/2116289045357875589)
+
+Cinematic matte painting where a vast fabric umbrella canopy becomes the sky over a glowing city of crystallized raindrops around a central handle tower.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-69#scenes-illustration-69"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-69.webp" width="320" alt="Giant open umbrella holding a glowing raindrop city – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Cinematic matte painting of a vast open umbrella whose canopy has become a sky of fabric, holding a suspended city of crystallized raindrops that glow from within while the handle rises as a single central tower under soft overcast light.
+```
+
+<a id="scenes-illustration-70"></a>
+### 212. Crystalline lunar plain with frozen flag sails of light
+
+by [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-70#scenes-illustration-70)** · [Original post](https://x.com/RealLeeForest/status/2116153153016025390)
+
+Cinematic matte painting of a pale lunar landscape where regolith forms crystal towers around a planted flag with suspended dust crystals in low sunlight.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-70#scenes-illustration-70"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-70.webp" width="320" alt="Crystalline lunar plain with frozen flag sails of light – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Cinematic matte painting of a pale lunar plain where regolith has risen into crystalline towers around a single planted flag, the fabric frozen into permanent sails of light while fine dust hangs as suspended crystals in the low sun.
+```
+
+<a id="scenes-illustration-71"></a>
+### 213. Floating sky city of solid parade balloons and ribbons
+
+by [@RealLeeForest](https://x.com/RealLeeForest) · 2:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-71#scenes-illustration-71)** · [Original post](https://x.com/RealLeeForest/status/2116938323159580866)
+
+Cinematic matte painting depicting giant parade balloons frozen mid-ascent as colorful towers linked by hardened ribbon bridges under bright festival light.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-71#scenes-illustration-71"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-71.webp" width="320" alt="Floating sky city of solid parade balloons and ribbons – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+Cinematic matte painting of a floating city of solid parade balloons frozen mid-ascent, each orb a rigid tower of color while ribbons harden into bridges between them under bright festival light.
+```
+
+<a id="scenes-illustration-72"></a>
+### 214. Candid night street snapshot with film grain and blur
+
+by [@Adam38363368936](https://x.com/Adam38363368936) · 3:4 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-72#scenes-illustration-72)** · [Original post](https://x.com/Adam38363368936/status/2105537948431290407)
+
+Instagram-style offhand night photo preserving the uploaded subject's face and outfit with folded arms, windswept hair, mild grain, motion blur, and passing traffic.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-72#scenes-illustration-72"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-72.webp" width="320" alt="Candid night street snapshot with film grain and blur – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+参考上传人物的面部衣着特征不发生变化。具有ins风的画面，胶片质感明显，有着轻微的噪点，同时带有运动模糊效果，给人一种平凡无奇、随手拍摄的快照既视感。画面中的主角双手抱胸，歪着头，头发随着风轻轻飘动，显得格外随性。背景是夜晚的场景，背后的车流穿梭不停，整体没有刻意的主体和构图。
+```
+
+<a id="scenes-illustration-74"></a>
+### 215. Colored-pencil Santa-shaped ceramic coffee mug illustration
+
+by [@heathergreen](https://x.com/heathergreen) · 4:3 · **[▶ Run on APIKO](https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-74#scenes-illustration-74)** · [Original post](https://x.com/heathergreen/status/2116334340942819341)
+
+Loose, artful colored-pencil illustration on off-white paper depicting a Santa Claus mug whose floppy red hat forms the handle, topped with whipped cream and cinnamon.
+
+<a href="https://apiko.app/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-74#scenes-illustration-74"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/scenes-illustration-74.webp" width="480" alt="Colored-pencil Santa-shaped ceramic coffee mug illustration – GPT Image 2.5"></a>
+
+**Prompt:**
+
+```text
+A charming colored-pencil illustration of a ceramic coffee mug shaped like Santa Claus, with Santa’s floppy red hat curving around to form the mug’s handle. The mug is filled with rich coffee and a generous swirl of whipped cream, with cinnamon sticks peeking out; use loose, hastily drawn yet artful strokes, visible pencil texture, warm festive colors, and a softly textured off-white paper background.
 ```
 
 [← Back to the README](../README.md)

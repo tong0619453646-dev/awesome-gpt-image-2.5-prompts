@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-501_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -14,9 +14,11 @@
 
 </div>
 
-# 🪧 포스터와 브랜딩 · Awesome GPT Image 2.5 프롬프트
+# 🪧 포스터와 브랜딩 (1/2) · Awesome GPT Image 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 113개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 132개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+
+페이지: **1** · [2](poster-branding-2_ko.md)
 
 > 문구가 정확해야 하는 포스터, 커버, 로고, 카드입니다.
 
@@ -133,9 +135,14 @@
 - [팽창 타이포 딸기 주스 상업 포스터](#poster-branding-115)
 - [3x3 버거 브랜드 캠페인 포스터 그리드](#poster-branding-116)
 - [지중해 라브네 럭셔리 푸드 광고](#poster-branding-117)
+- [10월 가을 무드의 시네마틱 랜드마크 여행 포스터](#poster-branding-118)
+- [소박파 표현주의 동물화 그림책 캐릭터 설정 포스터](#poster-branding-119)
+- [상단 실경과 하단 미니멀 기하학 비네트 여행 포스터](#poster-branding-120)
+- [색연필·크레용 결이 살아 있는 수제 여행 아트 포스터](#poster-branding-121)
+- [자선 빙고 이벤트 홍보 전단지 레이아웃 템플릿](#poster-branding-122)
 
 <a id="poster-branding-01"></a>
-### 198. 정확한 브랜드 문구가 들어간 스트리트웨어 광고
+### 216. 정확한 브랜드 문구가 들어간 스트리트웨어 광고
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#render-exact-text) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-01#poster-branding-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#render-exact-text)
 
@@ -153,7 +160,7 @@ No extra text, no watermarks, no unrelated logos.
 ```
 
 <a id="poster-branding-02"></a>
-### 199. 투명 배경의 베이커리 로고
+### 217. 투명 배경의 베이커리 로고
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#design-a-reusable-logo) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-02#poster-branding-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#design-a-reusable-logo)
 
@@ -169,7 +176,7 @@ Fully transparent background. Deliver a single centered logo with generous paddi
 ```
 
 <a id="poster-branding-03"></a>
-### 200. 테디베어 크리스마스 카드 일러스트
+### 218. 테디베어 크리스마스 카드 일러스트
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#design-a-holiday-card) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-03#poster-branding-03)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#design-a-holiday-card)
 
@@ -202,7 +209,7 @@ Include ONLY this card text (verbatim):
 ```
 
 <a id="poster-branding-04"></a>
-### 201. 레트로 실크스크린 캐릭터 포스터
+### 219. 레트로 실크스크린 캐릭터 포스터
 
 작성자 [@VoxcatAI](https://x.com/VoxcatAI/status/2097410766118977836) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-04#poster-branding-04)** · [원본 게시물](https://x.com/VoxcatAI/status/2097410766118977836)
 
@@ -225,7 +232,7 @@ Include ONLY this card text (verbatim):
 ```
 
 <a id="poster-branding-05"></a>
-### 202. 쇼와 시대풍 일본 여행 포스터
+### 220. 쇼와 시대풍 일본 여행 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2097542746273726753) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-05#poster-branding-05)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2097542746273726753)
 
@@ -284,7 +291,7 @@ IMPORTANT: Make [LOCATION] immediately recognizable. Prioritize iconic local lan
 ```
 
 <a id="poster-branding-06"></a>
-### 203. 고밀도 프레임: 모델 여섯 명의 패션 캠페인
+### 221. 고밀도 프레임: 모델 여섯 명의 패션 캠페인
 
 작성자 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-06#poster-branding-06)** · [원본 게시물](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -297,7 +304,7 @@ a fashion campaign for an invented label, shot from a camera on the ground with 
 ```
 
 <a id="poster-branding-07"></a>
-### 204. 미니멀한 런칭 워드마크 그래픽
+### 222. 미니멀한 런칭 워드마크 그래픽
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/01-images2point5_16-9.md) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-07#poster-branding-07)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/01-images2point5_16-9.md)
 
@@ -316,7 +323,7 @@ No extra decorative elements, no additional text.
 ```
 
 <a id="poster-branding-08"></a>
-### 205. 미드센추리 3x3 포스터 그리드
+### 223. 미드센추리 3x3 포스터 그리드
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/06-mid-century-modern-posters.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-08#poster-branding-08)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/06-mid-century-modern-posters.md)
 
@@ -331,7 +338,7 @@ Flat printed poster aesthetic, equal gutters, no mockup frames.
 ```
 
 <a id="poster-branding-09"></a>
-### 206. 국립공원 우표 8종 시트
+### 224. 국립공원 우표 8종 시트
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/07-vintage-national-park-stamps.md) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-09#poster-branding-09)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/07-vintage-national-park-stamps.md)
 
@@ -346,7 +353,7 @@ WPA travel-poster illustration, perforated cream edges, readable type, one serie
 ```
 
 <a id="poster-branding-10"></a>
-### 207. 유럽풍 클래식 청첩장 플랫레이
+### 225. 유럽풍 클래식 청첩장 플랫레이
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/08-wedding-invitation.md) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-10#poster-branding-10)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/08-wedding-invitation.md)
 
@@ -361,7 +368,7 @@ Roses, ribbons, wax seal, velvet ring box. No modern minimalist paper.
 ```
 
 <a id="poster-branding-11"></a>
-### 208. 빈티지 일본풍 스티커 광고 포스터
+### 226. 빈티지 일본풍 스티커 광고 포스터
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/10-stickers.md) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-11#poster-branding-11)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/10-stickers.md)
 
@@ -382,7 +389,7 @@ Quirky 1970s-1980s Japanese stationery advertisement, playful retro product pack
 ```
 
 <a id="poster-branding-12"></a>
-### 209. 2x2 브랜드 기계식 키캡
+### 227. 2x2 브랜드 기계식 키캡
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/023-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-12#poster-branding-12)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/023-imported-.md)
 
@@ -395,7 +402,7 @@ Quirky 1970s-1980s Japanese stationery advertisement, playful retro product pack
 ```
 
 <a id="poster-branding-13"></a>
-### 210. 글자에 단어의 뜻이 자라는 타이포
+### 228. 글자에 단어의 뜻이 자라는 타이포
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/026-imported-.md) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-13#poster-branding-13)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/026-imported-.md)
 
@@ -408,7 +415,7 @@ Quirky 1970s-1980s Japanese stationery advertisement, playful retro product pack
 ```
 
 <a id="poster-branding-14"></a>
-### 211. 90년대 애니풍 레트로 영화 포스터
+### 229. 90년대 애니풍 레트로 영화 포스터
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/035-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-14#poster-branding-14)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/035-imported-.md)
 
@@ -421,7 +428,7 @@ Quirky 1970s-1980s Japanese stationery advertisement, playful retro product pack
 ```
 
 <a id="poster-branding-15"></a>
-### 212. 네온 미래풍 로고 트레이딩 카드
+### 230. 네온 미래풍 로고 트레이딩 카드
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/039-imported-logo.md) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-15#poster-branding-15)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/039-imported-logo.md)
 
@@ -434,7 +441,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-16"></a>
-### 213. 런던 명소 플랫 벡터 포스터
+### 231. 런던 명소 플랫 벡터 포스터
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/047-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-16#poster-branding-16)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/047-imported-.md)
 
@@ -447,7 +454,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-17"></a>
-### 214. 카드 프레임을 부수고 나오는 모험가
+### 232. 카드 프레임을 부수고 나오는 모험가
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/056-imported-.md) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-17#poster-branding-17)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/056-imported-.md)
 
@@ -460,7 +467,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-18"></a>
-### 215. 핑크 치파오 패션 잡지 표지
+### 233. 핑크 치파오 패션 잡지 표지
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/057-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-18#poster-branding-18)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/057-imported-.md)
 
@@ -473,7 +480,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-19"></a>
-### 216. 글자 크기를 나눈 샤오홍슈 커버
+### 234. 글자 크기를 나눈 샤오홍슈 커버
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/075-imported-.md) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-19#poster-branding-19)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/075-imported-.md)
 
@@ -488,7 +495,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-20"></a>
-### 217. 외발자전거 타는 디자이너 풍자 포스터
+### 235. 외발자전거 타는 디자이너 풍자 포스터
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/079-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-20#poster-branding-20)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/079-imported-.md)
 
@@ -503,7 +510,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-21"></a>
-### 218. 고블린 시장 배경의 PS2 게임 표지
+### 236. 고블린 시장 배경의 PS2 게임 표지
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/080-imported-ps2.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-21#poster-branding-21)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/080-imported-ps2.md)
 
@@ -516,7 +523,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-22"></a>
-### 219. 미니멀 퓨처리즘 전시 포스터 3:4 4K
+### 237. 미니멀 퓨처리즘 전시 포스터 3:4 4K
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/082-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-22#poster-branding-22)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/082-imported-.md)
 
@@ -529,7 +536,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-23"></a>
-### 220. 빨강 노랑 방사형 레트로 선전 포스터
+### 238. 빨강 노랑 방사형 레트로 선전 포스터
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/084-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-23#poster-branding-23)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/084-imported-.md)
 
@@ -542,7 +549,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-24"></a>
-### 221. 행사 정보가 들어간 현대 미술전 포스터
+### 239. 행사 정보가 들어간 현대 미술전 포스터
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/111-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-24#poster-branding-24)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/111-imported-.md)
 
@@ -571,7 +578,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-25"></a>
-### 222. 4:5 도쿄 명소 여행 포스터
+### 240. 4:5 도쿄 명소 여행 포스터
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/113-imported-.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-25#poster-branding-25)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/113-imported-.md)
 
@@ -584,7 +591,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-26"></a>
-### 223. 빈티지 식물도감 물망초 도판
+### 241. 빈티지 식물도감 물망초 도판
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/115-imported-.md) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-26#poster-branding-26)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/115-imported-.md)
 
@@ -597,7 +604,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-27"></a>
-### 224. 사막 '불의 고리' 앨범 커버
+### 242. 사막 '불의 고리' 앨범 커버
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/117-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-27#poster-branding-27)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/117-imported-.md)
 
@@ -610,7 +617,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-28"></a>
-### 225. 해적 펑크 플레이리스트 커버
+### 243. 해적 펑크 플레이리스트 커버
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/120-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-28#poster-branding-28)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/120-imported-.md)
 
@@ -623,7 +630,7 @@ A futuristic trading card with a dark, moody neon aesthetic and soft sci-fi ligh
 ```
 
 <a id="poster-branding-29"></a>
-### 226. 상단 실경과 하단 미니어처 디오라마를 결합한 여행 포스터
+### 244. 상단 실경과 하단 미니어처 디오라마를 결합한 여행 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-29#poster-branding-29)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2107675234858131544)
 
@@ -678,7 +685,7 @@ FORMAT
 ```
 
 <a id="poster-branding-30"></a>
-### 227. 흐르는 음파와 주파수 선으로 빚어낸 도시 랜드마크 포스터
+### 245. 흐르는 음파와 주파수 선으로 빚어낸 도시 랜드마크 포스터
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-30#poster-branding-30)** · [원본 게시물](https://x.com/Naiknelofar788/status/2107690033688056029)
 
@@ -695,7 +702,7 @@ Clean pale background, intense electric colors mixed with subtle metallic textur
 ```
 
 <a id="poster-branding-31"></a>
-### 228. 사하라 사막 실루엣과 여행자의 이중 노출 여행 포스터
+### 246. 사하라 사막 실루엣과 여행자의 이중 노출 여행 포스터
 
 작성자 [@AiwithLariab](https://x.com/AiwithLariab) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-31#poster-branding-31)** · [원본 게시물](https://x.com/AiwithLariab/status/2106607115733553225)
 
@@ -712,7 +719,7 @@ Composition: vertical 4:5, full-body woman on the right, desert silhouette domin
 ```
 
 <a id="poster-branding-32"></a>
-### 229. 크림색 질감 종이 위에 그린 손그림 수채화 여행 포스터
+### 247. 크림색 질감 종이 위에 그린 손그림 수채화 여행 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-32#poster-branding-32)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2108199004546933097)
 
@@ -776,7 +783,7 @@ FORMAT:
 ```
 
 <a id="poster-branding-33"></a>
-### 230. 의류 패턴 선과 색면 블록이 돋보이는 미니멀 패션 브랜드 포스터
+### 248. 의류 패턴 선과 색면 블록이 돋보이는 미니멀 패션 브랜드 포스터
 
 작성자 [@miratechtool](https://x.com/miratechtool) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-33#poster-branding-33)** · [원본 게시물](https://x.com/miratechtool/status/2106410612024639516)
 
@@ -789,7 +796,7 @@ Vertical clothing-brand poster of a girl in her early twenties wearing an ivory 
 ```
 
 <a id="poster-branding-34"></a>
-### 231. 원본 외형을 고정한 16:9 캐릭터 설정 시트
+### 249. 원본 외형을 고정한 16:9 캐릭터 설정 시트
 
 작성자 [@meAsifAi](https://x.com/meAsifAi) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-34#poster-branding-34)** · [원본 게시물](https://x.com/meAsifAi/status/2097949170594193427)
 
@@ -1017,7 +1024,7 @@ No character redesign, no identity drift, no inconsistent proportions, no changi
 ```
 
 <a id="poster-branding-35"></a>
-### 232. 송나라 규방 복식 착장 과정 9컷 그리드 화보
+### 250. 송나라 규방 복식 착장 과정 9컷 그리드 화보
 
 작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-35#poster-branding-35)** · [원본 게시물](https://x.com/DeepBlueX0/status/2097630845435572490)
 
@@ -1048,7 +1055,7 @@ No character redesign, no identity drift, no inconsistent proportions, no changi
 ```
 
 <a id="poster-branding-36"></a>
-### 233. 사진과 손그림 일러스트 상하 분할 에디토리얼 포스터
+### 251. 사진과 손그림 일러스트 상하 분할 에디토리얼 포스터
 
 작성자 [@harboriis](https://x.com/harboriis) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-36#poster-branding-36)** · [원본 게시물](https://x.com/harboriis/status/2121992083602833709)
 
@@ -1081,7 +1088,7 @@ High-quality details, balanced layout, elegant negative space, professional art 
 ```
 
 <a id="poster-branding-37"></a>
-### 234. 원본 사진과 수채화 스케치를 짝지은 3:4 아트 포스터
+### 252. 원본 사진과 수채화 스케치를 짝지은 3:4 아트 포스터
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-37#poster-branding-37)** · [원본 게시물](https://x.com/Naiknelofar788/status/2098053997588557855)
 
@@ -1128,7 +1135,7 @@ Examples:
 ```
 
 <a id="poster-branding-38"></a>
-### 235. 목탄 스케치와 주홍빛 포인트의 거리 여행 포스터
+### 253. 목탄 스케치와 주홍빛 포인트의 거리 여행 포스터
 
 작성자 [@Sheldon056](https://x.com/Sheldon056) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-38#poster-branding-38)** · [원본 게시물](https://x.com/Sheldon056/status/2128331411862254014)
 
@@ -1165,7 +1172,7 @@ Other lettering, logos, borders, signatures, watermarks, yellowed paper, landmar
 ```
 
 <a id="poster-branding-39"></a>
-### 236. 손글씨 일본어 시구가 담긴 갤러리풍 여행 아트 포스터
+### 254. 손글씨 일본어 시구가 담긴 갤러리풍 여행 아트 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-39#poster-branding-39)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2097608627196744151)
 
@@ -1198,7 +1205,7 @@ Important: Do not use a reference image. Create the entire visual concept from [
 ```
 
 <a id="poster-branding-40"></a>
-### 237. 사선 햇빛과 콘크리트 벽의 흑백 스트리트 화보
+### 255. 사선 햇빛과 콘크리트 벽의 흑백 스트리트 화보
 
 작성자 [@harboriis](https://x.com/harboriis) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-40#poster-branding-40)** · [원본 게시물](https://x.com/harboriis/status/2098051393538134448)
 
@@ -1216,7 +1223,7 @@ Vertical 4:5 composition, medium-full body framing, 50mm lens, sharp facial deta
 ```
 
 <a id="poster-branding-41"></a>
-### 238. 산토리니 가족 여행 다이어리 분할 포스터
+### 256. 산토리니 가족 여행 다이어리 분할 포스터
 
 작성자 [@frametheory058](https://x.com/frametheory058) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-41#poster-branding-41)** · [원본 게시물](https://x.com/frametheory058/status/2098253373237875074)
 
@@ -1260,7 +1267,7 @@ No Chinese text. No copied layouts. No generic AI collage aesthetic. No excessiv
 ```
 
 <a id="poster-branding-42"></a>
-### 239. 아치형 창문 구도의 미드센추리 실크스크린 여행 포스터
+### 257. 아치형 창문 구도의 미드센추리 실크스크린 여행 포스터
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-42#poster-branding-42)** · [원본 게시물](https://x.com/Naiknelofar788/status/2097920025617399875)
 
@@ -1294,7 +1301,7 @@ Minimal, artistic, cohesive, collectible travel-poster aesthetic, not photoreali
 ```
 
 <a id="poster-branding-43"></a>
-### 240. 일본 디자인 ZINE 스타일 전면 종이 콜라주 포스터
+### 258. 일본 디자인 ZINE 스타일 전면 종이 콜라주 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-43#poster-branding-43)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2098025936721707252)
 
@@ -1343,7 +1350,7 @@ No reference image required. Generate the entire visual concept from [LOCATION] 
 ```
 
 <a id="poster-branding-44"></a>
-### 241. 1920년대 엠보싱 종이 부조 빈티지 여행 포스터
+### 259. 1920년대 엠보싱 종이 부조 빈티지 여행 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-44#poster-branding-44)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2097674044476887399)
 
@@ -1368,7 +1375,7 @@ Maintain generous negative space, balanced symmetry, sophisticated proportions, 
 ```
 
 <a id="poster-branding-45"></a>
-### 242. 블러시 핑크 꽃잎과 스니커즈 스튜디오 포스터
+### 260. 블러시 핑크 꽃잎과 스니커즈 스튜디오 포스터
 
 작성자 [@Strength04_X](https://x.com/Strength04_X) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-45#poster-branding-45)** · [원본 게시물](https://x.com/Strength04_X/status/2098027327850787203)
 
@@ -1383,7 +1390,7 @@ written in soft rose font on the sneaker side. Warm white and blush pink gradien
 ```
 
 <a id="poster-branding-46"></a>
-### 243. 동양 미니멀리즘 역사 서적 북커버 디자인
+### 261. 동양 미니멀리즘 역사 서적 북커버 디자인
 
 작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-46#poster-branding-46)** · [원본 게시물](https://x.com/DeepBlueX0/status/2097724965437210694)
 
@@ -1409,7 +1416,7 @@ Ask clarifying questions to establish title and author, subject and genre, audie
 ```
 
 <a id="poster-branding-47"></a>
-### 244. 명품 패션 하우스 원단으로 재구성한 맹수 2x2 그리드
+### 262. 명품 패션 하우스 원단으로 재구성한 맹수 2x2 그리드
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-47#poster-branding-47)** · [원본 게시물](https://x.com/Gdgtify/status/2097981153760116975)
 
@@ -1426,7 +1433,7 @@ A short prompt to test GPT Image 2.5. Animals rebuilt with fabrics of luxury fas
 ```
 
 <a id="poster-branding-48"></a>
-### 245. 열대 해변 럭셔리 아이웨어 여름 패션 에디토리얼
+### 263. 열대 해변 럭셔리 아이웨어 여름 패션 에디토리얼
 
 작성자 [@livybabie](https://x.com/livybabie) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-48#poster-branding-48)** · [원본 게시물](https://x.com/livybabie/status/2097773821830869048)
 
@@ -1461,7 +1468,7 @@ Avoid: anime face, CGI, doll/plastic skin, opaque lenses, glare, warped hands/fr
 ```
 
 <a id="poster-branding-49"></a>
-### 246. 24mm 로우앵글 6인 컬러블록 하늘 패션 캠페인
+### 264. 24mm 로우앵글 6인 컬러블록 하늘 패션 캠페인
 
 작성자 [@3three_AI](https://x.com/3three_AI) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-49#poster-branding-49)** · [원본 게시물](https://x.com/3three_AI/status/2097575621870399517)
 
@@ -1476,7 +1483,7 @@ Avoid: anime face, CGI, doll/plastic skin, opaque lenses, glare, warped hands/fr
 ```
 
 <a id="poster-branding-50"></a>
-### 247. 파스텔 한·일 감성 가을 데일리 룩북 포스터
+### 265. 파스텔 한·일 감성 가을 데일리 룩북 포스터
 
 작성자 [@LiEvanna85716](https://x.com/LiEvanna85716) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-50#poster-branding-50)** · [원본 게시물](https://x.com/LiEvanna85716/status/2097663816339427547)
 
@@ -1504,7 +1511,7 @@ Vertical 3:4 composition, high-resolution commercial fashion photography.
 ```
 
 <a id="poster-branding-51"></a>
-### 248. 장노출 잔상이 흐르는 미니멀 복도 남성 패션 화보
+### 266. 장노출 잔상이 흐르는 미니멀 복도 남성 패션 화보
 
 작성자 [@abs_crea8or](https://x.com/abs_crea8or) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-51#poster-branding-51)** · [원본 게시물](https://x.com/abs_crea8or/status/2097852562611564905)
 
@@ -1533,7 +1540,7 @@ Avoid: distorted hands, duplicated limbs, inconsistent faces, incorrect clothing
 ```
 
 <a id="poster-branding-52"></a>
-### 249. 민트빛 실내 수영장 옆 인형 같은 스페인 여성 화보
+### 267. 민트빛 실내 수영장 옆 인형 같은 스페인 여성 화보
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-52#poster-branding-52)** · [원본 게시물](https://x.com/johnAGI168/status/2097548765389258913)
 
@@ -1572,7 +1579,7 @@ High-fidelity photographic beauty portrait. Smooth luminous skin with extremely 
 ```
 
 <a id="poster-branding-53"></a>
-### 250. 포춘 500대 기업 상징 오브제 단면 디오라마 2x2 그리드
+### 268. 포춘 500대 기업 상징 오브제 단면 디오라마 2x2 그리드
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-53#poster-branding-53)** · [원본 게시물](https://x.com/Gdgtify/status/2097767747744628814)
 
@@ -1589,7 +1596,7 @@ A fun way to visualize 4  x Fortune 500 companies. I have done a bunch of these 
 ```
 
 <a id="poster-branding-54"></a>
-### 251. 원색 모듈형 메카니컬 타워 애시드 퓨처리즘 촬영
+### 269. 원색 모듈형 메카니컬 타워 애시드 퓨처리즘 촬영
 
 작성자 [@listudio](https://x.com/listudio) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-54#poster-branding-54)** · [원본 게시물](https://x.com/listudio/status/2098316254679625917)
 
@@ -1607,7 +1614,7 @@ Made by ➡️
 ```
 
 <a id="poster-branding-55"></a>
-### 252. 마그리트 <인간의 아들> 사과 포스트잇 홀더 디자인 보드
+### 270. 마그리트 <인간의 아들> 사과 포스트잇 홀더 디자인 보드
 
 작성자 [@cellinlab](https://x.com/cellinlab) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-55#poster-branding-55)** · [원본 게시물](https://x.com/cellinlab/status/2097901637889393064)
 
@@ -1630,7 +1637,7 @@ Flatrouter 的 GPT Image 2.5 报价 ¥0.05/张，1K、2K、4K 同价！
 ```
 
 <a id="poster-branding-56"></a>
-### 253. 초대형 망원 렌즈 위 모델과 'FOCUS' 패션 캠페인
+### 271. 초대형 망원 렌즈 위 모델과 'FOCUS' 패션 캠페인
 
 작성자 [@Ottermind_ai](https://x.com/Ottermind_ai) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-56#poster-branding-56)** · [원본 게시물](https://x.com/Ottermind_ai/status/2129245775121060158)
 
@@ -1645,7 +1652,7 @@ A Luxury tech fashion campaign, oversized professional telephoto camera lens pla
 ```
 
 <a id="poster-branding-57"></a>
-### 254. 그린란드 빙하 절벽과 북극제비갈매기 중형 카메라 풍경
+### 272. 그린란드 빙하 절벽과 북극제비갈매기 중형 카메라 풍경
 
 작성자 [@Andy4aicreate](https://x.com/Andy4aicreate) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-57#poster-branding-57)** · [원본 게시물](https://x.com/Andy4aicreate/status/2130414674298437648)
 
@@ -1668,7 +1675,7 @@ aimikoda
 ```
 
 <a id="poster-branding-58"></a>
-### 255. 1970년대 에어브러시 SF 문고판 표지 'THE GLASS ORBIT'
+### 273. 1970년대 에어브러시 SF 문고판 표지 'THE GLASS ORBIT'
 
 작성자 [@superpromptspro](https://x.com/superpromptspro) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-58#poster-branding-58)** · [원본 게시물](https://x.com/superpromptspro/status/2130241321797357752)
 
@@ -1685,7 +1692,7 @@ aimikoda
 ```
 
 <a id="poster-branding-59"></a>
-### 256. 몬드리안 <빨강, 파랑, 노랑의 구성> 데스크 정리함 디자인
+### 274. 몬드리안 <빨강, 파랑, 노랑의 구성> 데스크 정리함 디자인
 
 작성자 [@cellinlab](https://x.com/cellinlab) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-59#poster-branding-59)** · [원본 게시물](https://x.com/cellinlab/status/2097875217100296362)
 
@@ -1706,7 +1713,7 @@ aimikoda
 ```
 
 <a id="poster-branding-60"></a>
-### 257. 블랙 대리석 위 티타늄 크로노그래프 시계 매거진 광고
+### 275. 블랙 대리석 위 티타늄 크로노그래프 시계 매거진 광고
 
 작성자 [@PoyoAPI](https://x.com/PoyoAPI) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-60#poster-branding-60)** · [원본 게시물](https://x.com/PoyoAPI/status/2097665956986097930)
 
@@ -1723,7 +1730,7 @@ Generated for the flex. GPT Image 2.5 energy.
 ```
 
 <a id="poster-branding-61"></a>
-### 258. 원목 위 무광 블랙 'SUMMIT ROAST' 커피 원두 패키지
+### 276. 원목 위 무광 블랙 'SUMMIT ROAST' 커피 원두 패키지
 
 작성자 [@PoyoAPI](https://x.com/PoyoAPI) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-61#poster-branding-61)** · [원본 게시물](https://x.com/PoyoAPI/status/2097665142901149737)
 
@@ -1740,7 +1747,7 @@ Generated for the flex. GPT Image 2.5 energy.
 ```
 
 <a id="poster-branding-62"></a>
-### 259. 일본 전통 목조 복도를 걷는 세일러 룩 전신 화보
+### 277. 일본 전통 목조 복도를 걷는 세일러 룩 전신 화보
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-62#poster-branding-62)** · [원본 게시물](https://x.com/johnAGI168/status/2098031845619237206)
 
@@ -1775,7 +1782,7 @@ Hyperrealistic photography. Real human skin texture with fine pores, subtle subs
 ```
 
 <a id="poster-branding-63"></a>
-### 260. 에펠탑 앞 패닝 모션 블러 파리 히잡 스트리트 화보
+### 278. 에펠탑 앞 패닝 모션 블러 파리 히잡 스트리트 화보
 
 작성자 [@AIwithSarah_](https://x.com/AIwithSarah_) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-63#poster-branding-63)** · [원본 게시물](https://x.com/AIwithSarah_/status/2097988919602389025)
 
@@ -1815,7 +1822,7 @@ NO vintage print texture, NO paper texture, NO scratches, NO dust overlays, NO h
 ```
 
 <a id="poster-branding-64"></a>
-### 261. 네이비 더블 브레스트 수트 럭셔리 남성복 5컷 콜라주
+### 279. 네이비 더블 브레스트 수트 럭셔리 남성복 5컷 콜라주
 
 작성자 [@abs_crea8or](https://x.com/abs_crea8or) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-64#poster-branding-64)** · [원본 게시물](https://x.com/abs_crea8or/status/2097631732874830108)
 
@@ -1859,7 +1866,7 @@ Composition: vertical portrait format, approximately 2:3 aspect ratio, symmetric
 ```
 
 <a id="poster-branding-65"></a>
-### 262. 고급 오마카세 'AKATSUKI SUSHI HOUSE' 세로형 광고 포스터
+### 280. 고급 오마카세 'AKATSUKI SUSHI HOUSE' 세로형 광고 포스터
 
 작성자 [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-65#poster-branding-65)** · [원본 게시물](https://x.com/ou_zhen599/status/2097701086702268762)
 
@@ -1910,7 +1917,7 @@ copied original brand name, copied original slogan, generic sushi flyer, ugly ty
 ```
 
 <a id="poster-branding-66"></a>
-### 263. 코발트블루 배경 'WILDBLOOM CLUSTERS' 스낵 키 비주얼
+### 281. 코발트블루 배경 'WILDBLOOM CLUSTERS' 스낵 키 비주얼
 
 작성자 [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-66#poster-branding-66)** · [원본 게시물](https://x.com/ou_zhen599/status/2097657520555008058)
 
@@ -1961,7 +1968,7 @@ copied original brand name, copied original slogan, generic health-food ad, ugly
 ```
 
 <a id="poster-branding-67"></a>
-### 264. 크리미한 거품이 넘쳐흐르는 'AURIC FOAM' 수제 맥주 포스터
+### 282. 크리미한 거품이 넘쳐흐르는 'AURIC FOAM' 수제 맥주 포스터
 
 작성자 [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-67#poster-branding-67)** · [원본 게시물](https://x.com/ou_zhen599/status/2097658492459135054)
 
@@ -2012,7 +2019,7 @@ copied original text, generic beer ad, cheap poster layout, ugly font, heavy bla
 ```
 
 <a id="poster-branding-68"></a>
-### 265. 전통 뚝배기 찌개 브랜드 '설가장(SEOLGA JANG)' 플래그십 포스터
+### 283. 전통 뚝배기 찌개 브랜드 '설가장(SEOLGA JANG)' 플래그십 포스터
 
 작성자 [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-68#poster-branding-68)** · [원본 게시물](https://x.com/ou_zhen599/status/2097658335675994423)
 
@@ -2066,7 +2073,7 @@ copied original Korean text, copied headline, generic restaurant flyer, ugly typ
 ```
 
 <a id="poster-branding-69"></a>
-### 266. 파이썬 클래스 구조로 설계한 4대 패션 사조 2x2 포스터
+### 284. 파이썬 클래스 구조로 설계한 4대 패션 사조 2x2 포스터
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-69#poster-branding-69)** · [원본 게시물](https://x.com/Gdgtify/status/2098228786156196084)
 
@@ -2081,7 +2088,7 @@ copied original Korean text, copied headline, generic restaurant flyer, ugly typ
 ```
 
 <a id="poster-branding-70"></a>
-### 267. 숨겨진 옆모습 16컷 포즈 시트
+### 285. 숨겨진 옆모습 16컷 포즈 시트
 
 작성자 [@DeepBlueX0](https://x.com/DeepBlueX0) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-70#poster-branding-70)** · [원본 게시물](https://x.com/DeepBlueX0/status/2105563464903356751)
 
@@ -2189,7 +2196,7 @@ copied original Korean text, copied headline, generic restaurant flyer, ugly typ
 ```
 
 <a id="poster-branding-71"></a>
-### 268. 해변 카페 야외 셀피 JSON
+### 286. 해변 카페 야외 셀피 JSON
 
 작성자 [@georgesttock](https://x.com/georgesttock) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-71#poster-branding-71)** · [원본 게시물](https://x.com/georgesttock/status/2101974959807406501)
 
@@ -2299,7 +2306,7 @@ copied original Korean text, copied headline, generic restaurant flyer, ugly typ
 ```
 
 <a id="poster-branding-72"></a>
-### 269. 사진·수제종이 분할 포스터
+### 287. 사진·수제종이 분할 포스터
 
 작성자 [@saniaspeaks_](https://x.com/saniaspeaks_) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-72#poster-branding-72)** · [원본 게시물](https://x.com/saniaspeaks_/status/2102972265541304823)
 
@@ -2320,7 +2327,7 @@ Create a high-end editorial poster using the uploaded photo as the exact referen
 ```
 
 <a id="poster-branding-73"></a>
-### 270. 실사·페이퍼컷 분할 포스터
+### 288. 실사·페이퍼컷 분할 포스터
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-73#poster-branding-73)** · [원본 게시물](https://x.com/Naiknelofar788/status/2102005089431122308)
 
@@ -2342,7 +2349,7 @@ Make the transition seamless, artistic, emotional, and highly recognizable.
 ```
 
 <a id="poster-branding-74"></a>
-### 271. 와시 테이프 콜라주 아트 포스터
+### 289. 와시 테이프 콜라주 아트 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-74#poster-branding-74)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2100452165416374277)
 
@@ -2437,7 +2444,7 @@ Generate everything autonomously from [COUNTRY / LOCATION / SUBJECT] alone. Do n
 ```
 
 <a id="poster-branding-75"></a>
-### 272. 실크 슬립 모바일 상세페이지
+### 290. 실크 슬립 모바일 상세페이지
 
 작성자 [@Mrpinecone888](https://x.com/Mrpinecone888) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-75#poster-branding-75)** · [원본 게시물](https://x.com/Mrpinecone888/status/2102924564787544273)
 
@@ -2452,7 +2459,7 @@ Generate everything autonomously from [COUNTRY / LOCATION / SUBJECT] alone. Do n
 ```
 
 <a id="poster-branding-76"></a>
-### 273. 사진·현대 수묵화 분할 포스터
+### 291. 사진·현대 수묵화 분할 포스터
 
 작성자 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-76#poster-branding-76)** · [원본 게시물](https://x.com/harboriis/status/2104799948072161492)
 
@@ -2480,7 +2487,7 @@ Contemporary Eastern aesthetics, minimalist ink wash reconstruction, large-scale
 ```
 
 <a id="poster-branding-77"></a>
-### 274. 실사와 동화 일러스트 융합 포스터
+### 292. 실사와 동화 일러스트 융합 포스터
 
 작성자 [@Ziha_ai](https://x.com/Ziha_ai) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-77#poster-branding-77)** · [원본 게시물](https://x.com/Ziha_ai/status/2104421880363118667)
 
@@ -2511,7 +2518,7 @@ Composition: vertical 3:4, balanced negative space, strong focal point, seamless
 ```
 
 <a id="poster-branding-78"></a>
-### 275. 빈티지 실크스크린 여행 포스터
+### 293. 빈티지 실크스크린 여행 포스터
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-78#poster-branding-78)** · [원본 게시물](https://x.com/Naiknelofar788/status/2101917074323112015)
 
@@ -2534,7 +2541,7 @@ Generous negative space, elegant editorial composition, vintage screen-print aes
 ```
 
 <a id="poster-branding-79"></a>
-### 276. Y2K 일본 뷰티 매거진 부감
+### 294. Y2K 일본 뷰티 매거진 부감
 
 작성자 [@BubbleBrain](https://x.com/BubbleBrain) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-79#poster-branding-79)** · [원본 게시물](https://x.com/BubbleBrain/status/2102322774090133548)
 
@@ -2561,7 +2568,7 @@ Realistic fabric folds, individual hair strands, glossy skin highlights, delicat
 ```
 
 <a id="poster-branding-80"></a>
-### 277. 레트로 버블 서체 독립 진 포스터
+### 295. 레트로 버블 서체 독립 진 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-80#poster-branding-80)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2100508937514897577)
 
@@ -2621,7 +2628,7 @@ Generate everything autonomously from [COUNTRY / LOCATION / SUBJECT] alone.
 ```
 
 <a id="poster-branding-81"></a>
-### 278. 스위스풍 레드 랠리카 포스터
+### 296. 스위스풍 레드 랠리카 포스터
 
 작성자 [@harboriis](https://x.com/harboriis) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-81#poster-branding-81)** · [원본 게시물](https://x.com/harboriis/status/2104879575096537148)
 
@@ -2665,7 +2672,7 @@ Ultra-realistic, crisp, professional automotive photography, high detail, 8K qua
 ```
 
 <a id="poster-branding-82"></a>
-### 279. 구도 유지 임파스토 유화 변환
+### 297. 구도 유지 임파스토 유화 변환
 
 작성자 [@harboriis](https://x.com/harboriis) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-82#poster-branding-82)** · [원본 게시물](https://x.com/harboriis/status/2103015777360392379)
 
@@ -2708,7 +2715,7 @@ Composition: preserve the exact original composition, framing, camera perspectiv
 ```
 
 <a id="poster-branding-83"></a>
-### 280. 여행 사진·고무 도장 분할 포스터
+### 298. 여행 사진·고무 도장 분할 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-83#poster-branding-83)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2100578136010428777)
 
@@ -2788,7 +2795,7 @@ STRICT 4:3 LANDSCAPE | EXACT 50/50 SPLIT | TEXT-ONLY GENERATION | PREMIUM PRINT 
 ```
 
 <a id="poster-branding-85"></a>
-### 281. 미니멀 펄러 비즈 공예 포스터
+### 299. 미니멀 펄러 비즈 공예 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-85#poster-branding-85)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2102318473997426892)
 
@@ -2828,7 +2835,7 @@ FORMAT: 4:5 vertical, 50/50 balanced composition, small centered Perler Bead art
 ```
 
 <a id="poster-branding-86"></a>
-### 282. 올드머니 베이지 가을 과슈 아트
+### 300. 올드머니 베이지 가을 과슈 아트
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-86#poster-branding-86)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2105170431577870682)
 
@@ -2880,7 +2887,7 @@ FORMAT: 4:5 vertical, generous warm-ivory negative space, refined minimalist com
 ```
 
 <a id="poster-branding-87"></a>
-### 283. 애니 낙서 벽 앞 스트리트 화보
+### 301. 애니 낙서 벽 앞 스트리트 화보
 
 작성자 [@harboriis](https://x.com/harboriis) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-87#poster-branding-87)** · [원본 게시물](https://x.com/harboriis/status/2100457864431022513)
 
@@ -2905,7 +2912,7 @@ Full-body composition, woman and cat completely visible, vertical framing, camer
 ```
 
 <a id="poster-branding-88"></a>
-### 284. 풍경 타이포 3단 여행 포스터
+### 302. 풍경 타이포 3단 여행 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-88#poster-branding-88)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2100089588559802619)
 
@@ -2942,7 +2949,7 @@ Surround the composition with subtle **editorial travel-poster typography**, inc
 ```
 
 <a id="poster-branding-89"></a>
-### 285. 국가 랜드마크 DNA 조각상
+### 303. 국가 랜드마크 DNA 조각상
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-89#poster-branding-89)** · [원본 게시물](https://x.com/Naiknelofar788/status/2100487806481305998)
 
@@ -2969,7 +2976,7 @@ Composition: centered monumental hero sculpture, vertical 4:5, dramatic perspect
 ```
 
 <a id="poster-branding-90"></a>
-### 286. 비니·선글라스 화이트 패딩 스냅
+### 304. 비니·선글라스 화이트 패딩 스냅
 
 작성자 [@weiinberg](https://x.com/weiinberg) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-90#poster-branding-90)** · [원본 게시물](https://x.com/weiinberg/status/2101884475106021421)
 
@@ -2984,7 +2991,7 @@ A straight-on close-up shot features the woemn in reference, almost entirely obs
 ```
 
 <a id="poster-branding-91"></a>
-### 287. 황동 인형뽑기 제품 상업 화보
+### 305. 황동 인형뽑기 제품 상업 화보
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-91#poster-branding-91)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2102257393216463021)
 
@@ -3016,7 +3023,7 @@ Style: Hyper-realistic premium commercial product photography generate for bulda
 ```
 
 <a id="poster-branding-92"></a>
-### 288. 요루바 아그바다 스튜디오 화보
+### 306. 요루바 아그바다 스튜디오 화보
 
 작성자 [@abs_crea8or](https://x.com/abs_crea8or) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-92#poster-branding-92)** · [원본 게시물](https://x.com/abs_crea8or/status/2102201212049203309)
 
@@ -3075,7 +3082,7 @@ Composition: full-body portrait, centered subject, straight-on camera angle, sym
 ```
 
 <a id="poster-branding-93"></a>
-### 289. 폰카·85mm 보케 분할 포스터
+### 307. 폰카·85mm 보케 분할 포스터
 
 작성자 [@lovimg_com](https://x.com/lovimg_com) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-93#poster-branding-93)** · [원본 게시물](https://x.com/lovimg_com/status/2100498666763030990)
 
@@ -3178,7 +3185,7 @@ Composition: full-body portrait, centered subject, straight-on camera angle, sym
 ```
 
 <a id="poster-branding-95"></a>
-### 290. 설원 위 붉은 티타늄 양자 관측탑
+### 308. 설원 위 붉은 티타늄 양자 관측탑
 
 작성자 [@listudio](https://x.com/listudio) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-95#poster-branding-95)** · [원본 게시물](https://x.com/listudio/status/2100928131880321096)
 
@@ -3196,7 +3203,7 @@ Made by ➡️
 ```
 
 <a id="poster-branding-96"></a>
-### 291. 바닷가 오후 스마트폰 스냅 인물
+### 309. 바닷가 오후 스마트폰 스냅 인물
 
 작성자 [@MissDelulu9](https://x.com/MissDelulu9) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-96#poster-branding-96)** · [원본 게시물](https://x.com/MissDelulu9/status/2115357570722566196)
 
@@ -3219,7 +3226,7 @@ Natural skin texture, slightly imperfect framing, subtle phone compression, deep
 ```
 
 <a id="poster-branding-97"></a>
-### 292. 사진·기하학 분할 아트 포스터
+### 310. 사진·기하학 분할 아트 포스터
 
 작성자 [@Aiwithkami](https://x.com/Aiwithkami) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-97#poster-branding-97)** · [원본 게시물](https://x.com/Aiwithkami/status/2123102660245213379)
 
@@ -3260,7 +3267,7 @@ A collector's-level poster for high-end design studios, art institutions, or ind
 ```
 
 <a id="poster-branding-98"></a>
-### 293. 에메랄드 카페 라이프스타일 패션 화보
+### 311. 에메랄드 카페 라이프스타일 패션 화보
 
 작성자 [@hey_am_cherry](https://x.com/hey_am_cherry) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-98#poster-branding-98)** · [원본 게시물](https://x.com/hey_am_cherry/status/2112044506514440506)
 
@@ -3281,7 +3288,7 @@ Negative Prompt: low quality, blurry, extra fingers, bad anatomy, distorted face
 ```
 
 <a id="poster-branding-99"></a>
-### 294. 보름달 호수 판타지 야경 풍경
+### 312. 보름달 호수 판타지 야경 풍경
 
 작성자 [@churvikv](https://x.com/churvikv) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-99#poster-branding-99)** · [원본 게시물](https://x.com/churvikv/status/2109362817786896480)
 
@@ -3315,7 +3322,7 @@ PALETTE: near-black, deep navy, cold silver grey, warm amber, fiery orange, ochr
 ```
 
 <a id="poster-branding-100"></a>
-### 295. 런던 3D 미니어처 냉장고 자석
+### 313. 런던 3D 미니어처 냉장고 자석
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-100#poster-branding-100)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2116542650321187278)
 
@@ -3346,7 +3353,7 @@ Aspect ratio: 3:4, vertical composition.
 ```
 
 <a id="poster-branding-101"></a>
-### 296. 황혼 빈티지 실크스크린 여행 포스터
+### 314. 황혼 빈티지 실크스크린 여행 포스터
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-101#poster-branding-101)** · [원본 게시물](https://x.com/Naiknelofar788/status/2110245562973049248)
 
@@ -3365,7 +3372,7 @@ Maintain accurate landmark architecture, recognizable proportions, authentic col
 ```
 
 <a id="poster-branding-102"></a>
-### 297. 동화풍 빈티지 여행 포스터
+### 315. 동화풍 빈티지 여행 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-102#poster-branding-102)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2111372178461540580)
 
@@ -3398,7 +3405,7 @@ FORMAT: 3:4 vertical, full poster composition.
 ```
 
 <a id="poster-branding-103"></a>
-### 298. 찢어진 종이 3D 미니어처 여행 포스터
+### 316. 찢어진 종이 3D 미니어처 여행 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-103#poster-branding-103)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2109215948901331160)
 
@@ -3438,7 +3445,7 @@ Full-bleed 4:5 vertical composition. Fill the entire canvas with the finished ar
 ```
 
 <a id="poster-branding-104"></a>
-### 299. 여행지 테마 3D 디자이너 토이
+### 317. 여행지 테마 3D 디자이너 토이
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-104#poster-branding-104)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2112560854759879032)
 
@@ -3474,7 +3481,7 @@ FORMAT: Strict 4:5 vertical composition.
 ```
 
 <a id="poster-branding-105"></a>
-### 300. 모루유리 굴절 상하 분할 사진
+### 318. 모루유리 굴절 상하 분할 사진
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-105#poster-branding-105)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2112233324760686617)
 
@@ -3508,7 +3515,7 @@ FORMAT: Vertical 4:5, precise 50/50 horizontal split, high resolution.
 ```
 
 <a id="poster-branding-106"></a>
-### 301. 과슈 버블 레터링 귀염 포스터
+### 319. 과슈 버블 레터링 귀염 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-106#poster-branding-106)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2110939679407427733)
 
@@ -3541,7 +3548,7 @@ FORMAT: Full-frame 3:4 portrait. Text-to-image only; generate the entire artwork
 ```
 
 <a id="poster-branding-108"></a>
-### 302. 1970년대 필름 여행 매거진 커버
+### 320. 1970년대 필름 여행 매거진 커버
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-108#poster-branding-108)** · [원본 게시물](https://x.com/Naiknelofar788/status/2110958934144217161)
 
@@ -3584,7 +3591,7 @@ Aspect ratio: 4:5 vertical. High-detail, photorealistic, timeless editorial phot
 ```
 
 <a id="poster-branding-109"></a>
-### 303. 미니멀 초현실 커피 브랜드 포스터
+### 321. 미니멀 초현실 커피 브랜드 포스터
 
 작성자 [@PromptTip](https://x.com/PromptTip) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-109#poster-branding-109)** · [원본 게시물](https://x.com/PromptTip/status/2111760631179485583)
 
@@ -3601,7 +3608,7 @@ Save this for your next product ad 🔖
 ```
 
 <a id="poster-branding-111"></a>
-### 304. 비 오는 밤 라멘집 아이소메트릭 디오라마
+### 322. 비 오는 밤 라멘집 아이소메트릭 디오라마
 
 작성자 [@Alyssa4aicreate](https://x.com/Alyssa4aicreate) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-111#poster-branding-111)** · [원본 게시물](https://x.com/Alyssa4aicreate/status/2114152038926032952)
 
@@ -3620,7 +3627,7 @@ Inspired by @Framer_X
 ```
 
 <a id="poster-branding-112"></a>
-### 305. 새벽 안개 갯벌 외로운 나룻배
+### 323. 새벽 안개 갯벌 외로운 나룻배
 
 작성자 [@Alyssa4aicreate](https://x.com/Alyssa4aicreate) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-112#poster-branding-112)** · [원본 게시물](https://x.com/Alyssa4aicreate/status/2132631693316288689)
 
@@ -3639,7 +3646,7 @@ Amira Zairi
 ```
 
 <a id="poster-branding-113"></a>
-### 306. 번트오렌지 커피 파우치 정물 광고
+### 324. 번트오렌지 커피 파우치 정물 광고
 
 작성자 [@DYoung_AI](https://x.com/DYoung_AI) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-113#poster-branding-113)** · [원본 게시물](https://x.com/DYoung_AI/status/2116570731534541231)
 
@@ -3654,7 +3661,7 @@ Create a 4:5 coffee-ad still life. One burnt-orange matte pouch on dark charcoal
 ```
 
 <a id="poster-branding-114"></a>
-### 307. 조립 블록 캐릭터 아트 토이 조각
+### 325. 조립 블록 캐릭터 아트 토이 조각
 
 작성자 [@CryptoRonin2](https://x.com/CryptoRonin2) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-114#poster-branding-114)** · [원본 게시물](https://x.com/CryptoRonin2/status/2112240462870265985)
 
@@ -3770,7 +3777,7 @@ NO explosion of scattered bricks.
 ```
 
 <a id="poster-branding-115"></a>
-### 308. 팽창 타이포 딸기 주스 상업 포스터
+### 326. 팽창 타이포 딸기 주스 상업 포스터
 
 작성자 [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-115#poster-branding-115)** · [원본 게시물](https://x.com/ou_zhen599/status/2111034381150339446)
 
@@ -3819,7 +3826,7 @@ Premium vertical product poster, exact single-bottle hero, product-first hierarc
 ```
 
 <a id="poster-branding-116"></a>
-### 309. 3x3 버거 브랜드 캠페인 포스터 그리드
+### 327. 3x3 버거 브랜드 캠페인 포스터 그리드
 
 작성자 [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-116#poster-branding-116)** · [원본 게시물](https://x.com/ou_zhen599/status/2114736657610277087)
 
@@ -3871,7 +3878,7 @@ Output: full-bleed vertical 3x3 campaign grid, no outer border, no decorative fr
 ```
 
 <a id="poster-branding-117"></a>
-### 310. 지중해 라브네 럭셔리 푸드 광고
+### 328. 지중해 라브네 럭셔리 푸드 광고
 
 작성자 [@ou_zhen599](https://x.com/ou_zhen599) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-117#poster-branding-117)** · [원본 게시물](https://x.com/ou_zhen599/status/2110063975635583190)
 
@@ -3898,5 +3905,235 @@ Typography must be minimal and premium. In the upper central negative space, pla
 
 The final image must merge stronger cream sculpture and product dominance, richer material realism and food desire, and a more curatorial Mediterranean atmosphere with quiet luxury restraint. Maintain exact single-jar hero hierarchy, coherent cream physics, believable bread scale, appetizing ingredient freshness, elegant negative space, and pristine luxury food-ad polish. Avoid chaotic splashes, duplicated garnish, warped jar geometry, unreadable label text, muddy lighting, greasy cream texture, background clutter, cheap typography, accidental resemblance to any real dairy brand, or any loss of the jar as the central hero.
 ```
+
+<a id="poster-branding-118"></a>
+### 329. 10월 가을 무드의 시네마틱 랜드마크 여행 포스터
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-118#poster-branding-118)** · [원본 게시물](https://x.com/Naiknelofar788/status/2106626094011228655)
+
+4:5 35mm 필름 감성 포스터로 붉은 단풍과 안개, 젖은 돌길 위 가로등 불빛으로 물든 랜드마크와 미니멀한 'OCTOBER' 타이포를 담았습니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-118#poster-branding-118"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-118.webp" width="320" alt="10월 가을 무드의 시네마틱 랜드마크 여행 포스터 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a highly aesthetic, cinematic poster of [LANDMARK] transformed into an unmistakable October atmosphere — rich burnt orange, deep rust, muted amber, and warm brown tones, crisp autumn air, swirling maple leaves naturally framing the landmark, soft golden-hour sunlight, subtle mist, cozy street lamps glowing, wet stone streets reflecting warm light, a few scattered pumpkins and autumn details integrated tastefully into the environment.
+
+Keep the landmark instantly recognizable and visually dominant, while making the entire scene feel like a frame from a premium autumn movie. Add subtle film grain, realistic paper texture, atmospheric depth, dramatic shadows, sophisticated editorial composition, and a slightly nostalgic 35mm photography feel.
+
+No Halloween clichés, no cartoon look, no excessive decorations. Make it elegant, cinematic, mysterious, and highly shareable — the kind of October visual that feels like “the landmark entered its autumn era.”
+
+Minimal refined typography: “OCTOBER” with a small location name underneath. Vertical 4:5 poster composition, premium travel-editorial aesthetic, viral Pinterest/Instagram visuals
+```
+
+<a id="poster-branding-119"></a>
+### 330. 소박파 표현주의 동물화 그림책 캐릭터 설정 포스터
+
+작성자 [@VoxcatAI](https://x.com/VoxcatAI) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-119#poster-branding-119)** · [원본 게시물](https://x.com/VoxcatAI/status/2106432340633235956)
+
+원본 캐릭터의 핵심 실루엣과 배색을 유지하면서 과슈·드라이브러시 질감과 과장된 원형 눈매의 그림책풍 동물 캐릭터로 재탄생시킵니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-119#poster-branding-119"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-119.webp" width="320" alt="소박파 표현주의 동물화 그림책 캐릭터 설정 포스터 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+【角色】，转译为当代绘本角色插画 / editorial character design / naïve expressionist animal illustration。
+
+高优先级保留【角色】最核心的身份识别：外轮廓特征、主色、发型或耳朵角冠等头部识别、眼睛主色、标志性服装或配饰、最具代表性的气质与身份符号。将角色重构为一只具有强烈作者感的动物化 / 拟兽化角色形象，整体造型极简、清晰、好辨认，第一眼仍然能看出是【角色】。
+
+整体风格为：
+contemporary picture-book illustration × editorial animal character design × naïve expressionism × collage-like painterly illustration。
+
+人物 / 角色结构采用强烈概括化设计：
+大而醒目的头部或主体躯干，
+极简身体比例，
+短小或细长的四肢，
+略带笨拙感、怪诞感、冷幽默感的站姿，
+正面站立或轻微转向，
+单体角色居中展示，
+完整全身，
+轮廓清楚，
+造型像一本当代高端绘本里的主角设定图。
+
+面部系统使用高度图形化表达：
+exaggerated circular eyes、
+tiny pupils、
+iconic nose shape、
+minimal mouth mark、
+graphic facial simplification。
+
+眼睛允许夸张放大，表情呈现呆滞、警觉、困惑、冷静、古怪、迟疑、木讷、无辜或轻微神经质的绘本式幽默感。
+
+绘画介质表现为：
+gouache-like opaque paint、
+dry acrylic texture、
+charcoal-like dark accents、
+wax-crayon feel、
+matte handmade surface。
+
+笔触与造型方式重点使用：
+broken dry-brush edges、
+scumbling、
+scrubbed pigment texture、
+collage-like color blocking、
+cut-paper silhouette feeling、
+graphic mark-making。
+
+毛发、身体边缘、尾巴、耳朵外轮廓允许带有干刷炸开感、擦刷感、断裂边缘与局部飞白；身体内部保留少量粗粝叠色、擦痕与手工痕迹，但整体轮廓稳定可读。
+
+上色方式：
+opaque matte color blocking、
+flat to semi-flat color structure、
+limited palette、
+hard and soft mixed edge control。
+
+使用 4–6 个核心颜色：
+角色主色、
+辅助色、
+浅色主体色、
+深色结构色、
+少量强调色。
+
+光影采用：
+shadowless flat illumination、
+non-illusionistic lighting、
+local color dominates over light。
+
+背景极简，大量留白或纯净浅色背景，只保留极少量地面落点、轻微底部笔触或一条 grounding stroke。
+
+成像保持全新、干净：
+pristine contemporary illustration finish、
+clean high-resolution surface、
+crisp readable silhouette、
+fresh paint feel、
+museum-clean reproduction、
+editorial publishing quality。
+
+竖版单体角色海报感，完整站立居中，角色略微缩小，四周留白充足。
+
+除右下角极小“voxcat”签名外，不出现任何文字。
+```
+
+<a id="poster-branding-120"></a>
+### 331. 상단 실경과 하단 미니멀 기하학 비네트 여행 포스터
+
+작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-120#poster-branding-120)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2104518835076551144)
+
+4:5 세로 구도로 상단에는 사실적인 여행 장면을, 하단 넓은 여백에는 2~4색의 단정한 기하학적 도형 비네트를 배치한 에디토리얼 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-120#poster-branding-120"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-120.webp" width="320" alt="상단 실경과 하단 미니멀 기하학 비네트 여행 포스터 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Create a premium 4:5 vertical editorial travel artwork for [COUNTRY / CITY / LOCATION / SUBJECT].
+
+TEXT-TO-IMAGE ONLY — generate the entire composition creatively from [COUNTRY / CITY / LOCATION / SUBJECT] alone. No reference image required.
+
+CORE CONCEPT
+Create a realistic upper scene representing [COUNTRY / CITY / LOCATION / SUBJECT], paired with a small Minimal Geometric Graphic Vignette in the lower section. The lower artwork should visually echo the main scene without literally reproducing it.
+
+GRAPHIC VIGNETTE
+Automatically identify the 2–5 strongest visual memory points of [COUNTRY / CITY / LOCATION / SUBJECT]—its most recognizable silhouette, movement, posture, structure, object, or narrative relationship. Remove everything unnecessary and reconstruct these elements using simple geometric forms, clean silhouettes, solid color blocks, and a few carefully layered shapes.
+
+The vignette should remain small and refined, never attempting to recreate the entire scene. It may be slightly off-center, edge-aligned, floating, partially cropped, or asymmetrically positioned according to the visual weight of the subject.
+
+NEGATIVE SPACE
+Give the geometric artwork generous surrounding whitespace. Treat negative space as an essential design element, using scale contrast, positive/negative shapes, spacing, clustering, and asymmetrical balance to create a sophisticated editorial rhythm.
+
+COLOR
+Derive a restrained 2–4 color palette from the visual identity of [COUNTRY / CITY / LOCATION / SUBJECT]. Extract meaningful colors associated with the subject, environment, materials, season, atmosphere, clothing, architecture, vegetation, water, or food, then simplify and slightly brighten them into clean graphic colors.
+
+Use a very pale, soft background close to white. Avoid muddy neutrals, unnecessary muted palettes, fluorescent colors, or decorative colors unrelated to the subject.
+
+STYLE
+Keep the vignette small, simple, precise, and highly recognizable. Use professional graphic-design language rather than realistic volume, complex textures, or cartoon styling.
+
+Whether the subject is a person, building, animal, plant, object, vehicle, or landscape, transform it into an elegant spot illustration with strong visual identity and minimal geometry.
+
+TYPOGRAPHY
+Add only a very small amount of restrained editorial text if appropriate. Derive a short word or phrase from the destination, subject, action, mood, or visual metaphor. Keep it subtle and integrated into the surrounding negative space.
+
+FINAL AESTHETIC
+Minimal geometric graphic design × editorial spot illustration × contemporary travel art × intelligent negative space × semantic color palette.
+
+The result should feel refined, modern, playful, highly intentional, and collectible—not like a photo tracing or ordinary cartoon.
+
+Avoid photorealistic lower artwork, literal photo recreation, excessive detail, complex shading, gradients, 3D rendering, oversized graphics, clutter, decorative colors, generic icons, excessive typography, logos, watermarks, or filled-in backgrounds.
+
+FORMAT: 4:5 vertical, premium editorial composition, small geometric vignette with generous negative space.
+```
+
+<a id="poster-branding-121"></a>
+### 332. 색연필·크레용 결이 살아 있는 수제 여행 아트 포스터
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-121#poster-branding-121)** · [원본 게시물](https://x.com/Naiknelofar788/status/2104795155782148399)
+
+4:5 아이보리 종이 위에 힘 있는 색연필 터치와 크레용 질감, 미완성 여백과 아기자기한 현지 모티프 낙서를 담은 여행 포스터입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-121#poster-branding-121"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-121.webp" width="320" alt="색연필·크레용 결이 살아 있는 수제 여행 아트 포스터 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a sophisticated handcrafted travel-art poster of [LANDMARK / CITY / COUNTRY], illustrated entirely with colored pencils and wax crayons on warm ivory paper.
+
+Depict [LANDMARK / CITY / COUNTRY] as if it has been drawn from memory by an exceptionally talented artist — recognizable architecture and proportions, but expressed through energetic imperfect pencil strokes, layered wax-crayon marks, loose cross-hatching, scribbled shading, overlapping colors, and visible hand pressure.
+
+Instead of filling the landmark with flat color, let hundreds of expressive pencil strokes build its form. Allow certain strokes to extend beyond the architectural edges, creating a sense of movement and imagination. Add tiny hand-drawn visual memories around and within the composition: local patterns, plants, birds, windows, streets, clouds, cultural motifs, landscape elements and subtle symbols associated with the place.
+
+Use a limited but vibrant destination-inspired palette: [COLORS]. Keep some areas intentionally unfinished, allowing the ivory paper to remain visible.
+
+Add small imperfect handwritten-style typography:
+[COUNTRY / CITY]
+[LANDMARK NAME]
+[COORDINATES OR SHORT PHRASE]
+
+The result should feel like a rare artist’s sketchbook page transformed into a premium contemporary travel poster — playful, tactile, nostalgic, artistic and highly detailed.
+
+Visible colored-pencil grain, wax-crayon texture, imperfect outlines, layered strokes, subtle paper fibers, hand-drawn imperfections, sophisticated composition, strong negative space, no photorealism, no 3D rendering, no glossy digital effects, no people, 4:5 vertical.
+
+An even more unique variation: “Pencil Explosion”
+
+The landmark stays recognizable in the center, but its colors and pencil strokes progressively break apart into tiny illustrated memories of the city — almost like the drawing is coming alive.
+
+That would preserve the exact crayon/pencil aesthetic of your reference while giving it a much more original concept.
+```
+
+<a id="poster-branding-122"></a>
+### 333. 자선 빙고 이벤트 홍보 전단지 레이아웃 템플릿
+
+작성자 [@abs_crea8or](https://x.com/abs_crea8or) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-122#poster-branding-122)** · [원본 게시물](https://x.com/abs_crea8or/status/2106432140455911768)
+
+일정, 장소, 참가비, 경품, CTA 문구 플레이스홀더와 빙고 공·카드 그래픽을 깔끔한 타이포 위계로 정리한 인쇄용 전단지 템플릿입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-122#poster-branding-122"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/poster-branding-122.webp" width="320" alt="자선 빙고 이벤트 홍보 전단지 레이아웃 템플릿 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Design a professional charity bingo event flyer for “[EVENT NAME].”
+
+Create a polished community-event design with bingo balls, bingo cards, subtle celebratory elements, and a strong visual hierarchy. Make the headline immediately noticeable while keeping the flyer clean and easy to read.
+
+Include:
+Event: [EVENT NAME]
+Date: [DATE]
+Time: [TIME]
+Venue: [LOCATION]
+Entry Fee: [PRICE]
+Prize: [PRIZE DETAILS]
+Purpose: [CHARITY/CAUSE]
+Contact: [PHONE/EMAIL]
+Call to action: “[BOOK YOUR PLACE / JOIN US / SUPPORT THE CAUSE]”
+
+Use [COLOR PALETTE] with modern typography, balanced spacing, realistic event graphics, and clearly separated information sections. Make it suitable for social media and professional printing. Avoid clutter, distorted objects, random text, spelling mistakes, and unnecessary decorative elements.
+```
+
+**[다음 페이지 →](poster-branding-2_ko.md)**
 
 [← README로 돌아가기](../README_ko.md)

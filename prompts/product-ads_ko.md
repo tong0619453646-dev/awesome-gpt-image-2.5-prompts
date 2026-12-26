@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="../assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-501_cases-111111)](../README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 📣 제품과 광고 · Awesome GPT Image 2.5 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 41개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 45개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 제품 컷, 패키지, 광고판, 광고 콘셉트와 이모지를 사물로 바꾼 예시입니다.
 
@@ -61,9 +61,13 @@
 - [달빛 구름 속 해변 마을 콜라주](#product-ads-39)
 - [젖은 머리 시네마틱 뷰티 클로즈업](#product-ads-40)
 - [참조 기반 프랑스 그림책 캐릭터 시트](#product-ads-41)
+- [공중 폭발 필링 푸드 상업 광고 템플릿](#product-ads-42)
+- [공중 부양 재료와 소스 스플래시 푸드 광고 템플릿](#product-ads-43)
+- [포인트 수채화가 더해진 수제 여행 스케치북 펼침면](#product-ads-44)
+- [9:16 참조 기반 기타를 든 수채화 패션 일러스트](#product-ads-46)
 
 <a id="product-ads-01"></a>
-### 311. 고속도로 샴푸 광고판
+### 348. 고속도로 샴푸 광고판
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-01#product-ads-01)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#create-the-starting-image)
 
@@ -81,7 +85,7 @@ No watermarks, no logos.
 ```
 
 <a id="product-ads-02"></a>
-### 312. 빈티지 장난감 비행기 컬렉터 패키지
+### 349. 빈티지 장난감 비행기 컬렉터 패키지
 
 작성자 [@OpenAI](https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-02#product-ads-02)** · [원본 게시물](https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise)
 
@@ -113,7 +117,7 @@ Include ONLY this packaging text (verbatim):
 ```
 
 <a id="product-ads-03"></a>
-### 313. JSON 참조로 제품을 든 인물 만들기
+### 350. JSON 참조로 제품을 든 인물 만들기
 
 작성자 [@Mho_23](https://x.com/Mho_23/status/2097483045221917131) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-03#product-ads-03)** · [원본 게시물](https://x.com/Mho_23/status/2097483045221917131)
 
@@ -126,7 +130,7 @@ Using this JSON as reference, generate a person holding my product.
 ```
 
 <a id="product-ads-04"></a>
-### 314. UGC 첫 프레임: 앱 화면을 보여 주는 휴대폰
+### 351. UGC 첫 프레임: 앱 화면을 보여 주는 휴대폰
 
 작성자 [@eptwts](https://x.com/eptwts/status/2097477534057128376) · 2:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-04#product-ads-04)** · [원본 게시물](https://x.com/eptwts/status/2097477534057128376)
 
@@ -139,7 +143,7 @@ create a HQ hyper-realistic photo of a gen Z girl holding a phone up with this s
 ```
 
 <a id="product-ads-05"></a>
-### 315. 고밀도 프레임: 1994년 홈쇼핑 캡처
+### 352. 고밀도 프레임: 1994년 홈쇼핑 캡처
 
 작성자 [@ImagineArt_X](https://x.com/ImagineArt_X/status/2097520459969601977) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-05#product-ads-05)** · [원본 게시물](https://x.com/ImagineArt_X/status/2097520459969601977)
 
@@ -152,7 +156,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-06"></a>
-### 316. 실물 레트로 카메라와 손그림 낙서 광고
+### 353. 실물 레트로 카메라와 손그림 낙서 광고
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/019-imported-.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-06#product-ads-06)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/019-imported-.md)
 
@@ -165,7 +169,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-07"></a>
-### 317. 전시 카드 위 크롬 별 배지
+### 354. 전시 카드 위 크롬 별 배지
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/024-imported-emoji.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-07#product-ads-07)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/024-imported-emoji.md)
 
@@ -178,7 +182,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-08"></a>
-### 318. 판다 실리콘 손목 받침 제품컷
+### 355. 판다 실리콘 손목 받침 제품컷
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/029-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-08#product-ads-08)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/029-imported-.md)
 
@@ -191,7 +195,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-09"></a>
-### 319. 무한대 기호 모양 책장
+### 356. 무한대 기호 모양 책장
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/036-imported-logo.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-09#product-ads-09)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/036-imported-logo.md)
 
@@ -204,7 +208,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-10"></a>
-### 320. 아이스바 속에 담긴 환상의 바닷속
+### 357. 아이스바 속에 담긴 환상의 바닷속
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/042-imported-.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-10#product-ads-10)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/042-imported-.md)
 
@@ -217,7 +221,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-11"></a>
-### 321. 딸기 이모지 아이스크림 바
+### 358. 딸기 이모지 아이스크림 바
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/044-imported-emoji.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-11#product-ads-11)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/044-imported-emoji.md)
 
@@ -230,7 +234,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-12"></a>
-### 322. 공룡 이모지 터프팅 러그
+### 359. 공룡 이모지 터프팅 러그
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/046-imported-emoji.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-12#product-ads-12)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/046-imported-emoji.md)
 
@@ -243,7 +247,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-13"></a>
-### 323. 시바견 모양 도자기 다육이 화분
+### 360. 시바견 모양 도자기 다육이 화분
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/051-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-13#product-ads-13)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/051-imported-.md)
 
@@ -256,7 +260,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-14"></a>
-### 324. 공기로 부푼 눈물 이모지 쿠션
+### 361. 공기로 부푼 눈물 이모지 쿠션
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/053-imported-emoji.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-14#product-ads-14)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/053-imported-emoji.md)
 
@@ -269,7 +273,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-15"></a>
-### 325. ESC 키캡 속 미니 작업 공간
+### 362. ESC 키캡 속 미니 작업 공간
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/059-imported-esc.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-15#product-ads-15)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/059-imported-esc.md)
 
@@ -282,7 +286,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-16"></a>
-### 326. 커피색 '행복 캡슐' 콘셉트 광고
+### 363. 커피색 '행복 캡슐' 콘셉트 광고
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/060-imported-.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-16#product-ads-16)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/060-imported-.md)
 
@@ -295,7 +299,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-17"></a>
-### 327. 부드러운 클레이 질감 3D 이어폰 광고
+### 364. 부드러운 클레이 질감 3D 이어폰 광고
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/066-imported-3d.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-17#product-ads-17)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/066-imported-3d.md)
 
@@ -308,7 +312,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-18"></a>
-### 328. 호박 이모지를 보송한 오브제로
+### 365. 호박 이모지를 보송한 오브제로
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/068-imported-.md) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-18#product-ads-18)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/068-imported-.md)
 
@@ -321,7 +325,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-19"></a>
-### 329. 종이 상자 속 3D 프린팅 중국 미니어처
+### 366. 종이 상자 속 3D 프린팅 중국 미니어처
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/077-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-19#product-ads-19)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/077-imported-.md)
 
@@ -334,7 +338,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-20"></a>
-### 330. 명화 속 인물이 나오는 시리얼 광고
+### 367. 명화 속 인물이 나오는 시리얼 광고
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/091-imported-.md) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-20#product-ads-20)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/091-imported-.md)
 
@@ -347,7 +351,7 @@ a frame grab from a 1994 infomercial, standard definition video with scanlines. 
 ```
 
 <a id="product-ads-21"></a>
-### 331. SaaS 광고용 시네마틱 스토리보드
+### 368. SaaS 광고용 시네마틱 스토리보드
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/139-adrevival-storyboard.md) · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-21#product-ads-21)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/139-adrevival-storyboard.md)
 
@@ -502,7 +506,7 @@ Extremely polished, coherent art direction, readable typography, consistent logo
 ```
 
 <a id="product-ads-22"></a>
-### 332. 쇼윈도 반사와 에칭 문구 광고 사진
+### 369. 쇼윈도 반사와 에칭 문구 광고 사진
 
 작성자 [@opener_ai](https://x.com/opener_ai/status/2097692821272862944) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-22#product-ads-22)** · [원본 게시물](https://x.com/opener_ai/status/2097692821272862944)
 
@@ -517,7 +521,7 @@ An advertising photo of a flagship store's glass display window at dusk, showing
 ```
 
 <a id="product-ads-23"></a>
-### 333. 나무 체스 나이트 턴테이블 샷
+### 370. 나무 체스 나이트 턴테이블 샷
 
 작성자 [@higgsfield](https://x.com/higgsfield/status/2097519422407872858) · 2:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-23#product-ads-23)** · [원본 게시물](https://x.com/higgsfield/status/2097519422407872858)
 
@@ -542,7 +546,7 @@ No camera movement, zoom, cuts, wobbling, floating, deformation, changing propor
 ```
 
 <a id="product-ads-24"></a>
-### 334. 애니풍 코스어들과 찍은 플래시 거울 셀카
+### 371. 애니풍 코스어들과 찍은 플래시 거울 셀카
 
 작성자 [@underwoodxie96](https://x.com/underwoodxie96) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-24#product-ads-24)** · [원본 게시물](https://x.com/underwoodxie96/status/2097536477500452937)
 
@@ -557,7 +561,7 @@ Holding a phone with the flash on, taking a mirror selfie in a slightly messy, c
 ```
 
 <a id="product-ads-25"></a>
-### 335. 밤 거실 러그 위 파스텔 핑크 라운지웨어 스냅
+### 372. 밤 거실 러그 위 파스텔 핑크 라운지웨어 스냅
 
 작성자 [@Aimi_kute](https://x.com/Aimi_kute) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-25#product-ads-25)** · [원본 게시물](https://x.com/Aimi_kute/status/2097832705711018120)
 
@@ -590,7 +594,7 @@ Photorealistic, natural skin texture, fine individual hair strands, realistic kn
 ```
 
 <a id="product-ads-26"></a>
-### 336. 분홍 꽃가지에 둘러싸인 블루 코르셋 인물 사진
+### 373. 분홍 꽃가지에 둘러싸인 블루 코르셋 인물 사진
 
 작성자 [@dreamydigiarts](https://x.com/dreamydigiarts) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-26#product-ads-26)** · [원본 게시물](https://x.com/dreamydigiarts/status/2097520379791135019)
 
@@ -616,7 +620,7 @@ The photorealism is high
 ```
 
 <a id="product-ads-27"></a>
-### 337. 참조 인물 기반 골드 에나멜 핀 8종 컬렉션
+### 374. 참조 인물 기반 골드 에나멜 핀 8종 컬렉션
 
 작성자 [@miratechtool](https://x.com/miratechtool) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-27#product-ads-27)** · [원본 게시물](https://x.com/miratechtool/status/2097710852413497646)
 
@@ -633,7 +637,7 @@ Create a hyper-realistic enamel pin collection in a vertical 4:5 composition on 
 ```
 
 <a id="product-ads-28"></a>
-### 338. 햇살 가득한 모던 주방의 아침 커피 인물 사진
+### 375. 햇살 가득한 모던 주방의 아침 커피 인물 사진
 
 작성자 [@Ankit_patel211](https://x.com/Ankit_patel211) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-28#product-ads-28)** · [원본 게시물](https://x.com/Ankit_patel211/status/2097479641053463004)
 
@@ -652,7 +656,7 @@ Environment: large luxury-modern kitchen with warm wood cabinetry, marble counte
 ```
 
 <a id="product-ads-29"></a>
-### 339. 블러시 핑크 새틴 파자마 차림의 4:3 밤 침실 셀카
+### 376. 블러시 핑크 새틴 파자마 차림의 4:3 밤 침실 셀카
 
 작성자 [@listudio](https://x.com/listudio) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-29#product-ads-29)** · [원본 게시물](https://x.com/listudio/status/2098007812228120782)
 
@@ -677,7 +681,7 @@ A warm bedside lamp provides soft side lighting, gently illuminating her face, t
 ```
 
 <a id="product-ads-30"></a>
-### 340. 부러진 초콜릿 속 미니어처 국가
+### 377. 부러진 초콜릿 속 미니어처 국가
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-30#product-ads-30)** · [원본 게시물](https://x.com/Naiknelofar788/status/2100164588721651910)
 
@@ -722,7 +726,7 @@ Composition: vertical 4:5, centered hero object, dramatic perspective, clean lux
 ```
 
 <a id="product-ads-31"></a>
-### 341. 2x5 포토부스 연애 밀착시트
+### 378. 2x5 포토부스 연애 밀착시트
 
 작성자 [@frametheory058](https://x.com/frametheory058) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-31#product-ads-31)** · [원본 게시물](https://x.com/frametheory058/status/2100583390806442370)
 
@@ -859,7 +863,7 @@ A photograph someone would instantly stop scrolling to understand — first they
 ```
 
 <a id="product-ads-32"></a>
-### 342. AAA 3D 게임 소품 시트
+### 379. AAA 3D 게임 소품 시트
 
 작성자 [@meAsifAi](https://x.com/meAsifAi) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-32#product-ads-32)** · [원본 게시물](https://x.com/meAsifAi/status/2101762733679296944)
 
@@ -878,7 +882,7 @@ COMPOSITION — one single wide 16:9 image. Left 60%: front view, 90-degree side
 ```
 
 <a id="product-ads-33"></a>
-### 343. 비닐 아트토이 플로팅 헤드 렌더
+### 380. 비닐 아트토이 플로팅 헤드 렌더
 
 작성자 [@meAsifAi](https://x.com/meAsifAi) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-33#product-ads-33)** · [원본 게시물](https://x.com/meAsifAi/status/2100057090332995927)
 
@@ -895,7 +899,7 @@ COMPOSITION — one single wide 16:9 image. Left 60%: front view, 90-degree side
 ```
 
 <a id="product-ads-34"></a>
-### 344. 네거티브 스페이스 3D 상실 통계
+### 381. 네거티브 스페이스 3D 상실 통계
 
 작성자 [@Gdgtify](https://x.com/Gdgtify) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-34#product-ads-34)** · [원본 게시물](https://x.com/Gdgtify/status/2100848044518592693)
 
@@ -910,7 +914,7 @@ COMPOSITION — one single wide 16:9 image. Left 60%: front view, 90-degree side
 ```
 
 <a id="product-ads-35"></a>
-### 345. 프랑스 동화 수채화 캐릭터 시트
+### 382. 프랑스 동화 수채화 캐릭터 시트
 
 작성자 [@azed_ai](https://x.com/azed_ai) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-35#product-ads-35)** · [원본 게시물](https://x.com/azed_ai/status/2113223607539368049)
 
@@ -927,7 +931,7 @@ Try it and share yours ✨
 ```
 
 <a id="product-ads-36"></a>
-### 346. 레드 서클 미니멀 에디토리얼 인물
+### 383. 레드 서클 미니멀 에디토리얼 인물
 
 작성자 [@harboriis](https://x.com/harboriis) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-36#product-ads-36)** · [원본 게시물](https://x.com/harboriis/status/2110714603965726893)
 
@@ -948,7 +952,7 @@ shoulder overlapping into the circle. Soft studio lighting, subtle vintage textu
 ```
 
 <a id="product-ads-37"></a>
-### 347. 비 오는 도심과 황금 단풍 임파스토
+### 384. 비 오는 도심과 황금 단풍 임파스토
 
 작성자 [@churvikv](https://x.com/churvikv) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-37#product-ads-37)** · [원본 게시물](https://x.com/churvikv/status/2111408437963694264)
 
@@ -975,7 +979,7 @@ PALETTE: near-black, charcoal, ochre, warm cream, brilliant gold, burgundy maroo
 ```
 
 <a id="product-ads-38"></a>
-### 348. 랜드마크 출력용 페이퍼크래프트 도안
+### 385. 랜드마크 출력용 페이퍼크래프트 도안
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-38#product-ads-38)** · [원본 게시물](https://x.com/Naiknelofar788/status/2111319572859249042)
 
@@ -1013,7 +1017,7 @@ The finished craft should feel like a collectible architectural miniature that c
 ```
 
 <a id="product-ads-39"></a>
-### 349. 달빛 구름 속 해변 마을 콜라주
+### 386. 달빛 구름 속 해변 마을 콜라주
 
 작성자 [@RenRose321](https://x.com/RenRose321) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-39#product-ads-39)** · [원본 게시물](https://x.com/RenRose321/status/2115227167994863801)
 
@@ -1028,7 +1032,7 @@ Surreal double-exposure collage of one broad glowing cloud drifting above a moon
 ```
 
 <a id="product-ads-40"></a>
-### 350. 젖은 머리 시네마틱 뷰티 클로즈업
+### 387. 젖은 머리 시네마틱 뷰티 클로즈업
 
 작성자 [@thepromptpulse](https://x.com/thepromptpulse) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-40#product-ads-40)** · [원본 게시물](https://x.com/thepromptpulse/status/2109518829705740320)
 
@@ -1045,7 +1049,7 @@ Hyper-realistic IMAX-level Netflix-style cinematic extreme close-up beauty portr
 ```
 
 <a id="product-ads-41"></a>
-### 351. 참조 기반 프랑스 그림책 캐릭터 시트
+### 388. 참조 기반 프랑스 그림책 캐릭터 시트
 
 작성자 [@deebeeeff](https://x.com/deebeeeff) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-41#product-ads-41)** · [원본 게시물](https://x.com/deebeeeff/status/2113264222318772633)
 
@@ -1067,6 +1071,92 @@ FEATURES=see attached image
 4_ACTIVITIES=chopping wood, sipping tea and reading a book by the fire, eating breakfast at the table, holding a butterfly in his hand
 
 Using the attached images for reference, Children’s picture book character sheet of an anthropomorphic [CHARACTER ] named “[NAME]”, wearing [OUTFIT] with [ACCESSORIES], featuring [FEATURES], French picture book illustration style, delicate watercolor washes, soft colored pencil textures, charming hand-painted details, light cream background, large full-body character portrait, front, side, back turnaround views, five facial expressions showing [5_EMOTIONS], four action poses depicting [4_ACTIVITIES], handwritten French labels, coordinated color palette swatches, separate clothing and accessory studies, consistent character proportions, expressive personality, whimsical editorial layout, professional character design sheet.
+```
+
+<a id="product-ads-42"></a>
+### 389. 공중 폭발 필링 푸드 상업 광고 템플릿
+
+작성자 [@azed_ai](https://x.com/azed_ai) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-42#product-ads-42)** · [원본 게시물](https://x.com/azed_ai/status/2107788046167105839)
+
+속이 찬 음식이 반으로 갈라지며 필링과 부스러기가 공중에 멈춘 장면을 정교한 스튜디오 조명으로 담아내는 푸드 광고 템플릿입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-42#product-ads-42"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-42.webp" width="480" alt="공중 폭발 필링 푸드 상업 광고 템플릿 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Exploding [food item] filled with [filling], split into two pieces as [filling action], [outer texture] exterior, exposed [internal layers], crumbs and particles frozen mid-air, clean [background], professional studio lighting, realistic food textures, sharp focus, high-end commercial food photography, premium advertising aesthetic
+
+Try it and share yours ✨
+```
+
+<a id="product-ads-43"></a>
+### 390. 공중 부양 재료와 소스 스플래시 푸드 광고 템플릿
+
+작성자 [@azed_ai](https://x.com/azed_ai) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-43#product-ads-43)** · [원본 게시물](https://x.com/azed_ai/status/2105251333037342846)
+
+원목 테이블 위의 메인 요리와 공중에 뜬 식재료, 소스 물방울의 역동적인 호를 카피 여백과 함께 담아내는 상업 푸드 템플릿입니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-43#product-ads-43"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-43.webp" width="480" alt="공중 부양 재료와 소스 스플래시 푸드 광고 템플릿 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Premium commercial food advertising photograph of [main dish] resting naturally on a rustic wooden table, hero dish fully visible and sharply focused, [floating ingredients] suspended above and around the dish, individual pieces clearly separated, a controlled arc of [sauce/liquid] splashing through the air behind the food, droplets frozen in motion, realistic appetizing textures, directional studio lighting, shallow depth of field, uncluttered composition, generous empty space for advertising copy, high-speed food photography, photorealistic
+
+Try it and share yours ✨
+```
+
+<a id="product-ads-44"></a>
+### 391. 포인트 수채화가 더해진 수제 여행 스케치북 펼침면
+
+작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-44#product-ads-44)** · [원본 게시물](https://x.com/Naiknelofar788/status/2108768765316092053)
+
+4:5 세로 구도로 펼친 아이보리 여행 스케치북 위에 흑백 펜 선화와 손글씨 메모를 채우고 명소·음식·등불에만 선별적으로 수채 색감을 입힙니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-44#product-ads-44"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-44.webp" width="320" alt="포인트 수채화가 더해진 수제 여행 스케치북 펼침면 – GPT Image 2.5"></a>
+
+**프롬프트:**
+
+```text
+Create a beautiful, highly detailed, handmade travel sketchbook spread inspired by an artist’s personal travel journal. Show an open sketchbook with warm ivory paper, slightly imperfect edges, and visible paper texture, filled with intricate hand-drawn illustrations of [COUNTRY / CITY].
+The two-page spread should feel like a collection of little memories gathered during a journey, with famous landmarks, traditional architecture, charming streets, cultural symbols, local food, nature, and tiny everyday details arranged organically across both pages.
+Use fine black ink linework, delicate cross-hatching, loose pencil strokes, architectural doodles, handwritten labels, tiny arrows, and small notes pointing toward the illustrated places. Let the drawings feel authentic and handmade, like a real artist sketched them while travelling.
+🌈 The Special Touch — Selective Beautiful Colors
+Keep most of the artwork in elegant black-and-white ink, but bring selected elements to life with beautiful, carefully placed splashes of color.
+🗻 Mountains and landscapes with soft watercolor blues, sage greens, and snowy whites.
+🏯 Famous landmarks with subtle terracotta, warm beige, and muted golden tones.
+🌸 Flowers and leaves with delicate pinks, coral, and fresh greens.
+🍜 Local food illustrated in appetizing, vibrant colors.
+🏮 Traditional lanterns, cultural objects, or street signs highlighted with rich reds and warm amber.
+🌊 Rivers, lakes, or ocean views accented with dreamy turquoise and soft blue.
+🚌 Tiny travel details featuring unexpected pops of mustard yellow, dusty orange, and pastel colors.
+Important: The colors should appear selectively, as if the artist used watercolor and colored pencils to highlight their favorite memories. Some illustrations should remain completely monochrome, while others should be partially or beautifully colored. The contrast between black ink and colorful details should make the artwork visually captivating without overwhelming the page.
+✍️ Composition & Atmosphere
+Include the country name in large, artistic handwritten lettering, accompanied by a tiny national flag. Add a mixture of large landmark sketches and smaller doodles, creating a rich yet balanced composition.
+Allow some drawings to overlap slightly or extend toward the edges of the pages. Include spontaneous pencil marks, unfinished outlines, tiny stars, handwritten location names, and subtle artistic imperfections.
+Show the sketchbook as a real physical object, opened in someone's hand against a simple, softly lit background. Use a close-up perspective, natural daylight, realistic paper texture, and gentle shadows.
+Art style: Travel journal meets architectural ink illustration meets selective watercolor sketching. Sophisticated, cozy, artistic, nostalgic, and irresistibly beautiful.
+Aspect ratio: 4:5 vertical composition.
+Final result: A stunning, realistic travel sketchbook that looks handmade rather than digitally designed, with intricate black ink drawings and strategically placed bursts of beautiful color that make every page feel like a treasured travel memory.
+```
+
+<a id="product-ads-46"></a>
+### 392. 9:16 참조 기반 기타를 든 수채화 패션 일러스트
+
+작성자 [@thepromptpulse](https://x.com/thepromptpulse) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-46#product-ads-46)** · [원본 게시물](https://x.com/thepromptpulse/status/2105563629454348547)
+
+참조 사진의 얼굴 정체성을 유지한 채 더스티 핑크 크롭 재킷과 데님 반바지를 입고 기타를 든 여성을 부드러운 복숭아빛 수채 번짐 위에 그려냅니다.
+
+<a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=product-ads-46#product-ads-46"><img src="https://media.apiko.app/prompts/gpt-image-2-5-prompts/product-ads-46.webp" width="320" alt="9:16 참조 기반 기타를 든 수채화 패션 일러스트 – GPT Image 2.5"></a>
+
+> 📎 이 예시는 참조 이미지를 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Hyper-realistic IMAX-level Netflix-style watercolor fashion illustration, 9:16 vertical. Use the uploaded image as the primary visual reference and preserve the exact facial identity, proportions, and defining features. Create a woman wearing a dusty-pink cropped jacket over a ribbed pink fitted top with a dark inner layer at the neckline, distressed blue short jeans and layered bracelets, standing upright with a relaxed slight lean, her torso facing mostly toward the viewer, left arm hanging naturally beside her thigh while her right arm bends forward and her right hand grips the neck of a guitar-like instrument crossing horizontally in front of her waist; her shoulders stay relaxed and her stance feels casual and confident. Her face tilts slightly upward and toward the camera with a bright gentle smile, softly raised cheeks, relaxed eyes looking directly forward, naturally lifted brows, relaxed jaw and softly closed lips, giving her a cheerful, warm and carefree expression. Her medium-length dark-brown hair is worn loose with a slightly messy natural texture, soft waves and uneven flowing strands around the shoulders, a loose center-to-slight-side part, wispy strands crossing the forehead and several fine flyaways extending outward to create an airy hand-painted movement. Fair luminous porcelain skin with a bright ivory to light beige tone and a neutral-cool undertone, rendered with delicate watercolor texture and soft translucent blush on the cheeks. Keep the background mostly white textured watercolor paper with a large irregular pale peach-pink watercolor wash behind the figure, with softly feathered edges and a few scattered paint splashes. Use gentle diffuse illustrated lighting with soft highlights along the face, hair and jacket and very subtle shadow washes beneath the chin, hair and clothing folds. Colour grade with a soft pastel palette of blush pink, dusty rose, muted blue, warm beige and clean ivory, low contrast, delicate saturation, creamy highlights and very light grey shadows. Apply a refined watercolor-and-fine-ink filter with visible paper grain, translucent layered pigment, soft pigment bleeding, delicate brush edges, subtle ink outlines and natural colour variation while keeping the face and important details clean and expressive.  
+Negative prompt: changed identity, distorted anatomy, extra fingers, malformed hands, broken instrument, harsh digital rendering, photorealistic skin, 3D CGI, muddy colours, text, watermark.
 ```
 
 [← README로 돌아가기](../README_ko.md)

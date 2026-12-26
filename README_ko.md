@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-gpt-image-2.5-prompts"><img src="assets/banner.jpg" alt="Awesome GPT Image 2.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-453_cases-111111)](README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-501_cases-111111)](README_ko.md#menu)
 [![Try GPT Image 2.5 on APIKO](https://img.shields.io/badge/Try_GPT_Image_2.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/gpt-image-2.5-flare?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=model_try)
 [![GPT Image 2.5 API docs](https://img.shields.io/badge/GPT_Image_2.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/gpt-image-2.5-flare/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=docs)
 
@@ -19,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 소개
 
-**GPT Image 2.5 프롬프트 453개와 결과 이미지. 인물, 포스터, UI, 스프라이트 시트, 이미지 편집 예시를 바로 복사하세요.**
+**GPT Image 2.5 프롬프트 501개와 결과 이미지. 인물, 포스터, UI, 스프라이트 시트, 이미지 편집 예시를 바로 복사하세요.**
 
 이미 좋은 결과를 낸 GPT Image 2.5 프롬프트를 복사하거나, 플레이그라운드로 보내 세부만 바꿔 실행해 보세요.
 
@@ -86,14 +86,14 @@ done
 ## 📑 목차
 
 - [⭐ 추천](#featured) (6)
-- [📷 인물 사진](prompts/portrait-photography_ko.md) (82) — 사진가의 촬영 지시서처럼 렌즈, 조명, 피부 질감, 분위기를 적습니다.
-- [🧩 캐릭터와 스티커](prompts/characters-stickers_ko.md) (52) — 캐릭터 시트, SD 피규어, 이모티콘, 픽셀 스프라이트를 고정 그리드로 배치합니다.
-- [🏞️ 장면과 일러스트](prompts/scenes-illustration_ko.md) (63) — 도시, 미니어처, 회화, 초현실 장면을 구체적인 매체나 시대로 지정합니다.
-- [🪧 포스터와 브랜딩](prompts/poster-branding_ko.md) (113) — 문구가 정확해야 하는 포스터, 커버, 로고, 카드입니다.
-- [📣 제품과 광고](prompts/product-ads_ko.md) (41) — 제품 컷, 패키지, 광고판, 광고 콘셉트와 이모지를 사물로 바꾼 예시입니다.
+- [📷 인물 사진](prompts/portrait-photography_ko.md) (90) — 사진가의 촬영 지시서처럼 렌즈, 조명, 피부 질감, 분위기를 적습니다.
+- [🧩 캐릭터와 스티커](prompts/characters-stickers_ko.md) (54) — 캐릭터 시트, SD 피규어, 이모티콘, 픽셀 스프라이트를 고정 그리드로 배치합니다.
+- [🏞️ 장면과 일러스트](prompts/scenes-illustration_ko.md) (71) — 도시, 미니어처, 회화, 초현실 장면을 구체적인 매체나 시대로 지정합니다.
+- [🪧 포스터와 브랜딩](prompts/poster-branding_ko.md) (132) — 문구가 정확해야 하는 포스터, 커버, 로고, 카드입니다.
+- [📣 제품과 광고](prompts/product-ads_ko.md) (45) — 제품 컷, 패키지, 광고판, 광고 콘셉트와 이모지를 사물로 바꾼 예시입니다.
 - [🖥️ UI와 웹 디자인](prompts/ui-web_ko.md) (34) — 앱 화면, 랜딩 페이지 섹션, 데스크톱 화면을 구성 요소별로 설명합니다.
-- [📊 인포그래픽](prompts/infographics_ko.md) (30) — 라벨과 레이아웃을 구체적으로 적은 도식, 교육 자료, 레시피, 슬라이드입니다.
-- [✏️ 이미지 편집](prompts/image-editing_ko.md) (38) — 올린 사진에서 한 가지만 바꾸고 나머지는 그대로 두는 프롬프트입니다.
+- [📊 인포그래픽](prompts/infographics_ko.md) (33) — 라벨과 레이아웃을 구체적으로 적은 도식, 교육 자료, 레시피, 슬라이드입니다.
+- [✏️ 이미지 편집](prompts/image-editing_ko.md) (42) — 올린 사진에서 한 가지만 바꾸고 나머지는 그대로 두는 프롬프트입니다.
 - [❓ 자주 묻는 질문](#faq)
 - [🔗 관련 링크](#related)
 
@@ -101,7 +101,7 @@ done
 ## ⭐ 추천
 
 <a id="poster-branding-05"></a>
-### 202. 쇼와 시대풍 일본 여행 포스터
+### 220. 쇼와 시대풍 일본 여행 포스터
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2097542746273726753) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-05#poster-branding-05)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2097542746273726753)
 
@@ -160,7 +160,7 @@ IMPORTANT: Make [LOCATION] immediately recognizable. Prioritize iconic local lan
 ```
 
 <a id="scenes-illustration-13"></a>
-### 147. 레고 블록으로 만든 상하이 와이탄
+### 157. 레고 블록으로 만든 상하이 와이탄
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md) · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-13#scenes-illustration-13)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/033-imported-.md)
 
@@ -173,7 +173,7 @@ IMPORTANT: Make [LOCATION] immediately recognizable. Prioritize iconic local lan
 ```
 
 <a id="characters-stickers-03"></a>
-### 85. 투명 배경 3D 이모티콘 9종
+### 93. 투명 배경 3D 이모티콘 9종
 
 작성자 [@BAXSCTO](https://x.com/BAXSCTO/status/2097554076494102704) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=characters-stickers-03#characters-stickers-03)** · [원본 게시물](https://x.com/BAXSCTO/status/2097554076494102704)
 
@@ -207,7 +207,7 @@ The image should feel honest and unposed, with real skin texture, worn materials
 ```
 
 <a id="poster-branding-08"></a>
-### 205. 미드센추리 3x3 포스터 그리드
+### 223. 미드센추리 3x3 포스터 그리드
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/06-mid-century-modern-posters.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=poster-branding-08#poster-branding-08)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/06-mid-century-modern-posters.md)
 
@@ -222,7 +222,7 @@ Flat printed poster aesthetic, equal gutters, no mockup frames.
 ```
 
 <a id="scenes-illustration-04"></a>
-### 138. 인상주의 구아슈 도시 풍경
+### 148. 인상주의 구아슈 도시 풍경
 
 작성자 [@LaplaceYoung](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/gpt-image-2-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-gpt-image-2.5-prompts&utm_content=scenes-illustration-04#scenes-illustration-04)** · [원본 게시물](https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/main/docs/cases/11-impressionist-cityscape.md)
 
@@ -238,14 +238,14 @@ Joyful saturated palette, loose confident brushwork, visible thick paint texture
 Mid-century California plein-air painting feeling. 3:4. No text. No photographic rendering.
 ```
 
-- **[📷 인물 사진 전체 82개 보기](prompts/portrait-photography_ko.md)**
-- **[🧩 캐릭터와 스티커 전체 52개 보기](prompts/characters-stickers_ko.md)**
-- **[🏞️ 장면과 일러스트 전체 63개 보기](prompts/scenes-illustration_ko.md)**
-- **[🪧 포스터와 브랜딩 전체 113개 보기](prompts/poster-branding_ko.md)**
-- **[📣 제품과 광고 전체 41개 보기](prompts/product-ads_ko.md)**
+- **[📷 인물 사진 전체 90개 보기](prompts/portrait-photography_ko.md)**
+- **[🧩 캐릭터와 스티커 전체 54개 보기](prompts/characters-stickers_ko.md)**
+- **[🏞️ 장면과 일러스트 전체 71개 보기](prompts/scenes-illustration_ko.md)**
+- **[🪧 포스터와 브랜딩 전체 132개 보기](prompts/poster-branding_ko.md)**
+- **[📣 제품과 광고 전체 45개 보기](prompts/product-ads_ko.md)**
 - **[🖥️ UI와 웹 디자인 전체 34개 보기](prompts/ui-web_ko.md)**
-- **[📊 인포그래픽 전체 30개 보기](prompts/infographics_ko.md)**
-- **[✏️ 이미지 편집 전체 38개 보기](prompts/image-editing_ko.md)**
+- **[📊 인포그래픽 전체 33개 보기](prompts/infographics_ko.md)**
+- **[✏️ 이미지 편집 전체 42개 보기](prompts/image-editing_ko.md)**
 
 <a id="faq"></a>
 ## ❓ 자주 묻는 질문
